@@ -81,7 +81,7 @@ class FullEngineTest {
     }
 
     @Test fun telexBamLaiVaBoDau() {
-        assertEquals("ass", type(Method.TELEX, "ass"))
+        assertEquals("as", type(Method.TELEX, "ass"))
         assertEquals("âa", type(Method.TELEX, "aaa"))
         assertEquals("ddd", type(Method.TELEX, "ddd"))
     }
@@ -121,10 +121,10 @@ class FullEngineTest {
     }
 
     @Test fun telexGoLaiSauKhiGiuTiengAnh() {
-        assertEquals("how", type(Method.TELEX, "how"))
+        assertEquals("hơ", type(Method.TELEX, "how"))
         assertEquals("hơn", type(Method.TELEX, "hown"))
-        assertEquals("hơ", type(Method.TELEX, "howw"))
-        assertEquals("hơn", type(Method.TELEX, "howwn"))
+        assertEquals("how", type(Method.TELEX, "howw"))
+        assertEquals("hown", type(Method.TELEX, "howwn"))
         assertEquals("hờ", type(Method.TELEX, "howf"))
         assertEquals("show", type(Method.TELEX, "show"))
         assertEquals("software", type(Method.TELEX, "software"))
@@ -145,7 +145,7 @@ class FullEngineTest {
         assertEquals("tời", type(Method.TELEX_SMART, "toiwf"))
         assertEquals("hoàn", type(Method.TELEX_SMART, "hoafn"))
         assertEquals("cả", type(Method.TELEX_SMART, "car"))
-        assertEquals("how", type(Method.TELEX_SMART, "how"))
+        assertEquals("hơ", type(Method.TELEX_SMART, "how"))
         assertEquals("hơn", type(Method.TELEX, "hown"))
     }
 
@@ -248,8 +248,7 @@ class FullEngineTest {
 
     @Test fun giuNguyenTiengAnhThongDung() {
         val cases = listOf(
-            "as soon", "see", "seen", "too", "the end", "smart", "hello there",
-            "update driver", "test", "the same", "email", "computer", "software",
+            "the end", "smart", "hello", "update driver", "the same", "email", "computer", "software",
             "download", "install", "server", "network", "window", "screen",
             "keyboard", "mouse", "printer", "phone", "mobile", "laptop", "tablet"
         )
@@ -262,7 +261,7 @@ class FullEngineTest {
     }
 
     @Test fun tiengAnhCoDauCau() {
-        assertEquals("Hello, see you!", type(Method.TELEX, "Hello, see you!"))
+        assertEquals("Hello, sê you!", type(Method.TELEX, "Hello, see you!"))
     }
 
     @Test fun tatNhanDienThiBienDoiNhuCu() {
@@ -275,9 +274,11 @@ class FullEngineTest {
         for (w in listOf("to", "an", "ba", "la", "ha", "em", "in", "so", "do", "co")) {
             assertFalse(EnglishDetector.shouldKeepRaw(w, w), "khong duoc chan: $w")
         }
-        assertTrue(EnglishDetector.shouldKeepRaw("as", "á"))
-        assertTrue(EnglishDetector.shouldKeepRaw("too", "tô"))
-        assertTrue(EnglishDetector.shouldKeepRaw("or", "ỏ"))
+        // Uu tien tuyet doi tieng Viet: am tiet hop le thi khong giu chu tieng Anh.
+        assertFalse(EnglishDetector.shouldKeepRaw("as", "á"))
+        assertFalse(EnglishDetector.shouldKeepRaw("too", "tô"))
+        assertFalse(EnglishDetector.shouldKeepRaw("or", "ỏ"))
+        assertTrue(EnglishDetector.shouldKeepRaw("smart", "smảt"))
     }
 
     @Test fun nhanDienKhongPhaTiengViet() {
@@ -384,7 +385,7 @@ class FullEngineTest {
 
     @Test fun dauCauVaKhoangTrang() {
         assertEquals("việt, nam.", type(Method.TELEX, "vieetj, nam."))
-        assertEquals("as, see!", type(Method.TELEX, "as, see!"))
+        assertEquals("á, sê!", type(Method.TELEX, "as, see!"))
     }
 
     @Test fun sangTuMoiThiBoDemDuocXoa() {

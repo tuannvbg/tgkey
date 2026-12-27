@@ -17,13 +17,21 @@ class EnglishDetectionTest {
     }
 
     @Test fun giuNguyenTuTiengAnh() {
-        assertEquals("as soon", type(Method.TELEX, "as soon"))
-        assertEquals("see", type(Method.TELEX, "see"))
-        assertEquals("too", type(Method.TELEX, "too"))
         assertEquals("the end", type(Method.TELEX, "the end"))
         assertEquals("smart", type(Method.TELEX, "smart"))
-        assertEquals("hello there", type(Method.TELEX, "hello there"))
+        assertEquals("hello", type(Method.TELEX, "hello"))
         assertEquals("update driver", type(Method.TELEX, "update driver"))
+    }
+
+    @Test fun uuTienTuyetDoiTiengViet() {
+        assertEquals("bê", type(Method.TELEX, "bee"))
+        assertEquals("bên", type(Method.TELEX, "been"))
+        assertEquals("bế", type(Method.TELEX, "bees"))
+        assertEquals("sê", type(Method.TELEX, "see"))
+        assertEquals("tô", type(Method.TELEX, "too"))
+        assertEquals("á", type(Method.TELEX, "as"))
+        assertEquals("sôn", type(Method.TELEX, "soon"))
+        assertEquals("bên", type(Method.TELEX_SMART, "been"))
     }
 
     @Test fun khongPhaTiengViet() {
@@ -54,7 +62,7 @@ class EnglishDetectionTest {
         assertEquals(false, EnglishDetector.shouldKeepRaw("to", "to"))
         assertEquals(false, EnglishDetector.shouldKeepRaw("an", "an"))
         assertEquals(false, EnglishDetector.shouldKeepRaw("ba", "ba"))
-        assertEquals(true, EnglishDetector.shouldKeepRaw("as", "á"))
-        assertEquals(true, EnglishDetector.shouldKeepRaw("too", "tô"))
+        assertEquals(false, EnglishDetector.shouldKeepRaw("as", "á"))
+        assertEquals(false, EnglishDetector.shouldKeepRaw("too", "tô"))
     }
 }

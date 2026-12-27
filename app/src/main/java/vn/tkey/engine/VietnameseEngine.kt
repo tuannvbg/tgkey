@@ -266,6 +266,23 @@ class VietnameseEngine(
      */
     private fun applyW(isUpper: Boolean): String {
         val saved = snapshot()
+
+        // Go w lan hai ngay sau nguyen am vua co moc/trang: huy dau, ra chu w that (howw -> how, tuww -> tuw).
+        val lastIndex = bases.lastIndex
+        val lastMod = mods[lastIndex]
+        if (lastIndex >= 0 && (lastMod == Modifier.HORN || lastMod == Modifier.BREVE) && bases[lastIndex] in "aou") {
+            mods.remove(lastIndex)
+            if (bases[lastIndex] == 'o' && lastIndex > 0 && bases[lastIndex - 1] == 'u' &&
+                mods[lastIndex - 1] == Modifier.HORN
+            ) {
+                mods.remove(lastIndex - 1)
+            }
+            bases.add('w')
+            upper.add(isUpper)
+            forceAccept = true
+            replaceTone()
+            return render()
+        }
         if (applyLetterRule('w', isUpper)) {
             replaceTone()
             if (!validate || SyllableValidator.isAcceptable(render())) return render()

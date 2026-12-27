@@ -3,6 +3,7 @@ package vn.tkey.engine
 /**
  * Nhan dien chu dang go co phai tieng Anh khong, de khong ep dau tieng Viet.
  *
+ * Uu tien tuyet doi tieng Viet: cach doc nao ra am tiet hop le thi luon duoc dung.
  * Nguyen tac: chi danh dau khi that su co bang chung. Chuoi nao con co the la
  * tieng Viet hop le thi de yen, vi tha bo sot mot tu tieng Anh con hon pha mot
  * tu tieng Viet.
@@ -105,6 +106,11 @@ object EnglishDetector {
         val plain = stripToneAndCase(raw)
         if (plain.length < 2) return false
         if (plain == stripToneAndCase(vietnamese)) return false
+
+        // Uu tien tuyet doi tieng Viet: bo go ra mot am tiet hop le (hoac dang do dang)
+        // thi khong bao gio giu chu tieng Anh, ke ca khi chuoi trung tu tieng Anh
+        // (bee -> be, been -> ben, see -> se). Chi giu khi khong the la tieng Viet.
+        if (vietnamese.isNotEmpty() && SyllableValidator.isAcceptable(vietnamese)) return false
 
         // Tu dien la tin hieu manh nhat: "as" ra "a", "or" ra "o", "too" ra "to".
         if (plain in ENGLISH_ONLY) return true
