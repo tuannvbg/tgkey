@@ -24,6 +24,9 @@ data class LetterRule(
     val modifier: Modifier
 )
 
+/** Phim go thang ra mot chu: [base] cong [modifier] (vd: 1 ra ă trong kieu Microsoft). */
+data class DirectKey(val base: Char, val modifier: Modifier?)
+
 data class MethodSpec(
     val method: Method,
     val displayName: String,
@@ -32,7 +35,9 @@ data class MethodSpec(
     /** Telex: phim w dung mot minh ra u. */
     val standaloneW: Boolean = false,
     /** Telex Smart: cho phep dat dau thanh truoc phim dau chu (toisw -> tới). */
-    val smart: Boolean = false
+    val smart: Boolean = false,
+    /** Kieu Microsoft: phim 1-4, [ va ] ra chu co dau ngay ca khi chua co chu goc. */
+    val directKeys: Map<Char, DirectKey> = emptyMap()
 )
 
 object RuleTables {
@@ -78,7 +83,10 @@ object RuleTables {
         )
     )
 
-    /** Bo cuc Vietnamese cua Windows: 1=ă 2=â 3=ê 4=ô, 5=huyền 6=hỏi 7=ngã 8=sắc 9=nặng. */
+    /**
+     * Bo cuc Vietnamese cua Windows: 1=ă 2=â 3=ê 4=ô, 5=huyền 6=hỏi 7=ngã 8=sắc 9=nặng, 0=đ, [=ư, ]=ơ.
+     * Tren dien thoai: so dung dau tu van la so; a1 ra ă, d0 ra đ; phim 1-4 sau mot chu cai ra ă â ê ô.
+     */
     val MICROSOFT = MethodSpec(
         method = Method.MICROSOFT,
         displayName = "Microsoft",
@@ -91,6 +99,14 @@ object RuleTables {
             LetterRule('2', 'a', Modifier.CIRCUMFLEX),
             LetterRule('3', 'e', Modifier.CIRCUMFLEX),
             LetterRule('4', 'o', Modifier.CIRCUMFLEX)
+        ),
+        directKeys = mapOf(
+            '1' to DirectKey('a', Modifier.BREVE),
+            '2' to DirectKey('a', Modifier.CIRCUMFLEX),
+            '3' to DirectKey('e', Modifier.CIRCUMFLEX),
+            '4' to DirectKey('o', Modifier.CIRCUMFLEX),
+            '[' to DirectKey('u', Modifier.HORN),
+            ']' to DirectKey('o', Modifier.HORN)
         )
     )
 
@@ -164,7 +180,7 @@ class VietnameseEngine(
      * bo may tra ve chuoi goc va chen dung phim vua bam, de khong ep ra chu sai.
      */
     fun feed(key: Char): String {
-        if (!key.isLetterOrDigit()) {
+        if (!key.isLetterOrDigit() && key !in spec.directKeys) {
             val out = render() + key
             reset()
             return out
@@ -186,7 +202,7 @@ class VietnameseEngine(
             raw = rawKeys.toString(),
             vietnamese = result,
             toneKeys = spec.toneKeys.keys,
-            letterKeys = spec.letterRules.map { it.key }.toSet()
+            letterKeys = spec.letterRules.map { it.key }.toSet() + spec.directKeys.keys
         )
         val valid = forceAccept || !validate || SyllableValidator.isAcceptable(result)
 
@@ -259,6 +275,14 @@ class VietnameseEngine(
         }
 
         if (applyLetterRule(low, isUpper)) {
+            replaceTone()
+            return render()
+        }
+
+        val direct = spec.directKeys[low]
+        if (direct != null && (low == '[' || low == ']' || bases.lastOrNull()?.isLetter() == true)) {
+            append(direct.base, isUpper)
+            direct.modifier?.let { mods[bases.lastIndex] = it }
             replaceTone()
             return render()
         }
@@ -410,7 +434,7 @@ class VietnameseEngine(
             mods.remove(idx)
             return true
         }
-        if (low == '9' && last == 'd') {
+        if ((low == '9' || (low == '0' && spec.method == Method.MICROSOFT)) && last == 'd') {
             bases[idx] = '\u0111'
             mods.remove(idx)
             return true

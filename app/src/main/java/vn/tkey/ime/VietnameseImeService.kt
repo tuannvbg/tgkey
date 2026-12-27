@@ -961,15 +961,19 @@ class VietnameseImeService : InputMethodService() {
         if (canLearn()) provider.learnPair(previous, next)
     }
 
+    /** Chuoi theo ngon ngu giao dien da chon (khong doi ngu canh cua dich vu ban phim). */
+    private fun localized(id: Int, vararg args: Any): String = UiLanguage.wrap(this).getString(id, *args)
+
     private fun statusText(): String {
-        if (settings.englishMode) return "Ti\u1EBFng Anh (EN)"
+        if (settings.englishMode) return "EN"
         val name = when (method) {
             Method.TELEX -> "Telex"
             Method.TELEX_SMART -> "Telex Smart"
             Method.VNI -> "VNI"
             Method.MICROSOFT -> "Microsoft"
         }
-        return "Ki\u1EC3u g\u00F5: " + name + if (settings.autoMarks) " + t\u1EF1 \u0111\u00F3ng m\u0169" else ""
+        val label = if (settings.autoMarks) localized(R.string.kb_status_smart, name) else name
+        return localized(R.string.kb_status, label)
     }
 
     /** Hien dong bao kieu go vai giay roi an (khong doi chieu cao ban phim). */
@@ -1077,7 +1081,7 @@ class VietnameseImeService : InputMethodService() {
             buildSearchStrip(strip)
         } else {
         val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
-        notesKey.contentDescription = getString(R.string.tools_notes)
+        notesKey.contentDescription = localized(R.string.tools_notes)
         strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
         for (i in 0 until 3) {
             val tv = TextView(this)
@@ -1098,7 +1102,7 @@ class VietnameseImeService : InputMethodService() {
         gear.setTextColor(textColor())
         gear.isClickable = true
         gear.isFocusable = true
-        gear.contentDescription = getString(R.string.settings_title)
+        gear.contentDescription = localized(R.string.settings_title)
         gear.setOnClickListener {
             currentInputConnection?.finishComposingText()
             resetWord()
@@ -1149,7 +1153,7 @@ class VietnameseImeService : InputMethodService() {
             addKey(bottom, languageKey(), 1.3f)
             addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
+            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
@@ -1163,7 +1167,7 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.6f)
+            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, 3.6f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         }
@@ -1477,7 +1481,8 @@ class VietnameseImeService : InputMethodService() {
             ic.commitText(c.toString(), 1)
             return
         }
-        if (literal || !c.isLetterOrDigit()) {
+        val letterLike = c.isLetterOrDigit() || (method == Method.MICROSOFT && (c == '[' || c == ']'))
+        if (literal || !letterLike) {
             val word = engine.text
             // Go tat: go tu khoa roi bam dau cach hoac dau cau.
             if (!literal && word.isNotEmpty()) {

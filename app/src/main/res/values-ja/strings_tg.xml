@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">ベトナム語入力を学ぶ</string>
+    <string name="learn_intro">スタイルを選んで、各行を入力します。押すキーは行の下に表示されます。</string>
+    <string name="learn_marks">記号</string>
+    <string name="learn_tones">声調</string>
+    <string name="learn_type_this">入力してください</string>
+    <string name="learn_keys">キー</string>
+    <string name="learn_field_hint">ここに入力</string>
+    <string name="learn_good">よくできました！</string>
+    <string name="learn_again">消去</string>
+    <string name="learn_need_tkey">ここで練習するには、キーボードに TGKey を選んでください。</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">消さずに一発で入力できた行：%1$d / %2$d</string>
+    <string name="learn_msg_top">完璧なラウンド、消した行はゼロです！🥳 お試しルームに進みますか？⏭️</string>
+    <string name="learn_msg_ok">すべてのレッスンが完了、お見事です！🎉 2回目で入力できた行もありますが、指はそうやって覚えていきます 💪 いつでもやり直せますし、お試しルームに進むこともできます ⏭️</string>
+    <string name="learn_restart">最初から</string>
+    <string name="learn_standard_note">このレッスンは標準の入力を使います。選んだタブに合わせて TGKey が入力スタイルを Telex または VNI にし、記号の自動閉じをオフにします。</string>
+    <string name="room_title">お試しルーム</string>
+    <string name="room_skip">スキップ</string>
+    <string name="room_again">もう一度</string>
+    <string name="room_result">スコア：%1$d / 100</string>
+    <string name="room_summary">%2$d 行中 %1$d 行正解 · %3$d 秒 · 毎分 %4$d 文字</string>
+    <string name="room_trial_note">この部屋の中だけのお試しです。外ではまだオンになっていません 😊 気に入るか試してみてください！</string>
+    <string name="room_like_msg">気に入りましたか？😄 「自動で記号を閉じる」をオンにして本番で使いましょう！</string>
+    <string name="room_turn_on_named">%1$sをオンにする</string>
+    <string name="smart_marks">記号の自動閉じ（ベータ）</string>
+    <string name="smart_note">これは TGKey の実験機能です。Telex や VNI をすでに使いこなしていても、ぜひ試してください。同じ言葉を少ないキーで入力できます。まだ満足できない点があれば教えてください 🤷</string>
+    <string name="smart_room_btn">お試しルーム</string>
+    <string name="smart_warn">⚠️ まだ Telex や VNI を知らない方は、この機能を試さないでください。標準の入力方法が崩れ、混乱するおそれがあります。まず標準の入力を学びましょう。</string>
+    <string name="smart_learn_btn">標準の入力を学ぶ</string>
+    <string name="style_lang_title">入力方式を選んだとき</string>
+    <string name="style_lang_vi">ベトナム語に切り替える</string>
+    <string name="style_lang_keep">EN/VI を維持する</string>
+    <string name="kb_status">入力スタイル：%1$s</string>
+    <string name="kb_status_smart">%1$s + 記号の自動閉じ</string>
+    <string name="typing_status">入力スタイルを表示</string>
+    <string name="room_intro">記号の自動閉じをオンにして、Telex・VNI・両方のどれでも各行を入力します。スコアは正解した行の割合です。</string>
+    <string name="send_feedback">フィードバックを送る</string>
+</resources>

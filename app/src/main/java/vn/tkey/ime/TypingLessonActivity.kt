@@ -1,9 +1,11 @@
 package vn.tkey.ime
 
 // Bai hoc dua theo man "Hoc go tieng Viet" cua TKey (tuannvbg/TKey, GPL-3.0), dua tren Vikey cua Tony Dinh.
+// Co them kieu Microsoft (bo cuc Vietnamese cua Windows).
 
 import android.app.Activity
 import android.content.Context
+import android.content.Intent
 import android.content.res.Configuration
 import android.graphics.Color
 import android.graphics.Typeface
@@ -23,24 +25,33 @@ import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import vn.tkey.R
 import vn.tkey.engine.Method
 
-/** Mot dong can go: chu can ra, va phim bam trong Telex va trong VNI. */
-private class Lesson(val target: String, val telex: String, val vni: String)
+/** Mot dong can go: chu can ra, va phim bam trong Telex, VNI va Microsoft. */
+private class Lesson(val target: String, val telex: String, val vni: String, val ms: String)
 
 private val LESSONS = listOf(
-    Lesson("ă", "aw", "a8"), Lesson("â", "aa", "a6"), Lesson("ê", "ee", "e6"), Lesson("ô", "oo", "o6"),
-    Lesson("ơ", "ow", "o7"), Lesson("ư", "uw", "u7"), Lesson("đ", "dd", "d9"),
-    Lesson("má", "mas", "ma1"), Lesson("mà", "maf", "ma2"), Lesson("mả", "mar", "ma3"),
-    Lesson("mã", "max", "ma4"), Lesson("mạ", "maj", "ma5"),
-    Lesson("tiếng", "tieengs", "tie6ng1"), Lesson("Việt", "Vieetj", "Vie6t5"),
-    Lesson("Việt Nam", "Vieetj Nam", "Vie6t5 Nam"), Lesson("đường", "dduwowngf", "d9u7o7ng2"),
-    Lesson("Xin chào", "Xin chaof", "Xin chao2"), Lesson("Cảm ơn", "Carm own", "Ca3m o7n"),
-    Lesson("Chúc mừng năm mới", "Chucs muwngf nawm mowis", "Chuc1 mu7ng2 na8m mo7i1")
+    Lesson("ă", "aw", "a8", "a1"), Lesson("â", "aa", "a6", "a2"), Lesson("ê", "ee", "e6", "e3"),
+    Lesson("ô", "oo", "o6", "o4"), Lesson("ơ", "ow", "o7", "]"), Lesson("ư", "uw", "u7", "["),
+    Lesson("đ", "dd", "d9", "d0"),
+    Lesson("má", "mas", "ma1", "ma8"), Lesson("mà", "maf", "ma2", "ma5"), Lesson("mả", "mar", "ma3", "ma6"),
+    Lesson("mã", "max", "ma4", "ma7"), Lesson("mạ", "maj", "ma5", "ma9"),
+    Lesson("tiếng", "tieengs", "tie6ng1", "tie38ng"), Lesson("Việt", "Vieetj", "Vie6t5", "Vie39t"),
+    Lesson("Việt Nam", "Vieetj Nam", "Vie6t5 Nam", "Vie39t Nam"), Lesson("đường", "dduwowngf", "d9u7o7ng2", "d0[]ng5"),
+    Lesson("Xin chào", "Xin chaof", "Xin chao2", "Xin chao5"), Lesson("Cảm ơn", "Carm own", "Ca3m o7n", "Ca6m ]n"),
+    Lesson("Chúc mừng năm mới", "Chucs muwngf nawm mowis", "Chuc1 mu7ng2 na8m mo7i1", "Chuc8 m[ng5 na1m m]i8")
 )
 
-/** Hoc go Telex hoac VNI: go tung dong, phim can bam hien ngay duoi dong do. */
+private val STYLES = listOf(Method.TELEX, Method.VNI, Method.MICROSOFT)
+private val STYLE_NAMES = listOf("Telex", "VNI", "Microsoft")
+
+/** Hoc go Telex, VNI hoac Microsoft: go tung dong, phim can bam hien ngay duoi dong do. */
 class TypingLessonActivity : Activity() {
+
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(UiLanguage.wrap(newBase))
+    }
 
     private lateinit var settings: KeyboardSettings
     private lateinit var startMethod: Method
@@ -55,12 +66,11 @@ class TypingLessonActivity : Activity() {
     private lateinit var finishGroup: LinearLayout
     private lateinit var result: TextView
     private lateinit var message: TextView
-    private lateinit var tabTelex: TextView
-    private lateinit var tabVni: TextView
     private lateinit var marks: TextView
     private lateinit var tones: TextView
+    private val tabViews = ArrayList<TextView>()
 
-    private var vni = false
+    private var style = 0
     private var index = 0
     private var cleared = 0
     private var usedClear = false
@@ -92,14 +102,14 @@ class TypingLessonActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        title = "Học gõ tiếng Việt"
+        title = getString(R.string.learn_title)
         actionBar?.hide()
         settings = KeyboardSettings(this)
         startMethod = settings.method
         startAuto = settings.autoMarks
         settings.autoMarks = false
-        vni = startMethod == Method.VNI
-        settings.method = if (vni) Method.VNI else Method.TELEX
+        style = STYLES.indexOf(startMethod).takeIf { it >= 0 } ?: 0
+        settings.method = STYLES[style]
 
         val scroll = ScrollView(this).apply {
             setBackgroundColor(bg())
@@ -112,27 +122,28 @@ class TypingLessonActivity : Activity() {
         scroll.addView(column)
         setContentView(scroll)
 
-        column.addView(text("\u2039  Quay lại", 16f, accent()).apply {
+        column.addView(text("\u2190", 26f, accent()).apply {
             gravity = Gravity.CENTER_VERTICAL
             minHeight = dp(44)
             isClickable = true
             setOnClickListener { finish() }
         })
-        column.addView(text("Học gõ tiếng Việt", 30f, bold = true).apply { setPadding(dp(4), dp(4), 0, dp(8)) })
-        column.addView(text("Chọn kiểu gõ rồi gõ từng dòng. Các phím cần bấm hiện ngay bên dưới.", 14f, muted()))
+        column.addView(text(getString(R.string.learn_title), 30f, bold = true).apply { setPadding(dp(4), dp(4), 0, dp(8)) })
+        column.addView(text(getString(R.string.learn_intro), 14f, muted()))
 
         val tabs = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        tabTelex = tabView("Telex") { selectTab(false) }
-        tabVni = tabView("VNI") { selectTab(true) }
-        tabs.addView(tabTelex, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) })
-        tabs.addView(tabVni, LinearLayout.LayoutParams(-2, -2))
+        for (i in STYLE_NAMES.indices) {
+            val tab = tabView(STYLE_NAMES[i]) { selectTab(i) }
+            tabViews.add(tab)
+            tabs.addView(tab, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) })
+        }
         column.addView(tabs, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12); bottomMargin = dp(8) })
 
-        column.addView(text("Bài học dùng kiểu gõ chuẩn: TGKey tự đặt Kiểu gõ thành Telex hoặc VNI theo tab bạn chọn và tắt Tự đóng mũ, rồi trả lại khi bạn thoát.", 13f, muted()))
+        column.addView(text(getString(R.string.learn_standard_note), 13f, muted()))
 
         val current = Settings.Secure.getString(contentResolver, Settings.Secure.DEFAULT_INPUT_METHOD)
         if (current?.startsWith(packageName) != true) {
-            column.addView(text("Hãy chọn TGKey làm bàn phím (nút đổi bàn phím) để luyện gõ.", 14f, 0xFFFF453A.toInt()).apply {
+            column.addView(text(getString(R.string.learn_need_tkey), 14f, 0xFFFF453A.toInt()).apply {
                 setPadding(0, dp(8), 0, 0)
             })
         }
@@ -151,8 +162,8 @@ class TypingLessonActivity : Activity() {
             minimumHeight = dp(44)
         }
         progress = text("", 14f, muted())
-        good = text("Tốt!", 15f, 0xFF2E7D32.toInt(), bold = true).apply { visibility = View.GONE }
-        clear = text("Xóa", 15f, accent(), bold = true).apply {
+        good = text(getString(R.string.learn_good), 15f, 0xFF2E7D32.toInt(), bold = true).apply { visibility = View.GONE }
+        clear = text(getString(R.string.learn_again), 15f, accent(), bold = true).apply {
             setPadding(dp(8), dp(8), dp(8), dp(8))
             isClickable = true
             setOnClickListener {
@@ -166,13 +177,13 @@ class TypingLessonActivity : Activity() {
         head.addView(good)
         head.addView(clear)
         lessonGroup.addView(head)
-        lessonGroup.addView(text("Hãy gõ", 14f, muted()).apply { setPadding(0, dp(8), 0, 0) })
+        lessonGroup.addView(text(getString(R.string.learn_type_this), 14f, muted()).apply { setPadding(0, dp(8), 0, 0) })
         target = text("", 34f, bold = true)
         lessonGroup.addView(target)
         keys = text("", 17f, muted()).apply { setPadding(0, dp(6), 0, dp(6)) }
         lessonGroup.addView(keys)
         field = EditText(this).apply {
-            hint = "Gõ vào đây"
+            hint = getString(R.string.learn_field_hint)
             textSize = 26f
             setTextColor(ink())
             setHintTextColor(muted())
@@ -191,24 +202,36 @@ class TypingLessonActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             visibility = View.GONE
         }
-        finishGroup.addView(text("Hoàn thành!", 22f, bold = true))
+        finishGroup.addView(text(getString(R.string.learn_finish), 20f, bold = true))
         result = text("", 18f, accent(), bold = true).apply { setPadding(0, dp(8), 0, dp(4)) }
         finishGroup.addView(result)
         message = text("", 15f)
         finishGroup.addView(message)
-        finishGroup.addView(text("Học lại từ đầu", 16f, Color.WHITE, bold = true).apply {
+        val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        buttons.addView(text(getString(R.string.learn_restart), 16f, Color.WHITE, bold = true).apply {
             gravity = Gravity.CENTER
             background = rounded(accent(), dp(12))
             setPadding(dp(20), dp(12), dp(20), dp(12))
             isClickable = true
             setOnClickListener { restart() }
-        }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(14) })
+        }, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(10) })
+        buttons.addView(text(getString(R.string.smart_room_btn), 16f, accent(), bold = true).apply {
+            gravity = Gravity.CENTER
+            background = rounded(segmentBg(), dp(12))
+            setPadding(dp(20), dp(12), dp(20), dp(12))
+            isClickable = true
+            setOnClickListener {
+                startActivity(Intent(this@TypingLessonActivity, SmartRoomActivity::class.java))
+                finish()
+            }
+        })
+        finishGroup.addView(buttons, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(14) })
         cardBox.addView(finishGroup)
 
-        column.addView(text("Dấu chữ", 18f, bold = true).apply { setPadding(0, dp(18), 0, dp(4)) })
+        column.addView(text(getString(R.string.learn_marks), 18f, bold = true).apply { setPadding(0, dp(18), 0, dp(4)) })
         marks = text("", 14f).apply { typeface = Typeface.MONOSPACE }
         column.addView(marks)
-        column.addView(text("Dấu thanh", 18f, bold = true).apply { setPadding(0, dp(14), 0, dp(4)) })
+        column.addView(text(getString(R.string.learn_tones), 18f, bold = true).apply { setPadding(0, dp(14), 0, dp(4)) })
         tones = text("", 14f).apply { typeface = Typeface.MONOSPACE }
         column.addView(tones)
 
@@ -239,17 +262,17 @@ class TypingLessonActivity : Activity() {
         imm().showSoftInput(field, 0)
     }
 
-    /** TGKey doc kieu go khi bat dau mot o nhap: an roi hien lai de no dung kieu moi. */
+    /** Ban phim doc kieu go khi bat dau mot o nhap: an roi hien lai de no dung kieu moi. */
     private fun restartInput() {
         field.clearFocus()
         imm().hideSoftInputFromWindow(field.windowToken, 0)
         field.postDelayed({ focusField() }, 250)
     }
 
-    private fun selectTab(useVni: Boolean) {
-        if (vni == useVni) return
-        vni = useVni
-        settings.method = if (vni) Method.VNI else Method.TELEX
+    private fun selectTab(i: Int) {
+        if (style == i) return
+        style = i
+        settings.method = STYLES[style]
         field.setText("")
         refresh()
         restartInput()
@@ -281,39 +304,45 @@ class TypingLessonActivity : Activity() {
     }
 
     private fun refresh() {
-        tabTelex.background = rounded(if (!vni) accent() else segmentBg(), dp(10))
-        tabTelex.setTextColor(if (!vni) Color.WHITE else ink())
-        tabVni.background = rounded(if (vni) accent() else segmentBg(), dp(10))
-        tabVni.setTextColor(if (vni) Color.WHITE else ink())
-
-        marks.text = if (vni) {
-            "a6 = â   e6 = ê   o6 = ô\na8 = ă   o7 = ơ   u7 = ư   d9 = đ"
-        } else {
-            "aa = â   ee = ê   oo = ô\naw = ă   ow = ơ   uw = ư   dd = đ"
+        for (i in tabViews.indices) {
+            val on = i == style
+            tabViews[i].background = rounded(if (on) accent() else segmentBg(), dp(10))
+            tabViews[i].setTextColor(if (on) Color.WHITE else ink())
         }
-        tones.text = if (vni) {
-            "1 = á   2 = à   3 = ả   4 = ã   5 = ạ"
-        } else {
-            "s = á   f = à   r = ả   x = ã   j = ạ"
+
+        marks.text = when (style) {
+            1 -> "a6 = \u00E2   e6 = \u00EA   o6 = \u00F4\na8 = \u0103   o7 = \u01A1   u7 = \u01B0   d9 = \u0111"
+            2 -> "a1 = \u0103   a2 = \u00E2   e3 = \u00EA   o4 = \u00F4\n[ = \u01B0   ] = \u01A1   d0 = \u0111"
+            else -> "aa = \u00E2   ee = \u00EA   oo = \u00F4\naw = \u0103   ow = \u01A1   uw = \u01B0   dd = \u0111"
+        }
+        tones.text = when (style) {
+            1 -> "1 = \u00E1   2 = \u00E0   3 = \u1EA3   4 = \u00E3   5 = \u1EA1"
+            2 -> "8 = \u00E1   5 = \u00E0   6 = \u1EA3   7 = \u00E3   9 = \u1EA1"
+            else -> "s = \u00E1   f = \u00E0   r = \u1EA3   x = \u00E3   j = \u1EA1"
         }
 
         val lesson = LESSONS.getOrNull(index)
         if (lesson == null) {
             lessonGroup.visibility = View.GONE
             finishGroup.visibility = View.VISIBLE
-            result.text = "${LESSONS.size - cleared} / ${LESSONS.size} dòng gõ đúng không cần xóa"
-            message.text = if (cleared == 0) "Tuyệt vời! Bạn gõ chuẩn cả bài." else "Khá lắm! Học lại để gõ trọn không cần xóa."
+            result.text = getString(R.string.learn_result, LESSONS.size - cleared, LESSONS.size)
+            message.text = getString(if (cleared == 0) R.string.learn_msg_top else R.string.learn_msg_ok)
             return
         }
         lessonGroup.visibility = View.VISIBLE
         finishGroup.visibility = View.GONE
         good.visibility = View.GONE
         clear.visibility = View.VISIBLE
-        progress.text = "${index + 1} / ${LESSONS.size}"
+        progress.text = getString(R.string.learn_progress, index + 1, LESSONS.size)
         target.text = lesson.target
-        val pressed = if (vni) lesson.vni else lesson.telex
-        keys.text = SpannableStringBuilder("Phím: $pressed").apply {
-            setSpan(ForegroundColorSpan(accent()), 6, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        val pressed = when (style) {
+            1 -> lesson.vni
+            2 -> lesson.ms
+            else -> lesson.telex
+        }
+        val label = getString(R.string.learn_keys) + ": "
+        keys.text = SpannableStringBuilder(label + pressed).apply {
+            setSpan(ForegroundColorSpan(accent()), label.length, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         }
     }
 }

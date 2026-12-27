@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">Вучымся друкаваць па-в’етнамску</string>
+    <string name="learn_intro">Абярыце стыль і набірайце кожны радок. Клавішы для націску паказаны пад ім.</string>
+    <string name="learn_marks">Знакі</string>
+    <string name="learn_tones">Тоны</string>
+    <string name="learn_type_this">Набярыце</string>
+    <string name="learn_keys">Клавішы</string>
+    <string name="learn_field_hint">Пішыце тут</string>
+    <string name="learn_good">Выдатна!</string>
+    <string name="learn_again">Ачысціць</string>
+    <string name="learn_need_tkey">Абярыце TGKey як клавіятуру, каб практыкавацца тут.</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">Без выдалення: %1$d / %2$d радкоў</string>
+    <string name="learn_msg_top">Ідэальны праход, ніводнага радка не сціралі! 🥳 Гатовы да пакоя для спроб? ⏭️</string>
+    <string name="learn_msg_ok">Усе ўрокі пройдзены, малайчына! 🎉 Некаторыя радкі ўдалося з другой спробы, так пальцы і вучацца 💪 Пачніце зноў у любы момант або зайдзіце ў пакой для спроб ⏭️</string>
+    <string name="learn_restart">Спачатку</string>
+    <string name="learn_standard_note">Урокі выкарыстоўваюць стандартны набор: TGKey сам ставіць стыль Telex або VNI па вашай укладцы і выключае аўтазакрыццё знакаў.</string>
+    <string name="room_title">Пакой для спроб</string>
+    <string name="room_skip">Прапусціць</string>
+    <string name="room_again">Яшчэ раз</string>
+    <string name="room_result">Ацэнка: %1$d / 100</string>
+    <string name="room_summary">Правільна %1$d з %2$d радкоў · %3$d с · %4$d знакаў за хвіліну</string>
+    <string name="room_trial_note">Вы спрабуеце толькі ў гэтым пакоі; па-за ім функцыя пакуль не ўключана 😊 Паглядзіце, ці падабаецца!</string>
+    <string name="room_like_msg">Падабаецца? 😄 Уключыце аўтазакрыццё знакаў, каб карыстацца па-сапраўднаму!</string>
+    <string name="room_turn_on_named">Уключыць: %1$s</string>
+    <string name="smart_marks">Аўтазакрыццё знакаў (бэта)</string>
+    <string name="smart_note">Гэта эксперымент TGKey. Нават калі вы ўжо добра друкуеце ў Telex або VNI, паспрабуйце: тыя ж словы з меншай колькасцю клавіш. Нешта не спадабалася? Раскажыце нам 🤷</string>
+    <string name="smart_room_btn">Пакой для спроб</string>
+    <string name="smart_warn">⚠️ Яшчэ не ўмееце друкаваць у Telex або VNI? Не спрабуйце гэту функцыю: яна ламае стандартны спосаб набору і можа збіць з толку. Спачатку вывучыце стандартны спосаб.</string>
+    <string name="smart_learn_btn">Вывучыць стандартны набор</string>
+    <string name="style_lang_title">Пры выбары стылю набору</string>
+    <string name="style_lang_vi">Перайсці на в’етнамскую</string>
+    <string name="style_lang_keep">Не змяняць EN/VI</string>
+    <string name="kb_status">Стыль набору: %1$s</string>
+    <string name="kb_status_smart">%1$s + аўтазакрыццё знакаў</string>
+    <string name="typing_status">Паказваць стыль набору</string>
+    <string name="room_intro">Набірайце кожны радок з уключаным аўтазакрыццём знакаў у Telex, VNI або ў абодвух. Ацэнка — доля правільных радкоў.</string>
+    <string name="send_feedback">Даслаць водгук</string>
+</resources>

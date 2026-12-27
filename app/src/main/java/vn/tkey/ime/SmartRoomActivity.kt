@@ -23,25 +23,33 @@ import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import vn.tkey.R
 import vn.tkey.engine.Method
 
-private class RoomLine(val target: String, val telex: String, val vni: String)
+private class RoomLine(val target: String, val telex: String, val vni: String, val ms: String)
 
 private val ROOM_LINES = listOf(
-    RoomLine("Tiếng Việt", "Tiengs Vietj", "Tieng1 Viet5"),
-    RoomLine("Yêu thương", "Yeu thuwowng", "Yeu thu7o7ng"),
-    RoomLine("Miền Nam", "Mienf Nam", "Mien2 Nam"),
-    RoomLine("Hiểu biết", "Hieur biets", "Hieu3 biet1"),
-    RoomLine("Điều kiện", "Ddieuf kienj", "D9ieu2 kien5"),
-    RoomLine("Chiều nay", "Chieuf nay", "Chieu2 nay"),
-    RoomLine("Rượu nếp", "Ruouj neesp", "Ruou5 ne6p1"),
-    RoomLine("Hươu cao cổ", "Huou cao coor", "Huou cao co63"),
-    RoomLine("Khuyên bảo", "Khuyen baor", "Khuyen bao3"),
-    RoomLine("Xin chào", "Xin chaof", "Xin chao2")
+    RoomLine("Tiếng Việt", "Tiengs Vietj", "Tieng1 Viet5", "Tieng8 Viet9"),
+    RoomLine("Yêu thương", "Yeu thuwowng", "Yeu thu7o7ng", "Yeu th[]ng"),
+    RoomLine("Miền Nam", "Mienf Nam", "Mien2 Nam", "Mien5 Nam"),
+    RoomLine("Hiểu biết", "Hieur biets", "Hieu3 biet1", "Hieu6 biet8"),
+    RoomLine("Điều kiện", "Ddieuf kienj", "D9ieu2 kien5", "D0ieu5 kien9"),
+    RoomLine("Chiều nay", "Chieuf nay", "Chieu2 nay", "Chieu5 nay"),
+    RoomLine("Rượu nếp", "Ruouj neesp", "Ruou5 ne6p1", "Ruou9 ne38p"),
+    RoomLine("Hươu cao cổ", "Huou cao coor", "Huou cao co63", "Huou cao co46"),
+    RoomLine("Khuyên bảo", "Khuyen baor", "Khuyen bao3", "Khuyen bao6"),
+    RoomLine("Xin chào", "Xin chaof", "Xin chao2", "Xin chao5")
 )
+
+private val ROOM_STYLES = listOf(Method.TELEX, Method.VNI, Method.MICROSOFT)
+private val ROOM_STYLE_NAMES = listOf("Telex", "VNI", "Microsoft")
 
 /** Phong go thu: bat Tu dong dong mu tam thoi, go 10 dong, cham diem tren 100. Ra ngoai van nhu cu. */
 class SmartRoomActivity : Activity() {
+
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(UiLanguage.wrap(newBase))
+    }
 
     private lateinit var settings: KeyboardSettings
     private lateinit var startMethod: Method
@@ -60,10 +68,9 @@ class SmartRoomActivity : Activity() {
     private lateinit var summary: TextView
     private lateinit var message: TextView
     private lateinit var turnOn: TextView
-    private lateinit var tabTelex: TextView
-    private lateinit var tabVni: TextView
+    private val tabViews = ArrayList<TextView>()
 
-    private var vni = false
+    private var style = 0
     private var index = 0
     private var correct = 0
     private var correctChars = 0
@@ -96,13 +103,13 @@ class SmartRoomActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        title = "Phòng gõ thử"
+        title = getString(R.string.room_title)
         actionBar?.hide()
         settings = KeyboardSettings(this)
         startMethod = settings.method
         startAuto = settings.autoMarks
-        vni = startMethod == Method.VNI
-        settings.method = if (vni) Method.VNI else Method.TELEX
+        style = ROOM_STYLES.indexOf(startMethod).takeIf { it >= 0 } ?: 0
+        settings.method = ROOM_STYLES[style]
         settings.autoMarks = true
 
         val scroll = ScrollView(this).apply {
@@ -116,25 +123,26 @@ class SmartRoomActivity : Activity() {
         scroll.addView(column)
         setContentView(scroll)
 
-        column.addView(text("\u2039  Quay lại", 16f, accent()).apply {
+        column.addView(text("\u2190", 26f, accent()).apply {
             gravity = Gravity.CENTER_VERTICAL
             minHeight = dp(44)
             isClickable = true
             setOnClickListener { finish() }
         })
-        column.addView(text("Phòng gõ thử", 30f, bold = true).apply { setPadding(dp(4), dp(4), 0, dp(8)) })
-        column.addView(text("Gõ từng dòng khi bật Tự đóng mũ, bằng Telex hoặc VNI. Điểm là tỉ lệ dòng bạn gõ đúng.", 14f, muted()))
+        column.addView(text(getString(R.string.room_title), 30f, bold = true).apply { setPadding(dp(4), dp(4), 0, dp(8)) })
+        column.addView(text(getString(R.string.room_intro), 14f, muted()))
         if (!startAuto) {
-            column.addView(text("Bạn đang thử riêng trong phòng này thôi, ngoài kia chưa bật nhé 😊 Gõ thử xem có ưng không!", 13f, muted()).apply {
+            column.addView(text(getString(R.string.room_trial_note), 13f, muted()).apply {
                 setPadding(0, dp(8), 0, 0)
             })
         }
 
         val tabs = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        tabTelex = tabView("Telex") { selectTab(false) }
-        tabVni = tabView("VNI") { selectTab(true) }
-        tabs.addView(tabTelex, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) })
-        tabs.addView(tabVni, LinearLayout.LayoutParams(-2, -2))
+        for (i in ROOM_STYLE_NAMES.indices) {
+            val tab = tabView(ROOM_STYLE_NAMES[i]) { selectTab(i) }
+            tabViews.add(tab)
+            tabs.addView(tab, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) })
+        }
         column.addView(tabs, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12); bottomMargin = dp(8) })
 
         val cardBox = LinearLayout(this).apply {
@@ -151,8 +159,8 @@ class SmartRoomActivity : Activity() {
             minimumHeight = dp(44)
         }
         progress = text("", 14f, muted())
-        good = text("Tốt!", 15f, 0xFF2E7D32.toInt(), bold = true).apply { visibility = View.GONE }
-        skip = text("Bỏ qua", 15f, accent(), bold = true).apply {
+        good = text(getString(R.string.learn_good), 15f, 0xFF2E7D32.toInt(), bold = true).apply { visibility = View.GONE }
+        skip = text(getString(R.string.room_skip), 15f, accent(), bold = true).apply {
             setPadding(dp(8), dp(8), dp(8), dp(8))
             isClickable = true
             setOnClickListener { next() }
@@ -161,13 +169,13 @@ class SmartRoomActivity : Activity() {
         head.addView(good)
         head.addView(skip)
         lessonGroup.addView(head)
-        lessonGroup.addView(text("Hãy gõ", 14f, muted()).apply { setPadding(0, dp(8), 0, 0) })
+        lessonGroup.addView(text(getString(R.string.learn_type_this), 14f, muted()).apply { setPadding(0, dp(8), 0, 0) })
         target = text("", 34f, bold = true)
         lessonGroup.addView(target)
         keys = text("", 15f, muted()).apply { setPadding(0, dp(6), 0, dp(6)) }
         lessonGroup.addView(keys)
         field = EditText(this).apply {
-            hint = "Gõ vào đây"
+            hint = getString(R.string.learn_field_hint)
             textSize = 26f
             setTextColor(ink())
             setHintTextColor(muted())
@@ -195,14 +203,14 @@ class SmartRoomActivity : Activity() {
         message = text("", 15f)
         finishGroup.addView(message)
         val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        buttons.addView(text("Chơi lại", 16f, Color.WHITE, bold = true).apply {
+        buttons.addView(text(getString(R.string.room_again), 16f, Color.WHITE, bold = true).apply {
             gravity = Gravity.CENTER
             background = rounded(accent(), dp(12))
             setPadding(dp(20), dp(12), dp(20), dp(12))
             isClickable = true
             setOnClickListener { restart() }
         }, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(10) })
-        turnOn = text("Bật Tự đóng mũ", 16f, accent(), bold = true).apply {
+        turnOn = text(getString(R.string.room_turn_on_named, getString(R.string.smart_marks)), 16f, accent(), bold = true).apply {
             gravity = Gravity.CENTER
             background = rounded(segmentBg(), dp(12))
             setPadding(dp(20), dp(12), dp(20), dp(12))
@@ -211,7 +219,7 @@ class SmartRoomActivity : Activity() {
                 keepOn = true
                 settings.autoMarks = true
                 visibility = View.GONE
-                message.text = "Đã bật Tự đóng mũ. Có thể tắt lại trong Cài đặt."
+                message.text = ""
             }
         }
         buttons.addView(turnOn, LinearLayout.LayoutParams(-2, -2))
@@ -245,10 +253,10 @@ class SmartRoomActivity : Activity() {
         imm().showSoftInput(field, 0)
     }
 
-    private fun selectTab(useVni: Boolean) {
-        if (vni == useVni) return
-        vni = useVni
-        settings.method = if (vni) Method.VNI else Method.TELEX
+    private fun selectTab(i: Int) {
+        if (style == i) return
+        style = i
+        settings.method = ROOM_STYLES[style]
         field.setText("")
         refresh()
         field.clearFocus()
@@ -291,10 +299,11 @@ class SmartRoomActivity : Activity() {
     }
 
     private fun refresh() {
-        tabTelex.background = rounded(if (!vni) accent() else segmentBg(), dp(10))
-        tabTelex.setTextColor(if (!vni) Color.WHITE else ink())
-        tabVni.background = rounded(if (vni) accent() else segmentBg(), dp(10))
-        tabVni.setTextColor(if (vni) Color.WHITE else ink())
+        for (i in tabViews.indices) {
+            val on = i == style
+            tabViews[i].background = rounded(if (on) accent() else segmentBg(), dp(10))
+            tabViews[i].setTextColor(if (on) Color.WHITE else ink())
+        }
 
         val line = ROOM_LINES.getOrNull(index)
         if (line == null) {
@@ -303,9 +312,9 @@ class SmartRoomActivity : Activity() {
             val points = correct * 100 / ROOM_LINES.size
             val seconds = if (startedAt == 0L) 0 else ((SystemClock.elapsedRealtime() - startedAt) / 1000).toInt()
             val wordsPerMinute = if (seconds > 0) (correctChars / 5.0 * 60 / seconds).toInt() else 0
-            score.text = "Điểm: $points / 100"
-            summary.text = "Đúng $correct/${ROOM_LINES.size} dòng · $seconds giây · $wordsPerMinute chữ mỗi phút"
-            message.text = if (startAuto || keepOn) "Muốn gõ chuẩn hơn thì mở Học gõ tiếng Việt trong Cài đặt." else "Ưng chưa? 😄 Muốn dùng thật thì bật Tự đóng mũ nhé!"
+            score.text = getString(R.string.room_result, points)
+            summary.text = getString(R.string.room_summary, correct, ROOM_LINES.size, seconds, wordsPerMinute)
+            message.text = if (startAuto || keepOn) "" else getString(R.string.room_like_msg)
             turnOn.visibility = if (startAuto || keepOn) View.GONE else View.VISIBLE
             return
         }
@@ -315,9 +324,14 @@ class SmartRoomActivity : Activity() {
         skip.visibility = View.VISIBLE
         progress.text = "${index + 1} / ${ROOM_LINES.size}"
         target.text = line.target
-        val pressed = if (vni) line.vni else line.telex
-        keys.text = SpannableStringBuilder("Phím gợi ý: $pressed").apply {
-            setSpan(ForegroundColorSpan(accent()), 12, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        val pressed = when (style) {
+            1 -> line.vni
+            2 -> line.ms
+            else -> line.telex
+        }
+        val label = getString(R.string.learn_keys) + ": "
+        keys.text = SpannableStringBuilder(label + pressed).apply {
+            setSpan(ForegroundColorSpan(accent()), label.length, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
         }
     }
 }

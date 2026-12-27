@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">Apprendre à taper en vietnamien</string>
+    <string name="learn_intro">Choisissez un style, puis tapez chaque ligne. Les touches à presser sont indiquées dessous.</string>
+    <string name="learn_marks">Signes</string>
+    <string name="learn_tones">Tons</string>
+    <string name="learn_type_this">Tapez ceci</string>
+    <string name="learn_keys">Touches</string>
+    <string name="learn_field_hint">Tapez ici</string>
+    <string name="learn_good">Bien joué !</string>
+    <string name="learn_again">Effacer</string>
+    <string name="learn_need_tkey">Choisissez TGKey comme clavier pour vous exercer ici.</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">Du premier coup, sans effacer : %1$d / %2$d lignes</string>
+    <string name="learn_msg_top">Un tour parfait, aucune ligne effacée ! 🥳 Prêt pour la salle d’essai ? ⏭️</string>
+    <string name="learn_msg_ok">Toutes les leçons sont faites, bravo ! 🎉 Certaines lignes ont demandé un deuxième essai, c’est ainsi que les doigts apprennent 💪 Recommencez quand vous voulez, ou passez à la salle d’essai ⏭️</string>
+    <string name="learn_restart">Recommencer</string>
+    <string name="learn_standard_note">Les leçons utilisent la saisie standard : TGKey règle le style sur Telex ou VNI selon l’onglet choisi et désactive la fermeture auto des signes.</string>
+    <string name="room_title">Salle d’essai</string>
+    <string name="room_skip">Passer</string>
+    <string name="room_again">Rejouer</string>
+    <string name="room_result">Score : %1$d / 100</string>
+    <string name="room_summary">%1$d lignes justes sur %2$d · %3$d s · %4$d caractères par minute</string>
+    <string name="room_trial_note">Essai dans cette salle uniquement ; ce n’est pas encore activé à l’extérieur 😊 Voyez si ça vous plaît !</string>
+    <string name="room_like_msg">Ça vous plaît ? 😄 Activez la fermeture automatique pour l’utiliser pour de vrai !</string>
+    <string name="room_turn_on_named">Activer %1$s</string>
+    <string name="smart_marks">Fermeture auto des signes (bêta)</string>
+    <string name="smart_note">C’est une expérience de TGKey. Même si vous tapez déjà bien en Telex ou en VNI, essayez : les mêmes mots avec moins de touches. Pas encore convaincu ? Dites-le-nous 🤷</string>
+    <string name="smart_room_btn">Salle d’essai</string>
+    <string name="smart_warn">⚠️ Vous ne connaissez pas encore Telex ou VNI ? N’essayez pas ceci : cela perturbe la saisie standard et peut vous embrouiller. Apprenez d’abord la saisie standard.</string>
+    <string name="smart_learn_btn">Apprendre la saisie standard</string>
+    <string name="style_lang_title">Au choix du style de saisie</string>
+    <string name="style_lang_vi">Passer au vietnamien</string>
+    <string name="style_lang_keep">Conserver EN/VI</string>
+    <string name="kb_status">Style de saisie : %1$s</string>
+    <string name="kb_status_smart">%1$s + fermeture auto des signes</string>
+    <string name="typing_status">Afficher le style de saisie</string>
+    <string name="room_intro">Tapez chaque ligne avec la fermeture auto des signes activée, en Telex, VNI ou les deux. Le score est la part de lignes justes.</string>
+    <string name="send_feedback">Envoyer un avis</string>
+</resources>

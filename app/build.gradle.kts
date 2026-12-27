@@ -11,8 +11,9 @@ android {
         applicationId = "vn.tkey"
         minSdk = 21
         targetSdk = 35
-        versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
-        versionName = "0.1"
+        // Cach danh so nhu TKey: 1.0.N co versionCode 100000 + N * 10 (1.0.42 -> 100420).
+        versionName = "1.0.1"
+        versionCode = 100010
     }
 
     signingConfigs {
@@ -35,6 +36,12 @@ android {
                 signingConfig = signingConfigs.getByName("release")
             }
         }
+    }
+
+    lint {
+        // Cac ngon ngu giao dien duoc dich dan: khoa chua dich dung ban tieng Anh.
+        disable += "MissingTranslation"
+        abortOnError = false
     }
 
     compileOptions {

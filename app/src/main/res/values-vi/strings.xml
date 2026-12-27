@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TGKey</string>
+    <string name="ime_name">Bàn phím TGKey</string>
+    <string name="settings_title">Cài đặt bàn phím</string>
+    <string name="settings_method">Kiểu gõ</string>
+    <string name="settings_switches">Tiện ích</string>
+    <string name="settings_english">Nhận diện tiếng Anh</string>
+    <string name="settings_validate">Kiểm tra âm tiết tiếng Việt</string>
+    <string name="settings_vibrate">Rung khi bấm phím</string>
+    <string name="settings_note">Thay đổi có hiệu lực từ lần gõ tiếp theo. Tắt nhận diện tiếng Anh thì "as" sẽ thành "á"; tắt kiểm tra âm tiết thì bộ gõ không từ chối chữ không hợp lệ.</string>
+    <string name="method_telex">Telex</string>
+    <string name="method_telex_smart">Telex Smart</string>
+    <string name="method_vni">VNI</string>
+    <string name="method_microsoft">Microsoft</string>
+    <string name="key_space">Cách</string>
+    <string name="key_enter">Xong</string>
+    <string name="key_backspace">Xóa</string>
+    <string name="key_shift">Hoa</string>
+    <string name="settings_shortcuts">Gõ tắt</string>
+    <string name="settings_shortcuts_hint">Mỗi dòng một mục, dạng từkhóa=nội dung. Gõ từ khóa rồi bấm dấu cách để thay.</string>
+    <string name="settings_shortcuts_edit">Sửa danh sách gõ tắt</string>
+    <string name="settings_notes">Ghi chú</string>
+    <string name="settings_notes_edit">Sửa ghi chú</string>
+    <string name="tools_notes">Ghi chú</string>
+    <string name="tools_clips">Bộ nhớ tạm</string>
+    <string name="tools_empty">Chưa có gì. Bấm giữ để xóa.</string>
+    <string name="tools_note_add">Thêm ghi chú</string>
+    <string name="tools_note_hint">Nội dung ghi chú</string>
+    <string name="tools_clear_clips">Xóa tạm</string>
+    <string name="tools_note_save">Lưu</string>
+    <string name="tools_note_done">Đóng</string>
+    <string name="tools_note_saved">Đã lưu ghi chú. Nhập tiếp hoặc bấm Đóng.</string>
+    <string name="tools_note_empty">Ghi chú đang trống.</string>
+    <string name="settings_saved">Đã lưu thay đổi.</string>
+    <string name="settings_keyboard_theme">Giao diện bàn phím</string>
+    <string name="theme_system">Theo hệ thống</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <string name="theme_blue">Xanh dương</string>
+    <string name="confirm_delete_items">Lưu thay đổi sẽ xóa %1$d mục. Anh có muốn xóa không?</string>
+    <string name="confirm_delete">Xóa</string>
+    <string name="confirm_delete_note">Xóa ghi chú này?</string>
+    <string name="note_deleted">Đã xóa ghi chú.</string>
+</resources>

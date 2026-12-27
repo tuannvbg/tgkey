@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">वियतनामी टाइपिंग सीखें</string>
+    <string name="learn_intro">एक शैली चुनें और हर पंक्ति टाइप करें। दबाने वाली कुंजियाँ उसके नीचे दिखाई गई हैं।</string>
+    <string name="learn_marks">चिह्न</string>
+    <string name="learn_tones">स्वर</string>
+    <string name="learn_type_this">यह टाइप करें</string>
+    <string name="learn_keys">कुंजियाँ</string>
+    <string name="learn_field_hint">यहाँ टाइप करें</string>
+    <string name="learn_good">बहुत बढ़िया!</string>
+    <string name="learn_again">मिटाएँ</string>
+    <string name="learn_need_tkey">यहाँ अभ्यास करने के लिए TGKey को अपना कीबोर्ड चुनें।</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">बिना मिटाए सीधे सही: %2$d में से %1$d पंक्तियाँ</string>
+    <string name="learn_msg_top">बिल्कुल सही दौर, एक भी पंक्ति नहीं मिटानी पड़ी! 🥳 अभ्यास कक्ष के लिए तैयार? ⏭️</string>
+    <string name="learn_msg_ok">सभी पाठ पूरे हुए, शाबाश! 🎉 कुछ पंक्तियाँ दूसरी बार में बनीं, उँगलियाँ ऐसे ही सीखती हैं 💪 जब चाहें फिर से शुरू करें, या अभ्यास कक्ष चलें ⏭️</string>
+    <string name="learn_restart">फिर से शुरू</string>
+    <string name="learn_standard_note">ये पाठ मानक टाइपिंग का उपयोग करते हैं: आपके चुने टैब के अनुसार TGKey टाइपिंग शैली को Telex या VNI पर सेट करता है और चिह्न स्वतः बंद को बंद कर देता है।</string>
+    <string name="room_title">अभ्यास कक्ष</string>
+    <string name="room_skip">छोड़ें</string>
+    <string name="room_again">फिर से</string>
+    <string name="room_result">स्कोर: %1$d / 100</string>
+    <string name="room_summary">%2$d में से %1$d पंक्तियाँ सही · %3$d सेकंड · प्रति मिनट %4$d अक्षर</string>
+    <string name="room_trial_note">आप सिर्फ़ इस कमरे में आज़मा रहे हैं; बाहर यह अभी चालू नहीं है 😊 देखिए पसंद आता है या नहीं!</string>
+    <string name="room_like_msg">पसंद आया? 😄 असली इस्तेमाल के लिए ‘अपने-आप चिह्न बंद’ चालू करें!</string>
+    <string name="room_turn_on_named">%1$s चालू करें</string>
+    <string name="smart_marks">चिह्न स्वतः बंद (बीटा)</string>
+    <string name="smart_note">यह TGKey का एक प्रयोग है। आप Telex या VNI अच्छी तरह टाइप करते हों, तब भी आज़माएँ: वही शब्द, कम कुंजियों में। अभी संतुष्ट नहीं? हमें बताइए 🤷</string>
+    <string name="smart_room_btn">अभ्यास कक्ष</string>
+    <string name="smart_warn">⚠️ अभी Telex या VNI नहीं आता? इसे न आज़माएँ: यह मानक टाइपिंग को बिगाड़ता है और उलझा सकता है। पहले मानक टाइपिंग सीखें।</string>
+    <string name="smart_learn_btn">मानक टाइपिंग सीखें</string>
+    <string name="style_lang_title">टाइपिंग शैली चुनते समय</string>
+    <string name="style_lang_vi">वियतनामी पर जाएँ</string>
+    <string name="style_lang_keep">EN/VI न बदलें</string>
+    <string name="kb_status">टाइपिंग शैली: %1$s</string>
+    <string name="kb_status_smart">%1$s + चिह्न स्वतः बंद</string>
+    <string name="typing_status">टाइपिंग शैली दिखाएँ</string>
+    <string name="room_intro">चिह्न स्वतः बंद चालू रखकर हर पंक्ति टाइप करें, Telex, VNI या दोनों में। स्कोर सही पंक्तियों का अनुपात है।</string>
+    <string name="send_feedback">प्रतिक्रिया भेजें</string>
+</resources>

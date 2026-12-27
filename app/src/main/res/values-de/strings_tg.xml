@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">Vietnamesisch tippen lernen</string>
+    <string name="learn_intro">Wähle einen Stil und tippe jede Zeile. Die zu drückenden Tasten stehen darunter.</string>
+    <string name="learn_marks">Zeichen</string>
+    <string name="learn_tones">Töne</string>
+    <string name="learn_type_this">Tippe das</string>
+    <string name="learn_keys">Tasten</string>
+    <string name="learn_field_hint">Hier tippen</string>
+    <string name="learn_good">Gut gemacht!</string>
+    <string name="learn_again">Löschen</string>
+    <string name="learn_need_tkey">Wähle TGKey als Tastatur, um hier zu üben.</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">Sofort richtig, ohne Löschen: %1$d / %2$d Zeilen</string>
+    <string name="learn_msg_top">Eine perfekte Runde, keine Zeile gelöscht! 🥳 Bereit für den Übungsraum? ⏭️</string>
+    <string name="learn_msg_ok">Alle Lektionen geschafft, gut gemacht! 🎉 Manche Zeilen brauchten einen zweiten Anlauf, so lernen die Finger 💪 Fang jederzeit neu an oder geh in den Übungsraum ⏭️</string>
+    <string name="learn_restart">Von vorn</string>
+    <string name="learn_standard_note">Die Lektionen nutzen die Standardeingabe: TGKey stellt den Eingabestil passend zum gewählten Tab auf Telex oder VNI und schaltet das automatische Schließen aus.</string>
+    <string name="room_title">Übungsraum</string>
+    <string name="room_skip">Überspringen</string>
+    <string name="room_again">Nochmal</string>
+    <string name="room_result">Punkte: %1$d / 100</string>
+    <string name="room_summary">%1$d von %2$d Zeilen richtig · %3$d s · %4$d Zeichen pro Minute</string>
+    <string name="room_trial_note">Nur in diesem Raum zum Ausprobieren; draußen ist es noch nicht aktiv 😊 Schauen Sie, ob es Ihnen gefällt!</string>
+    <string name="room_like_msg">Gefällt es Ihnen? 😄 Schalten Sie das automatische Schließen ein, um es richtig zu nutzen!</string>
+    <string name="room_turn_on_named">%1$s einschalten</string>
+    <string name="smart_marks">Zeichen automatisch schließen (Beta)</string>
+    <string name="smart_note">Das ist ein Experiment von TGKey. Auch wenn du Telex oder VNI schon gut tippst: Probier es aus, dieselben Wörter mit weniger Tasten. Noch nicht zufrieden? Sag uns Bescheid 🤷</string>
+    <string name="smart_room_btn">Übungsraum</string>
+    <string name="smart_warn">⚠️ Du kannst Telex oder VNI noch nicht? Probier das bitte nicht aus: Es stört die Standardeingabe und kann verwirren. Lerne zuerst die Standardeingabe.</string>
+    <string name="smart_learn_btn">Standardeingabe lernen</string>
+    <string name="style_lang_title">Bei Wahl des Eingabestils</string>
+    <string name="style_lang_vi">Auf Vietnamesisch wechseln</string>
+    <string name="style_lang_keep">EN/VI beibehalten</string>
+    <string name="kb_status">Eingabestil: %1$s</string>
+    <string name="kb_status_smart">%1$s + automatisches Schließen</string>
+    <string name="typing_status">Eingabestil anzeigen</string>
+    <string name="room_intro">Tippe jede Zeile mit eingeschaltetem automatischem Schließen, in Telex, VNI oder beidem. Die Punktzahl ist der Anteil richtiger Zeilen.</string>
+    <string name="send_feedback">Feedback senden</string>
+</resources>

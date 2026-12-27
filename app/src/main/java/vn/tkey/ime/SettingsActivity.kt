@@ -29,6 +29,10 @@ import vn.tkey.engine.Method
 @Suppress("DEPRECATION")
 class SettingsActivity : Activity() {
 
+    override fun attachBaseContext(newBase: android.content.Context) {
+        super.attachBaseContext(UiLanguage.wrap(newBase))
+    }
+
     private lateinit var settings: KeyboardSettings
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
@@ -281,22 +285,22 @@ class SettingsActivity : Activity() {
         orientation = LinearLayout.VERTICAL
         setPadding(dp(16), dp(14), dp(16), dp(16))
         addView(TextView(this@SettingsActivity).apply {
-            text = "\u26A0 Chưa biết gõ Telex hoặc VNI? Bạn không nên thử tính năng này vì nó làm hỏng cách gõ chuẩn và dễ gây rối. Hãy học gõ chuẩn trước."
+            text = getString(R.string.smart_warn)
             textSize = 15f
             setTextColor(0xFFFF9F8A.toInt())
         })
-        addView(outlineButton("Vào học gõ chuẩn") {
+        addView(outlineButton(getString(R.string.smart_learn_btn)) {
             startActivity(Intent(this@SettingsActivity, TypingLessonActivity::class.java))
         }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
         addView(TextView(this@SettingsActivity).apply {
-            text = "Đây là thử nghiệm của TGKey. Dù bạn đã gõ Telex hay VNI rất giỏi, vẫn mời vào trải nghiệm: cùng một chữ mà bớt phím phải bấm. Nếu chưa hài lòng, hãy góp ý cho TGKey nhé!"
+            text = getString(R.string.smart_note)
             textSize = 13f
             setTextColor(muted())
             setPadding(0, dp(14), 0, 0)
         })
         val buttons = LinearLayout(this@SettingsActivity).apply { orientation = LinearLayout.HORIZONTAL }
         buttons.addView(TextView(this@SettingsActivity).apply {
-            text = "Phòng gõ thử"
+            text = getString(R.string.smart_room_btn)
             textSize = 15f
             gravity = Gravity.CENTER
             setTextColor(Color.WHITE)
@@ -305,7 +309,7 @@ class SettingsActivity : Activity() {
             isClickable = true
             setOnClickListener { startActivity(Intent(this@SettingsActivity, SmartRoomActivity::class.java)) }
         }, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(10) })
-        buttons.addView(outlineButton("Gửi góp ý") {
+        buttons.addView(outlineButton(getString(R.string.send_feedback)) {
             startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey/issues")))
         })
         addView(buttons, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
@@ -445,13 +449,27 @@ class SettingsActivity : Activity() {
             toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
                 settings.vibrate = it
             },
-            toggleRow("Báo kiểu gõ trên bàn phím", "Dòng nhỏ phía trên thanh gợi ý cho biết đang dùng kiểu gõ nào", settings.typingStatus) {
+            toggleRow(getString(R.string.typing_status), getString(R.string.typing_status_tip), settings.typingStatus) {
                 settings.typingStatus = it
             },
-            toggleRow("Chọn kiểu gõ thì chuyển sang tiếng Việt", "Khi đổi kiểu gõ, tự về chế độ VI nếu đang ở EN", settings.pickSwitchesToVi) {
-                settings.pickSwitchesToVi = it
+            row(
+                getString(R.string.style_lang_title),
+                null,
+                linkText(getString(if (settings.pickSwitchesToVi) R.string.style_lang_vi else R.string.style_lang_keep))
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle(getString(R.string.style_lang_title))
+                    .setSingleChoiceItems(
+                        arrayOf(getString(R.string.style_lang_vi), getString(R.string.style_lang_keep)),
+                        if (settings.pickSwitchesToVi) 0 else 1
+                    ) { d, which ->
+                        settings.pickSwitchesToVi = which == 0
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
             },
-            toggleRow("Tự đóng mũ (thử nghiệm)", "ie, ye tự thành iê, yê và uou thành ươu (tiếng, việc, rượu). Dấu bạn tự gõ không bao giờ bị đổi. Chưa xử lý uô/ươ. Không hợp để viết không dấu.", settings.autoMarks) {
+            toggleRow(getString(R.string.smart_marks), getString(R.string.smart_marks_tip), settings.autoMarks) {
                 settings.autoMarks = it
             },
             smartMarksNote(),
@@ -822,23 +840,58 @@ class SettingsActivity : Activity() {
     // ---------------------------------------------------------------- tab 4: gioi thieu
 
     private fun pageAbout() {
-        val version = runCatching { packageManager.getPackageInfo(packageName, 0).versionName }
-            .getOrNull() ?: "?"
+        val info = runCatching { packageManager.getPackageInfo(packageName, 0) }.getOrNull()
+        val name = info?.versionName ?: "?"
+        @Suppress("DEPRECATION")
+        val code = info?.versionCode ?: 0
         addCard(
-            row("Phiên bản", null, TextView(this).apply {
-                text = version
+            row(getString(R.string.about_version), null, TextView(this).apply {
+                text = "$name ($code)"
                 textSize = 16f
                 setTextColor(muted())
             }),
-            row("Kiểu gõ hỗ trợ", null, TextView(this).apply {
-                text = "Telex · Smart · VNI · Microsoft"
+            row(getString(R.string.about_styles), null, TextView(this).apply {
+                text = "Telex \u00B7 Smart \u00B7 VNI \u00B7 Microsoft"
                 textSize = 14f
                 setTextColor(muted())
             }),
-            row("Mã nguồn trên GitHub", null, chevron()) {
+            row(getString(R.string.language_title), getString(R.string.language_note), chevron(UiLanguage.nameOf(settings.uiLanguage))) {
+                pickLanguage()
+            },
+            row(getString(R.string.about_source), null, chevron()) {
                 startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey")))
             }
         )
+        addCard(
+            LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                setPadding(dp(16), dp(14), dp(16), dp(16))
+                addView(TextView(this@SettingsActivity).apply {
+                    text = getString(R.string.about_text)
+                    textSize = 14f
+                    setTextColor(ink())
+                })
+                addView(TextView(this@SettingsActivity).apply {
+                    text = getString(R.string.changelog)
+                    textSize = 13f
+                    setTextColor(muted())
+                    setPadding(0, dp(12), 0, 0)
+                })
+            }
+        )
+    }
+
+    private fun pickLanguage() {
+        val codes = listOf(UiLanguage.SYSTEM) + UiLanguage.ALL.map { it.first }
+        val names = listOf("System / Theo m\u00E1y") + UiLanguage.ALL.map { it.second }
+        AlertDialog.Builder(this)
+            .setTitle(getString(R.string.language_title))
+            .setSingleChoiceItems(names.toTypedArray(), codes.indexOf(settings.uiLanguage).coerceAtLeast(0)) { dialog, which ->
+                settings.uiLanguage = codes[which]
+                dialog.dismiss()
+                recreate()
+            }
+            .show()
     }
 
     companion object {

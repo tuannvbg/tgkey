@@ -97,3 +97,8 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] Nút cài đặt trên dải gợi ý có công tắc bật/tắt
 - [x] Thư viện thành ngữ mở rộng từ 134 lên 637 cụm (assets/Idioms.txt)
 - [ ] Phòng gõ thử: thêm dòng có uô/ươ khi làm xong phần bảng từ
+- [x] Kiểu gõ Microsoft theo bố cục Windows: 1–4 ra ă â ê ô, 0 sau d ra đ, [ ra ư, ] ra ơ; số đứng đầu từ vẫn là số; có tab Microsoft trong Học gõ và Phòng gõ thử (đã viết, chờ build và thử)
+- [x] Cách đánh số phiên bản theo TKey: 1.0.N, versionCode = 100000 + N × 10; trang Giới thiệu có phiên bản, lời giới thiệu và nhật ký thay đổi
+- [x] Nền đa ngôn ngữ 15 ngôn ngữ: mặc định tiếng Anh, values-vi tiếng Việt, 13 ngôn ngữ còn lại lấy bản dịch của TKey cho phần bài học, phòng gõ thử, cảnh báo Tự đóng mũ, dòng báo kiểu gõ; chọn ngôn ngữ ở Giới thiệu
+- [ ] Dịch phần còn lại sang 15 ngôn ngữ: chuyển khoảng 330 chuỗi tiếng Việt viết thẳng trong mã (Cài đặt, hộp thoại quản lý, bàn phím) sang tài nguyên, tái dùng bản dịch của TKey nếu có
+- [ ] Nút "Bàn phím Microsoft": thêm ơ/ư tiện hơn trên điện thoại (hiện ư ơ ở phím [ và ])

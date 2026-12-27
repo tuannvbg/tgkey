@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">Naučte se psát vietnamsky</string>
+    <string name="learn_intro">Vyberte styl a opisujte řádky. Klávesy ke stisku jsou zobrazeny pod nimi.</string>
+    <string name="learn_marks">Značky</string>
+    <string name="learn_tones">Tóny</string>
+    <string name="learn_type_this">Napište</string>
+    <string name="learn_keys">Klávesy</string>
+    <string name="learn_field_hint">Pište sem</string>
+    <string name="learn_good">Výborně!</string>
+    <string name="learn_again">Vymazat</string>
+    <string name="learn_need_tkey">Vyberte TGKey jako klávesnici, abyste si zde mohli cvičit.</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">Hned a bez mazání: %1$d / %2$d řádků</string>
+    <string name="learn_msg_top">Perfektní kolo, ani jeden řádek se nemazal! 🥳 Jste připraveni na zkušební místnost? ⏭️</string>
+    <string name="learn_msg_ok">Všechny lekce hotovy, výborně! 🎉 Některé řádky chtěly druhý pokus, tak se prsty učí 💪 Začněte znovu, kdykoli chcete, nebo zamiřte do zkušební místnosti ⏭️</string>
+    <string name="learn_restart">Znovu</string>
+    <string name="learn_standard_note">Lekce používají standardní psaní: TGKey nastaví styl psaní na Telex nebo VNI podle zvolené karty a vypne automatické uzavírání značek.</string>
+    <string name="room_title">Zkušební místnost</string>
+    <string name="room_skip">Přeskočit</string>
+    <string name="room_again">Znovu</string>
+    <string name="room_result">Skóre: %1$d / 100</string>
+    <string name="room_summary">Správně %1$d z %2$d řádků · %3$d s · %4$d znaků za minutu</string>
+    <string name="room_trial_note">Zkoušíte to jen v této místnosti, venku to zatím zapnuté není 😊 Podívejte se, jestli se vám líbí!</string>
+    <string name="room_like_msg">Líbí se vám to? 😄 Zapněte automatické uzavírání značek a používejte to doopravdy!</string>
+    <string name="room_turn_on_named">Zapnout: %1$s</string>
+    <string name="smart_marks">Automatické uzavření značek (beta)</string>
+    <string name="smart_note">Toto je experiment TGKey. I když už píšete Telex nebo VNI dobře, zkuste to: stejná slova s méně klávesami. Něco se vám nelíbí? Napište nám 🤷</string>
+    <string name="smart_room_btn">Zkušební místnost</string>
+    <string name="smart_warn">⚠️ Neumíte ještě psát Telex nebo VNI? Tuto funkci nezkoušejte: narušuje standardní způsob psaní a může vás splést. Nejdřív se naučte standardní psaní.</string>
+    <string name="smart_learn_btn">Naučit se standardní psaní</string>
+    <string name="style_lang_title">Při výběru stylu psaní</string>
+    <string name="style_lang_vi">Přepnout na vietnamštinu</string>
+    <string name="style_lang_keep">Ponechat EN/VI</string>
+    <string name="kb_status">Styl psaní: %1$s</string>
+    <string name="kb_status_smart">%1$s + automatické uzavírání značek</string>
+    <string name="typing_status">Zobrazovat styl psaní</string>
+    <string name="room_intro">Opisujte každý řádek se zapnutým automatickým uzavíráním značek v Telexu, VNI nebo obojím. Skóre je podíl správných řádků.</string>
+    <string name="send_feedback">Odeslat zpětnou vazbu</string>
+</resources>

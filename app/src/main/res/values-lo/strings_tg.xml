@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">ຮຽນພິມພາສາຫວຽດນາມ</string>
+    <string name="learn_intro">ເລືອກຮູບແບບ ແລ້ວພິມແຕ່ລະແຖວ. ປຸ່ມທີ່ຕ້ອງກົດສະແດງຢູ່ລຸ່ມ.</string>
+    <string name="learn_marks">ເຄື່ອງໝາຍ</string>
+    <string name="learn_tones">ວັນນະຍຸດ</string>
+    <string name="learn_type_this">ພິມນີ້</string>
+    <string name="learn_keys">ປຸ່ມ</string>
+    <string name="learn_field_hint">ພິມບ່ອນນີ້</string>
+    <string name="learn_good">ເກັ່ງຫຼາຍ!</string>
+    <string name="learn_again">ລຶບ</string>
+    <string name="learn_need_tkey">ເລືອກ TGKey ເປັນແປ້ນພິມເພື່ອຝຶກທີ່ນີ້.</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">ພິມຖືກທັນທີ ບໍ່ໄດ້ລຶບ: %1$d / %2$d ແຖວ</string>
+    <string name="learn_msg_top">ຮອບທີ່ສົມບູນແບບ ບໍ່ມີແຖວໃດຕ້ອງລຶບ! 🥳 ພ້ອມເຂົ້າຫ້ອງທົດລອງແລ້ວບໍ? ⏭️</string>
+    <string name="learn_msg_ok">ຮຽນຄົບທຸກບົດແລ້ວ ເກັ່ງຫຼາຍ! 🎉 ບາງແຖວຕ້ອງພະຍາຍາມຄັ້ງທີສອງ ນິ້ວມືກໍຮຽນຮູ້ແບບນີ້ແຫຼະ 💪 ເລີ່ມໃໝ່ເວລາໃດກໍໄດ້ ຫຼື ໄປຫ້ອງທົດລອງ ⏭️</string>
+    <string name="learn_restart">ເລີ່ມໃໝ່</string>
+    <string name="learn_standard_note">ບົດຮຽນເຫຼົ່ານີ້ໃຊ້ການພິມມາດຕະຖານ: TGKey ຕັ້ງຮູບແບບພິມເປັນ Telex ຫຼື VNI ຕາມແຖບທີ່ທ່ານເລືອກ ແລະ ປິດການປິດເຄື່ອງໝາຍອັດຕະໂນມັດ.</string>
+    <string name="room_title">ຫ້ອງທົດລອງ</string>
+    <string name="room_skip">ຂ້າມ</string>
+    <string name="room_again">ຫຼິ້ນອີກ</string>
+    <string name="room_result">ຄະແນນ: %1$d / 100</string>
+    <string name="room_summary">ຖືກ %1$d ຈາກ %2$d ແຖວ · %3$d ວິນາທີ · %4$d ຕົວອັກສອນຕໍ່ນາທີ</string>
+    <string name="room_trial_note">ທ່ານກຳລັງທົດລອງສະເພາະໃນຫ້ອງນີ້ ຂ້າງນອກຍັງບໍ່ໄດ້ເປີດ 😊 ລອງເບິ່ງວ່າມັກບໍ!</string>
+    <string name="room_like_msg">ມັກບໍ? 😄 ເປີດການປິດເຄື່ອງໝາຍອັດຕະໂນມັດ ເພື່ອໃຊ້ຈິງ!</string>
+    <string name="room_turn_on_named">ເປີດ %1$s</string>
+    <string name="smart_marks">ປິດເຄື່ອງໝາຍອັດຕະໂນມັດ (ເບຕ້າ)</string>
+    <string name="smart_note">ນີ້ແມ່ນການທົດລອງຂອງ TGKey. ເຖິງແມ່ນວ່າທ່ານພິມ Telex ຫຼື VNI ເກັ່ງແລ້ວ ກໍຂໍເຊີນລອງ: ຄຳດຽວກັນ ແຕ່ໃຊ້ປຸ່ມໜ້ອຍລົງ. ຍັງບໍ່ພໍໃຈບໍ? ບອກພວກເຮົາໄດ້ 🤷</string>
+    <string name="smart_room_btn">ຫ້ອງທົດລອງ</string>
+    <string name="smart_warn">⚠️ ຍັງບໍ່ຮູ້ພິມ Telex ຫຼື VNI ບໍ? ກະລຸນາຢ່າລອງຄຸນສົມບັດນີ້: ມັນເຮັດໃຫ້ວິທີພິມມາດຕະຖານເສຍ ແລະ ອາດເຮັດໃຫ້ສັບສົນ. ຮຽນວິທີພິມມາດຕະຖານກ່ອນ.</string>
+    <string name="smart_learn_btn">ຮຽນພິມມາດຕະຖານ</string>
+    <string name="style_lang_title">ເມື່ອເລືອກຮູບແບບພິມ</string>
+    <string name="style_lang_vi">ປ່ຽນເປັນພາສາຫວຽດນາມ</string>
+    <string name="style_lang_keep">ຄົງ EN/VI ໄວ້</string>
+    <string name="kb_status">ຮູບແບບພິມ: %1$s</string>
+    <string name="kb_status_smart">%1$s + ປິດເຄື່ອງໝາຍອັດຕະໂນມັດ</string>
+    <string name="typing_status">ສະແດງຮູບແບບພິມ</string>
+    <string name="room_intro">ພິມແຕ່ລະແຖວເມື່ອເປີດການປິດເຄື່ອງໝາຍອັດຕະໂນມັດ ດ້ວຍ Telex, VNI ຫຼືທັງສອງ. ຄະແນນຄືສ່ວນຂອງແຖວທີ່ຖືກ.</string>
+    <string name="send_feedback">ສົ່ງຄຳຕິຊົມ</string>
+</resources>

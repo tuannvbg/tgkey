@@ -123,6 +123,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("backup_learned", true)
         set(value) = prefs.edit().putBoolean("backup_learned", value).apply()
 
+    /** Ngon ngu giao dien: ma ngon ngu hoac "system". Mac dinh tieng Viet. */
+    var uiLanguage: String
+        get() = prefs.getString("ui_language", "vi") ?: "vi"
+        set(value) = prefs.edit().putString("ui_language", value).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learn_title">រៀនវាយអក្សរវៀតណាម</string>
+    <string name="learn_intro">ជ្រើសរើសរបៀប ហើយវាយគ្រប់ជួរ។ គ្រាប់ចុចដែលត្រូវចុចបង្ហាញនៅខាងក្រោម។</string>
+    <string name="learn_marks">សញ្ញា</string>
+    <string name="learn_tones">សម្លេង</string>
+    <string name="learn_type_this">សូមវាយ</string>
+    <string name="learn_keys">គ្រាប់ចុច</string>
+    <string name="learn_field_hint">វាយនៅទីនេះ</string>
+    <string name="learn_good">ល្អណាស់!</string>
+    <string name="learn_again">សម្អាត</string>
+    <string name="learn_need_tkey">សូមជ្រើស TGKey ជាក្តារចុចរបស់អ្នក ដើម្បីហាត់នៅទីនេះ។</string>
+    <string name="learn_progress">%1$d / %2$d</string>
+    <string name="learn_result">វាយត្រូវភ្លាមៗ មិនបានលុប៖ %1$d / %2$d ជួរ</string>
+    <string name="learn_msg_top">ជុំល្អឥតខ្ចោះ គ្មានជួរណាត្រូវលុបទេ! 🥳 ត្រៀមខ្លួនចូលបន្ទប់សាកល្បងហើយឬនៅ? ⏭️</string>
+    <string name="learn_msg_ok">បានបញ្ចប់មេរៀនទាំងអស់ ពូកែណាស់! 🎉 ជួរខ្លះត្រូវព្យាយាមលើកទីពីរ ម្រាមដៃរៀនបែបនេះឯង 💪 ចាប់ផ្តើមឡើងវិញពេលណាក៏បាន ឬទៅបន្ទប់សាកល្បង ⏭️</string>
+    <string name="learn_restart">ចាប់ផ្តើមឡើងវិញ</string>
+    <string name="learn_standard_note">មេរៀនទាំងនេះប្រើវិធីវាយស្តង់ដារ៖ TGKey កំណត់រចនាប័ទ្មវាយជា Telex ឬ VNI តាមផ្ទាំងដែលអ្នកជ្រើស ហើយបិទការបិទសញ្ញាស្វ័យប្រវត្តិ។</string>
+    <string name="room_title">បន្ទប់សាកល្បង</string>
+    <string name="room_skip">រំលង</string>
+    <string name="room_again">លេងម្តងទៀត</string>
+    <string name="room_result">ពិន្ទុ៖ %1$d / 100</string>
+    <string name="room_summary">ត្រូវ %1$d ក្នុងចំណោម %2$d ជួរ · %3$d វិនាទី · %4$d តួអក្សរក្នុងមួយនាទី</string>
+    <string name="room_trial_note">អ្នកកំពុងសាកល្បងតែក្នុងបន្ទប់នេះប៉ុណ្ណោះ ខាងក្រៅមិនទាន់បើកទេ 😊 សាកមើលថាអ្នកពេញចិត្តទេ!</string>
+    <string name="room_like_msg">ពេញចិត្តទេ? 😄 បើកមុខងារបិទសញ្ញាដោយស្វ័យប្រវត្តិ ដើម្បីប្រើពិតប្រាកដ!</string>
+    <string name="room_turn_on_named">បើក %1$s</string>
+    <string name="smart_marks">បិទសញ្ញាស្វ័យប្រវត្តិ (បេតា)</string>
+    <string name="smart_note">នេះជាការពិសោធន៍របស់ TGKey។ ទោះបីអ្នកវាយ Telex ឬ VNI ពូកែរួចហើយក៏ដោយ សូមសាកល្បង៖ ពាក្យដដែល ប៉ុន្តែប្រើគ្រាប់ចុចតិចជាង។ មិនទាន់ពេញចិត្តមែនទេ? សូមប្រាប់យើង 🤷</string>
+    <string name="smart_room_btn">បន្ទប់សាកល្បង</string>
+    <string name="smart_warn">⚠️ មិនទាន់ចេះ Telex ឬ VNI មែនទេ? សូមកុំសាកល្បងមុខងារនេះ៖ វាបំផ្លាញវិធីវាយស្តង់ដារ ហើយអាចធ្វើឱ្យច្រឡំ។ សូមរៀនវិធីវាយស្តង់ដារជាមុន។</string>
+    <string name="smart_learn_btn">រៀនវាយស្តង់ដារ</string>
+    <string name="style_lang_title">ពេលជ្រើសរបៀបវាយ</string>
+    <string name="style_lang_vi">ប្តូរទៅភាសាវៀតណាម</string>
+    <string name="style_lang_keep">រក្សា EN/VI</string>
+    <string name="kb_status">រចនាប័ទ្មវាយ៖ %1$s</string>
+    <string name="kb_status_smart">%1$s + បិទសញ្ញាស្វ័យប្រវត្តិ</string>
+    <string name="typing_status">បង្ហាញរចនាប័ទ្មវាយ</string>
+    <string name="room_intro">វាយគ្រប់ជួរ ពេលបើការបិទសញ្ញាស្វ័យប្រវត្តិ ជា Telex, VNI ឬទាំងពីរ។ ពិន្ទុគឺសមាមាត្រជួរដែលត្រឹមត្រូវ។</string>
+    <string name="send_feedback">ផ្ញើមតិកែលម្អ</string>
+</resources>
