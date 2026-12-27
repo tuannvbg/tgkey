@@ -51,6 +51,16 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_DEV_ROW, false)
         set(value) = prefs.edit().putBoolean(KEY_DEV_ROW, value).apply()
 
+    /** Che do mot tay: 0 tat, 1 ban phim o ben trai, 2 o ben phai. */
+    var oneHand: Int
+        get() = prefs.getInt(KEY_ONE_HAND, 0).coerceIn(0, 2)
+        set(value) = prefs.edit().putInt(KEY_ONE_HAND, value).apply()
+
+    /** Co phim theo phan tram, 80 den 130. */
+    var keyScale: Int
+        get() = prefs.getInt(KEY_SCALE, 100).coerceIn(80, 130)
+        set(value) = prefs.edit().putInt(KEY_SCALE, value.coerceIn(80, 130)).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()
@@ -64,6 +74,8 @@ class KeyboardSettings(context: Context) {
         const val KEY_UPPER = "upper"
         const val KEY_NUMBER_ROW = "number_row"
         const val KEY_DEV_ROW = "dev_row"
+        const val KEY_ONE_HAND = "one_hand"
+        const val KEY_SCALE = "key_scale"
     }
 }
 

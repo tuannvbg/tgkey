@@ -18,6 +18,7 @@ import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ScrollView
+import android.widget.SeekBar
 import android.widget.Switch
 import android.widget.TextView
 import android.widget.Toast
@@ -377,6 +378,50 @@ class SettingsActivity : Activity() {
                 settings.devRow = it
             }
         )
+        content.addView(caption("Bố cục"))
+        val sizeLabel = TextView(this).apply {
+            text = "Cỡ phím: ${settings.keyScale}%"
+            textSize = 16f
+            setTextColor(ink())
+        }
+        val slider = SeekBar(this).apply {
+            max = 50
+            progress = settings.keyScale - 80
+            setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+                override fun onProgressChanged(bar: SeekBar?, value: Int, fromUser: Boolean) {
+                    if (!fromUser) return
+                    settings.keyScale = 80 + value
+                    sizeLabel.text = "Cỡ phím: ${80 + value}%"
+                }
+
+                override fun onStartTrackingTouch(bar: SeekBar?) {}
+
+                override fun onStopTrackingTouch(bar: SeekBar?) {}
+            })
+        }
+        val sizeBox = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(12), dp(16), dp(12))
+            addView(sizeLabel)
+            addView(slider, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+        }
+        val handBox = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(12), dp(12), dp(12), dp(12))
+            addView(TextView(this@SettingsActivity).apply {
+                text = "Chế độ một tay"
+                textSize = 16f
+                setTextColor(ink())
+                setPadding(dp(4), 0, 0, dp(8))
+            })
+            addView(segmented(listOf("Tắt", "Bên trái", "Bên phải"), settings.oneHand) { index ->
+                settings.oneHand = index
+                render()
+            })
+        }
+        addCard(sizeBox, handBox)
+        content.addView(footnote("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây."))
+
         content.addView(footnote(getString(R.string.settings_note)))
     }
 

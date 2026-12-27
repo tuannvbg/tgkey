@@ -194,9 +194,51 @@ class VietnameseImeService : InputMethodService() {
             if (start != end || oldStart != oldEnd) updateSuggestions()
     }
 
+    // ---------------------------------------------------------------- che do mot tay (y tuong tu TKey)
+
+    private fun wrapOneHand(box: LinearLayout): View {
+        val side = settings.oneHand
+        if (side == 0) return box
+        val outer = LinearLayout(this)
+        outer.orientation = LinearLayout.HORIZONTAL
+        outer.setBackgroundColor(boardColor())
+        val width = (resources.displayMetrics.widthPixels * 0.84f).toInt()
+        val boardLp = LinearLayout.LayoutParams(width, -2)
+        val barLp = LinearLayout.LayoutParams(0, -1, 1f)
+        val bar = buildOneHandBar(side)
+        if (side == 1) {
+            outer.addView(box, boardLp)
+            outer.addView(bar, barLp)
+        } else {
+            outer.addView(bar, barLp)
+            outer.addView(box, boardLp)
+        }
+        return outer
+    }
+
+    /** Hai nut canh ban phim: chuyen sang ben kia, va ve toan chieu rong (tat che do mot tay). */
+    private fun buildOneHandBar(side: Int): View {
+        val bar = LinearLayout(this)
+        bar.orientation = LinearLayout.VERTICAL
+        bar.gravity = Gravity.CENTER
+        val swap = makeKey(if (side == 1) "\u2192" else "\u2190", special = true, size = 22f) {
+            settings.oneHand = if (side == 1) 2 else 1
+            setInputView(onCreateInputView())
+        }
+        val full = makeKey("\u2194", special = true, size = 22f) {
+            settings.oneHand = 0
+            setInputView(onCreateInputView())
+        }
+        for (key in listOf(swap, full)) {
+            bar.addView(key, LinearLayout.LayoutParams(-1, dp(46)).apply { setMargins(dp(3), dp(8), dp(3), dp(8)) })
+        }
+        return bar
+    }
+
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
-    private fun rowsKey(): String = "${settings.numberRow}${settings.devRow}"
+    private fun rowsKey(): String =
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -796,7 +838,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun addKey(row: LinearLayout, key: View, weight: Float, heightDp: Int = 46) {
-        val lp = LinearLayout.LayoutParams(0, dp(heightDp), weight)
+        val lp = LinearLayout.LayoutParams(0, dp((heightDp * settings.keyScale / 100f).toInt()), weight)
         lp.setMargins(dp(2), dp(3), dp(2), dp(3))
         row.addView(key, lp)
     }
@@ -1025,7 +1067,7 @@ class VietnameseImeService : InputMethodService() {
         }
 
         updateSuggestions()
-        return box
+        return wrapOneHand(box)
     }
 
     // ---------------------------------------------------------------- goi y
