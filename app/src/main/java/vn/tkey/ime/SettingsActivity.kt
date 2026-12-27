@@ -256,6 +256,12 @@ class SettingsActivity : Activity() {
         }
     }
 
+    private fun linkText(label: String): TextView = TextView(this).apply {
+        text = label
+        textSize = 16f
+        setTextColor(accent())
+    }
+
     private fun chevron(value: String? = null): TextView = TextView(this).apply {
         text = if (value.isNullOrEmpty()) "\u203A" else "$value  \u203A"
         textSize = 16f
@@ -418,6 +424,41 @@ class SettingsActivity : Activity() {
             },
             toggleRow("Gợi ý cụm từ", "Gợi ý phần còn lại của thành ngữ, tục ngữ và cụm hay dùng", settings.phraseHints) {
                 settings.phraseHints = it
+            },
+            row(
+                "Cỡ emoji trong bảng",
+                "TGKey: emoji to, tăng theo chiều cao bàn phím. Vikey: kiểu gốc, 3 hàng và 7 cột.",
+                linkText(if (settings.emojiStyle == 1) "Vikey" else "TGKey")
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle("Cỡ emoji trong bảng")
+                    .setSingleChoiceItems(arrayOf("TGKey (to, chọn 3–6 hàng)", "Vikey (3 hàng, 7 cột)"), settings.emojiStyle) { d, which ->
+                        settings.emojiStyle = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            toggleRow("Học từ bạn hay gõ", "Gợi ý ưu tiên những từ và cụm từ bạn hay dùng. Chỉ lưu từ, ngay trên máy; bỏ qua ô mật khẩu, web, email.", settings.learnWords) {
+                settings.learnWords = it
+            },
+            toggleRow("Tôn trọng chế độ ẩn danh", "Khi ứng dụng yêu cầu bàn phím đừng học (ví dụ tab ẩn danh của trình duyệt), TGKey sẽ ngừng học các từ bạn gõ ở đó. Mặc định tắt: vẫn học ở mọi nơi trừ ô mật khẩu.", settings.respectIncognito) {
+                settings.respectIncognito = it
+            },
+            toggleRow("Gợi ý ở ô web và trình duyệt", "Bật: gợi ý, sửa chữ và học từ cả ở ô mà trang web yêu cầu không gợi ý (như Gemini, ô tìm kiếm). Ô mật khẩu, địa chỉ web và email vẫn bị bỏ qua.", settings.suggestInWeb) {
+                settings.suggestInWeb = it
+            },
+            row("Xóa các từ đã học", null, linkText("Xóa")) {
+                ManageDialogs(this).confirmForgetAll { }
+            },
+            row("Xem và xóa từng từ", null, linkText("Mở")) {
+                ManageDialogs(this).learnedDialog()
+            },
+            row("Emoji riêng cho từ", "Chọn emoji riêng cho một từ hoặc cụm hai từ", linkText("Mở")) {
+                ManageDialogs(this).emojiDialog()
+            },
+            row("Thành ngữ và cụm từ riêng", "Thêm, sửa, xóa cụm để thanh gợi ý đoán phần còn lại", linkText("Mở")) {
+                ManageDialogs(this).idiomDialog()
             },
             toggleRow("Hàng số phía trên", "Hiện hàng 1–0 trên các chữ cái", settings.numberRow) {
                 settings.numberRow = it

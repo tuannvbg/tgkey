@@ -81,9 +81,11 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [x] Gợi ý thành ngữ ngay khi đang gõ dở: gõ "có chí" thì ô đầu hiện "chí thì nên", chạm để chèn cả cụm (đã viết, chờ build và thử)
 - [x] Ô gợi ý cụm hiển thị "từ vừa gõ + phần còn lại", chạm chỉ chèn phần còn lại (đã viết, chờ build và thử)
 - [ ] Gợi ý "từ hay đi sau" kèm từ bạn hay gõ: gõ xong "bão" hiện "bão táp", "bão lũ" (cần bảng từ kế tiếp)
-- [ ] Màn "Thành ngữ và cụm từ riêng": thêm, sửa, xóa, tìm; ẩn cụm có sẵn; nhập/xuất cùng tệp sao lưu
-- [ ] Màn "Emoji riêng cho từ": nhập từ hoặc cụm hai từ, chọn emoji bằng cách tìm theo tên; sửa, xóa, tìm
-- [ ] Màn "Xem và xóa từng từ" đã học, và nút "Xóa các từ đã học"
+- [x] Màn "Thành ngữ và cụm từ riêng": thêm, sửa, xóa, tìm (đã viết, chờ build và thử)
+- [ ] Thành ngữ riêng: ẩn cụm có sẵn; nhập/xuất cùng tệp sao lưu JSON
+- [x] Màn "Emoji riêng cho từ": nhập từ hoặc cụm tối đa 3 từ, tìm emoji theo tên; sửa, xóa, tìm (đã viết, chờ build và thử)
+- [ ] Emoji riêng: nhập/xuất cùng tệp sao lưu JSON
+- [x] "Xem và xóa từng từ" đã học, và nút "Xóa các từ đã học" (đã viết, chờ build và thử)
 - [ ] "Ngôn ngữ theo ứng dụng": mỗi ứng dụng nhớ VI hoặc EN riêng
 - [ ] Công tắc "Nút cài đặt trên dải gợi ý"
 - [ ] Nhãn "Kiểu gõ: Telex" ngắn trên dải gợi ý khi mới mở bàn phím (tùy chọn)
@@ -91,3 +93,5 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] Tự đóng mũ phần uô/ươ (cần bảng từ: cuộc, được, xuống, xương và dấu thanh đổi lựa chọn)
 - [ ] "Phòng gõ thử" (chấm điểm 100, đo chữ mỗi phút)
 - [ ] "Tự chuyển Anh/Việt", "Đặt dấu hoà/hòa", "Trả lại phím khi sai" (TGKey đang có "Kiểm tra âm tiết" làm phần gần giống)
+- [x] Cỡ emoji trong bảng (TGKey to hoặc Vikey 3 hàng 7 cột), Học từ bạn hay gõ, Tôn trọng chế độ ẩn danh, Gợi ý ở ô web và trình duyệt (đã viết, chờ build và thử)
+- [ ] Nút cài đặt trên dải gợi ý có công tắc bật/tắt

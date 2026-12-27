@@ -82,6 +82,8 @@ class VietnameseImeService : InputMethodService() {
     private var method = Method.TELEX
     private var engine = VietnameseEngine(method)
     private var literal = false
+    private var incognito = false
+    private var noSuggest = false
     private var upper = false
     private var capsLock = false
     private var lastShiftTap = 0L
@@ -134,6 +136,7 @@ class VietnameseImeService : InputMethodService() {
         super.onCreate()
         val app = applicationContext
         Thread { EmojiStore.load(app) }.start()
+        UserEmoji.init(app)
     }
 
     override fun onStartInput(info: EditorInfo?, restarting: Boolean) {
@@ -153,9 +156,13 @@ class VietnameseImeService : InputMethodService() {
                 InputType.TYPE_TEXT_VARIATION_URI
             )
         if (excludedApps.has(info?.packageName)) literal = true
+        incognito = settings.respectIncognito && info != null &&
+            (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0
+        noSuggest = !settings.suggestInWeb && (type and InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS) != 0
         ctrlOn = false
         recent.clear()
         Idioms.load(this)
+        Idioms.loadUser(this)
         upper = false
         capsLock = false
         lastWord = ""
@@ -944,6 +951,16 @@ class VietnameseImeService : InputMethodService() {
         repeatTask = null
     }
 
+    private fun canLearn(): Boolean = settings.learnWords && !incognito && !noSuggest && !literal
+
+    private fun learnWord(word: String) {
+        if (canLearn()) provider.learn(word)
+    }
+
+    private fun learnPairOf(previous: String?, next: String) {
+        if (canLearn()) provider.learnPair(previous, next)
+    }
+
     private fun statusText(): String {
         if (settings.englishMode) return "Ti\u1EBFng Anh (EN)"
         val name = when (method) {
@@ -1207,7 +1224,7 @@ class VietnameseImeService : InputMethodService() {
     private fun updateSuggestions() {
         clearPending()
         toolMode = TOOL_NONE
-        if (!literal && slots.isNotEmpty()) {
+        if (!literal && !noSuggest && slots.isNotEmpty()) {
             val word = engine.text
             if (word.isEmpty()) {
                 if (!toolCells() && !settings.englishMode) idleCells()
@@ -1354,7 +1371,7 @@ class VietnameseImeService : InputMethodService() {
             val typed = engine.text
             if (typed.isNotEmpty()) {
                 ic.commitText("$typed $word ", 1)
-                provider.learn(typed)
+                learnWord(typed)
             } else {
                 ic.commitText("$word ", 1)
             }
@@ -1384,8 +1401,8 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         ic.commitText(word + " ", 1)
-        provider.learn(word)
-        provider.learnPair(lastWord.ifEmpty { null }, word)
+        learnWord(word)
+        learnPairOf(lastWord.ifEmpty { null }, word)
         lastWord = word
         pushRecent(word)
         engine.reset()
@@ -1476,8 +1493,8 @@ class VietnameseImeService : InputMethodService() {
             ic.finishComposingText()
             if (!literal && c == ' ' && word.isNotEmpty()) pushRecent(word)
             if (!literal && c == ' ' && word.length >= 2) {
-                provider.learn(word)
-                provider.learnPair(lastWord.ifEmpty { null }, word)
+                learnWord(word)
+                learnPairOf(lastWord.ifEmpty { null }, word)
                 lastWord = word
             } else if (c != ' ') {
                 lastWord = ""
@@ -1669,6 +1686,10 @@ class VietnameseImeService : InputMethodService() {
             EmojiStore.items.filter { it.group == emojiGroup }.map { it.char }
         }
 
+    /** Chieu cao bang emoji: kieu to tang theo co phim; kieu Vikey co dinh. */
+    private fun panelHeightDp(): Int =
+        if (settings.emojiStyle == 1) 216 else 216 * settings.keyScale / 100
+
     private fun buildEmojiPanel(): View {
         val box = LinearLayout(this)
         box.orientation = LinearLayout.VERTICAL
@@ -1687,7 +1708,8 @@ class VietnameseImeService : InputMethodService() {
         addKey(tabsRow, backspaceKey(), 1.3f, 44)
 
         val prefs = getSharedPreferences("tgkey_emoji", MODE_PRIVATE)
-        var rows = prefs.getInt("grid_rows", 6).coerceIn(3, 6)
+        val vikey = settings.emojiStyle == 1
+        var rows = if (vikey) 3 else prefs.getInt("grid_rows", 6).coerceIn(3, 6)
         val rowPicker = Spinner(this).apply {
             contentDescription = "Số hàng emoji"
             adapter = ArrayAdapter(this@VietnameseImeService, android.R.layout.simple_spinner_item,
@@ -1696,21 +1718,21 @@ class VietnameseImeService : InputMethodService() {
             }
             setSelection(rows - 3)
         }
-        box.addView(rowPicker, LinearLayout.LayoutParams(-1, dp(36)))
+        if (!vikey) box.addView(rowPicker, LinearLayout.LayoutParams(-1, dp(36)))
 
         val note = TextView(this)
         note.gravity = Gravity.CENTER
         note.textSize = 15f
         note.setTextColor(textColor())
         note.alpha = 0.6f
-        box.addView(note, LinearLayout.LayoutParams(-1, dp(216)))
+        box.addView(note, LinearLayout.LayoutParams(-1, dp(panelHeightDp())))
 
         val grid = GridView(this)
         grid.numColumns = 8
         grid.stretchMode = GridView.STRETCH_COLUMN_WIDTH
         grid.setSelector(android.R.color.transparent)
         grid.isVerticalScrollBarEnabled = false
-        box.addView(grid, LinearLayout.LayoutParams(-1, dp(216)))
+        box.addView(grid, LinearLayout.LayoutParams(-1, dp(panelHeightDp())))
 
         val tabViews = ArrayList<Pair<Int, TextView>>()
         val selectedColor = mix(palette().bg, palette().ink, 0.18f)
@@ -1719,7 +1741,7 @@ class VietnameseImeService : InputMethodService() {
             for ((g, tv) in tabViews) {
                 tv.background = if (g == emojiGroup) shape(selectedColor) else null
             }
-            grid.numColumns = rows + 2
+            grid.numColumns = if (vikey) 7 else rows + 2
             val list = emojiList()
             val empty = list.isEmpty()
             note.visibility = if (empty) View.VISIBLE else View.GONE
@@ -1778,8 +1800,8 @@ class VietnameseImeService : InputMethodService() {
         override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
             val tv = (convertView as? TextView) ?: TextView(this@VietnameseImeService).apply {
                 gravity = Gravity.CENTER
-                textSize = (42 - rows * 3).toFloat()
-                layoutParams = AbsListView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(216) / rows)
+                textSize = (42 - rows * 3) * (if (settings.emojiStyle == 1) 1f else settings.keyScale / 100f)
+                layoutParams = AbsListView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(panelHeightDp()) / rows)
             }
             tv.text = data[position]
             return tv

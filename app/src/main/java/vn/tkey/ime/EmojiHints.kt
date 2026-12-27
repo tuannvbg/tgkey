@@ -45,5 +45,6 @@ object EmojiHints {
         table.entries.filter { it.key.contains(' ') }.associate { EmojiCore.fold(it.key) to it.value }
     }
 
-    fun lookup(phrase: String): String? = table[phrase] ?: folded[EmojiCore.fold(phrase)]
+    fun lookup(phrase: String): String? =
+        UserEmoji.get(phrase) ?: table[phrase] ?: folded[EmojiCore.fold(phrase)]
 }

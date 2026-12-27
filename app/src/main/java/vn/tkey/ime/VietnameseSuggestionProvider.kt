@@ -38,6 +38,49 @@ class VietnameseSuggestionProvider(context: Context) {
         }
     }
 
+    /** Tu nguoi dung da go tu hai lan tro len (luu dang goc, co dau); lam moi khi hoc hoac xoa. */
+    @Volatile private var learnedCache: List<String>? = null
+
+    private fun learnedWords(): List<String> {
+        learnedCache?.let { return it }
+        val result = prefs.all.entries
+            .filter { it.key.startsWith("seen:") && it.value is String }
+            .filter { prefs.getInt("word:" + it.key.removePrefix("seen:"), 0) >= 2 }
+            .map { it.value as String }
+        learnedCache = result
+        return result
+    }
+
+    /** Tu da hoc, nhieu lan nhat truoc, de xem va xoa trong Cai dat. */
+    fun learnedList(): List<Pair<String, Int>> =
+        prefs.all.entries
+            .filter { it.key.startsWith("word:") && it.value is Int }
+            .map { entry ->
+                val folded = entry.key.removePrefix("word:")
+                (prefs.getString("seen:$folded", null) ?: folded) to (entry.value as Int)
+            }
+            .sortedWith(compareByDescending<Pair<String, Int>> { it.second }.thenBy { it.first })
+
+    /** Quen mot tu da hoc (va cac cap tu co no). */
+    fun forget(word: String) {
+        val key = normalize(word)
+        val edit = prefs.edit()
+        edit.remove("word:$key").remove("seen:$key")
+        for (name in prefs.all.keys) {
+            if (name.startsWith("pair:")) {
+                val pair = name.removePrefix("pair:")
+                if (pair.startsWith("$key ") || pair.endsWith(" $key")) edit.remove(name)
+            }
+        }
+        edit.apply()
+        learnedCache = null
+    }
+
+    fun forgetAll() {
+        prefs.edit().clear().apply()
+        learnedCache = null
+    }
+
     private val foldedWords: List<String> by lazy { words.map { normalize(it) } }
     private val foldedPhrases: List<String> by lazy { phrases.map { normalize(it) } }
 
@@ -52,6 +95,7 @@ class VietnameseSuggestionProvider(context: Context) {
         val matches = LinkedHashSet<String>()
         for (i in words.indices) if (foldedWords[i].startsWith(key)) matches.add(words[i])
         for (i in phrases.indices) if (foldedPhrases[i].startsWith(key)) matches.add(phrases[i])
+        for (w in learnedWords()) if (normalize(w).startsWith(key)) matches.add(w)
         return matches
             .sortedWith(
                 compareByDescending<String> { weight(it) }
@@ -101,7 +145,11 @@ class VietnameseSuggestionProvider(context: Context) {
         if (word.isBlank()) return
         val key = "word:" + normalize(word)
         val count = prefs.getInt(key, 0)
-        prefs.edit().putInt(key, count + 1).apply()
+        val edit = prefs.edit().putInt(key, count + 1)
+        val folded = normalize(word)
+        if (count == 0) edit.putString("seen:$folded", word.trim().lowercase())
+        edit.apply()
+        if (count == 1) learnedCache = null
     }
 
     fun learnPair(previous: String?, next: String) {

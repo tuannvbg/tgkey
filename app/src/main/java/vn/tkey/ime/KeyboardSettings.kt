@@ -90,6 +90,26 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("pick_switches_vi", true)
         set(value) = prefs.edit().putBoolean("pick_switches_vi", value).apply()
 
+    /** Hoc tu ban hay go (chi luu tren may). */
+    var learnWords: Boolean
+        get() = prefs.getBoolean("learn_words", true)
+        set(value) = prefs.edit().putBoolean("learn_words", value).apply()
+
+    /** Ngung hoc khi ung dung yeu cau (tab an danh). */
+    var respectIncognito: Boolean
+        get() = prefs.getBoolean("respect_incognito", false)
+        set(value) = prefs.edit().putBoolean("respect_incognito", value).apply()
+
+    /** Van goi y o cac o ma trang web hoac ung dung yeu cau khong goi y. */
+    var suggestInWeb: Boolean
+        get() = prefs.getBoolean("suggest_in_web", true)
+        set(value) = prefs.edit().putBoolean("suggest_in_web", value).apply()
+
+    /** Bang emoji: 0 = to, tang theo chieu cao ban phim; 1 = kieu Vikey (3 hang, 7 cot). */
+    var emojiStyle: Int
+        get() = prefs.getInt("emoji_style", 0).coerceIn(0, 1)
+        set(value) = prefs.edit().putInt("emoji_style", value.coerceIn(0, 1)).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()
