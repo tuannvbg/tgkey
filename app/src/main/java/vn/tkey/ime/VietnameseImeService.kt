@@ -125,7 +125,7 @@ class VietnameseImeService : InputMethodService() {
             currentInputConnection?.finishComposingText()
             rebuildEngine()
             setInputView(onCreateInputView())
-        } else if (renderedTheme != settings.theme || renderedNight != isNight()) {
+        } else if (renderedTheme != settings.themeId || renderedNight != systemNight()) {
             setInputView(onCreateInputView())
         } else if (!engine.text.isEmpty()) {
             rebuildEngine(keepWord = true)
@@ -296,23 +296,25 @@ class VietnameseImeService : InputMethodService() {
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
 
-    private var renderedTheme: KeyboardTheme? = null
+    private var renderedTheme: String? = null
     private var renderedNight: Boolean? = null
 
     private fun systemNight(): Boolean =
         (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
 
-    private fun isNight(): Boolean = when (settings.theme) {
-        KeyboardTheme.SYSTEM -> systemNight()
-        KeyboardTheme.DARK -> true
-        else -> false
-    }
+    private fun palette(): Palette = Themes.resolve(settings.themeId, systemNight())
 
-    private fun boardColor(): Int = when {
-        settings.theme == KeyboardTheme.BLUE -> 0xFFDCEBFA.toInt()
-        isNight() -> 0xFF1F1F23.toInt()
-        else -> 0xFFE8EAEE.toInt()
+    private fun boardColor(): Int = palette().bg
+
+    /** Pha mau [base] voi [with] theo ty le [ratio] (0..1). */
+    private fun mix(base: Int, with: Int, ratio: Float): Int {
+        fun channel(shift: Int): Int {
+            val a = (base shr shift) and 0xFF
+            val b = (with shr shift) and 0xFF
+            return (a + (b - a) * ratio).toInt().coerceIn(0, 255)
+        }
+        return (0xFF shl 24) or (channel(16) shl 16) or (channel(8) shl 8) or channel(0)
     }
 
     private fun shape(color: Int): GradientDrawable = GradientDrawable().apply {
@@ -321,22 +323,16 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun keyBackground(special: Boolean): StateListDrawable {
-        val night = isNight()
-        val normal = if (settings.theme == KeyboardTheme.BLUE) {
-            if (special) 0xFFB7D3EF.toInt() else 0xFFF5FAFF.toInt()
-        } else if (special) {
-            if (night) 0xFF2B2B30.toInt() else 0xFFC9CDD4.toInt()
-        } else {
-            if (night) 0xFF3A3A40.toInt() else Color.WHITE
-        }
-        val pressed = if (settings.theme == KeyboardTheme.BLUE) 0xFF99BEE3.toInt() else if (night) 0xFF5A5A62.toInt() else 0xFFB4B9C2.toInt()
+        val colors = palette()
+        val normal = if (special) colors.special else colors.key
+        val pressed = mix(normal, colors.ink, 0.18f)
         return StateListDrawable().apply {
             addState(intArrayOf(android.R.attr.state_pressed), shape(pressed))
             addState(intArrayOf(), shape(normal))
         }
     }
 
-    private fun textColor(): Int = if (isNight()) Color.WHITE else 0xFF1B1B1F.toInt()
+    private fun textColor(): Int = palette().ink
 
     private fun newRow(box: LinearLayout): LinearLayout {
         val row = LinearLayout(this)
@@ -472,8 +468,8 @@ class VietnameseImeService : InputMethodService() {
     }
 
     override fun onCreateInputView(): View {
-        renderedTheme = settings.theme
-        renderedNight = isNight()
+        renderedTheme = settings.themeId
+        renderedNight = systemNight()
         letterKeys.clear()
         slots.clear()
         pending.clear()
@@ -911,7 +907,7 @@ class VietnameseImeService : InputMethodService() {
         box.addView(grid, LinearLayout.LayoutParams(-1, dp(216)))
 
         val tabViews = ArrayList<Pair<Int, TextView>>()
-        val selectedColor = if (settings.theme == KeyboardTheme.BLUE) 0xFFB7D3EF.toInt() else if (isNight()) 0xFF4A4A52.toInt() else 0xFFC9CDD4.toInt()
+        val selectedColor = mix(palette().bg, palette().ink, 0.18f)
 
         fun showGroup() {
             for ((g, tv) in tabViews) {

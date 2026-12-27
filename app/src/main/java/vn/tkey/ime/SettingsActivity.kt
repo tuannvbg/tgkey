@@ -375,29 +375,15 @@ class SettingsActivity : Activity() {
 
     // ---------------------------------------------------------------- tab 2: giao dien
 
-    private fun themeName(theme: KeyboardTheme): String = when (theme) {
-        KeyboardTheme.SYSTEM -> getString(R.string.theme_system)
-        KeyboardTheme.LIGHT -> getString(R.string.theme_light)
-        KeyboardTheme.DARK -> getString(R.string.theme_dark)
-        KeyboardTheme.BLUE -> getString(R.string.theme_blue)
-    }
+    /** Mau ban phim, phim thuong, phim chuc nang cua mot giao dien, theo che do sang/toi cua may. */
+    private fun palette(theme: ThemeDef): Palette = if (dark()) theme.dark else theme.light
 
-    /** Mau ban phim, phim thuong, phim chuc nang cua tung giao dien. */
-    private fun palette(theme: KeyboardTheme): Triple<Int, Int, Int> {
-        val night = when (theme) {
-            KeyboardTheme.SYSTEM -> dark()
-            KeyboardTheme.DARK -> true
-            else -> false
-        }
-        return when {
-            theme == KeyboardTheme.BLUE -> Triple(0xFFDCEBFA.toInt(), 0xFFF5FAFF.toInt(), 0xFFB7D3EF.toInt())
-            night -> Triple(0xFF1F1F23.toInt(), 0xFF3A3A40.toInt(), 0xFF2B2B30.toInt())
-            else -> Triple(0xFFE8EAEE.toInt(), Color.WHITE, 0xFFC9CDD4.toInt())
-        }
-    }
-
-    private fun keyboardPreview(theme: KeyboardTheme): View {
-        val (board, key, special) = palette(theme)
+    private fun keyboardPreview(theme: ThemeDef): View {
+        val colors = palette(theme)
+        val board = colors.bg
+        val key = colors.key
+        val special = colors.special
+        val tint = colors.accent
         return LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(8), dp(8), dp(8), dp(8))
@@ -421,38 +407,41 @@ class SettingsActivity : Activity() {
                     LinearLayout.LayoutParams(0, dp(26), 1.4f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
                 addView(View(this@SettingsActivity).apply { background = rounded(key, dp(5)) },
                     LinearLayout.LayoutParams(0, dp(26), 5f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
-                addView(View(this@SettingsActivity).apply { background = rounded(accent(), dp(5)) },
+                addView(View(this@SettingsActivity).apply { background = rounded(tint, dp(5)) },
                     LinearLayout.LayoutParams(0, dp(26), 1.4f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
             })
         }
     }
 
     private fun pageTheme() {
+        val current = Themes.byId(settings.themeId)
         addCard(LinearLayout(this).apply {
             setPadding(dp(12), dp(12), dp(12), dp(12))
-            addView(keyboardPreview(settings.theme), LinearLayout.LayoutParams(-1, -2))
+            addView(keyboardPreview(current), LinearLayout.LayoutParams(-1, -2))
         })
-        content.addView(footnote("Áp dụng ở lần mở bàn phím kế tiếp."))
+        content.addView(footnote("Áp dụng ở lần mở bàn phím kế tiếp. Một số bảng màu tham khảo từ VietTelex (MIT)."))
 
         content.addView(caption("Giao diện"))
-        val rows = KeyboardTheme.values().map { theme ->
+        val rows = Themes.ALL.map { theme ->
+            val selected = theme.id == current.id
+            val colors = palette(theme)
             val swatch = View(this).apply {
                 background = GradientDrawable().apply {
                     shape = GradientDrawable.OVAL
-                    setColor(palette(theme).first)
-                    setStroke(dp(2), if (theme == settings.theme) accent() else line())
+                    setColor(colors.bg)
+                    setStroke(dp(3), if (selected) accent() else colors.key)
                 }
             }
             val mark = TextView(this).apply {
-                text = if (theme == settings.theme) "\u2713" else ""
+                text = if (selected) "\u2713" else ""
                 textSize = 20f
                 setTypeface(typeface, Typeface.BOLD)
                 setTextColor(accent())
                 minWidth = dp(24)
                 gravity = Gravity.CENTER
             }
-            row(themeName(theme), null, mark) {
-                settings.theme = theme
+            row(theme.name, null, mark) {
+                settings.themeId = theme.id
                 render()
             }.also { view ->
                 view.addView(swatch, 0, LinearLayout.LayoutParams(dp(28), dp(28)).apply { rightMargin = dp(14) })

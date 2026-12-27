@@ -13,10 +13,10 @@ class KeyboardSettings(context: Context) {
 
     private val prefs = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
-    internal var theme: KeyboardTheme
-        get() = KeyboardTheme.values().firstOrNull { it.name == prefs.getString("keyboard_theme", null) }
-            ?: KeyboardTheme.SYSTEM
-        set(value) = prefs.edit().putString("keyboard_theme", value.name).apply()
+    /** Ma giao dien (xem [Themes]); ma cu BLUE/SYSTEM/LIGHT/DARK van doc duoc. */
+    var themeId: String
+        get() = Themes.byId(prefs.getString("keyboard_theme", null) ?: "system").id
+        set(value) = prefs.edit().putString("keyboard_theme", value).apply()
 
     var method: Method
         get() = runCatching {
@@ -55,4 +55,3 @@ class KeyboardSettings(context: Context) {
     }
 }
 
-internal enum class KeyboardTheme { SYSTEM, LIGHT, DARK, BLUE }
