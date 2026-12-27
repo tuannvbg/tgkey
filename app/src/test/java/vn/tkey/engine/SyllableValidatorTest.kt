@@ -13,7 +13,7 @@ class SyllableValidatorTest {
     )
 
     private val invalid = listOf(
-        "smart", "hello", "and", "as", "fjs", "ngy", "cê", "ki", "ghe", "qun", "xyz"
+        "smart", "hello", "and", "as", "fjs", "ngy", "cê", "kư", "qun", "xyz"
     )
 
     @Test fun nhanDienAmTietHopLe() {

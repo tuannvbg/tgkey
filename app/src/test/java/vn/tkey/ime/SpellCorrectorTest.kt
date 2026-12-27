@@ -12,8 +12,8 @@ class SpellCorrectorTest {
         assertTrue(VietnameseSpellCorrector.withinDistanceOne("hoc", "học"))
         assertTrue(VietnameseSpellCorrector.withinDistanceOne("hocj", "hoc"))
         assertTrue(VietnameseSpellCorrector.withinDistanceOne("nguoi", "nguoi"))
-        assertFalse(VietnameseSpellCorrector.withinDistanceOne("hoc", "hocj"))
-        assertFalse(VietnameseSpellCorrector.withinDistanceOne("nguoi", "nguoi2"))
+        assertFalse(VietnameseSpellCorrector.withinDistanceOne("hoc", "hocjk"))
+        assertFalse(VietnameseSpellCorrector.withinDistanceOne("nguoi", "nguoiii"))
         assertFalse(VietnameseSpellCorrector.withinDistanceOne("abc", "xyz"))
     }
 

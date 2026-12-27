@@ -172,7 +172,7 @@ class VietnameseEngine(
             toneKeys = spec.toneKeys.keys,
             letterKeys = spec.letterRules.map { it.key }.toSet()
         )
-        val valid = validate && SyllableValidator.isAcceptable(result)
+        val valid = !validate || SyllableValidator.isAcceptable(result)
 
         if (keepRaw) {
             rebuildFromRaw()

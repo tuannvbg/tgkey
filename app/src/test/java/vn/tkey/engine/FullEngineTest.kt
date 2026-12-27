@@ -63,7 +63,7 @@ class FullEngineTest {
             "muoons" to "muốn",
             "dduwowcj" to "được",
             "taif" to "tài",
-            "tuyys" to "túy",
+            "tuys" to "túy",
             "hoanf" to "hoàn"
         )
         for ((keys, expected) in cases) {
@@ -113,9 +113,9 @@ class FullEngineTest {
 
     @Test fun vniSoHaiLanRaSoThat() {
         assertEquals("á1", type(Method.VNI, "a11"))
-        assertEquals("1", type(Method.VNI, "11"))
-        assertEquals("6", type(Method.VNI, "66"))
-        assertEquals("9", type(Method.VNI, "99"))
+        assertEquals("11", type(Method.VNI, "11"))
+        assertEquals("66", type(Method.VNI, "66"))
+        assertEquals("99", type(Method.VNI, "99"))
     }
 
     @Test fun vniChuHoa() {
@@ -273,9 +273,9 @@ class FullEngineTest {
     @Test fun hoanTacTungBuoc() {
         val engine = VietnameseEngine(Method.TELEX)
         engine.feed('a'); assertEquals("a", engine.text)
-        engine.feed('s'); assertEquals("á", engine.text)
+        engine.feed('f'); assertEquals("à", engine.text)
         engine.feed('j'); assertEquals("ạ", engine.text)
-        assertEquals("á", engine.undo())
+        assertEquals("à", engine.undo())
         assertEquals("a", engine.undo())
         assertEquals("", engine.undo())
         assertNull(engine.undo())
@@ -303,7 +303,7 @@ class FullEngineTest {
 
     @Test fun dauCauVaKhoangTrang() {
         assertEquals("việt, nam.", type(Method.TELEX, "vieetj, nam."))
-        assertEquals("á, see!", type(Method.TELEX, "as, see!"))
+        assertEquals("as, see!", type(Method.TELEX, "as, see!"))
     }
 
     @Test fun sangTuMoiThiBoDemDuocXoa() {

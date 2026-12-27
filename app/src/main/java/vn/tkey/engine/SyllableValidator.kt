@@ -90,7 +90,7 @@ object SyllableValidator {
             "c" -> !front
             "g" -> !front
             "gh" -> front
-            "ng" -> !front
+            "ng" -> !front && first != 'y'
             "ngh" -> front
             "qu" -> first in "ae\u00eaioy\u01a1"
             else -> true

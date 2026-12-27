@@ -24,7 +24,7 @@ class CsvCaseTest {
     )
 
     private fun loadCases(): List<Case> {
-        val stream = javaClass.classLoader.getResourceAsStream("testcases.csv")
+        val stream = javaClass.classLoader?.getResourceAsStream("testcases.csv")
             ?: error("Khong tim thay testcases.csv trong resources")
         val lines = stream.bufferedReader(Charsets.UTF_8).readLines()
             .filter { it.isNotBlank() }

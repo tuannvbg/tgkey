@@ -51,6 +51,7 @@ object EnglishDetector {
         "office", "door", "health", "person", "art", "war", "history", "party",
         "result", "change", "morning", "reason", "research", "girl", "guy", "moment",
         "air", "teacher", "force", "education",
+        "two", "twice", "twin", "twenty", "twelve",
         "test", "time", "year", "day", "way", "thing", "world", "life", "hand", "part",
         "child", "woman", "place", "group", "problem", "never", "ever", "even", "every",
         "very", "well", "still", "own", "same", "few", "both", "between", "through",
@@ -110,7 +111,7 @@ object EnglishDetector {
 
         // Neu ban go da ra mot am tiet tieng Viet hop le thi khong doan bua,
         // vi chuoi nhu "tieengs" cung chua "ee" va tan cung bang "s".
-        if (vietnamese.isNotEmpty() && vn.tkey.engine.SyllableValidator.isValid(vietnamese)) return false
+        if (vietnamese.isNotEmpty() && vn.tkey.engine.SyllableValidator.isAcceptable(vietnamese)) return false
 
         if (IMPOSSIBLE_ONSETS.any { plain.startsWith(it) }) return true
         if (IMPOSSIBLE_VOWELS.any { plain.contains(it) }) return true
