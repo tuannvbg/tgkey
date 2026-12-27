@@ -7,6 +7,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
 import android.graphics.Color
+import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.StateListDrawable
 import android.inputmethodservice.InputMethodService
@@ -17,6 +18,10 @@ import android.os.SystemClock
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.text.InputType
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.TextUtils
+import android.text.style.StyleSpan
 import android.widget.EditText
 import android.widget.ScrollView
 import android.view.Gravity
@@ -37,6 +42,17 @@ import android.widget.Toast
 import vn.tkey.R
 import vn.tkey.engine.Method
 import vn.tkey.engine.VietnameseEngine
+
+/** Mot muc trong bang ghi chu, bo nho tam hoac go tat. */
+private data class ToolItem(
+    val key: String,
+    val title: String,
+    val detail: String?,
+    val pinned: Boolean,
+    val insert: String
+)
+
+private enum class ToolsInput { NOTE, SHORTCUT_ABBR, SHORTCUT_VALUE, SEARCH }
 
 class VietnameseImeService : InputMethodService() {
 
@@ -64,7 +80,17 @@ class VietnameseImeService : InputMethodService() {
     // emoji: bang emoji (panel), che do tim emoji (search)
     private var emojiPanel = false
     private var toolsPanel = false
-    private var pendingNoteDelete: String? = null
+    private var toolsTab = 0
+    private var toolsQuery = ""
+    private var toolsSortAz = false
+    private var toolsSelected: String? = null
+    private var toolsConfirmDelete = false
+    private var toolsConfirmClear = false
+    private var toolsInput: ToolsInput? = null
+    private var toolsInputEdit: String? = null
+    private var toolsAbbr = ""
+    private var toolsText = ""
+    private var toolsFieldView: TextView? = null
     private var lastClip = ""
     private var emojiSearch = false
     private var emojiGroup = 0
@@ -102,9 +128,12 @@ class VietnameseImeService : InputMethodService() {
         upper = false
         capsLock = false
         lastWord = ""
-        if (emojiPanel || emojiSearch) {
+        if (emojiPanel || emojiSearch || toolsPanel) {
             emojiPanel = false
             emojiSearch = false
+            toolsPanel = false
+            toolsInput = null
+            toolsText = ""
             searchText = ""
             setInputView(onCreateInputView())
         }
@@ -157,61 +186,113 @@ class VietnameseImeService : InputMethodService() {
         clips.add(text)
     }
 
+    private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+
+    private fun refreshTools() = setInputView(onCreateInputView())
+
     private fun openToolsPanel() {
         currentInputConnection?.finishComposingText()
         resetWord()
         lastWord = ""
         emojiPanel = false
         emojiSearch = false
+        toolsInput = null
+        toolsSelected = null
+        toolsConfirmDelete = false
+        toolsConfirmClear = false
         toolsPanel = true
-        setInputView(onCreateInputView())
+        refreshTools()
     }
 
     private fun closeToolsPanel() {
-        pendingNoteDelete = null
         toolsPanel = false
-        setInputView(onCreateInputView())
+        toolsInput = null
+        toolsInputEdit = null
+        toolsText = ""
+        toolsQuery = ""
+        toolsSelected = null
+        toolsConfirmDelete = false
+        toolsConfirmClear = false
+        engine.reset()
+        composingEnd = null
+        refreshTools()
     }
 
-    private fun insertText(text: String) {
+    /** Bo dau va chu hoa de tim kiem khong phan biet dau. */
+    private fun fold(text: String): String =
+        java.text.Normalizer.normalize(text.lowercase(), java.text.Normalizer.Form.NFD)
+            .replace(Regex("\\p{Mn}+"), "")
+            .replace('\u0111', 'd')
+
+    private fun toolItems(): List<ToolItem> {
+        val all: List<ToolItem> = when (toolsTab) {
+            0 -> notes.all().map { ToolItem(it, it, null, notes.isPinned(it), it) }
+            1 -> clips.all().map { ToolItem(it, it, null, clips.isPinned(it), it) }
+            else -> shortcuts.all().map { (k, v) -> ToolItem(k, k, v, shortcuts.isPinned(k), v) }
+        }
+        val query = fold(toolsQuery.trim())
+        val found = if (query.isEmpty()) all else all.filter {
+            fold(it.title + " " + (it.detail ?: "")).contains(query)
+        }
+        val ordered = if (toolsSortAz && toolsTab != 1) found.sortedBy { fold(it.title) } else found
+        return ordered.filter { it.pinned } + ordered.filterNot { it.pinned }
+    }
+
+    private fun insertItem(item: ToolItem) {
         val ic = currentInputConnection ?: return
         tap()
-        ic.commitText(text, 1)
+        ic.commitText(item.insert, 1)
         lastWord = ""
         closeToolsPanel()
     }
 
-    /**
-     * Hop thoai them ghi chu kieu TKey: bam Luu thi luu va giu hop thoai de nhap tiep,
-     * bam Dong moi thoat. Moi lan luu deu bao cho nguoi dung biet.
-     */
-    private fun askNote() {
-        val input = EditText(this).apply { hint = getString(R.string.tools_note_hint) }
-        val dialog = AlertDialog.Builder(this)
-            .setTitle(R.string.tools_note_add)
-            .setView(input)
-            .setPositiveButton(R.string.tools_note_save, null)
-            .setNegativeButton(R.string.tools_note_done, null)
-            .create()
-        dialog.setOnShowListener {
-            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
-                val text = input.text.toString().trim()
-                if (text.isEmpty()) {
-                    toast(getString(R.string.tools_note_empty))
-                    return@setOnClickListener
-                }
-                notes.add(text)
-                toast(getString(R.string.tools_note_saved))
-                input.setText("")
-                setInputView(onCreateInputView())
-            }
+    private fun togglePin(item: ToolItem) {
+        when (toolsTab) {
+            0 -> notes.togglePin(item.key)
+            1 -> clips.togglePin(item.key)
+            else -> shortcuts.togglePin(item.key)
         }
-        dialog.setOnDismissListener { setInputView(onCreateInputView()) }
-        dialog.show()
+        refreshTools()
     }
 
-    private fun toast(text: String) =
-        Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+    private fun deleteItem(item: ToolItem) {
+        when (toolsTab) {
+            0 -> notes.remove(item.key)
+            1 -> clips.remove(item.key)
+            else -> shortcuts.remove(item.key)
+        }
+        toolsSelected = null
+        toolsConfirmDelete = false
+        toast("\u0110\u00E3 xo\u00E1 m\u1EE5c.")
+        refreshTools()
+    }
+
+    private fun clearTab() {
+        val removed = when (toolsTab) {
+            0 -> notes.clearUnpinned()
+            1 -> clips.clearUnpinned()
+            else -> shortcuts.clearUnpinned()
+        }
+        toolsConfirmClear = false
+        toast("\u0110\u00E3 xo\u00E1 $removed m\u1EE5c (gi\u1EEF c\u00E1c m\u1EE5c \u0111\u00E3 ghim).")
+        refreshTools()
+    }
+
+    private fun mutedColor(): Int = mix(palette().ink, palette().bg, 0.45f)
+
+    private fun toolsTextButton(text: String, color: Int, size: Float = 14f, onTap: () -> Unit): TextView =
+        TextView(this).apply {
+            this.text = text
+            textSize = size
+            gravity = Gravity.CENTER
+            setTextColor(color)
+            setPadding(dp(10), 0, dp(10), 0)
+            isClickable = true
+            setOnClickListener {
+                tap()
+                onTap()
+            }
+        }
 
     private fun buildToolsPanel(): View {
         val box = LinearLayout(this)
@@ -219,77 +300,357 @@ class VietnameseImeService : InputMethodService() {
         box.setBackgroundColor(boardColor())
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
 
-        val head = newRow(box)
-        addKey(head, makeKey("ABC", special = true, size = 14f) { closeToolsPanel() }, 1.2f, 44)
-        addKey(head, makeKey(getString(R.string.tools_note_add), special = true, size = 13f) { askNote() }, 1.8f, 44)
-        addKey(head, makeKey(getString(R.string.tools_clear_clips), special = true, size = 13f) {
-            clips.clear()
-            setInputView(onCreateInputView())
-        }, 1.8f, 44)
-
-        pendingNoteDelete?.let { note ->
-            val confirm = newRow(box)
-            addKey(confirm, makeKey(getString(android.R.string.cancel), special = true, size = 14f) {
-                pendingNoteDelete = null
-                setInputView(onCreateInputView())
-            }, 1f)
-            addKey(confirm, makeKey(getString(R.string.confirm_delete_note), special = true, size = 14f) {
-                notes.remove(note)
-                pendingNoteDelete = null
-                toast(getString(R.string.note_deleted))
-                setInputView(onCreateInputView())
-            }, 1f)
+        val tabs = newRow(box)
+        tabs.gravity = Gravity.CENTER_VERTICAL
+        tabs.addView(toolsTextButton("\u2039", textColor(), 30f) { closeToolsPanel() },
+            LinearLayout.LayoutParams(dp(44), dp(44)))
+        val names = listOf("GHI CH\u00DA", "B\u1EA2NG NH\u1EDA T\u1EA0M", "G\u00D5 T\u1EAET")
+        for (index in names.indices) {
+            val selected = index == toolsTab
+            val column = LinearLayout(this)
+            column.orientation = LinearLayout.VERTICAL
+            column.gravity = Gravity.CENTER
+            column.isClickable = true
+            column.setOnClickListener {
+                tap()
+                toolsTab = index
+                toolsQuery = ""
+                toolsSelected = null
+                toolsConfirmDelete = false
+                toolsConfirmClear = false
+                refreshTools()
+            }
+            val label = TextView(this)
+            label.text = names[index]
+            label.textSize = 14f
+            label.gravity = Gravity.CENTER
+            label.setTypeface(label.typeface, Typeface.BOLD)
+            label.setTextColor(if (selected) palette().accent else textColor())
+            column.addView(label, LinearLayout.LayoutParams(-2, 0, 1f))
+            val underline = View(this)
+            underline.setBackgroundColor(if (selected) palette().accent else Color.TRANSPARENT)
+            column.addView(underline, LinearLayout.LayoutParams(-1, dp(3)))
+            tabs.addView(column, LinearLayout.LayoutParams(0, dp(44), 1f))
         }
+
+        buildToolsToolbar(box)
 
         val scroll = ScrollView(this)
         val list = LinearLayout(this)
         list.orientation = LinearLayout.VERTICAL
+        list.setPadding(dp(2), dp(4), dp(2), dp(4))
+        val items = toolItems()
+        if (items.isEmpty()) {
+            list.addView(TextView(this).apply {
+                text = if (toolsQuery.isNotEmpty()) "Kh\u00F4ng t\u00ECm th\u1EA5y." else "Ch\u01B0a c\u00F3 m\u1EE5c n\u00E0o."
+                textSize = 15f
+                gravity = Gravity.CENTER
+                setTextColor(mutedColor())
+                setPadding(0, dp(40), 0, 0)
+            }, LinearLayout.LayoutParams(-1, -2))
+        }
+        for (item in items) {
+            list.addView(buildToolCard(item),
+                LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(6) })
+            if (toolsSelected == item.key) {
+                list.addView(buildToolActions(item),
+                    LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(6) })
+            }
+        }
         scroll.addView(list)
-
-        fun header(text: String) {
-            list.addView(TextView(this).apply {
-                this.text = text
-                textSize = 12f
-                setTextColor(textColor())
-                setPadding(dp(8), dp(8), dp(8), dp(2))
-            })
-        }
-
-        fun row(text: String, onTap: () -> Unit, onLong: () -> Unit) {
-            list.addView(TextView(this).apply {
-                this.text = text.replace('\n', ' ')
-                textSize = 16f
-                maxLines = 2
-                setTextColor(textColor())
-                setPadding(dp(8), dp(10), dp(8), dp(10))
-                isClickable = true
-                setOnClickListener { onTap() }
-                setOnLongClickListener { onLong(); true }
-            })
-        }
-
-        header(getString(R.string.tools_notes))
-        val saved = notes.all()
-        if (saved.isEmpty()) header(getString(R.string.tools_empty))
-        for (note in saved) {
-            row(note, { insertText(note) }, {
-                pendingNoteDelete = note
-                setInputView(onCreateInputView())
-            })
-        }
-
-        header(getString(R.string.tools_clips))
-        val recent = clips.all()
-        if (recent.isEmpty()) header(getString(R.string.tools_empty))
-        for (clip in recent) {
-            row(clip, { insertText(clip) }, {
-                clips.remove(clip)
-                setInputView(onCreateInputView())
-            })
-        }
-
-        box.addView(scroll, LinearLayout.LayoutParams(-1, 0, 1f))
+        box.addView(scroll, LinearLayout.LayoutParams(-1, dp(230)))
         return box
+    }
+
+    private fun buildToolsToolbar(box: LinearLayout) {
+        val row = newRow(box)
+        row.gravity = Gravity.CENTER_VERTICAL
+
+        val left = TextView(this)
+        left.textSize = 14f
+        left.maxLines = 1
+        left.setTextColor(mutedColor())
+        left.gravity = Gravity.CENTER_VERTICAL
+        left.setPadding(dp(10), 0, dp(4), 0)
+        if (toolsQuery.isNotEmpty()) {
+            left.text = "T\u00ECm: $toolsQuery  \u2715"
+            left.isClickable = true
+            left.setOnClickListener {
+                tap()
+                toolsQuery = ""
+                refreshTools()
+            }
+        } else if (toolsTab == 1) {
+            left.text = "\u2605 \u0111\u1EC3 ghim \u00B7 gi\u1EEF l\u00E2u \u0111\u1EC3 xo\u00E1"
+        } else {
+            left.text = if (toolsSortAz) "A \u2192 Z" else "M\u1EDBi nh\u1EA5t"
+        }
+        row.addView(left, LinearLayout.LayoutParams(0, dp(40), 1f))
+
+        row.addView(toolsTextButton("\uD83D\uDD0D", textColor(), 18f) {
+            toolsText = toolsQuery
+            startToolsInput(ToolsInput.SEARCH, null, toolsQuery)
+        }, LinearLayout.LayoutParams(-2, dp(40)))
+
+        if (toolsTab != 1) {
+            row.addView(toolsTextButton("\u21C5", textColor(), 20f) {
+                toolsSortAz = !toolsSortAz
+                refreshTools()
+            }, LinearLayout.LayoutParams(-2, dp(40)))
+        }
+
+        val clearLabel = if (toolsConfirmClear) "B\u1EA4M L\u1EA0I \u0110\u1EC2 XO\u00C1" else "XO\u00C1 H\u1EBET"
+        row.addView(toolsTextButton(clearLabel, if (toolsConfirmClear) 0xFFFF453A.toInt() else textColor()) {
+            if (toolsConfirmClear) {
+                clearTab()
+            } else {
+                toolsConfirmClear = true
+                refreshTools()
+                ui.postDelayed({
+                    if (toolsConfirmClear && toolsPanel && toolsInput == null) {
+                        toolsConfirmClear = false
+                        refreshTools()
+                    }
+                }, 3000)
+            }
+        }, LinearLayout.LayoutParams(-2, dp(40)))
+
+        if (toolsTab != 1) {
+            row.addView(toolsTextButton("+", textColor(), 24f) {
+                if (toolsTab == 0) {
+                    startToolsInput(ToolsInput.NOTE, null, "")
+                } else {
+                    toolsAbbr = ""
+                    startToolsInput(ToolsInput.SHORTCUT_ABBR, null, "")
+                }
+            }, LinearLayout.LayoutParams(-2, dp(40)))
+        }
+    }
+
+    private fun buildToolCard(item: ToolItem): View {
+        val card = LinearLayout(this)
+        card.orientation = LinearLayout.HORIZONTAL
+        card.gravity = Gravity.CENTER_VERTICAL
+        card.background = shape(palette().key)
+        card.setPadding(dp(14), dp(10), dp(4), dp(10))
+        card.isClickable = true
+        card.setOnClickListener { insertItem(item) }
+        card.setOnLongClickListener {
+            tap()
+            toolsSelected = item.key
+            toolsConfirmDelete = false
+            refreshTools()
+            true
+        }
+
+        val label = TextView(this)
+        label.textSize = 16f
+        label.maxLines = 2
+        label.ellipsize = TextUtils.TruncateAt.END
+        label.setTextColor(textColor())
+        if (item.detail != null) {
+            val styled = SpannableStringBuilder(item.title)
+            styled.setSpan(StyleSpan(Typeface.BOLD), 0, styled.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            styled.append("  \u2192  ").append(item.detail)
+            label.text = styled
+        } else {
+            label.text = item.title.replace('\n', ' ')
+        }
+        card.addView(label, LinearLayout.LayoutParams(0, -2, 1f))
+
+        val star = toolsTextButton(
+            if (item.pinned) "\u2605" else "\u2606",
+            if (item.pinned) palette().accent else mutedColor(),
+            22f
+        ) { togglePin(item) }
+        card.addView(star, LinearLayout.LayoutParams(dp(48), dp(40)))
+        return card
+    }
+
+    private fun buildToolActions(item: ToolItem): View {
+        val row = LinearLayout(this)
+        row.orientation = LinearLayout.HORIZONTAL
+        if (toolsConfirmDelete) {
+            row.addView(TextView(this).apply {
+                text = "Xo\u00E1 m\u1EE5c n\u00E0y?"
+                textSize = 14f
+                gravity = Gravity.CENTER_VERTICAL
+                setTextColor(textColor())
+                setPadding(dp(8), 0, dp(8), 0)
+            }, LinearLayout.LayoutParams(0, dp(40), 1.2f))
+            addKey(row, makeKey("Hu\u1EF7", special = true, size = 14f) {
+                toolsConfirmDelete = false
+                refreshTools()
+            }, 1f, 40)
+            addKey(row, makeKey("Xo\u00E1 ngay", special = true, size = 14f) { deleteItem(item) }, 1f, 40)
+            return row
+        }
+        if (toolsTab == 1) {
+            addKey(row, makeKey("L\u01B0u ghi ch\u00FA", special = true, size = 14f) {
+                notes.add(item.key)
+                toast("\u0110\u00E3 l\u01B0u v\u00E0o ghi ch\u00FA.")
+                toolsSelected = null
+                refreshTools()
+            }, 1.3f, 40)
+        } else {
+            addKey(row, makeKey("S\u1EEDa", special = true, size = 14f) {
+                if (toolsTab == 0) {
+                    startToolsInput(ToolsInput.NOTE, item.key, item.key)
+                } else {
+                    toolsAbbr = item.key
+                    startToolsInput(ToolsInput.SHORTCUT_ABBR, item.key, item.key)
+                }
+            }, 1f, 40)
+        }
+        addKey(row, makeKey("Xo\u00E1", special = true, size = 14f) {
+            toolsConfirmDelete = true
+            refreshTools()
+        }, 1f, 40)
+        addKey(row, makeKey("Hu\u1EF7", special = true, size = 14f) {
+            toolsSelected = null
+            refreshTools()
+        }, 1f, 40)
+        return row
+    }
+
+    // Nhap noi dung ghi chu, go tat, tim kiem bang chinh ban phim chu (giong tim emoji).
+
+    private fun startToolsInput(kind: ToolsInput, edit: String?, initial: String) {
+        engine.reset()
+        composingEnd = null
+        toolsInput = kind
+        toolsInputEdit = edit
+        toolsText = initial
+        toolsSelected = null
+        toolsConfirmDelete = false
+        refreshTools()
+    }
+
+    private fun finishToolsInput() {
+        toolsInput = null
+        toolsInputEdit = null
+        toolsText = ""
+        engine.reset()
+        composingEnd = null
+        refreshTools()
+    }
+
+    private fun toolsHint(): String = when (toolsInput) {
+        ToolsInput.NOTE -> "Nh\u1EADp ghi ch\u00FA\u2026"
+        ToolsInput.SHORTCUT_ABBR -> "T\u1EEB vi\u1EBFt t\u1EAFt (a\u2013z, 0\u20139)\u2026"
+        ToolsInput.SHORTCUT_VALUE -> "N\u1ED9i dung thay cho \u201C$toolsAbbr\u201D\u2026"
+        ToolsInput.SEARCH -> "T\u00ECm\u2026"
+        null -> ""
+    }
+
+    private fun buildToolsInputStrip(strip: LinearLayout) {
+        val field = TextView(this)
+        field.gravity = Gravity.CENTER_VERTICAL
+        field.textSize = 16f
+        field.maxLines = 1
+        field.ellipsize = TextUtils.TruncateAt.START
+        field.setPadding(dp(10), 0, dp(6), 0)
+        field.setTextColor(textColor())
+        toolsFieldView = field
+        strip.addView(field, LinearLayout.LayoutParams(0, dp(44), 1f))
+
+        strip.addView(toolsTextButton("\u2713", palette().accent, 24f) { confirmToolsInput() },
+            LinearLayout.LayoutParams(dp(48), dp(44)))
+        strip.addView(toolsTextButton("\u2715", textColor(), 18f) { cancelToolsInput() },
+            LinearLayout.LayoutParams(dp(44), dp(44)))
+        refreshToolsField()
+    }
+
+    private fun refreshToolsField() {
+        val view = toolsFieldView ?: return
+        val text = toolsText + engine.text
+        view.text = if (text.isEmpty()) toolsHint() else text
+        view.alpha = if (text.isEmpty()) 0.5f else 1f
+    }
+
+    private fun toolsPut(c: Char) {
+        if (toolsInput == ToolsInput.SHORTCUT_ABBR) {
+            val plain = c.code < 128 && c.isLetterOrDigit()
+            if (plain && toolsText.length < 20) toolsText += c.lowercaseChar()
+        } else if (c.isLetterOrDigit()) {
+            engine.feed(c)
+        } else {
+            toolsText += engine.text + c
+            engine.reset()
+        }
+        refreshToolsField()
+    }
+
+    private fun toolsBackspace() {
+        if (toolsInput == ToolsInput.SHORTCUT_ABBR) {
+            toolsText = toolsText.dropLast(1)
+        } else if (engine.undo() == null && toolsText.isNotEmpty()) {
+            toolsText = toolsText.dropLast(1)
+        }
+        refreshToolsField()
+    }
+
+    private fun cancelToolsInput() {
+        if (toolsInput == ToolsInput.SEARCH) toolsQuery = ""
+        finishToolsInput()
+    }
+
+    private fun confirmToolsInput() {
+        val text = (toolsText + engine.text).trim()
+        engine.reset()
+        when (toolsInput) {
+            ToolsInput.NOTE -> {
+                if (text.isEmpty()) {
+                    toast("Ghi ch\u00FA \u0111ang tr\u1ED1ng.")
+                    return
+                }
+                val old = toolsInputEdit
+                if (old != null) {
+                    notes.replace(old, text)
+                    toast("\u0110\u00E3 s\u1EEDa ghi ch\u00FA.")
+                    finishToolsInput()
+                } else {
+                    notes.add(text)
+                    toast("\u0110\u00E3 l\u01B0u ghi ch\u00FA. Nh\u1EADp ti\u1EBFp ho\u1EB7c b\u1EA5m \u2715 \u0111\u1EC3 quay l\u1EA1i.")
+                    toolsText = ""
+                    refreshToolsField()
+                }
+            }
+            ToolsInput.SHORTCUT_ABBR -> {
+                if (text.isEmpty()) {
+                    toast("Nh\u1EADp t\u1EEB vi\u1EBFt t\u1EAFt tr\u01B0\u1EDBc.")
+                    return
+                }
+                toolsAbbr = text.lowercase()
+                toolsInput = ToolsInput.SHORTCUT_VALUE
+                toolsText = toolsInputEdit?.let { shortcuts.all()[it] }.orEmpty()
+                refreshTools()
+            }
+            ToolsInput.SHORTCUT_VALUE -> {
+                if (text.isEmpty()) {
+                    toast("Nh\u1EADp n\u1ED9i dung thay th\u1EBF.")
+                    return
+                }
+                val old = toolsInputEdit
+                if (old != null && old != toolsAbbr) shortcuts.remove(old)
+                shortcuts.put(toolsAbbr, text)
+                if (old != null) {
+                    toast("\u0110\u00E3 s\u1EEDa g\u00F5 t\u1EAFt.")
+                    finishToolsInput()
+                } else {
+                    toast("\u0110\u00E3 l\u01B0u g\u00F5 t\u1EAFt \u201C$toolsAbbr\u201D. Nh\u1EADp ti\u1EBFp ho\u1EB7c b\u1EA5m \u2715 \u0111\u1EC3 quay l\u1EA1i.")
+                    toolsAbbr = ""
+                    toolsInput = ToolsInput.SHORTCUT_ABBR
+                    toolsText = ""
+                    refreshTools()
+                }
+            }
+            ToolsInput.SEARCH -> {
+                toolsQuery = text
+                finishToolsInput()
+            }
+            null -> Unit
+        }
     }
 
     // ---------------------------------------------------------------- giao dien
@@ -457,7 +818,9 @@ class VietnameseImeService : InputMethodService() {
         Method.MICROSOFT -> "MS"
     }
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
-        if (emojiSearch) {
+        if (toolsInput != null) {
+            confirmToolsInput()
+        } else if (emojiSearch) {
             closeEmoji()
         } else {
             currentInputConnection?.finishComposingText()
@@ -474,7 +837,7 @@ class VietnameseImeService : InputMethodService() {
         slots.clear()
         pending.clear()
 
-        if (toolsPanel) return buildToolsPanel()
+        if (toolsPanel && toolsInput == null) return buildToolsPanel()
 
         if (emojiPanel) return buildEmojiPanel()
 
@@ -484,7 +847,9 @@ class VietnameseImeService : InputMethodService() {
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
 
         val strip = newRow(box)
-        if (emojiSearch) {
+        if (toolsInput != null) {
+            buildToolsInputStrip(strip)
+        } else if (emojiSearch) {
             buildSearchStrip(strip)
         } else {
         val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
@@ -647,6 +1012,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun putLiteral(c: Char) {
+        if (toolsInput != null) {
+            toolsPut(c)
+            return
+        }
         if (emojiSearch) {
             searchPut(c)
             return
@@ -659,6 +1028,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun put(c: Char) {
+        if (toolsInput != null) {
+            toolsPut(c)
+            return
+        }
         if (emojiSearch) {
             searchPut(c)
             return
@@ -696,6 +1069,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun backspace() {
+        if (toolsInput != null) {
+            toolsBackspace()
+            return
+        }
         if (emojiSearch) {
             searchBackspace()
             return
@@ -728,6 +1105,8 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- emoji
 
     private fun openEmojiPanel() {
+        toolsPanel = false
+        toolsInput = null
         currentInputConnection?.finishComposingText()
         resetWord()
         lastWord = ""
