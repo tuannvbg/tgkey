@@ -9,6 +9,7 @@ import android.inputmethodservice.InputMethodService
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
+import android.os.SystemClock
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.text.InputType
@@ -41,6 +42,9 @@ class VietnameseImeService : InputMethodService() {
     private var engine = VietnameseEngine(method)
     private var literal = false
     private var upper = false
+    private var capsLock = false
+    private var lastShiftTap = 0L
+    private var shiftKey: TextView? = null
     private var symbols = false
     private var composingEnd: Int? = null
     private var cursor: Int? = null
@@ -83,6 +87,7 @@ class VietnameseImeService : InputMethodService() {
                 InputType.TYPE_TEXT_VARIATION_URI
             )
         upper = false
+        capsLock = false
         lastWord = ""
         if (emojiPanel || emojiSearch) {
             emojiPanel = false
@@ -191,6 +196,26 @@ class VietnameseImeService : InputMethodService() {
 
     private fun refreshCase() {
         for ((tv, c) in letterKeys) tv.text = caseOf(c).toString()
+        shiftKey?.let {
+            it.text = if (capsLock) "\u21EA" else "\u21E7"
+            it.background = keyBackground(special = !upper)
+        }
+    }
+
+    /** Bam mot lan: viet hoa mot chu. Bam hai lan lien tiep: khoa chu hoa (Caps Lock). */
+    private fun onShiftTap() {
+        val now = SystemClock.uptimeMillis()
+        val doubleTap = now - lastShiftTap < 400
+        lastShiftTap = now
+        when {
+            capsLock -> {
+                capsLock = false
+                upper = false
+            }
+            doubleTap && upper -> capsLock = true
+            else -> upper = !upper
+        }
+        refreshCase()
     }
 
     private fun letterRow(box: LinearLayout, chars: String, indent: Float = 0f) {
@@ -199,7 +224,7 @@ class VietnameseImeService : InputMethodService() {
         for (c in chars) {
             val key = makeKey(caseOf(c).toString()) {
                 put(caseOf(c))
-                if (upper) {
+                if (upper && !capsLock) {
                     upper = false
                     refreshCase()
                 }
@@ -321,15 +346,13 @@ class VietnameseImeService : InputMethodService() {
             letterRow(box, "asdfghjkl", indent = 0.5f)
 
             val r3 = newRow(box)
-            val shift = makeKey("\u21E7", special = true, size = 20f) {
-                upper = !upper
-                refreshCase()
-            }
+            val shift = makeKey("\u21E7", special = true, size = 20f) { onShiftTap() }
+            shiftKey = shift
             addKey(r3, shift, 1.4f)
             for (c in "zxcvbnm") {
                 val key = makeKey(caseOf(c).toString()) {
                     put(caseOf(c))
-                    if (upper) {
+                    if (upper && !capsLock) {
                         upper = false
                         refreshCase()
                     }
@@ -338,6 +361,7 @@ class VietnameseImeService : InputMethodService() {
                 addKey(r3, key, 1f)
             }
             addKey(r3, backspaceKey(), 1.4f)
+            refreshCase()
 
             val bottom = newRow(box)
             addKey(bottom, makeKey("?123", special = true, size = 14f) {

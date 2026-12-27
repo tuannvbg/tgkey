@@ -320,6 +320,8 @@ class VietnameseEngine(
         if (tone == pressed) {
             tone = null; toneIndex = null
             append(low, isUpper)
+            // Telex: bam phim dau lan hai de huy dau (carr -> car), du chu khong hop le
+            if (low.isLetter()) forceAccept = true
             return
         }
         val idx = TonePlacer.place(bases, mods)
