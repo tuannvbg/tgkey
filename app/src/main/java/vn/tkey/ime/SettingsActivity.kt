@@ -369,6 +369,12 @@ class SettingsActivity : Activity() {
             },
             toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
                 settings.vibrate = it
+            },
+            toggleRow("Hàng số phía trên", "Hiện hàng 1–0 trên các chữ cái", settings.numberRow) {
+                settings.numberRow = it
+            },
+            toggleRow("Hàng phím lập trình", "Esc, Tab, Ctrl, mũi tên, / - | (hợp với Termux)", settings.devRow) {
+                settings.devRow = it
             }
         )
         content.addView(footnote(getString(R.string.settings_note)))

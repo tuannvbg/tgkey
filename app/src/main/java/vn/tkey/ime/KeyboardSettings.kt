@@ -41,6 +41,16 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Hang so phia tren cac chu cai. */
+    var numberRow: Boolean
+        get() = prefs.getBoolean(KEY_NUMBER_ROW, true)
+        set(value) = prefs.edit().putBoolean(KEY_NUMBER_ROW, value).apply()
+
+    /** Hang phim lap trinh: Esc, Tab, Ctrl, mui ten, / - |. */
+    var devRow: Boolean
+        get() = prefs.getBoolean(KEY_DEV_ROW, false)
+        set(value) = prefs.edit().putBoolean(KEY_DEV_ROW, value).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()
@@ -52,6 +62,8 @@ class KeyboardSettings(context: Context) {
         const val KEY_VALIDATE = "validate"
         const val KEY_VIBRATE = "vibrate"
         const val KEY_UPPER = "upper"
+        const val KEY_NUMBER_ROW = "number_row"
+        const val KEY_DEV_ROW = "dev_row"
     }
 }
 

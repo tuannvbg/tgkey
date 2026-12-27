@@ -25,6 +25,7 @@ import android.text.style.StyleSpan
 import android.widget.EditText
 import android.widget.ScrollView
 import android.view.Gravity
+import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
@@ -44,6 +45,10 @@ import vn.tkey.engine.Method
 import vn.tkey.engine.VietnameseEngine
 
 /** Mot muc trong bang ghi chu, bo nho tam hoac go tat. */
+private const val TOOL_NONE = 0
+private const val TOOL_CALC = 1
+private const val TOOL_TEXT = 2
+
 private data class ToolItem(
     val key: String,
     val title: String,
@@ -80,6 +85,12 @@ class VietnameseImeService : InputMethodService() {
 
     // emoji: bang emoji (panel), che do tim emoji (search)
     private var emojiPanel = false
+    private var ctrlOn = false
+    private var ctrlKey: TextView? = null
+    private var renderedRows = ""
+    private var toolMode = TOOL_NONE
+    private var selStart = 0
+    private var selEnd = 0
     private var toolsPanel = false
     private var toolsTab = 0
     private var toolsQuery = ""
@@ -127,6 +138,7 @@ class VietnameseImeService : InputMethodService() {
                 InputType.TYPE_TEXT_VARIATION_URI
             )
         if (excludedApps.has(info?.packageName)) literal = true
+        ctrlOn = false
         upper = false
         capsLock = false
         lastWord = ""
@@ -156,7 +168,9 @@ class VietnameseImeService : InputMethodService() {
             currentInputConnection?.finishComposingText()
             rebuildEngine()
             setInputView(onCreateInputView())
-        } else if (renderedTheme != settings.themeId || renderedNight != systemNight()) {
+        } else if (renderedTheme != settings.themeId || renderedNight != systemNight() ||
+            renderedRows != rowsKey()
+        ) {
             setInputView(onCreateInputView())
         } else if (!engine.text.isEmpty()) {
             rebuildEngine(keepWord = true)
@@ -169,12 +183,69 @@ class VietnameseImeService : InputMethodService() {
     ) {
         super.onUpdateSelection(oldStart, oldEnd, start, end, candidatesStart, candidatesEnd)
         cursor = end.takeIf { it >= 0 }
+        selStart = start
+        selEnd = end
         if (engine.text.isNotEmpty() &&
             (start != end || candidatesEnd < 0 || end != candidatesEnd)
         ) {
             currentInputConnection?.finishComposingText()
             resetWord()
         }
+            if (start != end || oldStart != oldEnd) updateSuggestions()
+    }
+
+    // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
+
+    private fun rowsKey(): String = "${settings.numberRow}${settings.devRow}"
+
+    private fun sendKeyCode(code: Int) {
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        lastWord = ""
+        sendDownUpKeyEvents(code)
+    }
+
+    private fun devKey(row: LinearLayout, label: String, size: Float, code: Int) {
+        addKey(row, makeKey(label, special = true, size = size) { sendKeyCode(code) }, 1f, 38)
+    }
+
+    private fun buildDevRow(box: LinearLayout) {
+        val row = newRow(box)
+        devKey(row, "Esc", 13f, KeyEvent.KEYCODE_ESCAPE)
+        devKey(row, "Tab", 13f, KeyEvent.KEYCODE_TAB)
+        val ctrl = makeKey("Ctrl", special = true, size = 13f) {
+            ctrlOn = !ctrlOn
+            refreshCtrl()
+        }
+        ctrlKey = ctrl
+        addKey(row, ctrl, 1f, 38)
+        refreshCtrl()
+        devKey(row, "\u2190", 19f, KeyEvent.KEYCODE_DPAD_LEFT)
+        devKey(row, "\u2191", 19f, KeyEvent.KEYCODE_DPAD_UP)
+        devKey(row, "\u2193", 19f, KeyEvent.KEYCODE_DPAD_DOWN)
+        devKey(row, "\u2192", 19f, KeyEvent.KEYCODE_DPAD_RIGHT)
+        for (c in "/-|") {
+            addKey(row, makeKey(c.toString(), special = true, size = 16f) { putLiteral(c) }, 1f, 38)
+        }
+    }
+
+    private fun refreshCtrl() {
+        ctrlKey?.background = keyBackground(special = !ctrlOn)
+    }
+
+    /** Ctrl + chu: gui phim that voi co Ctrl (Termux: Ctrl+C, Ctrl+D...). */
+    private fun sendCtrl(c: Char) {
+        ctrlOn = false
+        refreshCtrl()
+        val code = KeyEvent.keyCodeFromString("KEYCODE_" + c.uppercaseChar())
+        val ic = currentInputConnection ?: return
+        if (code == KeyEvent.KEYCODE_UNKNOWN) return
+        ic.finishComposingText()
+        resetWord()
+        val now = SystemClock.uptimeMillis()
+        val meta = KeyEvent.META_CTRL_ON or KeyEvent.META_CTRL_LEFT_ON
+        ic.sendKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_DOWN, code, 0, meta))
+        ic.sendKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_UP, code, 0, meta))
     }
 
     // ---------------------------------------------------------------- ghi chu, bo nho tam, go tat
@@ -835,6 +906,7 @@ class VietnameseImeService : InputMethodService() {
     override fun onCreateInputView(): View {
         renderedTheme = settings.themeId
         renderedNight = systemNight()
+        renderedRows = rowsKey()
         letterKeys.clear()
         slots.clear()
         pending.clear()
@@ -886,9 +958,12 @@ class VietnameseImeService : InputMethodService() {
         strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
 
-        val digits = newRow(box)
-        for (c in "1234567890") {
-            addKey(digits, makeKey(c.toString(), size = 16f) { put(c) }, 1f, 40)
+        if (settings.devRow && toolsInput == null && !emojiSearch) buildDevRow(box)
+        if (settings.numberRow) {
+            val digits = newRow(box)
+            for (c in "1234567890") {
+                addKey(digits, makeKey(c.toString(), size = 16f) { put(c) }, 1f, 40)
+            }
         }
 
         if (!symbols) {
@@ -957,10 +1032,11 @@ class VietnameseImeService : InputMethodService() {
 
     private fun updateSuggestions() {
         pending.clear()
+        toolMode = TOOL_NONE
         if (!literal && slots.isNotEmpty()) {
             val word = engine.text
             if (word.isEmpty()) {
-                if (lastWord.isNotEmpty()) pending.addAll(provider.nextWord(lastWord))
+                if (!toolCells() && lastWord.isNotEmpty()) pending.addAll(provider.nextWord(lastWord))
             } else {
                 pending.add(word)
                 spell.correct(word)?.let { if (it !in pending) pending.add(it) }
@@ -970,10 +1046,45 @@ class VietnameseImeService : InputMethodService() {
         for (i in slots.indices) slots[i].text = pending.getOrNull(i) ?: ""
     }
 
+    /** Van ban dang chon: cac kieu chu khac; ket thuc bang "=" sau phep tinh: ket qua (tu TKey). */
+    private fun toolCells(): Boolean {
+        val ic = currentInputConnection ?: return false
+        val selected = ic.getSelectedText(0)?.toString()
+        if (!selected.isNullOrEmpty()) {
+            if (selected.length > 2000) return false
+            val options = TextTools.options(selected)
+            if (options.isEmpty()) return false
+            pending.addAll(options)
+            toolMode = TOOL_TEXT
+            return true
+        }
+        val before = ic.getTextBeforeCursor(120, 0)?.toString().orEmpty()
+        if (!before.endsWith("=")) return false
+        val outcome = Calc.outcome(before, true) ?: return false
+        if (outcome.problem != null || outcome.answers.isEmpty()) return false
+        pending.addAll(outcome.answers)
+        toolMode = TOOL_CALC
+        return true
+    }
+
     private fun pickSuggestion(index: Int) {
         val word = pending.getOrNull(index) ?: return
         val ic = currentInputConnection ?: return
         tap()
+        if (toolMode == TOOL_CALC) {
+            ic.commitText(word, 1)
+            lastWord = ""
+            updateSuggestions()
+            return
+        }
+        if (toolMode == TOOL_TEXT) {
+            val start = minOf(selStart, selEnd)
+            ic.beginBatchEdit()
+            ic.commitText(word, 1)
+            if (start >= 0) ic.setSelection(start, start + word.length)
+            ic.endBatchEdit()
+            return
+        }
         ic.commitText(word + " ", 1)
         provider.learn(word)
         provider.learnPair(lastWord.ifEmpty { null }, word)
@@ -1032,6 +1143,10 @@ class VietnameseImeService : InputMethodService() {
     private fun put(c: Char) {
         if (toolsInput != null) {
             toolsPut(c)
+            return
+        }
+        if (ctrlOn && c.isLetter()) {
+            sendCtrl(c)
             return
         }
         if (emojiSearch) {
