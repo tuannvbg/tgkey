@@ -1,0 +1,334 @@
+package vn.tkey.engine
+
+import kotlin.random.Random
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertFalse
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
+
+/**
+ * Bo kiem thu day du cho bon kieu go.
+ *
+ * Cach chay: ./gradlew test
+ * Moi ca deu chay tren JVM thuan, khong can may ao Android.
+ */
+class FullEngineTest {
+
+    private fun type(method: Method, keys: String): String {
+        val engine = VietnameseEngine(method)
+        var committed = ""
+        var shown = ""
+        for (k in keys) {
+            val out = engine.feed(k)
+            if (!k.isLetterOrDigit()) { committed += out; shown = committed } else shown = committed + out
+        }
+        return shown
+    }
+
+    // ------------------------------------------------------------------ Telex
+
+    @Test fun telexTuThongDung() {
+        val cases = mapOf(
+            "vieetj" to "việt",
+            "tieengs" to "tiếng",
+            "truowngf" to "trường",
+            "nguwowif" to "người",
+            "ddaay" to "đây",
+            "ddep" to "đep",
+            "dduwowcj" to "được",
+            "muoons" to "muốn",
+            "quas" to "quá",
+            "thuyr" to "thủy",
+            "hoaf" to "hòa",
+            "quyeenr" to "quyển",
+            "gieengs" to "giếng",
+            "nghieeng" to "nghiêng",
+            "taw" to "tă",
+            "tuw" to "tư",
+            "tow" to "tơ"
+        )
+        for ((keys, expected) in cases) {
+            assertEquals(expected, type(Method.TELEX, keys), "Telex: $keys")
+        }
+    }
+
+    @Test fun telexDatDauDungViTri() {
+        val cases = mapOf(
+            "hoaf" to "hòa",
+            "khoer" to "khỏe",
+            "thuyr" to "thủy",
+            "quas" to "quá",
+            "quyeets" to "quyết",
+            "muoons" to "muốn",
+            "dduwowcj" to "được",
+            "taif" to "tài",
+            "tuyys" to "túy",
+            "hoanf" to "hoàn"
+        )
+        for ((keys, expected) in cases) {
+            assertEquals(expected, type(Method.TELEX, keys), "vi tri dau: $keys")
+        }
+    }
+
+    @Test fun telexChuHoa() {
+        assertEquals("VIỆT", type(Method.TELEX, "VIEETJ"))
+        assertEquals("Việt", type(Method.TELEX, "Vieetj"))
+        assertEquals("Đ", type(Method.TELEX, "DD"))
+        assertEquals("Đep", type(Method.TELEX, "DDep"))
+        assertEquals("Nam", type(Method.TELEX, "Nam"))
+        assertEquals("HÓA", type(Method.TELEX, "HOAS"))
+    }
+
+    @Test fun telexBamLaiVaBoDau() {
+        assertEquals("ass", type(Method.TELEX, "ass"))
+        assertEquals("âa", type(Method.TELEX, "aaa"))
+        assertEquals("ddd", type(Method.TELEX, "ddd"))
+    }
+
+    @Test fun telexKhongCoNguyenAmThiGiuNguyen() {
+        assertEquals("bc", type(Method.TELEX, "bc"))
+        assertEquals("str", type(Method.TELEX, "str"))
+    }
+
+    // -------------------------------------------------------------------- VNI
+
+    @Test fun vniTuThongDung() {
+        val cases = mapOf(
+            "vie6t5" to "việt",
+            "tie6ng1" to "tiếng",
+            "tru7o72ng" to "trường",
+            "ngu7o72i" to "người",
+            "d9e5p" to "đẹp",
+            "d9u7o7c5" to "được",
+            "muo6n1" to "muốn",
+            "qua1" to "quá",
+            "thuy3" to "thủy",
+            "hoa2" to "hòa"
+        )
+        for ((keys, expected) in cases) {
+            assertEquals(expected, type(Method.VNI, keys), "VNI: $keys")
+        }
+    }
+
+    @Test fun vniSoHaiLanRaSoThat() {
+        assertEquals("á1", type(Method.VNI, "a11"))
+        assertEquals("1", type(Method.VNI, "11"))
+        assertEquals("6", type(Method.VNI, "66"))
+        assertEquals("9", type(Method.VNI, "99"))
+    }
+
+    @Test fun vniChuHoa() {
+        assertEquals("VIỆT", type(Method.VNI, "VIE6T5"))
+        assertEquals("Đ", type(Method.VNI, "D9"))
+    }
+
+    // -------------------------------------------------- Microsoft - Windows
+
+    @Test fun microsoftWindowsDauChu() {
+        assertEquals("ă", type(Method.MICROSOFT_WINDOWS, "a1"))
+        assertEquals("â", type(Method.MICROSOFT_WINDOWS, "a2"))
+        assertEquals("ê", type(Method.MICROSOFT_WINDOWS, "e3"))
+        assertEquals("ô", type(Method.MICROSOFT_WINDOWS, "o4"))
+    }
+
+    @Test fun microsoftWindowsDauThanh() {
+        assertEquals("á", type(Method.MICROSOFT_WINDOWS, "a8"))
+        assertEquals("à", type(Method.MICROSOFT_WINDOWS, "a5"))
+        assertEquals("ả", type(Method.MICROSOFT_WINDOWS, "a6"))
+        assertEquals("ã", type(Method.MICROSOFT_WINDOWS, "a7"))
+        assertEquals("ạ", type(Method.MICROSOFT_WINDOWS, "a9"))
+    }
+
+    @Test fun microsoftWindowsKhacVni() {
+        // Cung phim 1 nhung nghia khac: VNI la sac, Windows la a trang.
+        assertEquals("á", type(Method.VNI, "a1"))
+        assertEquals("ă", type(Method.MICROSOFT_WINDOWS, "a1"))
+    }
+
+    // ------------------------------------------------ Microsoft - UniKey
+
+    @Test fun microsoftUniKeyDauThanh() {
+        assertEquals("á", type(Method.MICROSOFT_UNIKEY, "a8"))
+        assertEquals("à", type(Method.MICROSOFT_UNIKEY, "a5"))
+        assertEquals("ả", type(Method.MICROSOFT_UNIKEY, "a6"))
+        assertEquals("ã", type(Method.MICROSOFT_UNIKEY, "a7"))
+        assertEquals("ạ", type(Method.MICROSOFT_UNIKEY, "a9"))
+    }
+
+    @Test fun microsoftUniKeyDauChu() {
+        assertEquals("ă", type(Method.MICROSOFT_UNIKEY, "a1"))
+        assertEquals("â", type(Method.MICROSOFT_UNIKEY, "a2"))
+        assertEquals("ê", type(Method.MICROSOFT_UNIKEY, "e3"))
+        assertEquals("ô", type(Method.MICROSOFT_UNIKEY, "o4"))
+    }
+
+    // ---------------------------------------------------------------- Tieng Anh
+
+    @Test fun giuNguyenTiengAnhThongDung() {
+        val cases = listOf(
+            "as soon", "see", "seen", "too", "the end", "smart", "hello there",
+            "update driver", "test", "the same", "email", "computer", "software",
+            "download", "install", "server", "network", "window", "screen",
+            "keyboard", "mouse", "printer", "phone", "mobile", "laptop", "tablet"
+        )
+        for (s in cases) assertEquals(s, type(Method.TELEX, s), "phai giu nguyen: $s")
+    }
+
+    @Test fun giuNguyenCauTiengAnhDai() {
+        val sentence = "the quick brown fox jumps over the lazy dog"
+        assertEquals(sentence, type(Method.TELEX, sentence))
+    }
+
+    @Test fun tiengAnhCoDauCau() {
+        assertEquals("Hello, see you!", type(Method.TELEX, "Hello, see you!"))
+    }
+
+    @Test fun tatNhanDienThiBienDoiNhuCu() {
+        val engine = VietnameseEngine(Method.TELEX, validate = true, englishDetection = false)
+        engine.feed('a'); engine.feed('s')
+        assertEquals("á", engine.text)
+    }
+
+    @Test fun tuDienKhongChanTuTiengViet() {
+        for (w in listOf("to", "an", "ba", "la", "ha", "em", "in", "so", "do", "co")) {
+            assertFalse(EnglishDetector.shouldKeepRaw(w, w), "khong duoc chan: $w")
+        }
+        assertTrue(EnglishDetector.shouldKeepRaw("as", "á"))
+        assertTrue(EnglishDetector.shouldKeepRaw("too", "tô"))
+        assertTrue(EnglishDetector.shouldKeepRaw("or", "ỏ"))
+    }
+
+    @Test fun nhanDienKhongPhaTiengViet() {
+        val cases = mapOf(
+            "vieetj nam" to "việt nam",
+            "tieengs" to "tiếng",
+            "truowngf" to "trường",
+            "nguwowif" to "người",
+            "quyeenr" to "quyển",
+            "VIEETJ" to "VIỆT",
+            "muoons" to "muốn",
+            "dduwowcj" to "được"
+        )
+        for ((keys, expected) in cases) {
+            assertEquals(expected, type(Method.TELEX, keys), "khong duoc pha: $keys")
+        }
+    }
+
+    @Test fun vniVanDungKhiBatNhanDienTiengAnh() {
+        assertEquals("việt nam", type(Method.VNI, "vie6t5 nam"))
+        assertEquals("trường", type(Method.VNI, "tru7o72ng"))
+    }
+
+    // ---------------------------------------------------------- Kiem tra am tiet
+
+    @Test fun amTietHopLe() {
+        val valid = listOf(
+            "việt", "trường", "người", "quá", "thủy", "quyển", "nghiêng",
+            "chuyện", "đẹp", "tiếng", "máy", "tính", "khoẻ", "thuở", "xoong",
+            "giường", "giếng", "quyết", "chuyển", "hoặc", "huê", "quê",
+            "ăn", "ông", "ương", "nghĩa", "khuyến", "nguyễn", "huyện"
+        )
+        for (w in valid) assertTrue(SyllableValidator.isValid(w), "phai hop le: $w")
+    }
+
+    @Test fun amTietKhongHopLe() {
+        val invalid = listOf(
+            "smart", "hello", "and", "as", "fjs", "ngy", "cê", "kư",
+            "ghe" + "a", "qun", "xyz", "br", "cl", "str"
+        )
+        for (w in invalid) assertFalse(SyllableValidator.isValid(w), "phai tu choi: $w")
+    }
+
+    @Test fun luatCKGGHNGH() {
+        assertTrue(SyllableValidator.isValid("ki"))
+        assertFalse(SyllableValidator.isValid("ci"))
+        assertTrue(SyllableValidator.isValid("cua"))
+        assertTrue(SyllableValidator.isValid("ghế"))
+        assertFalse(SyllableValidator.isValid("gế"))
+        assertTrue(SyllableValidator.isValid("nghe"))
+        assertFalse(SyllableValidator.isValid("nge"))
+        assertTrue(SyllableValidator.isValid("nghĩa"))
+    }
+
+    @Test fun vanKetThucChiNhanSacHoacNang() {
+        assertTrue(SyllableValidator.isValidWithTone("việt", Tone.NANG))
+        assertFalse(SyllableValidator.isValidWithTone("việt", Tone.HUYEN))
+        assertFalse(SyllableValidator.isValidWithTone("mát", Tone.HOI))
+        assertTrue(SyllableValidator.isValidWithTone("mát", Tone.SAC))
+        assertTrue(SyllableValidator.isValidWithTone("má", Tone.HUYEN))
+    }
+
+    @Test fun chapNhanVanDangGoDo() {
+        for (w in listOf("vi", "viê", "tr", "ngh", "ng", "qu", "gi")) {
+            assertTrue(SyllableValidator.isAcceptable(w), "van dang do: $w")
+        }
+        for (w in listOf("smart", "ngy", "br", "xyz")) {
+            assertFalse(SyllableValidator.isAcceptable(w), "phai chan: $w")
+        }
+    }
+
+    // ------------------------------------------------------------- Hoan tac
+
+    @Test fun hoanTacTungBuoc() {
+        val engine = VietnameseEngine(Method.TELEX)
+        engine.feed('a'); assertEquals("a", engine.text)
+        engine.feed('s'); assertEquals("á", engine.text)
+        engine.feed('j'); assertEquals("ạ", engine.text)
+        assertEquals("á", engine.undo())
+        assertEquals("a", engine.undo())
+        assertEquals("", engine.undo())
+        assertNull(engine.undo())
+    }
+
+    @Test fun hoanTacSauKhiThemDauChu() {
+        val engine = VietnameseEngine(Method.TELEX)
+        for (k in "vieet") engine.feed(k)
+        assertEquals("viêt", engine.text)
+        engine.feed('j')
+        assertEquals("việt", engine.text)
+        assertEquals("viêt", engine.undo())
+    }
+
+    @Test fun hoanTacKhongAnMatDauChu() {
+        val engine = VietnameseEngine(Method.TELEX)
+        for (k in "truowng") engine.feed(k)
+        assertEquals("trương", engine.text)
+        engine.feed('f')
+        assertEquals("trường", engine.text)
+        assertEquals("trương", engine.undo())
+    }
+
+    // ------------------------------------------------------ Ranh gioi tu
+
+    @Test fun dauCauVaKhoangTrang() {
+        assertEquals("việt, nam.", type(Method.TELEX, "vieetj, nam."))
+        assertEquals("á, see!", type(Method.TELEX, "as, see!"))
+    }
+
+    @Test fun sangTuMoiThiBoDemDuocXoa() {
+        val engine = VietnameseEngine(Method.TELEX)
+        for (k in "as ") engine.feed(k)
+        assertEquals("", engine.text)
+    }
+
+    @Test fun khongBaoGioNemLoiVoiPhimBatKy() {
+        val random = Random(42)
+        val alphabet = "abcdefghijklmnopqrstuvwxyz0123456789 ,.!?[]-=_"
+        for (method in Method.values()) {
+            val engine = VietnameseEngine(method)
+            repeat(2000) {
+                engine.feed(alphabet[random.nextInt(alphabet.length)])
+                engine.text
+            }
+            engine.undo()
+        }
+    }
+
+    @Test fun moiKieuGoDeuCoBangLuat() {
+        for (method in Method.values()) {
+            val spec = RuleTables.of(method)
+            assertTrue(spec.toneKeys.isNotEmpty(), "thieu bang dau thanh: $method")
+        }
+    }
+}

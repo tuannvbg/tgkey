@@ -1,0 +1,334 @@
+package vn.tkey.engine
+
+import java.text.Normalizer
+
+/** Dau thanh, luu dang dau ket hop de ghep dung vi tri. */
+enum class Tone(val mark: String) {
+    SAC("\u0301"), HUYEN("\u0300"), HOI("\u0309"), NGA("\u0303"), NANG("\u0323")
+}
+
+/** Dau chu: mu, trang, moc. */
+enum class Modifier(val mark: String) {
+    CIRCUMFLEX("\u0302"), BREVE("\u0306"), HORN("\u031B")
+}
+
+enum class Method { TELEX, VNI, MICROSOFT_WINDOWS, MICROSOFT_UNIKEY }
+
+/**
+ * Mot luat chu: bam [key] khi chu truoc co goc [onBase] thi gan [modifier].
+ * onBase = null nghia la ap cho nhom nguyen am tuy y.
+ */
+data class LetterRule(
+    val key: Char,
+    val onBase: Char?,
+    val modifier: Modifier
+)
+
+data class MethodSpec(
+    val method: Method,
+    val displayName: String,
+    val toneKeys: Map<Char, Tone>,
+    val letterRules: List<LetterRule>,
+    /** Telex: phim w dung mot minh ra u. */
+    val standaloneW: Boolean = false
+)
+
+object RuleTables {
+
+    val TELEX = MethodSpec(
+        method = Method.TELEX,
+        displayName = "Telex",
+        toneKeys = mapOf(
+            's' to Tone.SAC, 'f' to Tone.HUYEN, 'r' to Tone.HOI,
+            'x' to Tone.NGA, 'j' to Tone.NANG
+        ),
+        letterRules = listOf(
+            LetterRule('a', 'a', Modifier.CIRCUMFLEX),
+            LetterRule('e', 'e', Modifier.CIRCUMFLEX),
+            LetterRule('o', 'o', Modifier.CIRCUMFLEX),
+            LetterRule('w', 'a', Modifier.BREVE),
+            LetterRule('w', 'o', Modifier.HORN),
+            LetterRule('w', 'u', Modifier.HORN)
+        ),
+        standaloneW = true
+    )
+
+    val VNI = MethodSpec(
+        method = Method.VNI,
+        displayName = "VNI",
+        toneKeys = mapOf(
+            '1' to Tone.SAC, '2' to Tone.HUYEN, '3' to Tone.HOI,
+            '4' to Tone.NGA, '5' to Tone.NANG
+        ),
+        letterRules = listOf(
+            LetterRule('6', 'a', Modifier.CIRCUMFLEX),
+            LetterRule('6', 'e', Modifier.CIRCUMFLEX),
+            LetterRule('6', 'o', Modifier.CIRCUMFLEX),
+            LetterRule('7', 'o', Modifier.HORN),
+            LetterRule('7', 'u', Modifier.HORN),
+            LetterRule('8', 'a', Modifier.BREVE)
+        )
+    )
+
+    val MICROSOFT_WINDOWS = MethodSpec(
+        method = Method.MICROSOFT_WINDOWS,
+        displayName = "Microsoft (Windows)",
+        toneKeys = mapOf(
+            '8' to Tone.SAC, '5' to Tone.HUYEN, '6' to Tone.HOI,
+            '7' to Tone.NGA, '9' to Tone.NANG
+        ),
+        letterRules = listOf(
+            LetterRule('1', 'a', Modifier.BREVE),
+            LetterRule('2', 'a', Modifier.CIRCUMFLEX),
+            LetterRule('3', 'e', Modifier.CIRCUMFLEX),
+            LetterRule('4', 'o', Modifier.CIRCUMFLEX)
+        )
+    )
+
+    val MICROSOFT_UNIKEY = MethodSpec(
+        method = Method.MICROSOFT_UNIKEY,
+        displayName = "Microsoft (UniKey)",
+        toneKeys = mapOf(
+            '8' to Tone.SAC, '5' to Tone.HUYEN, '6' to Tone.HOI,
+            '7' to Tone.NGA, '9' to Tone.NANG
+        ),
+        letterRules = listOf(
+            LetterRule('1', 'a', Modifier.BREVE),
+            LetterRule('2', 'a', Modifier.CIRCUMFLEX),
+            LetterRule('3', 'e', Modifier.CIRCUMFLEX),
+            LetterRule('4', 'o', Modifier.CIRCUMFLEX)
+        )
+    )
+
+    val ALL = listOf(TELEX, VNI, MICROSOFT_WINDOWS, MICROSOFT_UNIKEY)
+
+    fun of(method: Method): MethodSpec = ALL.first { it.method == method }
+}
+
+/** Trang thai cua mot tu dang go. Bat bien: bases/mods/tone khong doi sau khi tao ban sao. */
+private data class Snapshot(
+    val bases: List<Char>,
+    val upper: List<Boolean>,
+    val mods: Map<Int, Modifier>,
+    val tone: Tone?,
+    val toneIndex: Int?
+)
+
+/**
+ * Bo may go tieng Viet. Khong phu thuoc Android, kiem thu duoc bang JVM thuan.
+ *
+ * Cach dung:
+ * ```
+ * val engine = VietnameseEngine(Method.TELEX)
+ * val hienThi = engine.feed('a')   // "a"
+ * val sau = engine.feed('s')       // "á"
+ * engine.undo()                    // "a"
+ * ```
+ */
+class VietnameseEngine(
+    method: Method,
+    private val validate: Boolean = true,
+    private val englishDetection: Boolean = true
+) {
+
+    private val spec: MethodSpec = RuleTables.of(method)
+
+    private val bases = ArrayList<Char>()
+    private val upper = ArrayList<Boolean>()
+    private val mods = HashMap<Int, Modifier>()
+    private var tone: Tone? = null
+    private var toneIndex: Int? = null
+
+    private val history = ArrayDeque<Snapshot>()
+
+    /** Chuoi phim goc cua tu dang go, dung de nhan dien tieng Anh. */
+    private val rawKeys = StringBuilder()
+
+    val text: String get() = render()
+
+    /** Vi tri dat dau thanh trong tu dang go, null neu khong co dau. */
+    val tonePosition: Int? get() = toneIndex
+
+    /**
+     * Nap mot phim. Tra ve chuoi cua tu dang go sau khi xu ly.
+     *
+     * Neu [validate] bat va chu ket qua khong phai am tiet tieng Viet hop le,
+     * bo may tra ve chuoi goc va chen dung phim vua bam, de khong ep ra chu sai.
+     */
+    fun feed(key: Char): String {
+        if (!key.isLetterOrDigit()) {
+            val out = render() + key
+            reset()
+            return out
+        }
+        val before = snapshot()
+        history.addLast(before)
+        rawKeys.append(key)
+        val result = applyKey(key)
+
+        val keepRaw = englishDetection && EnglishDetector.shouldKeepRaw(
+            raw = rawKeys.toString(),
+            vietnamese = result,
+            toneKeys = spec.toneKeys.keys,
+            letterKeys = spec.letterRules.map { it.key }.toSet()
+        )
+        val valid = validate && SyllableValidator.isAcceptable(result)
+
+        if (keepRaw) {
+            rebuildFromRaw()
+        } else if (!valid) {
+            restore(before)
+            append(key.lowercaseChar(), key.isUpperCase())
+        }
+        return render()
+    }
+
+    private fun applyKey(key: Char): String {
+        val low = key.lowercaseChar()
+        val isUpper = key.isUpperCase()
+
+        val pressedTone = spec.toneKeys[low]
+        if (pressedTone != null) {
+            applyTone(pressedTone, low, isUpper)
+            return render()
+        }
+
+        if (applyLetterRule(low, isUpper)) return render()
+
+        if (spec.standaloneW && low == 'w') {
+            bases.add('\u01B0')
+            upper.add(isUpper)
+            return render()
+        }
+
+        append(low, isUpper)
+        return render()
+    }
+
+    /** Lui dung mot buoc. Tra ve chuoi sau khi khoi phuc, hoac null neu khong con gi. */
+    fun undo(): String? {
+        val prev = history.removeLastOrNull() ?: return null
+        restore(prev)
+        return render()
+    }
+
+    fun reset() {
+        bases.clear(); upper.clear(); mods.clear()
+        tone = null; toneIndex = null
+        history.clear()
+        rawKeys.clear()
+    }
+
+    private fun applyTone(pressed: Tone, low: Char, isUpper: Boolean) {
+        if (tone == pressed) {
+            tone = null; toneIndex = null
+            append(low, isUpper)
+            return
+        }
+        val idx = TonePlacer.place(bases, mods)
+        if (idx == null) {
+            append(low, isUpper)
+        } else {
+            tone = pressed
+            toneIndex = idx
+        }
+    }
+
+    private fun applyLetterRule(low: Char, isUpper: Boolean): Boolean {
+        val last = bases.lastOrNull() ?: return false
+        val idx = bases.lastIndex
+
+        // d + d -> đ (Telex/Windows), d + 9 -> đ (VNI)
+        if (low == 'd' && last == 'd') {
+            if (bases[idx] == '\u0111') { append(low, isUpper); return true }
+            bases[idx] = '\u0111'
+            upper[idx] = upper[idx] || isUpper
+            mods.remove(idx)
+            return true
+        }
+        if (low == '9' && last == 'd') {
+            bases[idx] = '\u0111'
+            mods.remove(idx)
+            return true
+        }
+
+        val rule = spec.letterRules.firstOrNull { it.key == low && it.onBase == last }
+            ?: return false
+
+        if (mods[idx] == rule.modifier) {
+            append(low, isUpper)
+            return true
+        }
+        mods[idx] = rule.modifier
+
+        // Telex: uow -> ươ, ca hai chu deu co moc
+        if (low == 'w' && last == 'o' && idx > 0 && bases[idx - 1] == 'u') {
+            mods[idx - 1] = Modifier.HORN
+        }
+        return true
+    }
+
+    /** Dung lai tu dang go bang dung cac phim goc, bo moi bien doi. */
+    private fun rebuildFromRaw() {
+        bases.clear(); upper.clear(); mods.clear()
+        tone = null; toneIndex = null
+        for (c in rawKeys) append(c.lowercaseChar(), c.isUpperCase())
+    }
+
+    private fun append(low: Char, isUpper: Boolean) {
+        bases.add(low)
+        upper.add(isUpper)
+    }
+
+    private fun render(): String {
+        val sb = StringBuilder()
+        for (i in bases.indices) {
+            var s = bases[i].toString()
+            if (upper[i]) s = s.uppercase()
+            mods[i]?.let { s += it.mark }
+            if (tone != null && toneIndex == i) s += tone!!.mark
+            sb.append(Normalizer.normalize(s, Normalizer.Form.NFC))
+        }
+        return sb.toString()
+    }
+
+    private fun snapshot() = Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex)
+
+    private fun restore(s: Snapshot) {
+        bases.clear(); bases.addAll(s.bases)
+        upper.clear(); upper.addAll(s.upper)
+        mods.clear(); mods.putAll(s.mods)
+        tone = s.tone; toneIndex = s.toneIndex
+    }
+}
+
+/** Dat dau thanh dung vi tri trong am tiet. */
+object TonePlacer {
+
+    private val VOWELS = "aeiouy".toSet()
+
+    fun place(bases: List<Char>, mods: Map<Int, Modifier>): Int? {
+        val start = if (bases.size >= 2 && bases[0] == 'q' && bases[1] == 'u') 2 else 0
+
+        val vowels = bases.indices.filter { it >= start && bases[it] in VOWELS }
+        if (vowels.isEmpty()) return null
+
+        // uô, ươ: dau dat tren o
+        vowels.firstOrNull { bases[it] == 'o' && mods.containsKey(it) }?.let { return it }
+
+        // nguyen am co dau chu: a e o co mu, a trang, o u co moc
+        vowels.firstOrNull { mods.containsKey(it) }?.let { return it }
+
+        val last = vowels.last()
+        if (vowels.size >= 2 && (bases[last] == 'i' || bases[last] == 'y')) return vowels[vowels.size - 2]
+        if (vowels.size >= 3) return vowels[vowels.size - 2]
+
+        if (vowels.size == 2) {
+            val hasFinal = last < bases.lastIndex
+            val first = bases[vowels[0]]
+            if ((first == 'o' || first == 'u') && !hasFinal) return vowels[0]
+            return last
+        }
+        return vowels[0]
+    }
+}

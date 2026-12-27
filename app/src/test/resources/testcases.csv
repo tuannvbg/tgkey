@@ -1,0 +1,100 @@
+id,method,keys,expected,note,validate,english,expectedTone,undoSteps,undoText
+TC001,telex,vieetj,việt,tu thong dung,true,true,2,6,viêt|viê|vie|vi|v|
+TC002,telex,tieengs,tiếng,tu thong dung,true,true,2,7,tiêng|tiên|tiê|tie|ti|t|
+TC003,telex,truowngf,trường,tu thong dung,true,true,3,8,trương|trươn|trươ|truo|tru|tr|t|
+TC004,telex,nguwowif,người,tu thong dung,true,true,3,8,ngươi|ngươ|ngưo|ngư|ngu|ng|n|
+TC005,telex,ddaay,đây,tu thong dung,true,true,-,5,đâ|đa|đ|d|
+TC006,telex,ddep,đep,tu thong dung,true,true,-,4,đe|đ|d|
+TC007,telex,dduwowcj,được,tu thong dung,true,true,2,8,đươc|đươ|đưo|đư|đu|đ|d|
+TC008,telex,muoons,muốn,tu thong dung,true,true,2,6,muôn|muô|muo|mu|m|
+TC009,telex,quas,quá,tu thong dung,true,true,2,4,qua|qu|q|
+TC010,telex,thuyr,thủy,tu thong dung,true,true,2,5,thuy|thu|th|t|
+TC011,telex,hoaf,hòa,tu thong dung,true,true,1,4,hoa|ho|h|
+TC012,telex,quyeenr,quyển,tu thong dung,true,true,3,7,quyên|quyê|quye|quy|qu|q|
+TC013,telex,gieengs,giếng,tu thong dung,true,true,2,7,giêng|giên|giê|gie|gi|g|
+TC014,telex,taw,tă,tu thong dung,true,true,-,3,ta|t|
+TC015,telex,tuw,tư,tu thong dung,true,true,-,3,tu|t|
+TC016,telex,tow,tơ,tu thong dung,true,true,-,3,to|t|
+TC017,telex,khoer,khỏe,tu thong dung,true,true,2,5,khoe|kho|kh|k|
+TC018,telex,quyeets,quyết,tu thong dung,true,true,3,7,quyêt|quyê|quye|quy|qu|q|
+TC019,telex,taif,tài,tu thong dung,true,true,1,4,tai|ta|t|
+TC020,telex,hoanf,hoàn,tu thong dung,true,true,2,5,hoan|hoa|ho|h|
+TC021,telex,VIEETJ,VIỆT,chu hoa,true,true,2,6,VIÊT|VIÊ|VIE|VI|V|
+TC022,telex,Vieetj,Việt,chu hoa,true,true,2,6,Viêt|Viê|Vie|Vi|V|
+TC023,telex,DD,Đ,chu hoa,true,true,-,2,D|
+TC024,telex,DDep,Đep,chu hoa,true,true,-,4,Đe|Đ|D|
+TC025,telex,HOAS,HÓA,chu hoa,true,true,1,4,HOA|HO|H|
+TC026,telex,ass,ass,bam lai bo dau,true,true,-,3,as|a|
+TC027,telex,aaa,âa,bam lai dau chu,true,true,-,3,â|a|
+TC028,telex,ddd,ddd,bam lai d,true,true,-,3,đ|d|
+TC029,telex,bc,bc,khong nguyen am,true,true,-,2,b|
+TC030,vni,vie6t5,việt,tu thong dung,true,true,2,6,viêt|viê|vie|vi|v|
+TC031,vni,tie6ng1,tiếng,tu thong dung,true,true,2,7,tiêng|tiên|tiê|tie|ti|t|
+TC032,vni,tru7o72ng,trường,tu thong dung,true,true,3,9,trườn|trườ|trươ|trưo|trư|tru|tr|t|
+TC033,vni,ngu7o72i,người,tu thong dung,true,true,3,8,ngườ|ngươ|ngưo|ngư|ngu|ng|n|
+TC034,vni,d9e5p,đẹp,tu thong dung,true,true,1,5,đẹ|đe|đ|d|
+TC035,vni,muo6n1,muốn,tu thong dung,true,true,2,6,muôn|muô|muo|mu|m|
+TC036,vni,qua1,quá,tu thong dung,true,true,2,4,qua|qu|q|
+TC037,vni,thuy3,thủy,tu thong dung,true,true,2,5,thuy|thu|th|t|
+TC038,vni,hoa2,hòa,tu thong dung,true,true,1,4,hoa|ho|h|
+TC039,vni,a11,á1,so hai lan,true,true,0,3,á|a|
+TC040,vni,VIE6T5,VIỆT,chu hoa,true,true,2,6,VIÊT|VIÊ|VIE|VI|V|
+TC041,vni,D9,Đ,d gach,true,true,-,2,D|
+TC042,mswin,a1,ă,dau chu va dau thanh,true,true,-,2,a|
+TC043,msuni,a1,ă,dau chu va dau thanh,true,true,-,2,a|
+TC044,mswin,a2,â,dau chu va dau thanh,true,true,-,2,a|
+TC045,msuni,a2,â,dau chu va dau thanh,true,true,-,2,a|
+TC046,mswin,e3,ê,dau chu va dau thanh,true,true,-,2,e|
+TC047,msuni,e3,ê,dau chu va dau thanh,true,true,-,2,e|
+TC048,mswin,o4,ô,dau chu va dau thanh,true,true,-,2,o|
+TC049,msuni,o4,ô,dau chu va dau thanh,true,true,-,2,o|
+TC050,mswin,a8,á,dau chu va dau thanh,true,true,0,2,a|
+TC051,msuni,a8,á,dau chu va dau thanh,true,true,0,2,a|
+TC052,mswin,a5,à,dau chu va dau thanh,true,true,0,2,a|
+TC053,msuni,a5,à,dau chu va dau thanh,true,true,0,2,a|
+TC054,mswin,a6,ả,dau chu va dau thanh,true,true,0,2,a|
+TC055,msuni,a6,ả,dau chu va dau thanh,true,true,0,2,a|
+TC056,mswin,a7,ã,dau chu va dau thanh,true,true,0,2,a|
+TC057,msuni,a7,ã,dau chu va dau thanh,true,true,0,2,a|
+TC058,mswin,a9,ạ,dau chu va dau thanh,true,true,0,2,a|
+TC059,msuni,a9,ạ,dau chu va dau thanh,true,true,0,2,a|
+TC060,telex,see,see,tieng anh,true,true,-,3,se|s|
+TC061,telex,seen,seen,tieng anh,true,true,-,4,see|se|s|
+TC062,telex,too,too,tieng anh,true,true,-,3,to|t|
+TC063,telex,smart,smart,tieng anh,true,true,-,5,smar|sma|sm|s|
+TC064,telex,test,test,tieng anh,true,true,-,4,té|te|t|
+TC065,telex,email,email,tieng anh,true,true,-,5,emai|ema|em|e|
+TC066,telex,computer,computer,tieng anh,true,true,-,8,compute|comput|compu|comp|com|co|c|
+TC067,telex,software,software,tieng anh,true,true,-,8,sòtwar|sòtwa|sòtw|sòt|sò|so|s|
+TC068,telex,download,download,tieng anh,true,true,-,8,downloa|downlo|downl|dơn|dơ|do|d|
+TC069,telex,install,install,tieng anh,true,true,-,7,instal|ínta|ínt|ín|in|i|
+TC070,telex,server,server,tieng anh,true,true,-,6,serve|serv|sẻ|se|s|
+TC071,telex,network,network,tieng anh,true,true,-,7,networ|netwo|netw|net|ne|n|
+TC072,telex,window,window,tieng anh,true,true,-,6,windo|wind|win|ưi|ư|
+TC073,telex,screen,screen,tieng anh,true,true,-,6,scree|scre|scr|sc|s|
+TC074,telex,keyboard,keyboard,tieng anh,true,true,-,8,keyboar|keyboa|keybo|keyb|key|ke|k|
+TC075,telex,mouse,mouse,tieng anh,true,true,-,5,mous|mou|mo|m|
+TC076,telex,printer,printer,tieng anh,true,true,-,7,printe|print|prin|pri|pr|p|
+TC077,telex,phone,phone,tieng anh,true,true,-,5,phon|pho|ph|p|
+TC078,telex,mobile,mobile,tieng anh,true,true,-,6,mobil|mobi|mob|mo|m|
+TC079,telex,laptop,laptop,tieng anh,true,true,-,6,lapto|lapt|lap|la|l|
+TC080,telex,hello,hello,tieng anh,true,true,-,5,hell|hel|he|h|
+TC081,telex,soon,soon,tieng anh,true,true,-,4,sô|so|s|
+TC082,telex,as soon,as soon,cau tieng anh,true,true,-,4,sô|so|s|
+TC083,telex,the end,the end,cau tieng anh,true,true,-,3,en|e|
+TC084,telex,hello there,hello there,cau tieng anh,true,true,-,5,thẻ|the|th|t|
+TC085,telex,update driver,update driver,cau tieng anh,true,true,-,6,drive|driv|dri|dr|d|
+TC086,telex,the same,the same,cau tieng anh,true,true,-,4,sam|sa|s|
+TC087,telex,one two three,one two three,cau tieng anh,true,true,-,5,thre|thr|th|t|
+TC088,telex,the quick brown fox jumps over the lazy dog,the quick brown fox jumps over the lazy dog,cau tieng anh,true,true,-,3,do|d|
+TC089,telex,"Hello, see you!","Hello, see you!",cau tieng anh,true,true,-,0,-
+TC090,telex,vieetj nam,việt nam,khong pha tieng viet,true,true,-,3,na|n|
+TC091,vni,vie6t5 nam,việt nam,vni van dung,true,true,-,3,na|n|
+TC092,telex,"vieetj, nam.","việt, nam.",dau cau,true,true,-,0,-
+TC093,telex,as,á,tat nhan dien tieng anh,true,false,0,2,a|
+TC094,telex,see,sê,tat nhan dien tieng anh,true,false,-,3,se|s|
+TC095,telex,test,tét,tat nhan dien tieng anh,true,false,1,4,té|te|t|
+TC096,telex,too,tô,tat nhan dien tieng anh,true,false,-,3,to|t|
+TC097,telex,smart,smart,tat kiem tra am tiet,false,true,-,5,smar|sma|sm|s|
+TC098,telex,as,as,tat kiem tra am tiet,false,true,-,2,a|
+TC099,telex,see,sê,tat ca hai cong tac,false,false,-,3,se|s|
