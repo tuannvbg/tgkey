@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">TGKey</string>
-    <string name="ime_name">Bàn phím tiếng Việt</string>
+    <string name="ime_name">Bàn phím TGKey</string>
     <string name="settings_title">Cài đặt bàn phím</string>
     <string name="settings_method">Kiểu gõ</string>
     <string name="settings_switches">Tiện ích</string>
