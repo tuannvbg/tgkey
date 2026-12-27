@@ -15,7 +15,12 @@ import android.text.InputType
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
+import android.view.ViewGroup
 import android.view.inputmethod.EditorInfo
+import android.widget.AbsListView
+import android.widget.BaseAdapter
+import android.widget.GridView
+import android.widget.HorizontalScrollView
 import android.widget.LinearLayout
 import android.widget.TextView
 import vn.tkey.R
@@ -39,9 +44,24 @@ class VietnameseImeService : InputMethodService() {
     private var lastWord = ""
     private var repeatTask: Runnable? = null
 
+    // emoji: bang emoji (panel), che do tim emoji (search)
+    private var emojiPanel = false
+    private var emojiSearch = false
+    private var emojiGroup = 0
+    private var searchText = ""
+    private val recents by lazy { EmojiRecents(this) }
+    private var searchQueryView: TextView? = null
+    private var searchResultsBox: LinearLayout? = null
+
     private val letterKeys = ArrayList<Pair<TextView, Char>>()
     private val slots = ArrayList<TextView>()
     private val pending = ArrayList<String>()
+
+    override fun onCreate() {
+        super.onCreate()
+        val app = applicationContext
+        Thread { EmojiStore.load(app) }.start()
+    }
 
     override fun onStartInput(info: EditorInfo?, restarting: Boolean) {
         super.onStartInput(info, restarting)
@@ -61,6 +81,12 @@ class VietnameseImeService : InputMethodService() {
             )
         upper = false
         lastWord = ""
+        if (emojiPanel || emojiSearch) {
+            emojiPanel = false
+            emojiSearch = false
+            searchText = ""
+            setInputView(onCreateInputView())
+        }
         updateSuggestions()
     }
 
@@ -229,10 +255,14 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
-        currentInputConnection?.finishComposingText()
-        resetWord()
-        lastWord = ""
-        if (!sendDefaultEditorAction(true)) sendKeyChar('\n')
+        if (emojiSearch) {
+            closeEmoji()
+        } else {
+            currentInputConnection?.finishComposingText()
+            resetWord()
+            lastWord = ""
+            if (!sendDefaultEditorAction(true)) sendKeyChar('\n')
+        }
     }
 
     override fun onCreateInputView(): View {
@@ -240,12 +270,17 @@ class VietnameseImeService : InputMethodService() {
         slots.clear()
         pending.clear()
 
+        if (emojiPanel) return buildEmojiPanel()
+
         val box = LinearLayout(this)
         box.orientation = LinearLayout.VERTICAL
         box.setBackgroundColor(if (isNight()) 0xFF1F1F23.toInt() else 0xFFE8EAEE.toInt())
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
 
         val strip = newRow(box)
+        if (emojiSearch) {
+            buildSearchStrip(strip)
+        } else {
         for (i in 0 until 3) {
             val tv = TextView(this)
             tv.gravity = Gravity.CENTER
@@ -271,6 +306,7 @@ class VietnameseImeService : InputMethodService() {
             startActivity(open)
         }
         strip.addView(gear, LinearLayout.LayoutParams(0, dp(40), 0.5f))
+        }
 
         val digits = newRow(box)
         for (c in "1234567890") {
@@ -315,8 +351,9 @@ class VietnameseImeService : InputMethodService() {
                 rebuildEngine()
                 setInputView(onCreateInputView())
             }, 1.3f)
+            addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.6f)
+            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
@@ -400,6 +437,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun putLiteral(c: Char) {
+        if (emojiSearch) {
+            searchPut(c)
+            return
+        }
         val ic = currentInputConnection ?: return
         ic.finishComposingText()
         resetWord()
@@ -408,6 +449,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun put(c: Char) {
+        if (emojiSearch) {
+            searchPut(c)
+            return
+        }
         val ic = currentInputConnection ?: return
         if (literal || !c.isLetterOrDigit()) {
             val word = engine.text
@@ -430,6 +475,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun backspace() {
+        if (emojiSearch) {
+            searchBackspace()
+            return
+        }
         val ic = currentInputConnection ?: return
         val oldLength = engine.text.length
         val restored = engine.undo()
@@ -452,6 +501,238 @@ class VietnameseImeService : InputMethodService() {
             val tail = ic.getTextBeforeCursor(2, 0)?.toString().orEmpty()
             val count = if (tail.length == 2 && Character.isSurrogatePair(tail[0], tail[1])) 2 else 1
             ic.deleteSurroundingText(count, 0)
+        }
+    }
+
+    // ---------------------------------------------------------------- emoji
+
+    private fun openEmojiPanel() {
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        lastWord = ""
+        emojiSearch = false
+        emojiPanel = true
+        setInputView(onCreateInputView())
+    }
+
+    private fun openEmojiSearch() {
+        engine.reset()
+        composingEnd = null
+        searchText = ""
+        emojiPanel = false
+        emojiSearch = true
+        setInputView(onCreateInputView())
+    }
+
+    private fun closeEmoji() {
+        emojiPanel = false
+        emojiSearch = false
+        searchText = ""
+        engine.reset()
+        composingEnd = null
+        setInputView(onCreateInputView())
+    }
+
+    private fun commitEmoji(emoji: String) {
+        val ic = currentInputConnection ?: return
+        tap()
+        ic.commitText(emoji, 1)
+        recents.add(emoji)
+        lastWord = ""
+        if (emojiSearch) closeEmoji()
+    }
+
+    private fun searchPut(c: Char) {
+        if (c.isLetterOrDigit()) {
+            engine.feed(c)
+        } else {
+            searchText += engine.text + c
+            engine.reset()
+        }
+        refreshSearch()
+    }
+
+    private fun searchBackspace() {
+        if (engine.undo() == null && searchText.isNotEmpty()) {
+            searchText = searchText.dropLast(1)
+        }
+        refreshSearch()
+    }
+
+    private fun emojiTextView(emoji: String, sizeSp: Float): TextView {
+        val tv = TextView(this)
+        tv.text = emoji
+        tv.gravity = Gravity.CENTER
+        tv.textSize = sizeSp
+        return tv
+    }
+
+    private fun buildSearchStrip(strip: LinearLayout) {
+        val query = TextView(this)
+        query.gravity = Gravity.CENTER_VERTICAL
+        query.textSize = 16f
+        query.maxLines = 1
+        query.setPadding(dp(10), 0, dp(6), 0)
+        query.setTextColor(textColor())
+        searchQueryView = query
+        strip.addView(query, LinearLayout.LayoutParams(0, dp(44), 1.1f))
+
+        val scroll = HorizontalScrollView(this)
+        scroll.isHorizontalScrollBarEnabled = false
+        val results = LinearLayout(this)
+        results.orientation = LinearLayout.HORIZONTAL
+        scroll.addView(results, LinearLayout.LayoutParams(-2, -1))
+        searchResultsBox = results
+        strip.addView(scroll, LinearLayout.LayoutParams(0, dp(44), 2.4f))
+
+        val close = TextView(this)
+        close.text = "\u2715"
+        close.gravity = Gravity.CENTER
+        close.textSize = 18f
+        close.setTextColor(textColor())
+        close.isClickable = true
+        close.setOnClickListener {
+            tap()
+            closeEmoji()
+        }
+        strip.addView(close, LinearLayout.LayoutParams(dp(40), dp(44)))
+
+        refreshSearch()
+    }
+
+    private fun refreshSearch() {
+        val queryView = searchQueryView ?: return
+        val box = searchResultsBox ?: return
+        val text = searchText + engine.text
+        queryView.text = if (text.isEmpty()) "T\u00ECm emoji (Anh/Vi\u1EC7t)\u2026" else text
+        queryView.alpha = if (text.isEmpty()) 0.5f else 1f
+
+        val found: List<String> = if (text.isBlank()) {
+            recents.list()
+        } else {
+            EmojiCore.search(EmojiStore.items, EmojiStore.extra, text).map { it.char }
+        }
+
+        box.removeAllViews()
+        if (found.isEmpty() && text.isNotBlank()) {
+            val none = TextView(this)
+            none.text = if (EmojiStore.ready && EmojiStore.items.isEmpty()) {
+                "Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji"
+            } else {
+                "Kh\u00F4ng t\u00ECm th\u1EA5y"
+            }
+            none.gravity = Gravity.CENTER_VERTICAL
+            none.textSize = 14f
+            none.alpha = 0.6f
+            none.setTextColor(textColor())
+            box.addView(none, LinearLayout.LayoutParams(-2, -1))
+            return
+        }
+        for (e in found.take(40)) {
+            val tv = emojiTextView(e, 24f)
+            tv.setOnClickListener { commitEmoji(e) }
+            box.addView(tv, LinearLayout.LayoutParams(dp(44), -1))
+        }
+    }
+
+    private fun emojiList(): List<String> =
+        if (emojiGroup < 0) {
+            recents.list()
+        } else {
+            EmojiStore.items.filter { it.group == emojiGroup }.map { it.char }
+        }
+
+    private fun buildEmojiPanel(): View {
+        val box = LinearLayout(this)
+        box.orientation = LinearLayout.VERTICAL
+        box.setBackgroundColor(if (isNight()) 0xFF1F1F23.toInt() else 0xFFE8EAEE.toInt())
+        box.setPadding(dp(3), dp(2), dp(3), dp(4))
+
+        val tabsRow = newRow(box)
+        addKey(tabsRow, makeKey("ABC", special = true, size = 14f) { closeEmoji() }, 1.3f, 44)
+
+        val scroll = HorizontalScrollView(this)
+        scroll.isHorizontalScrollBarEnabled = false
+        val inner = LinearLayout(this)
+        inner.orientation = LinearLayout.HORIZONTAL
+        scroll.addView(inner, LinearLayout.LayoutParams(-2, -1))
+        tabsRow.addView(scroll, LinearLayout.LayoutParams(0, dp(50), 6f))
+        addKey(tabsRow, backspaceKey(), 1.3f, 44)
+
+        val note = TextView(this)
+        note.gravity = Gravity.CENTER
+        note.textSize = 15f
+        note.setTextColor(textColor())
+        note.alpha = 0.6f
+        box.addView(note, LinearLayout.LayoutParams(-1, dp(216)))
+
+        val grid = GridView(this)
+        grid.numColumns = 8
+        grid.stretchMode = GridView.STRETCH_COLUMN_WIDTH
+        grid.setSelector(android.R.color.transparent)
+        grid.isVerticalScrollBarEnabled = false
+        box.addView(grid, LinearLayout.LayoutParams(-1, dp(216)))
+
+        val tabViews = ArrayList<Pair<Int, TextView>>()
+        val selectedColor = if (isNight()) 0xFF4A4A52.toInt() else 0xFFC9CDD4.toInt()
+
+        fun showGroup() {
+            for ((g, tv) in tabViews) {
+                tv.background = if (g == emojiGroup) shape(selectedColor) else null
+            }
+            val list = emojiList()
+            val empty = list.isEmpty()
+            note.visibility = if (empty) View.VISIBLE else View.GONE
+            grid.visibility = if (empty) View.GONE else View.VISIBLE
+            if (empty) {
+                note.text = when {
+                    emojiGroup < 0 -> "Ch\u01B0a c\u00F3 emoji d\u00F9ng g\u1EA7n \u0111\u00E2y"
+                    !EmojiStore.ready -> "\u0110ang t\u1EA3i emoji\u2026"
+                    else -> "Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji"
+                }
+            } else {
+                grid.adapter = EmojiAdapter(list)
+                grid.setSelection(0)
+            }
+        }
+
+        val tabs = listOf(-2 to "\uD83D\uDD0D", -1 to "\uD83D\uDD52") +
+            EmojiCore.GROUP_ICONS.mapIndexed { i, icon -> i to icon }
+        for ((g, icon) in tabs) {
+            val tv = emojiTextView(icon, 20f)
+            tv.isClickable = true
+            tv.setOnClickListener {
+                tap()
+                if (g == -2) {
+                    openEmojiSearch()
+                } else {
+                    emojiGroup = g
+                    showGroup()
+                }
+            }
+            if (g != -2) tabViews.add(Pair(g, tv))
+            inner.addView(tv, LinearLayout.LayoutParams(dp(44), dp(44)))
+        }
+
+        grid.setOnItemClickListener { _, _, position, _ ->
+            emojiList().getOrNull(position)?.let { commitEmoji(it) }
+        }
+        showGroup()
+        return box
+    }
+
+    private inner class EmojiAdapter(private val data: List<String>) : BaseAdapter() {
+        override fun getCount(): Int = data.size
+        override fun getItem(position: Int): Any = data[position]
+        override fun getItemId(position: Int): Long = position.toLong()
+        override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
+            val tv = (convertView as? TextView) ?: TextView(this@VietnameseImeService).apply {
+                gravity = Gravity.CENTER
+                textSize = 24f
+                layoutParams = AbsListView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(42))
+            }
+            tv.text = data[position]
+            return tv
         }
     }
 }
