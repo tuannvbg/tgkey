@@ -139,6 +139,9 @@ class VietnameseEngine(
     private var tone: Tone? = null
     private var toneIndex: Int? = null
 
+    /** Bat khi phim vua bam la thao tac hoan tac (vd: w bam lan hai), bo qua kiem tra am tiet. */
+    private var forceAccept = false
+
     private val history = ArrayDeque<Snapshot>()
 
     /** Chuoi phim goc cua tu dang go, dung de nhan dien tieng Anh. */
@@ -161,6 +164,7 @@ class VietnameseEngine(
             reset()
             return out
         }
+        forceAccept = false
         val before = snapshot()
         history.addLast(before)
         rawKeys.append(key)
@@ -172,7 +176,7 @@ class VietnameseEngine(
             toneKeys = spec.toneKeys.keys,
             letterKeys = spec.letterRules.map { it.key }.toSet()
         )
-        val valid = !validate || SyllableValidator.isAcceptable(result)
+        val valid = forceAccept || !validate || SyllableValidator.isAcceptable(result)
 
         if (keepRaw) {
             rebuildFromRaw()
@@ -196,6 +200,12 @@ class VietnameseEngine(
         if (applyLetterRule(low, isUpper)) return render()
 
         if (spec.standaloneW && low == 'w') {
+            // w bam lan hai ngay sau ư do chinh phim w tao ra: tra ve chu w that
+            if (bases.lastOrNull() == '\u01B0' && !mods.containsKey(bases.lastIndex)) {
+                bases[bases.lastIndex] = 'w'
+                forceAccept = true
+                return render()
+            }
             bases.add('\u01B0')
             upper.add(isUpper)
             return render()
