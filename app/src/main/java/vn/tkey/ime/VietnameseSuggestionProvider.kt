@@ -61,6 +61,22 @@ class VietnameseSuggestionProvider(context: Context) {
             }
             .sortedWith(compareByDescending<Pair<String, Int>> { it.second }.thenBy { it.first })
 
+    /** Nhap cac tu da hoc tu tep sao luu: chi them tu chua co, khong cong don. Tra ve so tu moi. */
+    fun importLearned(items: List<Pair<String, Int>>): Int {
+        val edit = prefs.edit()
+        var added = 0
+        for ((word, count) in items) {
+            val folded = normalize(word)
+            if (folded.isEmpty() || prefs.contains("word:$folded")) continue
+            edit.putInt("word:$folded", count)
+            edit.putString("seen:$folded", word.trim().lowercase())
+            added++
+        }
+        edit.apply()
+        if (added > 0) learnedCache = null
+        return added
+    }
+
     /** Quen mot tu da hoc (va cac cap tu co no). */
     fun forget(word: String) {
         val key = normalize(word)

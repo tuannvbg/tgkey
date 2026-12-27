@@ -82,16 +82,18 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [x] Ô gợi ý cụm hiển thị "từ vừa gõ + phần còn lại", chạm chỉ chèn phần còn lại (đã viết, chờ build và thử)
 - [ ] Gợi ý "từ hay đi sau" kèm từ bạn hay gõ: gõ xong "bão" hiện "bão táp", "bão lũ" (cần bảng từ kế tiếp)
 - [x] Màn "Thành ngữ và cụm từ riêng": thêm, sửa, xóa, tìm (đã viết, chờ build và thử)
-- [ ] Thành ngữ riêng: ẩn cụm có sẵn; nhập/xuất cùng tệp sao lưu JSON
+- [x] Sao lưu JSON có thêm từ đã học, emoji riêng, thành ngữ riêng; 3 công tắc chọn mục xuất/nhập (đã viết, chờ build và thử)
+- [ ] Thành ngữ riêng: ẩn cụm có sẵn
 - [x] Màn "Emoji riêng cho từ": nhập từ hoặc cụm tối đa 3 từ, tìm emoji theo tên; sửa, xóa, tìm (đã viết, chờ build và thử)
-- [ ] Emoji riêng: nhập/xuất cùng tệp sao lưu JSON
 - [x] "Xem và xóa từng từ" đã học, và nút "Xóa các từ đã học" (đã viết, chờ build và thử)
 - [ ] "Ngôn ngữ theo ứng dụng": mỗi ứng dụng nhớ VI hoặc EN riêng
 - [ ] Công tắc "Nút cài đặt trên dải gợi ý"
 - [ ] Nhãn "Kiểu gõ: Telex" ngắn trên dải gợi ý khi mới mở bàn phím (tùy chọn)
 - [x] Cài đặt kiểu TKey đã có: "Khi chọn kiểu gõ" (chuyển sang tiếng Việt), "Báo kiểu gõ trên bàn phím", "Tự đóng mũ (thử nghiệm)" với ie/ye/uou, khối cảnh báo + "Vào học gõ chuẩn" + "Gửi góp ý" (đã viết, chờ build và thử)
 - [ ] Tự đóng mũ phần uô/ươ (cần bảng từ: cuộc, được, xuống, xương và dấu thanh đổi lựa chọn)
-- [ ] "Phòng gõ thử" (chấm điểm 100, đo chữ mỗi phút)
+- [x] "Phòng gõ thử" cho Tự đóng mũ: 10 dòng, điểm /100, giây, chữ mỗi phút (đã viết, chờ build và thử)
 - [ ] "Tự chuyển Anh/Việt", "Đặt dấu hoà/hòa", "Trả lại phím khi sai" (TGKey đang có "Kiểm tra âm tiết" làm phần gần giống)
 - [x] Cỡ emoji trong bảng (TGKey to hoặc Vikey 3 hàng 7 cột), Học từ bạn hay gõ, Tôn trọng chế độ ẩn danh, Gợi ý ở ô web và trình duyệt (đã viết, chờ build và thử)
 - [ ] Nút cài đặt trên dải gợi ý có công tắc bật/tắt
+- [x] Thư viện thành ngữ mở rộng từ 134 lên 637 cụm (assets/Idioms.txt)
+- [ ] Phòng gõ thử: thêm dòng có uô/ươ khi làm xong phần bảng từ

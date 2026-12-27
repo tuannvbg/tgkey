@@ -45,5 +45,10 @@
             android:exported="false"
             android:label="Học gõ tiếng Việt"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name="vn.tkey.ime.SmartRoomActivity"
+            android:exported="false"
+            android:label="Phòng gõ thử"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 </manifest>

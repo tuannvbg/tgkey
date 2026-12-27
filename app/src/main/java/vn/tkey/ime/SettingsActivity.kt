@@ -276,6 +276,41 @@ class SettingsActivity : Activity() {
         return row(title, subtitle, toggle) { toggle.isChecked = !toggle.isChecked }
     }
 
+    /** Khoi canh bao va nut cua Tu dong mu, dat ngay duoi cong tac nhu TKey. */
+    private fun smartMarksNote(): LinearLayout = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        setPadding(dp(16), dp(14), dp(16), dp(16))
+        addView(TextView(this@SettingsActivity).apply {
+            text = "\u26A0 Chưa biết gõ Telex hoặc VNI? Bạn không nên thử tính năng này vì nó làm hỏng cách gõ chuẩn và dễ gây rối. Hãy học gõ chuẩn trước."
+            textSize = 15f
+            setTextColor(0xFFFF9F8A.toInt())
+        })
+        addView(outlineButton("Vào học gõ chuẩn") {
+            startActivity(Intent(this@SettingsActivity, TypingLessonActivity::class.java))
+        }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
+        addView(TextView(this@SettingsActivity).apply {
+            text = "Đây là thử nghiệm của TGKey. Dù bạn đã gõ Telex hay VNI rất giỏi, vẫn mời vào trải nghiệm: cùng một chữ mà bớt phím phải bấm. Nếu chưa hài lòng, hãy góp ý cho TGKey nhé!"
+            textSize = 13f
+            setTextColor(muted())
+            setPadding(0, dp(14), 0, 0)
+        })
+        val buttons = LinearLayout(this@SettingsActivity).apply { orientation = LinearLayout.HORIZONTAL }
+        buttons.addView(TextView(this@SettingsActivity).apply {
+            text = "Phòng gõ thử"
+            textSize = 15f
+            gravity = Gravity.CENTER
+            setTextColor(Color.WHITE)
+            background = rounded(accent(), dp(24))
+            setPadding(dp(20), dp(10), dp(20), dp(10))
+            isClickable = true
+            setOnClickListener { startActivity(Intent(this@SettingsActivity, SmartRoomActivity::class.java)) }
+        }, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(10) })
+        buttons.addView(outlineButton("Gửi góp ý") {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey/issues")))
+        })
+        addView(buttons, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
+    }
+
     private fun outlineButton(label: String, onTap: () -> Unit): TextView = TextView(this).apply {
         text = label
         textSize = 15f
@@ -419,6 +454,7 @@ class SettingsActivity : Activity() {
             toggleRow("Tự đóng mũ (thử nghiệm)", "ie, ye tự thành iê, yê và uou thành ươu (tiếng, việc, rượu). Dấu bạn tự gõ không bao giờ bị đổi. Chưa xử lý uô/ươ. Không hợp để viết không dấu.", settings.autoMarks) {
                 settings.autoMarks = it
             },
+            smartMarksNote(),
             toggleRow("Gợi ý emoji", "Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn", settings.emojiHints) {
                 settings.emojiHints = it
             },
@@ -511,27 +547,6 @@ class SettingsActivity : Activity() {
         addCard(sizeBox, handBox)
         content.addView(footnote("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây."))
 
-        addCard(LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(dp(16), dp(14), dp(16), dp(16))
-            addView(TextView(this@SettingsActivity).apply {
-                text = "\u26A0 Chưa biết gõ Telex hoặc VNI? Bạn không nên thử tính năng Tự đóng mũ vì nó làm hỏng cách gõ chuẩn và dễ gây rối. Hãy học gõ chuẩn trước."
-                textSize = 15f
-                setTextColor(0xFFFF9F8A.toInt())
-            })
-            addView(outlineButton("Vào học gõ chuẩn") {
-                startActivity(Intent(this@SettingsActivity, TypingLessonActivity::class.java))
-            }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
-            addView(TextView(this@SettingsActivity).apply {
-                text = "Đây là thử nghiệm của TGKey. Dù bạn đã gõ Telex hay VNI rất giỏi, vẫn mời vào trải nghiệm: cùng một chữ mà bớt phím phải bấm. Nếu chưa hài lòng, hãy góp ý cho TGKey nhé!"
-                textSize = 13f
-                setTextColor(muted())
-                setPadding(0, dp(14), 0, 0)
-            })
-            addView(outlineButton("Gửi góp ý") {
-                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey/issues")))
-            }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
-        })
         content.addView(footnote(getString(R.string.settings_note)))
     }
 
@@ -665,10 +680,37 @@ class SettingsActivity : Activity() {
 
         content.addView(caption("Sao lưu"))
         addCard(
-            row("Xuất ra tệp JSON", "Ghi chú, gõ tắt, ứng dụng tắt", chevron()) { startExport() },
-            row("Nhập từ tệp JSON", "Gộp vào dữ liệu hiện có, bỏ mục trùng", chevron()) { startImport() }
+            toggleRow("Xuất và nhập ghi chú", "Ghi chú và các ghi chú đã ghim.", settings.backupNotes) { setBackup(0, it) },
+            toggleRow("Xuất và nhập gõ tắt", "Gõ tắt và danh sách ứng dụng tắt TGKey. Luôn phải bật ít nhất một mục.", settings.backupShortcuts) { setBackup(1, it) },
+            toggleRow(
+                "Xuất và nhập từ đã học",
+                "Các từ bạn hay gõ, cùng emoji riêng cho từ (khoá \"emoji\") và thành ngữ riêng (khoá \"idioms\"); nhập gộp vào, không nhân đôi.",
+                settings.backupLearned
+            ) { setBackup(2, it) },
+            row("Xuất " + backupNames() + " ra tệp", null, chevron()) { startExport() },
+            row("Nhập " + backupNames() + " từ tệp", "Gộp vào dữ liệu hiện có, bỏ mục trùng", chevron()) { startImport() }
         )
-        content.addView(footnote("Tệp sao lưu theo định dạng của TKey."))
+        content.addView(footnote("Xuất để giữ dữ liệu khi gỡ hoặc cài lại TGKey. Nhập chỉ lấy những mục đang bật, gộp vào và bỏ mục trùng."))
+    }
+
+    private fun backupNames(): String =
+        listOfNotNull(
+            "ghi chú".takeIf { settings.backupNotes },
+            "gõ tắt".takeIf { settings.backupShortcuts },
+            "từ đã học".takeIf { settings.backupLearned }
+        ).joinToString(", ")
+
+    private fun setBackup(kind: Int, on: Boolean) {
+        val flags = booleanArrayOf(settings.backupNotes, settings.backupShortcuts, settings.backupLearned)
+        flags[kind] = on
+        if (flags.none { it }) {
+            toast("Luôn phải bật ít nhất một mục.")
+        } else {
+            settings.backupNotes = flags[0]
+            settings.backupShortcuts = flags[1]
+            settings.backupLearned = flags[2]
+        }
+        render()
     }
 
     private fun pickExcludedApps() {
@@ -716,7 +758,7 @@ class SettingsActivity : Activity() {
             REQ_EXPORT -> {
                 val ok = runCatching {
                     contentResolver.openOutputStream(uri)?.use {
-                        it.write(Backup.export(this).toByteArray(Charsets.UTF_8))
+                        it.write(Backup.export(this, settings.backupNotes, settings.backupShortcuts, settings.backupLearned).toByteArray(Charsets.UTF_8))
                     } != null
                 }.getOrDefault(false)
                 toast(if (ok) "Đã xuất tệp sao lưu." else "Không ghi được tệp.")
@@ -725,11 +767,11 @@ class SettingsActivity : Activity() {
                 val text = runCatching {
                     contentResolver.openInputStream(uri)?.use { it.readBytes().toString(Charsets.UTF_8) }
                 }.getOrNull()
-                val result = text?.let { Backup.import(this, it) }
+                val result = text?.let { Backup.import(this, it, settings.backupNotes, settings.backupShortcuts, settings.backupLearned) }
                 if (result == null) {
                     toast("Tệp không đúng định dạng.")
                 } else {
-                    toast("Đã nhập ${result.notes} ghi chú, ${result.shortcuts} gõ tắt, ${result.apps} ứng dụng mới.")
+                    toast("Đã nhập ${result.notes} ghi chú, ${result.shortcuts} gõ tắt, ${result.apps} ứng dụng, ${result.words} từ, ${result.emoji} emoji, ${result.idioms} cụm mới.")
                     render()
                 }
             }

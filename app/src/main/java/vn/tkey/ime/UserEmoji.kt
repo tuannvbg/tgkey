@@ -59,6 +59,22 @@ object UserEmoji {
         return true
     }
 
+    /** Them cac muc chua co (khong de len emoji da chon); tra ve so muc moi. */
+    fun merge(context: Context, incoming: Map<String, String>): Int {
+        init(context)
+        val next = LinkedHashMap(map)
+        var added = 0
+        for ((word, emoji) in incoming) {
+            val k = key(word) ?: continue
+            if (k !in next) {
+                next[k] = emoji
+                added++
+            }
+        }
+        if (added > 0) save(context, next)
+        return added
+    }
+
     fun remove(context: Context, word: String) {
         init(context)
         save(context, map.filterKeys { it != word })

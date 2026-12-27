@@ -30,10 +30,44 @@ class ManageDialogs(private val activity: Activity) {
     private fun dark(): Boolean =
         (activity.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
 
-    private fun ink() = if (dark()) Color.WHITE else 0xFF111114.toInt()
-    private fun muted() = if (dark()) 0xFF98989F.toInt() else 0xFF6C6C70.toInt()
-    private fun accent() = 0xFF4C84FF.toInt()
-    private fun line() = if (dark()) 0xFF5A5A5E.toInt() else 0xFFC7C7CC.toInt()
+    /** Mau theo giao dien ban phim dang chon, nen hop thoai doi mau cung giao dien. */
+    private val pal: Palette = Themes.resolve(KeyboardSettings(activity).themeId, dark())
+
+    private fun withAlpha(color: Int, alpha: Int) = (color and 0x00FFFFFF) or (alpha shl 24)
+
+    private fun panelBg() = pal.bg
+    private fun ink() = pal.ink
+    private fun muted() = withAlpha(pal.ink, 0xA6)
+    private fun accent() = pal.accent
+    private fun line() = withAlpha(pal.ink, 0x59)
+    private fun buttonText(): Int {
+        val c = pal.accent
+        val lum = 0.299 * Color.red(c) + 0.587 * Color.green(c) + 0.114 * Color.blue(c)
+        return if (lum > 160) Color.BLACK else Color.WHITE
+    }
+
+    private fun styledButton(text: String) = Button(activity).apply {
+        this.text = text
+        isAllCaps = false
+        setTextColor(buttonText())
+        background = GradientDrawable().apply {
+            setColor(accent())
+            cornerRadius = dp(10).toFloat()
+        }
+        setPadding(dp(18), dp(8), dp(18), dp(8))
+    }
+
+    /** Ap mau giao dien len mot hop thoai: nen, chu va nut. */
+    private fun style(dialog: AlertDialog) {
+        dialog.window?.setBackgroundDrawable(GradientDrawable().apply {
+            setColor(panelBg())
+            cornerRadius = dp(24).toFloat()
+        })
+        for (which in intArrayOf(AlertDialog.BUTTON_POSITIVE, AlertDialog.BUTTON_NEGATIVE)) {
+            dialog.getButton(which)?.setTextColor(accent())
+        }
+        dialog.findViewById<TextView>(android.R.id.message)?.setTextColor(ink())
+    }
     private fun dp(v: Int): Int = (v * activity.resources.displayMetrics.density).toInt()
     private fun toast(text: String) = Toast.makeText(activity, text, Toast.LENGTH_SHORT).show()
 
@@ -68,6 +102,10 @@ class ManageDialogs(private val activity: Activity) {
         setPadding(dp(10), dp(10), dp(10), dp(10))
         isClickable = true
         setOnClickListener { onTap() }
+    }
+
+    private fun dim(button: Button) {
+        button.alpha = if (button.isEnabled) 1f else 0.4f
     }
 
     private fun spacer(h: Int) = View(activity).apply { layoutParams = LinearLayout.LayoutParams(-1, dp(h)) }
@@ -136,10 +174,12 @@ class ManageDialogs(private val activity: Activity) {
         column.addView(spacer(12))
         column.addView(content)
         scroll.addView(column)
-        return AlertDialog.Builder(activity)
+        val dialog = AlertDialog.Builder(activity)
             .setView(scroll)
             .setPositiveButton("Xong", null)
             .show()
+        style(dialog)
+        return dialog
     }
 
     // ------------------------------------------------------------ emoji rieng
@@ -159,7 +199,7 @@ class ManageDialogs(private val activity: Activity) {
             addView(picks)
         }
         val status = label("Ch\u01B0a ch\u1ECDn emoji", 13f, muted())
-        val save = Button(activity).apply { text = "L\u01B0u"; isEnabled = false; isAllCaps = false }
+        val save = styledButton("L\u01B0u").apply { isEnabled = false }
         val filter = field("T\u00ECm trong danh s\u00E1ch")
 
         lateinit var rows: Rows
@@ -179,6 +219,7 @@ class ManageDialogs(private val activity: Activity) {
         fun updateSave() {
             status.text = if (chosen == null) "Ch\u01B0a ch\u1ECDn emoji" else "\u0110\u00E3 ch\u1ECDn: " + chosen
             save.isEnabled = chosen != null && UserEmoji.key(word.text.toString()) != null
+            dim(save)
         }
 
         fun showPicks() {
@@ -244,6 +285,7 @@ class ManageDialogs(private val activity: Activity) {
         content.addView(filter, LinearLayout.LayoutParams(-1, -2))
         content.addView(spacer(8))
         content.addView(listBox(rows))
+        updateSave()
         refresh()
         showDialog(content, title)
     }
@@ -255,7 +297,7 @@ class ManageDialogs(private val activity: Activity) {
         val title = label("", 22f)
         val input = field("C\u1EE5m m\u1EDBi, t\u1EEB 2 \u0111\u1EBFn 12 t\u1EEB")
         val hint = label("G\u00F5 c\u1EA3 c\u1EE5m, v\u00ED d\u1EE5: m\u01B0a d\u1EA7m th\u1EA5m l\u00E2u", 13f, muted())
-        val add = Button(activity).apply { text = "Th\u00EAm"; isEnabled = false; isAllCaps = false }
+        val add = styledButton("Th\u00EAm").apply { isEnabled = false }
         val filter = field("T\u00ECm trong danh s\u00E1ch")
 
         lateinit var rows: Rows
@@ -284,7 +326,11 @@ class ManageDialogs(private val activity: Activity) {
             toast("\u0110\u00E3 x\u00F3a")
         }
 
-        onChange(input) { add.isEnabled = Idioms.cleanPhrase(input.text.toString()) != null }
+        onChange(input) {
+            add.isEnabled = Idioms.cleanPhrase(input.text.toString()) != null
+            dim(add)
+        }
+        dim(add)
         onChange(filter) { rows.show(entries()) }
         add.setOnClickListener {
             val text = input.text.toString()
@@ -357,7 +403,7 @@ class ManageDialogs(private val activity: Activity) {
     }
 
     fun confirmForgetAll(onDone: () -> Unit) {
-        AlertDialog.Builder(activity)
+        val dialog = AlertDialog.Builder(activity)
             .setMessage("X\u00F3a to\u00E0n b\u1ED9 t\u1EEB v\u00E0 c\u1EB7p t\u1EEB \u0111\u00E3 h\u1ECDc tr\u00EAn m\u00E1y n\u00E0y?")
             .setNegativeButton(android.R.string.cancel, null)
             .setPositiveButton("X\u00F3a") { _, _ ->
@@ -366,5 +412,6 @@ class ManageDialogs(private val activity: Activity) {
                 onDone()
             }
             .show()
+        style(dialog)
     }
 }
