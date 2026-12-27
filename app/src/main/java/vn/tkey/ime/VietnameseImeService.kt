@@ -1,5 +1,9 @@
 package vn.tkey.ime
 
+import android.app.AlertDialog
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
 import android.graphics.Color
@@ -13,6 +17,8 @@ import android.os.SystemClock
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.text.InputType
+import android.widget.EditText
+import android.widget.ScrollView
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
@@ -27,6 +33,7 @@ import android.widget.GridView
 import android.widget.HorizontalScrollView
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.widget.Toast
 import vn.tkey.R
 import vn.tkey.engine.Method
 import vn.tkey.engine.VietnameseEngine
@@ -35,6 +42,9 @@ class VietnameseImeService : InputMethodService() {
 
     private val settings by lazy { KeyboardSettings(this) }
     private val provider by lazy { VietnameseSuggestionProvider(this) }
+    private val shortcuts by lazy { Shortcuts(this) }
+    private val notes by lazy { Notes(this) }
+    private val clips by lazy { Clips(this) }
     private val spell by lazy { VietnameseSpellCorrector(provider) }
     private val ui = Handler(Looper.getMainLooper())
 
@@ -53,6 +63,9 @@ class VietnameseImeService : InputMethodService() {
 
     // emoji: bang emoji (panel), che do tim emoji (search)
     private var emojiPanel = false
+    private var toolsPanel = false
+    private var pendingNoteDelete: String? = null
+    private var lastClip = ""
     private var emojiSearch = false
     private var emojiGroup = 0
     private var searchText = ""
@@ -106,10 +119,13 @@ class VietnameseImeService : InputMethodService() {
 
     override fun onWindowShown() {
         super.onWindowShown()
+        captureClip()
         if (settings.method != method) {
             method = settings.method
             currentInputConnection?.finishComposingText()
             rebuildEngine()
+            setInputView(onCreateInputView())
+        } else if (renderedTheme != settings.theme || renderedNight != isNight()) {
             setInputView(onCreateInputView())
         } else if (!engine.text.isEmpty()) {
             rebuildEngine(keepWord = true)
@@ -130,13 +146,174 @@ class VietnameseImeService : InputMethodService() {
         }
     }
 
+    // ---------------------------------------------------------------- ghi chu, bo nho tam, go tat
+
+    private fun captureClip() {
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager ?: return
+        val text = manager.primaryClip?.takeIf { it.itemCount > 0 }
+            ?.getItemAt(0)?.coerceToText(this)?.toString()?.trim().orEmpty()
+        if (text.isEmpty() || text == lastClip) return
+        lastClip = text
+        clips.add(text)
+    }
+
+    private fun openToolsPanel() {
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        lastWord = ""
+        emojiPanel = false
+        emojiSearch = false
+        toolsPanel = true
+        setInputView(onCreateInputView())
+    }
+
+    private fun closeToolsPanel() {
+        pendingNoteDelete = null
+        toolsPanel = false
+        setInputView(onCreateInputView())
+    }
+
+    private fun insertText(text: String) {
+        val ic = currentInputConnection ?: return
+        tap()
+        ic.commitText(text, 1)
+        lastWord = ""
+        closeToolsPanel()
+    }
+
+    /**
+     * Hop thoai them ghi chu kieu TKey: bam Luu thi luu va giu hop thoai de nhap tiep,
+     * bam Dong moi thoat. Moi lan luu deu bao cho nguoi dung biet.
+     */
+    private fun askNote() {
+        val input = EditText(this).apply { hint = getString(R.string.tools_note_hint) }
+        val dialog = AlertDialog.Builder(this)
+            .setTitle(R.string.tools_note_add)
+            .setView(input)
+            .setPositiveButton(R.string.tools_note_save, null)
+            .setNegativeButton(R.string.tools_note_done, null)
+            .create()
+        dialog.setOnShowListener {
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+                val text = input.text.toString().trim()
+                if (text.isEmpty()) {
+                    toast(getString(R.string.tools_note_empty))
+                    return@setOnClickListener
+                }
+                notes.add(text)
+                toast(getString(R.string.tools_note_saved))
+                input.setText("")
+                setInputView(onCreateInputView())
+            }
+        }
+        dialog.setOnDismissListener { setInputView(onCreateInputView()) }
+        dialog.show()
+    }
+
+    private fun toast(text: String) =
+        Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+
+    private fun buildToolsPanel(): View {
+        val box = LinearLayout(this)
+        box.orientation = LinearLayout.VERTICAL
+        box.setBackgroundColor(boardColor())
+        box.setPadding(dp(3), dp(2), dp(3), dp(4))
+
+        val head = newRow(box)
+        addKey(head, makeKey("ABC", special = true, size = 14f) { closeToolsPanel() }, 1.2f, 44)
+        addKey(head, makeKey(getString(R.string.tools_note_add), special = true, size = 13f) { askNote() }, 1.8f, 44)
+        addKey(head, makeKey(getString(R.string.tools_clear_clips), special = true, size = 13f) {
+            clips.clear()
+            setInputView(onCreateInputView())
+        }, 1.8f, 44)
+
+        pendingNoteDelete?.let { note ->
+            val confirm = newRow(box)
+            addKey(confirm, makeKey(getString(android.R.string.cancel), special = true, size = 14f) {
+                pendingNoteDelete = null
+                setInputView(onCreateInputView())
+            }, 1f)
+            addKey(confirm, makeKey(getString(R.string.confirm_delete_note), special = true, size = 14f) {
+                notes.remove(note)
+                pendingNoteDelete = null
+                toast(getString(R.string.note_deleted))
+                setInputView(onCreateInputView())
+            }, 1f)
+        }
+
+        val scroll = ScrollView(this)
+        val list = LinearLayout(this)
+        list.orientation = LinearLayout.VERTICAL
+        scroll.addView(list)
+
+        fun header(text: String) {
+            list.addView(TextView(this).apply {
+                this.text = text
+                textSize = 12f
+                setTextColor(textColor())
+                setPadding(dp(8), dp(8), dp(8), dp(2))
+            })
+        }
+
+        fun row(text: String, onTap: () -> Unit, onLong: () -> Unit) {
+            list.addView(TextView(this).apply {
+                this.text = text.replace('\n', ' ')
+                textSize = 16f
+                maxLines = 2
+                setTextColor(textColor())
+                setPadding(dp(8), dp(10), dp(8), dp(10))
+                isClickable = true
+                setOnClickListener { onTap() }
+                setOnLongClickListener { onLong(); true }
+            })
+        }
+
+        header(getString(R.string.tools_notes))
+        val saved = notes.all()
+        if (saved.isEmpty()) header(getString(R.string.tools_empty))
+        for (note in saved) {
+            row(note, { insertText(note) }, {
+                pendingNoteDelete = note
+                setInputView(onCreateInputView())
+            })
+        }
+
+        header(getString(R.string.tools_clips))
+        val recent = clips.all()
+        if (recent.isEmpty()) header(getString(R.string.tools_empty))
+        for (clip in recent) {
+            row(clip, { insertText(clip) }, {
+                clips.remove(clip)
+                setInputView(onCreateInputView())
+            })
+        }
+
+        box.addView(scroll, LinearLayout.LayoutParams(-1, 0, 1f))
+        return box
+    }
+
     // ---------------------------------------------------------------- giao dien
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
 
-    private fun isNight(): Boolean =
+    private var renderedTheme: KeyboardTheme? = null
+    private var renderedNight: Boolean? = null
+
+    private fun systemNight(): Boolean =
         (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
+
+    private fun isNight(): Boolean = when (settings.theme) {
+        KeyboardTheme.SYSTEM -> systemNight()
+        KeyboardTheme.DARK -> true
+        else -> false
+    }
+
+    private fun boardColor(): Int = when {
+        settings.theme == KeyboardTheme.BLUE -> 0xFFDCEBFA.toInt()
+        isNight() -> 0xFF1F1F23.toInt()
+        else -> 0xFFE8EAEE.toInt()
+    }
 
     private fun shape(color: Int): GradientDrawable = GradientDrawable().apply {
         setColor(color)
@@ -145,12 +322,14 @@ class VietnameseImeService : InputMethodService() {
 
     private fun keyBackground(special: Boolean): StateListDrawable {
         val night = isNight()
-        val normal = if (special) {
+        val normal = if (settings.theme == KeyboardTheme.BLUE) {
+            if (special) 0xFFB7D3EF.toInt() else 0xFFF5FAFF.toInt()
+        } else if (special) {
             if (night) 0xFF2B2B30.toInt() else 0xFFC9CDD4.toInt()
         } else {
             if (night) 0xFF3A3A40.toInt() else Color.WHITE
         }
-        val pressed = if (night) 0xFF5A5A62.toInt() else 0xFFB4B9C2.toInt()
+        val pressed = if (settings.theme == KeyboardTheme.BLUE) 0xFF99BEE3.toInt() else if (night) 0xFF5A5A62.toInt() else 0xFFB4B9C2.toInt()
         return StateListDrawable().apply {
             addState(intArrayOf(android.R.attr.state_pressed), shape(pressed))
             addState(intArrayOf(), shape(normal))
@@ -293,15 +472,19 @@ class VietnameseImeService : InputMethodService() {
     }
 
     override fun onCreateInputView(): View {
+        renderedTheme = settings.theme
+        renderedNight = isNight()
         letterKeys.clear()
         slots.clear()
         pending.clear()
+
+        if (toolsPanel) return buildToolsPanel()
 
         if (emojiPanel) return buildEmojiPanel()
 
         val box = LinearLayout(this)
         box.orientation = LinearLayout.VERTICAL
-        box.setBackgroundColor(if (isNight()) 0xFF1F1F23.toInt() else 0xFFE8EAEE.toInt())
+        box.setBackgroundColor(boardColor())
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
 
         val strip = newRow(box)
@@ -378,8 +561,9 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
+            addKey(bottom, makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
+            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 2.6f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
@@ -482,6 +666,17 @@ class VietnameseImeService : InputMethodService() {
         val ic = currentInputConnection ?: return
         if (literal || !c.isLetterOrDigit()) {
             val word = engine.text
+            // Go tat: go tu khoa roi bam dau cach hoac dau cau.
+            if (!literal && word.isNotEmpty()) {
+                shortcuts.get(word)?.let { value ->
+                    ic.finishComposingText()
+                    resetWord()
+                    lastWord = word
+                    ic.commitText(value + c, 1)
+                    setInputView(onCreateInputView())
+                    return
+                }
+            }
             ic.finishComposingText()
             if (!literal && c == ' ' && word.length >= 2) {
                 provider.learn(word)
@@ -671,7 +866,7 @@ class VietnameseImeService : InputMethodService() {
     private fun buildEmojiPanel(): View {
         val box = LinearLayout(this)
         box.orientation = LinearLayout.VERTICAL
-        box.setBackgroundColor(if (isNight()) 0xFF1F1F23.toInt() else 0xFFE8EAEE.toInt())
+        box.setBackgroundColor(boardColor())
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
 
         val tabsRow = newRow(box)
@@ -712,7 +907,7 @@ class VietnameseImeService : InputMethodService() {
         box.addView(grid, LinearLayout.LayoutParams(-1, dp(216)))
 
         val tabViews = ArrayList<Pair<Int, TextView>>()
-        val selectedColor = if (isNight()) 0xFF4A4A52.toInt() else 0xFFC9CDD4.toInt()
+        val selectedColor = if (settings.theme == KeyboardTheme.BLUE) 0xFFB7D3EF.toInt() else if (isNight()) 0xFF4A4A52.toInt() else 0xFFC9CDD4.toInt()
 
         fun showGroup() {
             for ((g, tv) in tabViews) {

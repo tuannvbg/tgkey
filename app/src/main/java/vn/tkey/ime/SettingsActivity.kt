@@ -1,14 +1,21 @@
 package vn.tkey.ime
 
 import android.app.Activity
+import android.app.AlertDialog
 import android.os.Bundle
 import android.view.ViewGroup
 import android.widget.LinearLayout
 import android.widget.RadioButton
 import android.widget.RadioGroup
+import android.widget.ArrayAdapter
+import android.widget.AdapterView
+import android.widget.Spinner
+import android.view.View
 import android.widget.ScrollView
 import android.widget.Switch
+import android.widget.EditText
 import android.widget.TextView
+import android.widget.Toast
 import vn.tkey.R
 import vn.tkey.engine.Method
 
@@ -16,6 +23,8 @@ import vn.tkey.engine.Method
 class SettingsActivity : Activity() {
 
     private lateinit var settings: KeyboardSettings
+    private val shortcuts by lazy { Shortcuts(this) }
+    private val notes by lazy { Notes(this) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -30,6 +39,55 @@ class SettingsActivity : Activity() {
 
         box.addView(header(getString(R.string.settings_method)))
         box.addView(methodGroup())
+
+        box.addView(header(getString(R.string.settings_keyboard_theme)))
+        val themes = KeyboardTheme.values()
+        box.addView(Spinner(this).apply {
+            adapter = ArrayAdapter(this@SettingsActivity, android.R.layout.simple_spinner_dropdown_item,
+                listOf(R.string.theme_system, R.string.theme_light, R.string.theme_dark, R.string.theme_blue)
+                    .map { getString(it) })
+            setSelection(settings.theme.ordinal)
+            onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
+                override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
+                    settings.theme = themes[position]
+                }
+                override fun onNothingSelected(parent: AdapterView<*>?) = Unit
+            }
+        })
+
+        box.addView(header(getString(R.string.settings_shortcuts)))
+        box.addView(hint(getString(R.string.settings_shortcuts_hint)))
+        box.addView(action(getString(R.string.settings_shortcuts_edit)) {
+            editText(
+                title = getString(R.string.settings_shortcuts),
+                initial = shortcuts.asText(),
+                hint = "vn=Việt Nam",
+                deletionCount = { next ->
+                    val keys = next.lineSequence().filter { '=' in it && it.substringAfter('=').isNotBlank() }
+                        .map { it.substringBefore('=').trim().lowercase() }.toSet()
+                    shortcuts.all().keys.count { it !in keys }
+                }
+            ) {
+                shortcuts.replaceAll(it)
+                toast(getString(R.string.settings_saved))
+            }
+        })
+
+        box.addView(header(getString(R.string.settings_notes)))
+        box.addView(action(getString(R.string.settings_notes_edit)) {
+            editText(
+                title = getString(R.string.settings_notes),
+                initial = notes.text,
+                hint = getString(R.string.tools_note_hint),
+                deletionCount = { next ->
+                    val remaining = next.lineSequence().map { it.trim() }.filter { it.isNotEmpty() }.toMutableList()
+                    notes.all().count { !remaining.remove(it) }
+                }
+            ) {
+                notes.text = it
+                toast(getString(R.string.settings_saved))
+            }
+        })
 
         box.addView(header(getString(R.string.settings_switches)))
         box.addView(toggle(R.string.settings_english, settings.englishDetection) {
@@ -86,4 +144,51 @@ class SettingsActivity : Activity() {
         textSize = 14f
         setPadding(0, 24, 0, 0)
     }
+
+    private fun action(label: String, onTap: () -> Unit): TextView = TextView(this).apply {
+        text = label
+        textSize = 16f
+        setPadding(0, dp(12), 0, dp(12))
+        isClickable = true
+        setOnClickListener { onTap() }
+    }
+
+    private fun editText(title: String, initial: String, hint: String, deletionCount: (String) -> Int, onSave: (String) -> Unit) {
+        val input = EditText(this).apply {
+            setText(initial)
+            this.hint = hint
+            minLines = 6
+            gravity = android.view.Gravity.TOP
+        }
+        val dialog = AlertDialog.Builder(this)
+            .setTitle(title)
+            .setView(input)
+            .setPositiveButton(R.string.tools_note_save, null)
+            .setNegativeButton(android.R.string.cancel, null)
+            .create()
+        dialog.setOnShowListener {
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+                val next = input.text.toString()
+                val removed = deletionCount(next)
+                if (removed == 0) {
+                    onSave(next)
+                    dialog.dismiss()
+                } else {
+                    AlertDialog.Builder(this)
+                        .setMessage(getString(R.string.confirm_delete_items, removed))
+                        .setNegativeButton(android.R.string.cancel, null)
+                        .setPositiveButton(R.string.confirm_delete) { _, _ ->
+                            onSave(next)
+                            dialog.dismiss()
+                        }.show()
+                }
+            }
+        }
+        dialog.show()
+    }
+
+    private fun toast(text: String) =
+        Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+
+    private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
 }

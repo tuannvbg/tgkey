@@ -13,6 +13,11 @@ class KeyboardSettings(context: Context) {
 
     private val prefs = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
+    internal var theme: KeyboardTheme
+        get() = KeyboardTheme.values().firstOrNull { it.name == prefs.getString("keyboard_theme", null) }
+            ?: KeyboardTheme.SYSTEM
+        set(value) = prefs.edit().putString("keyboard_theme", value.name).apply()
+
     var method: Method
         get() = runCatching {
             // Kieu Microsoft cu tung tach hai muc; gop ve mot.
@@ -49,3 +54,5 @@ class KeyboardSettings(context: Context) {
         const val KEY_UPPER = "upper"
     }
 }
+
+internal enum class KeyboardTheme { SYSTEM, LIGHT, DARK, BLUE }

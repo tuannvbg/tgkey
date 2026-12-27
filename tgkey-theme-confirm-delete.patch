@@ -1,0 +1,287 @@
+--- a/app/src/main/java/vn/tkey/ime/SettingsActivity.kt
++++ b/app/src/main/java/vn/tkey/ime/SettingsActivity.kt
+@@ -7,6 +7,10 @@
+ import android.widget.LinearLayout
+ import android.widget.RadioButton
+ import android.widget.RadioGroup
++import android.widget.ArrayAdapter
++import android.widget.AdapterView
++import android.widget.Spinner
++import android.view.View
+ import android.widget.ScrollView
+ import android.widget.Switch
+ import android.widget.EditText
+@@ -36,13 +40,33 @@
+         box.addView(header(getString(R.string.settings_method)))
+         box.addView(methodGroup())
+ 
++        box.addView(header(getString(R.string.settings_keyboard_theme)))
++        val themes = KeyboardTheme.values()
++        box.addView(Spinner(this).apply {
++            adapter = ArrayAdapter(this@SettingsActivity, android.R.layout.simple_spinner_dropdown_item,
++                listOf(R.string.theme_system, R.string.theme_light, R.string.theme_dark, R.string.theme_blue)
++                    .map { getString(it) })
++            setSelection(settings.theme.ordinal)
++            onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
++                override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
++                    settings.theme = themes[position]
++                }
++                override fun onNothingSelected(parent: AdapterView<*>?) = Unit
++            }
++        })
++
+         box.addView(header(getString(R.string.settings_shortcuts)))
+         box.addView(hint(getString(R.string.settings_shortcuts_hint)))
+         box.addView(action(getString(R.string.settings_shortcuts_edit)) {
+             editText(
+                 title = getString(R.string.settings_shortcuts),
+                 initial = shortcuts.asText(),
+-                hint = "vn=Việt Nam"
++                hint = "vn=Việt Nam",
++                deletionCount = { next ->
++                    val keys = next.lineSequence().filter { '=' in it && it.substringAfter('=').isNotBlank() }
++                        .map { it.substringBefore('=').trim().lowercase() }.toSet()
++                    shortcuts.all().keys.count { it !in keys }
++                }
+             ) {
+                 shortcuts.replaceAll(it)
+                 toast(getString(R.string.settings_saved))
+@@ -54,7 +78,11 @@
+             editText(
+                 title = getString(R.string.settings_notes),
+                 initial = notes.text,
+-                hint = getString(R.string.tools_note_hint)
++                hint = getString(R.string.tools_note_hint),
++                deletionCount = { next ->
++                    val remaining = next.lineSequence().map { it.trim() }.filter { it.isNotEmpty() }.toMutableList()
++                    notes.all().count { !remaining.remove(it) }
++                }
+             ) {
+                 notes.text = it
+                 toast(getString(R.string.settings_saved))
+@@ -125,19 +153,38 @@
+         setOnClickListener { onTap() }
+     }
+ 
+-    private fun editText(title: String, initial: String, hint: String, onSave: (String) -> Unit) {
++    private fun editText(title: String, initial: String, hint: String, deletionCount: (String) -> Int, onSave: (String) -> Unit) {
+         val input = EditText(this).apply {
+             setText(initial)
+             this.hint = hint
+             minLines = 6
+             gravity = android.view.Gravity.TOP
+         }
+-        AlertDialog.Builder(this)
++        val dialog = AlertDialog.Builder(this)
+             .setTitle(title)
+             .setView(input)
+-            .setPositiveButton(android.R.string.ok) { _, _ -> onSave(input.text.toString()) }
++            .setPositiveButton(R.string.tools_note_save, null)
+             .setNegativeButton(android.R.string.cancel, null)
+-            .show()
++            .create()
++        dialog.setOnShowListener {
++            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
++                val next = input.text.toString()
++                val removed = deletionCount(next)
++                if (removed == 0) {
++                    onSave(next)
++                    dialog.dismiss()
++                } else {
++                    AlertDialog.Builder(this)
++                        .setMessage(getString(R.string.confirm_delete_items, removed))
++                        .setNegativeButton(android.R.string.cancel, null)
++                        .setPositiveButton(R.string.confirm_delete) { _, _ ->
++                            onSave(next)
++                            dialog.dismiss()
++                        }.show()
++                }
++            }
++        }
++        dialog.show()
+     }
+ 
+     private fun toast(text: String) =
+--- a/app/src/main/java/vn/tkey/ime/VietnameseImeService.kt
++++ b/app/src/main/java/vn/tkey/ime/VietnameseImeService.kt
+@@ -64,6 +64,7 @@
+     // emoji: bang emoji (panel), che do tim emoji (search)
+     private var emojiPanel = false
+     private var toolsPanel = false
++    private var pendingNoteDelete: String? = null
+     private var lastClip = ""
+     private var emojiSearch = false
+     private var emojiGroup = 0
+@@ -124,6 +125,8 @@
+             currentInputConnection?.finishComposingText()
+             rebuildEngine()
+             setInputView(onCreateInputView())
++        } else if (renderedTheme != settings.theme || renderedNight != isNight()) {
++            setInputView(onCreateInputView())
+         } else if (!engine.text.isEmpty()) {
+             rebuildEngine(keepWord = true)
+         }
+@@ -165,6 +168,7 @@
+     }
+ 
+     private fun closeToolsPanel() {
++        pendingNoteDelete = null
+         toolsPanel = false
+         setInputView(onCreateInputView())
+     }
+@@ -223,6 +227,20 @@
+             setInputView(onCreateInputView())
+         }, 1.8f, 44)
+ 
++        pendingNoteDelete?.let { note ->
++            val confirm = newRow(box)
++            addKey(confirm, makeKey(getString(android.R.string.cancel), special = true, size = 14f) {
++                pendingNoteDelete = null
++                setInputView(onCreateInputView())
++            }, 1f)
++            addKey(confirm, makeKey(getString(R.string.confirm_delete_note), special = true, size = 14f) {
++                notes.remove(note)
++                pendingNoteDelete = null
++                toast(getString(R.string.note_deleted))
++                setInputView(onCreateInputView())
++            }, 1f)
++        }
++
+         val scroll = ScrollView(this)
+         val list = LinearLayout(this)
+         list.orientation = LinearLayout.VERTICAL
+@@ -255,7 +273,7 @@
+         if (saved.isEmpty()) header(getString(R.string.tools_empty))
+         for (note in saved) {
+             row(note, { insertText(note) }, {
+-                notes.remove(note)
++                pendingNoteDelete = note
+                 setInputView(onCreateInputView())
+             })
+         }
+@@ -278,9 +296,24 @@
+ 
+     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
+ 
+-    private fun isNight(): Boolean =
++    private var renderedTheme: KeyboardTheme? = null
++    private var renderedNight: Boolean? = null
++
++    private fun systemNight(): Boolean =
+         (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
+             Configuration.UI_MODE_NIGHT_YES
++
++    private fun isNight(): Boolean = when (settings.theme) {
++        KeyboardTheme.SYSTEM -> systemNight()
++        KeyboardTheme.DARK -> true
++        else -> false
++    }
++
++    private fun boardColor(): Int = when {
++        settings.theme == KeyboardTheme.BLUE -> 0xFFDCEBFA.toInt()
++        isNight() -> 0xFF1F1F23.toInt()
++        else -> 0xFFE8EAEE.toInt()
++    }
+ 
+     private fun shape(color: Int): GradientDrawable = GradientDrawable().apply {
+         setColor(color)
+@@ -289,12 +322,14 @@
+ 
+     private fun keyBackground(special: Boolean): StateListDrawable {
+         val night = isNight()
+-        val normal = if (special) {
++        val normal = if (settings.theme == KeyboardTheme.BLUE) {
++            if (special) 0xFFB7D3EF.toInt() else 0xFFF5FAFF.toInt()
++        } else if (special) {
+             if (night) 0xFF2B2B30.toInt() else 0xFFC9CDD4.toInt()
+         } else {
+             if (night) 0xFF3A3A40.toInt() else Color.WHITE
+         }
+-        val pressed = if (night) 0xFF5A5A62.toInt() else 0xFFB4B9C2.toInt()
++        val pressed = if (settings.theme == KeyboardTheme.BLUE) 0xFF99BEE3.toInt() else if (night) 0xFF5A5A62.toInt() else 0xFFB4B9C2.toInt()
+         return StateListDrawable().apply {
+             addState(intArrayOf(android.R.attr.state_pressed), shape(pressed))
+             addState(intArrayOf(), shape(normal))
+@@ -437,6 +472,8 @@
+     }
+ 
+     override fun onCreateInputView(): View {
++        renderedTheme = settings.theme
++        renderedNight = isNight()
+         letterKeys.clear()
+         slots.clear()
+         pending.clear()
+@@ -447,7 +484,7 @@
+ 
+         val box = LinearLayout(this)
+         box.orientation = LinearLayout.VERTICAL
+-        box.setBackgroundColor(if (isNight()) 0xFF1F1F23.toInt() else 0xFFE8EAEE.toInt())
++        box.setBackgroundColor(boardColor())
+         box.setPadding(dp(3), dp(2), dp(3), dp(4))
+ 
+         val strip = newRow(box)
+@@ -829,7 +866,7 @@
+     private fun buildEmojiPanel(): View {
+         val box = LinearLayout(this)
+         box.orientation = LinearLayout.VERTICAL
+-        box.setBackgroundColor(if (isNight()) 0xFF1F1F23.toInt() else 0xFFE8EAEE.toInt())
++        box.setBackgroundColor(boardColor())
+         box.setPadding(dp(3), dp(2), dp(3), dp(4))
+ 
+         val tabsRow = newRow(box)
+@@ -870,7 +907,7 @@
+         box.addView(grid, LinearLayout.LayoutParams(-1, dp(216)))
+ 
+         val tabViews = ArrayList<Pair<Int, TextView>>()
+-        val selectedColor = if (isNight()) 0xFF4A4A52.toInt() else 0xFFC9CDD4.toInt()
++        val selectedColor = if (settings.theme == KeyboardTheme.BLUE) 0xFFB7D3EF.toInt() else if (isNight()) 0xFF4A4A52.toInt() else 0xFFC9CDD4.toInt()
+ 
+         fun showGroup() {
+             for ((g, tv) in tabViews) {
+--- a/app/src/main/java/vn/tkey/ime/KeyboardSettings.kt
++++ b/app/src/main/java/vn/tkey/ime/KeyboardSettings.kt
+@@ -12,6 +12,11 @@
+ class KeyboardSettings(context: Context) {
+ 
+     private val prefs = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
++
++    internal var theme: KeyboardTheme
++        get() = KeyboardTheme.values().firstOrNull { it.name == prefs.getString("keyboard_theme", null) }
++            ?: KeyboardTheme.SYSTEM
++        set(value) = prefs.edit().putString("keyboard_theme", value.name).apply()
+ 
+     var method: Method
+         get() = runCatching {
+@@ -49,3 +54,5 @@
+         const val KEY_UPPER = "upper"
+     }
+ }
++
++internal enum class KeyboardTheme { SYSTEM, LIGHT, DARK, BLUE }
+--- a/app/src/main/java/vn/tkey/ime/Shortcuts.kt
++++ b/app/src/main/java/vn/tkey/ime/Shortcuts.kt
+@@ -57,7 +57,7 @@
+     }
+ 
+     fun remove(note: String) {
+-        text = all().filterNot { it == note }.joinToString("\n")
++        text = all().toMutableList().apply { remove(note) }.joinToString("\n")
+     }
+ 
+     companion object {
+--- a/app/src/main/res/values/strings.xml
++++ b/app/src/main/res/values/strings.xml
+@@ -33,4 +33,13 @@
+     <string name="tools_note_saved">Đã lưu ghi chú. Nhập tiếp hoặc bấm Đóng.</string>
+     <string name="tools_note_empty">Ghi chú đang trống.</string>
+     <string name="settings_saved">Đã lưu thay đổi.</string>
++    <string name="settings_keyboard_theme">Giao diện bàn phím</string>
++    <string name="theme_system">Theo hệ thống</string>
++    <string name="theme_light">Sáng</string>
++    <string name="theme_dark">Tối</string>
++    <string name="theme_blue">Xanh dương</string>
++    <string name="confirm_delete_items">Lưu thay đổi sẽ xóa %1$d mục. Anh có muốn xóa không?</string>
++    <string name="confirm_delete">Xóa</string>
++    <string name="confirm_delete_note">Xóa ghi chú này?</string>
++    <string name="note_deleted">Đã xóa ghi chú.</string>
+ </resources>
