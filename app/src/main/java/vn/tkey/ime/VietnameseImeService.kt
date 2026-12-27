@@ -10,6 +10,7 @@ import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.Button
 import android.widget.LinearLayout
+import vn.tkey.R
 import vn.tkey.engine.Method
 import vn.tkey.engine.VietnameseEngine
 

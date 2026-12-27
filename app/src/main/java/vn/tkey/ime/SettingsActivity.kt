@@ -9,6 +9,7 @@ import android.widget.RadioGroup
 import android.widget.ScrollView
 import android.widget.Switch
 import android.widget.TextView
+import vn.tkey.R
 import vn.tkey.engine.Method
 
 /** Man hinh Cai dat toi gian, khong phu thuoc thu vien ngoai. */

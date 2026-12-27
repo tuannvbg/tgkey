@@ -50,7 +50,7 @@ object EnglishDetector {
         "kid", "body", "information", "back", "parent", "face", "others", "level",
         "office", "door", "health", "person", "art", "war", "history", "party",
         "result", "change", "morning", "reason", "research", "girl", "guy", "moment",
-        "air", "teacher", "force", "education"
+        "air", "teacher", "force", "education",
         "test", "time", "year", "day", "way", "thing", "world", "life", "hand", "part",
         "child", "woman", "place", "group", "problem", "never", "ever", "even", "every",
         "very", "well", "still", "own", "same", "few", "both", "between", "through",

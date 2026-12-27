@@ -54,6 +54,30 @@ class VietnameseSuggestionProvider(context: Context) {
         return counts
     }
 
+    /** Tu da co trong tu dien chua, xet ca dang co dau va khong dau. */
+    fun contains(word: String): Boolean {
+        val key = normalize(word)
+        return words.any { normalize(it) == key }
+    }
+
+    /** Cac tu cung phan goc khi bo dau: "nguoi" -> ["người"]. */
+    fun sameBase(word: String): List<String> {
+        val key = normalize(word)
+        return words.filter { normalize(it) == key }.take(8)
+    }
+
+    /** Cac tu chi khac mot ky tu so voi [word]. */
+    fun nearMisses(word: String, maxDistance: Int = 1): List<String> {
+        if (maxDistance < 1) return emptyList()
+        val key = normalize(word)
+        return words.asSequence()
+            .filter { kotlin.math.abs(it.length - word.length) <= 1 }
+            .filter { normalize(it) != key }
+            .filter { vn.tkey.ime.VietnameseSpellCorrector.withinDistanceOne(normalize(it), key) }
+            .take(8)
+            .toList()
+    }
+
     fun learn(word: String) {
         if (word.isBlank()) return
         val key = "word:" + normalize(word)
