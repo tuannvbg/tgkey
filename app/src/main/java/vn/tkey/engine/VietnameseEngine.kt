@@ -111,7 +111,9 @@ private data class Snapshot(
     val upper: List<Boolean>,
     val mods: Map<Int, Modifier>,
     val tone: Tone?,
-    val toneIndex: Int?
+    val toneIndex: Int?,
+    val raw: String = "",
+    val kept: Boolean = false
 )
 
 /**
@@ -147,6 +149,9 @@ class VietnameseEngine(
     /** Chuoi phim goc cua tu dang go, dung de nhan dien tieng Anh. */
     private val rawKeys = StringBuilder()
 
+    /** Tu dang bi giu nguyen vi nhan ra la tieng Anh. */
+    private var rawKept = false
+
     val text: String get() = render()
 
     /** Vi tri dat dau thanh trong tu dang go, null neu khong co dau. */
@@ -167,7 +172,14 @@ class VietnameseEngine(
         forceAccept = false
         val before = snapshot()
         history.addLast(before)
+        val previousRaw = rawKeys.toString()
         rawKeys.append(key)
+
+        if (englishDetection && rawKept && releaseEnglishHold(previousRaw, key)) {
+            rawKept = false
+            return render()
+        }
+
         val result = applyKey(key)
 
         val keepRaw = englishDetection && EnglishDetector.shouldKeepRaw(
@@ -180,11 +192,53 @@ class VietnameseEngine(
 
         if (keepRaw) {
             rebuildFromRaw()
+            rawKept = true
         } else if (!valid) {
             restore(before)
             append(key.lowercaseChar(), key.isUpperCase())
         }
         return render()
+    }
+
+    /** Go lai cac phim goc nhu tieng Viet; tra ve null neu khong ra am tiet hop le. */
+    private fun vietnameseFromRaw(raw: String): VietnameseEngine? {
+        val replay = VietnameseEngine(spec.method, validate, englishDetection = false)
+        for (c in raw) replay.feed(c)
+        val text = replay.render()
+        if (text.isEmpty()) return null
+        if (validate && !SyllableValidator.isAcceptable(text)) return null
+        return replay
+    }
+
+    /**
+     * Tu dang giu nguyen vi la tieng Anh, nhung phim moi cho thay day la tieng Viet:
+     * - hown, howf: tu moi khong con la tu tieng Anh nua -> go lai thanh hơn, hờ.
+     * - howw: bam w lan hai sau mot tu tieng Anh -> hơ.
+     * Tra ve true neu da chuyen sang tieng Viet.
+     */
+    private fun releaseEnglishHold(previousRaw: String, key: Char): Boolean {
+        if (spec.standaloneW && key.lowercaseChar() == 'w' &&
+            previousRaw.lastOrNull()?.lowercaseChar() == 'w'
+        ) {
+            val replay = vietnameseFromRaw(previousRaw)
+            if (replay != null) {
+                restore(replay.snapshot())
+                rawKeys.setLength(0)
+                rawKeys.append(previousRaw)
+                return true
+            }
+        }
+        val raw = previousRaw + key
+        val replay = vietnameseFromRaw(raw) ?: return false
+        val stillEnglish = EnglishDetector.shouldKeepRaw(
+            raw = raw,
+            vietnamese = replay.render(),
+            toneKeys = spec.toneKeys.keys,
+            letterKeys = spec.letterRules.map { it.key }.toSet()
+        )
+        if (stillEnglish) return false
+        restore(replay.snapshot())
+        return true
     }
 
     private fun applyKey(key: Char): String {
@@ -210,7 +264,7 @@ class VietnameseEngine(
                 return render()
             }
             // Telex: w có thể thêm móc sau phụ âm cuối, nếu tạo được âm tiết hợp lệ.
-            if (bases.lastOrNull() in listOf('c', 'm', 'n', 'p', 't', 'g', 'h')) {
+            if (tone == null && bases.lastOrNull() in listOf('c', 'm', 'n', 'p', 't', 'g', 'h')) {
                 val beforeHorn = snapshot()
                 val target = bases.indexOfLast { it in "aeiouy" }
                 if (target >= 0 && mods[target] == null) {
@@ -248,6 +302,9 @@ class VietnameseEngine(
     fun undo(): String? {
         val prev = history.removeLastOrNull() ?: return null
         restore(prev)
+        rawKeys.setLength(0)
+        rawKeys.append(prev.raw)
+        rawKept = prev.kept
         return render()
     }
 
@@ -256,6 +313,7 @@ class VietnameseEngine(
         tone = null; toneIndex = null
         history.clear()
         rawKeys.clear()
+        rawKept = false
     }
 
     private fun applyTone(pressed: Tone, low: Char, isUpper: Boolean) {
@@ -331,7 +389,8 @@ class VietnameseEngine(
         return sb.toString()
     }
 
-    private fun snapshot() = Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex)
+    private fun snapshot() =
+        Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex, rawKeys.toString(), rawKept)
 
     private fun restore(s: Snapshot) {
         bases.clear(); bases.addAll(s.bases)

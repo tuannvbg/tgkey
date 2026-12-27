@@ -120,6 +120,16 @@ class FullEngineTest {
         assertEquals("two", type(Method.TELEX, "twwo"))
     }
 
+    @Test fun telexGoLaiSauKhiGiuTiengAnh() {
+        assertEquals("how", type(Method.TELEX, "how"))
+        assertEquals("hơn", type(Method.TELEX, "hown"))
+        assertEquals("hơ", type(Method.TELEX, "howw"))
+        assertEquals("hơn", type(Method.TELEX, "howwn"))
+        assertEquals("hờ", type(Method.TELEX, "howf"))
+        assertEquals("show", type(Method.TELEX, "show"))
+        assertEquals("software", type(Method.TELEX, "software"))
+    }
+
     @Test fun telexWHaiLanRaChuW() {
         assertEquals("tư", type(Method.TELEX, "tw"))
         assertEquals("tw", type(Method.TELEX, "tww"))
