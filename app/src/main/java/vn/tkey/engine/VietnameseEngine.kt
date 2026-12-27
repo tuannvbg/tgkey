@@ -209,6 +209,24 @@ class VietnameseEngine(
                 forceAccept = true
                 return render()
             }
+            // Telex: w có thể thêm móc sau phụ âm cuối, nếu tạo được âm tiết hợp lệ.
+            if (bases.lastOrNull() in listOf('c', 'm', 'n', 'p', 't', 'g', 'h')) {
+                val beforeHorn = snapshot()
+                val target = bases.indexOfLast { it in "aeiouy" }
+                if (target >= 0 && mods[target] == null) {
+                    val base = bases[target]
+                    val modifier = spec.letterRules.firstOrNull { it.key == 'w' && it.onBase == base }?.modifier
+                    if (modifier != null) {
+                        mods[target] = modifier
+                        if (base == 'o' && target > 0 && bases[target - 1] == 'u' && mods[target - 1] == null) {
+                            mods[target - 1] = Modifier.HORN
+                        }
+                        if (tone != null) TonePlacer.place(bases, mods)?.let { toneIndex = it }
+                        if (SyllableValidator.isValid(render())) return render()
+                        restore(beforeHorn)
+                    }
+                }
+            }
             bases.add('\u01B0')
             upper.add(isUpper)
             replaceTone()

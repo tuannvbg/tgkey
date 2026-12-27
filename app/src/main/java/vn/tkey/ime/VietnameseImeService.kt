@@ -17,6 +17,9 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
 import android.view.inputmethod.EditorInfo
+import android.widget.AdapterView
+import android.widget.ArrayAdapter
+import android.widget.Spinner
 import android.widget.AbsListView
 import android.widget.BaseAdapter
 import android.widget.GridView
@@ -659,6 +662,18 @@ class VietnameseImeService : InputMethodService() {
         tabsRow.addView(scroll, LinearLayout.LayoutParams(0, dp(50), 6f))
         addKey(tabsRow, backspaceKey(), 1.3f, 44)
 
+        val prefs = getSharedPreferences("tgkey_emoji", MODE_PRIVATE)
+        var rows = prefs.getInt("grid_rows", 6).coerceIn(3, 6)
+        val rowPicker = Spinner(this).apply {
+            contentDescription = "Số hàng emoji"
+            adapter = ArrayAdapter(this@VietnameseImeService, android.R.layout.simple_spinner_item,
+                (3..6).map { "$it hàng emoji" }).apply {
+                setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+            }
+            setSelection(rows - 3)
+        }
+        box.addView(rowPicker, LinearLayout.LayoutParams(-1, dp(36)))
+
         val note = TextView(this)
         note.gravity = Gravity.CENTER
         note.textSize = 15f
@@ -680,6 +695,7 @@ class VietnameseImeService : InputMethodService() {
             for ((g, tv) in tabViews) {
                 tv.background = if (g == emojiGroup) shape(selectedColor) else null
             }
+            grid.numColumns = rows + 2
             val list = emojiList()
             val empty = list.isEmpty()
             note.visibility = if (empty) View.VISIBLE else View.GONE
@@ -691,7 +707,7 @@ class VietnameseImeService : InputMethodService() {
                     else -> "Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji"
                 }
             } else {
-                grid.adapter = EmojiAdapter(list)
+                grid.adapter = EmojiAdapter(list, rows)
                 grid.setSelection(0)
             }
         }
@@ -717,19 +733,29 @@ class VietnameseImeService : InputMethodService() {
         grid.setOnItemClickListener { _, _, position, _ ->
             emojiList().getOrNull(position)?.let { commitEmoji(it) }
         }
+        rowPicker.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
+            override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
+                val next = position + 3
+                if (rows == next) return
+                rows = next
+                prefs.edit().putInt("grid_rows", rows).apply()
+                showGroup()
+            }
+            override fun onNothingSelected(parent: AdapterView<*>?) = Unit
+        }
         showGroup()
         return box
     }
 
-    private inner class EmojiAdapter(private val data: List<String>) : BaseAdapter() {
+    private inner class EmojiAdapter(private val data: List<String>, private val rows: Int) : BaseAdapter() {
         override fun getCount(): Int = data.size
         override fun getItem(position: Int): Any = data[position]
         override fun getItemId(position: Int): Long = position.toLong()
         override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
             val tv = (convertView as? TextView) ?: TextView(this@VietnameseImeService).apply {
                 gravity = Gravity.CENTER
-                textSize = 24f
-                layoutParams = AbsListView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(42))
+                textSize = (42 - rows * 3).toFloat()
+                layoutParams = AbsListView.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(216) / rows)
             }
             tv.text = data[position]
             return tv

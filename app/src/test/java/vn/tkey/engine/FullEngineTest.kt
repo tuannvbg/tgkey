@@ -113,6 +113,13 @@ class FullEngineTest {
         assertEquals("bấc", type(Method.TELEX, "baacs"))
     }
 
+    @Test fun telexWMocSauPhuAmCuoi() {
+        assertEquals("hơn", type(Method.TELEX, "honw"))
+        assertEquals("hơn", type(Method.TELEX, "hown"))
+        assertEquals("trường", type(Method.TELEX, "truongwf"))
+        assertEquals("two", type(Method.TELEX, "twwo"))
+    }
+
     @Test fun telexWHaiLanRaChuW() {
         assertEquals("tư", type(Method.TELEX, "tw"))
         assertEquals("tw", type(Method.TELEX, "tww"))
