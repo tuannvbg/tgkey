@@ -107,7 +107,8 @@ private data class Snapshot(
     val tone: Tone?,
     val toneIndex: Int?,
     val raw: String = "",
-    val kept: Boolean = false
+    val kept: Boolean = false,
+    val auto: Set<Int> = emptySet()
 )
 
 /**
@@ -124,7 +125,9 @@ private data class Snapshot(
 class VietnameseEngine(
     method: Method,
     private val validate: Boolean = true,
-    private val englishDetection: Boolean = true
+    private val englishDetection: Boolean = true,
+    /** Tu dong dong mu (thu nghiem): ie, ye thanh iê, yê va uou thanh ươu. */
+    private val autoMarks: Boolean = false
 ) {
 
     private val spec: MethodSpec = RuleTables.of(method)
@@ -139,6 +142,9 @@ class VietnameseEngine(
     private var forceAccept = false
 
     private val history = ArrayDeque<Snapshot>()
+
+    /** Chi so cac dau do chinh bo may tu dong dong; phim dau go sau do duoc coi la dau cua nguoi go. */
+    private val auto = HashSet<Int>()
 
     /** Chuoi phim goc cua tu dang go, dung de nhan dien tieng Anh. */
     private val rawKeys = StringBuilder()
@@ -196,7 +202,7 @@ class VietnameseEngine(
 
     /** Go lai cac phim goc nhu tieng Viet; tra ve null neu khong ra am tiet hop le. */
     private fun vietnameseFromRaw(raw: String): VietnameseEngine? {
-        val replay = VietnameseEngine(spec.method, validate, englishDetection = false)
+        val replay = VietnameseEngine(spec.method, validate, englishDetection = false, autoMarks = autoMarks)
         for (c in raw) replay.feed(c)
         val text = replay.render()
         if (text.isEmpty()) return null
@@ -246,6 +252,11 @@ class VietnameseEngine(
         }
 
         if (spec.standaloneW && low == 'w') return applyW(isUpper)
+
+        if (autoMarks && applyAutoMark(low, isUpper)) {
+            replaceTone()
+            return render()
+        }
 
         if (applyLetterRule(low, isUpper)) {
             replaceTone()
@@ -319,6 +330,32 @@ class VietnameseEngine(
         return render()
     }
 
+    /**
+     * Tu dong dong mu: ie, ye thanh iê, yê (tieng, viec) va uou thanh ươu (ruou).
+     * Dau tu dong duoc nho trong [auto]; neu nguoi go tu bam phim dau thi dau do duoc giu nguyen.
+     */
+    private fun applyAutoMark(low: Char, isUpper: Boolean): Boolean {
+        val last = bases.lastOrNull() ?: return false
+        val idx = bases.lastIndex
+        if (low == 'e' && (last == 'i' || last == 'y') && !mods.containsKey(idx)) {
+            append(low, isUpper)
+            mods[idx + 1] = Modifier.CIRCUMFLEX
+            auto.add(idx + 1)
+            return true
+        }
+        if (low == 'u' && last == 'o' && idx >= 1 && bases[idx - 1] == 'u' &&
+            !mods.containsKey(idx) && !mods.containsKey(idx - 1)
+        ) {
+            append(low, isUpper)
+            mods[idx] = Modifier.HORN
+            mods[idx - 1] = Modifier.HORN
+            auto.add(idx)
+            auto.add(idx - 1)
+            return true
+        }
+        return false
+    }
+
     /** Go them chu sau khi da co dau thanh: dat lai dau cho dung vi tri (hoafn -> hoàn). */
     private fun replaceTone() {
         if (tone == null) return
@@ -341,6 +378,7 @@ class VietnameseEngine(
         history.clear()
         rawKeys.clear()
         rawKept = false
+        auto.clear()
     }
 
     private fun applyTone(pressed: Tone, low: Char, isUpper: Boolean) {
@@ -382,6 +420,8 @@ class VietnameseEngine(
             ?: return false
 
         if (mods[idx] == rule.modifier) {
+            // Dau do bo may tu dong: phim nay la dau chinh nguoi go, giu nguyen, khong chen them chu.
+            if (auto.remove(idx)) return true
             append(low, isUpper)
             return true
         }
@@ -398,6 +438,7 @@ class VietnameseEngine(
     private fun rebuildFromRaw() {
         bases.clear(); upper.clear(); mods.clear()
         tone = null; toneIndex = null
+        auto.clear()
         for (c in rawKeys) append(c.lowercaseChar(), c.isUpperCase())
     }
 
@@ -419,13 +460,14 @@ class VietnameseEngine(
     }
 
     private fun snapshot() =
-        Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex, rawKeys.toString(), rawKept)
+        Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex, rawKeys.toString(), rawKept, HashSet(auto))
 
     private fun restore(s: Snapshot) {
         bases.clear(); bases.addAll(s.bases)
         upper.clear(); upper.addAll(s.upper)
         mods.clear(); mods.putAll(s.mods)
         tone = s.tone; toneIndex = s.toneIndex
+        auto.clear(); auto.addAll(s.auto)
     }
 }
 

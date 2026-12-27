@@ -44,6 +44,7 @@ class TypingLessonActivity : Activity() {
 
     private lateinit var settings: KeyboardSettings
     private lateinit var startMethod: Method
+    private var startAuto = false
     private lateinit var field: EditText
     private lateinit var progress: TextView
     private lateinit var good: TextView
@@ -95,6 +96,8 @@ class TypingLessonActivity : Activity() {
         actionBar?.hide()
         settings = KeyboardSettings(this)
         startMethod = settings.method
+        startAuto = settings.autoMarks
+        settings.autoMarks = false
         vni = startMethod == Method.VNI
         settings.method = if (vni) Method.VNI else Method.TELEX
 
@@ -125,7 +128,7 @@ class TypingLessonActivity : Activity() {
         tabs.addView(tabVni, LinearLayout.LayoutParams(-2, -2))
         column.addView(tabs, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12); bottomMargin = dp(8) })
 
-        column.addView(text("Bài học dùng kiểu gõ chuẩn: TGKey tự đặt Kiểu gõ thành Telex hoặc VNI theo tab bạn chọn, và trả lại khi bạn thoát.", 13f, muted()))
+        column.addView(text("Bài học dùng kiểu gõ chuẩn: TGKey tự đặt Kiểu gõ thành Telex hoặc VNI theo tab bạn chọn và tắt Tự đóng mũ, rồi trả lại khi bạn thoát.", 13f, muted()))
 
         val current = Settings.Secure.getString(contentResolver, Settings.Secure.DEFAULT_INPUT_METHOD)
         if (current?.startsWith(packageName) != true) {
@@ -215,6 +218,7 @@ class TypingLessonActivity : Activity() {
 
     override fun onDestroy() {
         settings.method = startMethod
+        settings.autoMarks = startAuto
         super.onDestroy()
     }
 

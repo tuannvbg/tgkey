@@ -95,6 +95,9 @@ class VietnameseImeService : InputMethodService() {
     // emoji: bang emoji (panel), che do tim emoji (search)
     private var emojiPanel = false
     private var ctrlOn = false
+    private var engineAuto = false
+    private var statusView: TextView? = null
+    private val hideStatus = Runnable { statusView?.visibility = View.INVISIBLE }
     private var ctrlKey: TextView? = null
     private var renderedRows = ""
     private var toolMode = TOOL_NONE
@@ -177,7 +180,8 @@ class VietnameseImeService : InputMethodService() {
     override fun onWindowShown() {
         super.onWindowShown()
         captureClip()
-        if (settings.method != method) {
+        flashStatus()
+        if (settings.method != method || engineAuto != settings.autoMarks) {
             method = settings.method
             currentInputConnection?.finishComposingText()
             rebuildEngine()
@@ -940,6 +944,26 @@ class VietnameseImeService : InputMethodService() {
         repeatTask = null
     }
 
+    private fun statusText(): String {
+        if (settings.englishMode) return "Ti\u1EBFng Anh (EN)"
+        val name = when (method) {
+            Method.TELEX -> "Telex"
+            Method.TELEX_SMART -> "Telex Smart"
+            Method.VNI -> "VNI"
+            Method.MICROSOFT -> "Microsoft"
+        }
+        return "Ki\u1EC3u g\u00F5: " + name + if (settings.autoMarks) " + t\u1EF1 \u0111\u00F3ng m\u0169" else ""
+    }
+
+    /** Hien dong bao kieu go vai giay roi an (khong doi chieu cao ban phim). */
+    private fun flashStatus() {
+        val view = statusView ?: return
+        view.text = statusText()
+        view.visibility = View.VISIBLE
+        ui.removeCallbacks(hideStatus)
+        ui.postDelayed(hideStatus, 2500)
+    }
+
     private fun languageKey(): TextView {
         val english = settings.englishMode
         val key = makeKey(if (english) "EN" else "VI", special = true, size = 14f) {
@@ -965,7 +989,7 @@ class VietnameseImeService : InputMethodService() {
                     lastWord = ""
                     method = Method.values()[item.itemId]
                     settings.method = method
-                    settings.englishMode = false
+                    if (settings.pickSwitchesToVi) settings.englishMode = false
                     rebuildEngine()
                     setInputView(onCreateInputView())
                     true
@@ -1015,6 +1039,19 @@ class VietnameseImeService : InputMethodService() {
         box.orientation = LinearLayout.VERTICAL
         box.setBackgroundColor(boardColor())
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
+
+        statusView = null
+        if (settings.typingStatus && toolsInput == null && !emojiSearch) {
+            val status = TextView(this)
+            status.textSize = 11f
+            status.setTextColor(textColor())
+            status.alpha = 0.65f
+            status.maxLines = 1
+            status.setPadding(dp(10), 0, dp(10), 0)
+            status.visibility = View.INVISIBLE
+            box.addView(status, LinearLayout.LayoutParams(-1, dp(14)))
+            statusView = status
+        }
 
         val strip = newRow(box)
         if (toolsInput != null) {
@@ -1115,6 +1152,7 @@ class VietnameseImeService : InputMethodService() {
         }
 
         updateSuggestions()
+        flashStatus()
         return wrapOneHand(box)
     }
 
@@ -1359,10 +1397,12 @@ class VietnameseImeService : InputMethodService() {
 
     private fun rebuildEngine(keepWord: Boolean = false) {
         val word = if (keepWord) engine.text else ""
+        engineAuto = settings.autoMarks
         engine = VietnameseEngine(
             method,
             validate = settings.validation,
-            englishDetection = settings.englishDetection
+            englishDetection = settings.englishDetection,
+            autoMarks = engineAuto
         )
         if (word.isNotEmpty()) {
             for (c in word) engine.feed(c)

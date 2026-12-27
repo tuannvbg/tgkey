@@ -270,6 +270,17 @@ class SettingsActivity : Activity() {
         return row(title, subtitle, toggle) { toggle.isChecked = !toggle.isChecked }
     }
 
+    private fun outlineButton(label: String, onTap: () -> Unit): TextView = TextView(this).apply {
+        text = label
+        textSize = 15f
+        gravity = Gravity.CENTER
+        setTextColor(accent())
+        setPadding(dp(20), dp(10), dp(20), dp(10))
+        background = rounded(Color.TRANSPARENT, dp(24), stroke = accent())
+        isClickable = true
+        setOnClickListener { onTap() }
+    }
+
     private fun segmented(options: List<String>, selected: Int, onSelect: (Int) -> Unit): LinearLayout =
         LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -364,6 +375,7 @@ class SettingsActivity : Activity() {
             setPadding(dp(12), dp(12), dp(12), dp(12))
             addView(segmented(labels, current) { index ->
                 settings.method = methods[index]
+                if (settings.pickSwitchesToVi) settings.englishMode = false
                 render()
             })
             addView(TextView(this@SettingsActivity).apply {
@@ -391,6 +403,15 @@ class SettingsActivity : Activity() {
             },
             toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
                 settings.vibrate = it
+            },
+            toggleRow("Báo kiểu gõ trên bàn phím", "Dòng nhỏ phía trên thanh gợi ý cho biết đang dùng kiểu gõ nào", settings.typingStatus) {
+                settings.typingStatus = it
+            },
+            toggleRow("Chọn kiểu gõ thì chuyển sang tiếng Việt", "Khi đổi kiểu gõ, tự về chế độ VI nếu đang ở EN", settings.pickSwitchesToVi) {
+                settings.pickSwitchesToVi = it
+            },
+            toggleRow("Tự đóng mũ (thử nghiệm)", "ie, ye tự thành iê, yê và uou thành ươu (tiếng, việc, rượu). Dấu bạn tự gõ không bao giờ bị đổi. Chưa xử lý uô/ươ. Không hợp để viết không dấu.", settings.autoMarks) {
+                settings.autoMarks = it
             },
             toggleRow("Gợi ý emoji", "Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn", settings.emojiHints) {
                 settings.emojiHints = it
@@ -449,6 +470,27 @@ class SettingsActivity : Activity() {
         addCard(sizeBox, handBox)
         content.addView(footnote("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây."))
 
+        addCard(LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(14), dp(16), dp(16))
+            addView(TextView(this@SettingsActivity).apply {
+                text = "\u26A0 Chưa biết gõ Telex hoặc VNI? Bạn không nên thử tính năng Tự đóng mũ vì nó làm hỏng cách gõ chuẩn và dễ gây rối. Hãy học gõ chuẩn trước."
+                textSize = 15f
+                setTextColor(0xFFFF9F8A.toInt())
+            })
+            addView(outlineButton("Vào học gõ chuẩn") {
+                startActivity(Intent(this@SettingsActivity, TypingLessonActivity::class.java))
+            }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
+            addView(TextView(this@SettingsActivity).apply {
+                text = "Đây là thử nghiệm của TGKey. Dù bạn đã gõ Telex hay VNI rất giỏi, vẫn mời vào trải nghiệm: cùng một chữ mà bớt phím phải bấm. Nếu chưa hài lòng, hãy góp ý cho TGKey nhé!"
+                textSize = 13f
+                setTextColor(muted())
+                setPadding(0, dp(14), 0, 0)
+            })
+            addView(outlineButton("Gửi góp ý") {
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey/issues")))
+            }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
+        })
         content.addView(footnote(getString(R.string.settings_note)))
     }
 

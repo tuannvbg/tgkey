@@ -87,4 +87,7 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] "Ngôn ngữ theo ứng dụng": mỗi ứng dụng nhớ VI hoặc EN riêng
 - [ ] Công tắc "Nút cài đặt trên dải gợi ý"
 - [ ] Nhãn "Kiểu gõ: Telex" ngắn trên dải gợi ý khi mới mở bàn phím (tùy chọn)
-- [ ] Cài đặt kiểu TKey: "Tự chuyển Anh/Việt", "Đặt dấu hoà/hòa", "Trả lại phím khi sai", "Khi chọn kiểu gõ", "Báo kiểu gõ trên bàn phím", "Tự đóng mũ (thử nghiệm)"
+- [x] Cài đặt kiểu TKey đã có: "Khi chọn kiểu gõ" (chuyển sang tiếng Việt), "Báo kiểu gõ trên bàn phím", "Tự đóng mũ (thử nghiệm)" với ie/ye/uou, khối cảnh báo + "Vào học gõ chuẩn" + "Gửi góp ý" (đã viết, chờ build và thử)
+- [ ] Tự đóng mũ phần uô/ươ (cần bảng từ: cuộc, được, xuống, xương và dấu thanh đổi lựa chọn)
+- [ ] "Phòng gõ thử" (chấm điểm 100, đo chữ mỗi phút)
+- [ ] "Tự chuyển Anh/Việt", "Đặt dấu hoà/hòa", "Trả lại phím khi sai" (TGKey đang có "Kiểm tra âm tiết" làm phần gần giống)

@@ -75,6 +75,21 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("phrase_hints", true)
         set(value) = prefs.edit().putBoolean("phrase_hints", value).apply()
 
+    /** Tu dong dong mu (thu nghiem): ie, ye, uou. */
+    var autoMarks: Boolean
+        get() = prefs.getBoolean("auto_marks", false)
+        set(value) = prefs.edit().putBoolean("auto_marks", value).apply()
+
+    /** Dong nho bao kieu go tren ban phim. */
+    var typingStatus: Boolean
+        get() = prefs.getBoolean("typing_status", true)
+        set(value) = prefs.edit().putBoolean("typing_status", value).apply()
+
+    /** Chon kieu go thi chuyen sang tieng Viet. */
+    var pickSwitchesToVi: Boolean
+        get() = prefs.getBoolean("pick_switches_vi", true)
+        set(value) = prefs.edit().putBoolean("pick_switches_vi", value).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()
