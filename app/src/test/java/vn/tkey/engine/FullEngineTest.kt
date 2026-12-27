@@ -146,7 +146,7 @@ class FullEngineTest {
         assertEquals("hoàn", type(Method.TELEX_SMART, "hoafn"))
         assertEquals("cả", type(Method.TELEX_SMART, "car"))
         assertEquals("how", type(Method.TELEX_SMART, "how"))
-        assertEquals("hown", type(Method.TELEX, "hown").takeIf { false } ?: type(Method.TELEX, "hown"))
+        assertEquals("hơn", type(Method.TELEX, "hown"))
     }
 
     @Test fun telexWTrenNguyenAmPhiaTruoc() {
