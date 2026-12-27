@@ -491,6 +491,9 @@ class VietnameseImeService : InputMethodService() {
         if (emojiSearch) {
             buildSearchStrip(strip)
         } else {
+        val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
+        notesKey.contentDescription = getString(R.string.tools_notes)
+        strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
         for (i in 0 until 3) {
             val tv = TextView(this)
             tv.gravity = Gravity.CENTER
@@ -508,6 +511,8 @@ class VietnameseImeService : InputMethodService() {
         gear.textSize = 20f
         gear.setTextColor(textColor())
         gear.isClickable = true
+        gear.isFocusable = true
+        gear.contentDescription = getString(R.string.settings_title)
         gear.setOnClickListener {
             currentInputConnection?.finishComposingText()
             resetWord()
@@ -515,7 +520,7 @@ class VietnameseImeService : InputMethodService() {
             open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             startActivity(open)
         }
-        strip.addView(gear, LinearLayout.LayoutParams(0, dp(40), 0.5f))
+        strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
 
         val digits = newRow(box)
@@ -561,9 +566,8 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
-            addKey(bottom, makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 2.6f)
+            addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {

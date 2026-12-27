@@ -3,6 +3,10 @@ package vn.tkey.ime
 import android.app.Activity
 import android.app.AlertDialog
 import android.os.Bundle
+import android.content.res.Configuration
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.util.TypedValue
 import android.view.ViewGroup
 import android.widget.LinearLayout
 import android.widget.RadioButton
@@ -31,16 +35,15 @@ class SettingsActivity : Activity() {
         settings = KeyboardSettings(this)
         title = getString(R.string.settings_title)
 
-        val box = LinearLayout(this).apply {
+        val page = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            val pad = (24 * resources.displayMetrics.density).toInt()
-            setPadding(pad, pad, pad, pad)
+            setPadding(dp(16), dp(12), dp(16), dp(24))
         }
+        var box = section(page, R.string.settings_method)
 
-        box.addView(header(getString(R.string.settings_method)))
         box.addView(methodGroup())
 
-        box.addView(header(getString(R.string.settings_keyboard_theme)))
+        box = section(page, R.string.settings_keyboard_theme)
         val themes = KeyboardTheme.values()
         box.addView(Spinner(this).apply {
             adapter = ArrayAdapter(this@SettingsActivity, android.R.layout.simple_spinner_dropdown_item,
@@ -55,7 +58,7 @@ class SettingsActivity : Activity() {
             }
         })
 
-        box.addView(header(getString(R.string.settings_shortcuts)))
+        box = section(page, R.string.settings_shortcuts)
         box.addView(hint(getString(R.string.settings_shortcuts_hint)))
         box.addView(action(getString(R.string.settings_shortcuts_edit)) {
             editText(
@@ -73,7 +76,7 @@ class SettingsActivity : Activity() {
             }
         })
 
-        box.addView(header(getString(R.string.settings_notes)))
+        box = section(page, R.string.settings_notes)
         box.addView(action(getString(R.string.settings_notes_edit)) {
             editText(
                 title = getString(R.string.settings_notes),
@@ -89,7 +92,7 @@ class SettingsActivity : Activity() {
             }
         })
 
-        box.addView(header(getString(R.string.settings_switches)))
+        box = section(page, R.string.settings_switches)
         box.addView(toggle(R.string.settings_english, settings.englishDetection) {
             settings.englishDetection = it
         })
@@ -102,7 +105,11 @@ class SettingsActivity : Activity() {
 
         box.addView(hint(getString(R.string.settings_note)))
 
-        setContentView(ScrollView(this).apply { addView(box) })
+        setContentView(ScrollView(this).apply {
+            isFillViewport = true
+            setBackgroundColor(if (dark()) 0xFF101522.toInt() else 0xFFF0F4FA.toInt())
+            addView(page)
+        })
     }
 
     private fun methodGroup(): RadioGroup {
@@ -129,25 +136,52 @@ class SettingsActivity : Activity() {
         Switch(this).apply {
             setText(labelRes)
             isChecked = checked
-            setPadding(0, 16, 0, 16)
+            minHeight = dp(48)
+            setPadding(0, dp(8), 0, dp(8))
             setOnCheckedChangeListener { _, value -> onChange(value) }
         }
 
-    private fun header(text: String): TextView = TextView(this).apply {
-        this.text = text
-        textSize = 18f
-        setPadding(0, 24, 0, 8)
+    private fun dark(): Boolean =
+        (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
+
+    private fun accent(): Int = if (dark()) 0xFFB2CAFF.toInt() else 0xFF244D98.toInt()
+
+    private fun section(page: LinearLayout, title: Int): LinearLayout = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        setPadding(dp(16), dp(12), dp(16), dp(12))
+        background = GradientDrawable().apply {
+            cornerRadius = dp(18).toFloat()
+            setColor(if (dark()) 0xFF1E293B.toInt() else 0xFFFFFFFF.toInt())
+            setStroke(dp(1), if (dark()) 0xFF334155.toInt() else 0xFFDBE4F0.toInt())
+        }
+        addView(TextView(this@SettingsActivity).apply {
+            setText(title)
+            textSize = 17f
+            setTypeface(typeface, Typeface.BOLD)
+            setTextColor(accent())
+            setPadding(0, 0, 0, dp(8))
+        })
+        page.addView(this, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(12) })
     }
 
     private fun hint(text: String): TextView = TextView(this).apply {
         this.text = text
         textSize = 14f
-        setPadding(0, 24, 0, 0)
+        setPadding(0, dp(6), 0, dp(6))
     }
 
     private fun action(label: String, onTap: () -> Unit): TextView = TextView(this).apply {
-        text = label
+        text = "$label  ›"
         textSize = 16f
+        setTextColor(accent())
+        setTypeface(typeface, Typeface.BOLD)
+        minHeight = dp(48)
+        gravity = android.view.Gravity.CENTER_VERTICAL
+        val ripple = TypedValue()
+        if (this@SettingsActivity.theme.resolveAttribute(android.R.attr.selectableItemBackground, ripple, true) && ripple.resourceId != 0) {
+            setBackgroundResource(ripple.resourceId)
+        }
+        isFocusable = true
         setPadding(0, dp(12), 0, dp(12))
         isClickable = true
         setOnClickListener { onTap() }
