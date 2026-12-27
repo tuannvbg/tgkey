@@ -9,11 +9,12 @@ class SyllableValidatorTest {
     private val valid = listOf(
         "việt", "trường", "người", "quá", "thủy", "quyển", "nghiêng", "khuỷu",
         "chuyện", "đẹp", "tiếng", "máy", "tính", "khoẻ", "thuở", "xoong",
-        "giường", "giếng", "quyết", "chuyển", "hoặc", "huê", "quê", "ăn", "ông", "ương"
+        "giường", "giếng", "quyết", "chuyển", "hoặc", "huê", "quê", "ăn", "ông", "ương",
+        "ký", "kỳ", "kỹ", "gì", "gìn", "quân", "quần", "quỳnh", "quý", "bấc", "bậc", "yếm"
     )
 
     private val invalid = listOf(
-        "smart", "hello", "and", "as", "fjs", "ngy", "cê", "kư", "qun", "xyz"
+        "smart", "hello", "and", "as", "fjs", "ngy", "cê", "kư", "qun", "xyz", "cy", "gy"
     )
 
     @Test fun nhanDienAmTietHopLe() {

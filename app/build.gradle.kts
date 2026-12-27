@@ -15,6 +15,16 @@ android {
         versionName = "0.1"
     }
 
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("tgkey-debug.p12")
+            storePassword = "tgkeydebug"
+            keyAlias = "tgkey"
+            keyPassword = "tgkeydebug"
+            storeType = "pkcs12"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false

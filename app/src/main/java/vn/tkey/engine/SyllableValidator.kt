@@ -37,7 +37,8 @@ object SyllableValidator {
         "up", "ut", "uy", "uya", "uych", "uy\u00ean", "uy\u00eat", "uynh", "uyt", "uyu",
         "\u01b0", "\u01b0a", "\u01b0c", "\u01b0i", "\u01b0m", "\u01b0n", "\u01b0ng", "\u01b0t", "\u01b0u",
         "\u01b0\u01a1c", "\u01b0\u01a1i", "\u01b0\u01a1m", "\u01b0\u01a1n", "\u01b0\u01a1ng", "\u01b0\u01a1p", "\u01b0\u01a1t", "\u01b0\u01a1u",
-        "y", "y\u00ean", "y\u00eat", "y\u00eau"
+        "y", "y\u00ean", "y\u00eat", "y\u00eau", "y\u00eam",
+        "\u00e2c", "u\u00each", "u\u00eanh"
     )
 
     /** Van ket thuc bang cac am nay chi nhan thanh sac hoac nang. */
@@ -47,12 +48,9 @@ object SyllableValidator {
         val plain = stripTone(word)
         if (plain.isEmpty()) return false
         val (initial, rhyme0) = split(plain)
-        if (rhyme0.isEmpty()) return false
-
-        val rhyme = if (initial == "gi" && rhyme0.startsWith("\u00ea")) "i$rhyme0" else rhyme0
-        if (rhyme !in RHYMES) return false
-        if (!initialCompatible(initial, rhyme)) return false
-        return true
+        if (rhyme0.isEmpty() && initial != "gi") return false
+        if (rhymeCandidates(initial, rhyme0).none { it in RHYMES }) return false
+        return initialCompatible(initial, rhyme0)
     }
 
     /**
@@ -65,10 +63,21 @@ object SyllableValidator {
         val plain = stripTone(word)
         if (plain.isEmpty()) return true
         val (initial, rhyme0) = split(plain)
-        val rhyme = if (initial == "gi" && rhyme0.startsWith("\u00ea")) "i$rhyme0" else rhyme0
-        if (rhyme.isEmpty()) return true
-        if (!initialCompatible(initial, rhyme)) return false
-        return RHYMES.any { it.length > rhyme.length && it.startsWith(rhyme) }
+        if (rhyme0.isEmpty()) return true
+        if (!initialCompatible(initial, rhyme0)) return false
+        return rhymeCandidates(initial, rhyme0).any { c ->
+            RHYMES.any { it.length > c.length && it.startsWith(c) }
+        }
+    }
+
+    /**
+     * "gi" co the la phu am gi (gia, giu) hoac g + i (gi, gin, ginh).
+     * "qu" + y la u + y (quy, quynh, quyet).
+     */
+    private fun rhymeCandidates(initial: String, rhyme0: String): List<String> = when {
+        initial == "gi" -> listOf(rhyme0, "i$rhyme0")
+        initial == "qu" && rhyme0.startsWith("y") -> listOf(rhyme0, "u$rhyme0")
+        else -> listOf(rhyme0)
     }
 
     /** Kiem tra them rang buoc thanh dieu voi van ket thuc bang p, t, c, ch. */
@@ -83,16 +92,17 @@ object SyllableValidator {
     }
 
     private fun initialCompatible(initial: String, rhyme: String): Boolean {
+        if (rhyme.isEmpty()) return true
         val first = rhyme[0]
         val front = first == 'i' || first == 'e' || first == '\u00ea'
         return when (initial) {
-            "k" -> front
-            "c" -> !front
-            "g" -> !front
+            "k" -> front || first == 'y'
+            "c" -> !front && first != 'y'
+            "g" -> !front && first != 'y'
             "gh" -> front
             "ng" -> !front && first != 'y'
             "ngh" -> front
-            "qu" -> first in "ae\u00eaioy\u01a1"
+            "qu" -> first in "ae\u00eaioy\u01a1\u00e2\u0103"
             else -> true
         }
     }
