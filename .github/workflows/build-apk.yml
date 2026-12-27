@@ -30,11 +30,24 @@ jobs:
           fi
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
 
+      - name: Read key alias from keystore
+        env:
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          keytool -list -v -keystore "$RUNNER_TEMP/release.jks" -storetype PKCS12 -storepass:env KS_PASS > "$RUNNER_TEMP/ks.txt"
+          ALIAS=$(grep -m1 -E "^(Alias name|Tên bí danh):" "$RUNNER_TEMP/ks.txt" | cut -d: -f2- | xargs)
+          if [ -z "$ALIAS" ]; then
+            echo "Khong doc duoc alias trong keystore"
+            grep -iE "entry|alias" "$RUNNER_TEMP/ks.txt" || true
+            exit 1
+          fi
+          echo "KEY_ALIAS=$ALIAS" >> "$GITHUB_ENV"
+          echo "Da tim thay khoa, so ky tu alias: ${#ALIAS}"
+
       - name: Build signed release APK
         env:
           KEYSTORE_FILE: ${{ runner.temp }}/release.jks
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: gradle assembleRelease --no-daemon
 
