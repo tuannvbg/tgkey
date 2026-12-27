@@ -334,6 +334,21 @@ class SettingsActivity : Activity() {
             }
         )
 
+        content.addView(caption("Thử bàn phím"))
+        addCard(LinearLayout(this).apply {
+            setPadding(dp(12), dp(12), dp(12), dp(12))
+            addView(EditText(this@SettingsActivity).apply {
+                hint = "Chạm vào đây, chọn TGKey bằng nút đổi bàn phím rồi gõ"
+                textSize = 17f
+                minLines = 2
+                gravity = Gravity.TOP
+                setTextColor(ink())
+                setHintTextColor(muted())
+                background = rounded(segmentBg(), dp(12))
+                setPadding(dp(14), dp(12), dp(14), dp(12))
+            }, LinearLayout.LayoutParams(-1, -2))
+        })
+
         content.addView(caption("Kiểu gõ"))
         val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT)
         val labels = listOf("Telex", "Smart", "VNI", "Microsoft")
@@ -359,6 +374,12 @@ class SettingsActivity : Activity() {
             })
         }
         addCard(box)
+
+        addCard(
+            row("Học gõ tiếng Việt", "Luyện Telex hoặc VNI qua 19 dòng ngắn", chevron()) {
+                startActivity(Intent(this, TypingLessonActivity::class.java))
+            }
+        )
 
         content.addView(caption("Tiện ích"))
         addCard(

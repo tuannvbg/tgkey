@@ -46,7 +46,8 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 ## 4. Việc nặng (làm sau cùng)
 
 - [ ] Tự sửa lỗi gõ trượt phím và mô hình chạm. Tham khảo `TapModel.kt`, `SuggestLM.kt`, `SuggestNN.kt` (cần mô hình dữ liệu lớn)
-- [ ] Bài tập gõ Telex/VNI và phòng thử "tự đóng dấu". Tham khảo `TypingLessonScreen.kt`, `SmartRoomScreen.kt`
+- [x] Bài tập gõ Telex/VNI (19 dòng) và ô "Thử bàn phím" ở đầu Cài đặt: `TypingLessonActivity.kt` (đã viết, chờ build và thử)
+- [ ] Phòng thử "tự đóng dấu" (SmartRoomScreen)
 - [ ] Đa ngôn ngữ giao diện (TKey có 15 ngôn ngữ)
 - [ ] Hiệu ứng lễ hội, pháo hoa, âm phím. Tham khảo `Festivals.kt`, `SeasonalEffect.kt`, `Haptics.kt`
 
@@ -86,3 +87,4 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] "Ngôn ngữ theo ứng dụng": mỗi ứng dụng nhớ VI hoặc EN riêng
 - [ ] Công tắc "Nút cài đặt trên dải gợi ý"
 - [ ] Nhãn "Kiểu gõ: Telex" ngắn trên dải gợi ý khi mới mở bàn phím (tùy chọn)
+- [ ] Cài đặt kiểu TKey: "Tự chuyển Anh/Việt", "Đặt dấu hoà/hòa", "Trả lại phím khi sai", "Khi chọn kiểu gõ", "Báo kiểu gõ trên bàn phím", "Tự đóng mũ (thử nghiệm)"
