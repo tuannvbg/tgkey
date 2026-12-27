@@ -6,6 +6,10 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
 import android.content.res.Configuration
+import android.animation.Keyframe
+import android.animation.ObjectAnimator
+import android.animation.PropertyValuesHolder
+import android.animation.ValueAnimator
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -29,6 +33,7 @@ import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
+import android.view.animation.LinearInterpolator
 import android.view.inputmethod.EditorInfo
 import android.widget.AdapterView
 import android.widget.ArrayAdapter
@@ -118,6 +123,7 @@ class VietnameseImeService : InputMethodService() {
     private val slots = ArrayList<TextView>()
     private val pending = ArrayList<String>()
     private val pendingKind = ArrayList<Int>()
+    private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
     private val recent = ArrayList<String>()
 
     override fun onCreate() {
@@ -995,6 +1001,8 @@ class VietnameseImeService : InputMethodService() {
         renderedNight = systemNight()
         renderedRows = rowsKey()
         letterKeys.clear()
+        for (anim in slotAnims) anim?.cancel()
+        slotAnims.fill(null)
         slots.clear()
         clearPending()
 
@@ -1021,7 +1029,7 @@ class VietnameseImeService : InputMethodService() {
             tv.gravity = Gravity.CENTER
             tv.textSize = 17f
             tv.maxLines = 1
-            tv.ellipsize = TextUtils.TruncateAt.END
+            tv.setHorizontallyScrolling(true)
             tv.setTextColor(textColor())
             tv.isClickable = true
             tv.setOnClickListener { pickSuggestion(i) }
@@ -1147,12 +1155,12 @@ class VietnameseImeService : InputMethodService() {
         if (settings.emojiHints) emojiFor(recent)?.let { addPending(it, KIND_EMOJI) }
         if (settings.phraseHints && recent.isNotEmpty()) {
             for (rest in Idioms.rest(recent, 2)) {
-                if (pending.size < 3 && rest !in pending) addPending(rest, KIND_PHRASE)
+                if (textCount() < 2 && rest !in pending) addPending(rest, KIND_PHRASE)
             }
         }
         if (lastWord.isNotEmpty()) {
             for (next in provider.nextWord(lastWord)) {
-                if (pending.size < 3 && next !in pending) addPending(next, KIND_WORD)
+                if (textCount() < 2 && next !in pending) addPending(next, KIND_WORD)
             }
         }
     }
@@ -1170,17 +1178,80 @@ class VietnameseImeService : InputMethodService() {
                 for (s in provider.suggest(word)) if (s !in pending) addPending(s, KIND_WORD)
                 if (settings.emojiHints) {
                     val emoji = EmojiHints.lookup(word.lowercase())
-                    if (emoji != null && drawable(emoji)) {
-                        while (pending.size > 2) {
-                            pending.removeAt(pending.lastIndex)
-                            pendingKind.removeAt(pendingKind.lastIndex)
-                        }
-                        addPending(emoji, KIND_EMOJI)
-                    }
+                    if (emoji != null && drawable(emoji)) addPending(emoji, KIND_EMOJI)
                 }
             }
         }
-        for (i in slots.indices) slots[i].text = pending.getOrNull(i) ?: ""
+        if (toolMode == TOOL_NONE) layoutCells()
+        renderSlots()
+    }
+
+    private fun textCount(): Int = pendingKind.count { it != KIND_EMOJI }
+
+    /** Kieu Laban Key: hai o chu (tu hoac cum), mot o emoji; thieu o nao thi o con lai gian ra. */
+    private fun layoutCells() {
+        val texts = ArrayList<Pair<String, Int>>()
+        var emoji: String? = null
+        for (i in pending.indices) {
+            if (pendingKind[i] == KIND_EMOJI) {
+                if (emoji == null) emoji = pending[i]
+            } else {
+                texts.add(pending[i] to pendingKind[i])
+            }
+        }
+        clearPending()
+        for (i in 0 until 2) {
+            val item = texts.getOrNull(i)
+            addPending(item?.first ?: "", item?.second ?: KIND_WORD)
+        }
+        addPending(emoji ?: "", KIND_EMOJI)
+    }
+
+    private fun renderSlots() {
+        val laban = toolMode == TOOL_NONE
+        for (i in slots.indices) {
+            val tv = slots[i]
+            val text = pending.getOrNull(i) ?: ""
+            val emojiCell = laban && i == 2
+            tv.visibility = if (text.isEmpty()) View.GONE else View.VISIBLE
+            tv.textSize = if (emojiCell) 22f else 17f
+            (tv.layoutParams as? LinearLayout.LayoutParams)?.weight = if (emojiCell) 0.5f else 1f
+            if (tv.text.toString() != text) tv.text = text
+            startPing(tv, i)
+        }
+    }
+
+    /** Chu dai: troi tu trai sang phai, dung mot luc, roi troi nguoc lai. */
+    private fun startPing(tv: TextView, index: Int) {
+        slotAnims[index]?.cancel()
+        slotAnims[index] = null
+        tv.scrollTo(0, 0)
+        tv.gravity = Gravity.CENTER
+        if (tv.visibility != View.VISIBLE) return
+        val shown = tv.text.toString()
+        tv.post {
+            if (tv.text.toString() != shown || slotAnims[index] != null) return@post
+            val room = tv.width - tv.paddingLeft - tv.paddingRight
+            val overflow = (tv.paint.measureText(shown) - room).toInt()
+            if (room <= 0 || overflow <= dp(6)) return@post
+            tv.gravity = Gravity.CENTER_VERTICAL or Gravity.START
+            val anim = ObjectAnimator.ofPropertyValuesHolder(
+                tv,
+                PropertyValuesHolder.ofKeyframe(
+                    "scrollX",
+                    Keyframe.ofInt(0f, 0),
+                    Keyframe.ofInt(0.15f, 0),
+                    Keyframe.ofInt(0.5f, overflow),
+                    Keyframe.ofInt(0.65f, overflow),
+                    Keyframe.ofInt(1f, 0)
+                )
+            )
+            anim.duration = overflow * 45L + 2600L
+            anim.repeatCount = ValueAnimator.INFINITE
+            anim.interpolator = LinearInterpolator()
+            slotAnims[index] = anim
+            anim.start()
+        }
     }
 
     /** Van ban dang chon: cac kieu chu khac; ket thuc bang "=" sau phep tinh: ket qua (tu TKey). */
@@ -1191,7 +1262,7 @@ class VietnameseImeService : InputMethodService() {
             if (selected.length > 2000) return false
             val options = TextTools.options(selected)
             if (options.isEmpty()) return false
-            pending.addAll(options)
+            for (option in options) addPending(option, KIND_WORD)
             toolMode = TOOL_TEXT
             return true
         }
@@ -1199,13 +1270,13 @@ class VietnameseImeService : InputMethodService() {
         if (!before.endsWith("=")) return false
         val outcome = Calc.outcome(before, true) ?: return false
         if (outcome.problem != null || outcome.answers.isEmpty()) return false
-        pending.addAll(outcome.answers)
+        for (answer in outcome.answers) addPending(answer, KIND_WORD)
         toolMode = TOOL_CALC
         return true
     }
 
     private fun pickSuggestion(index: Int) {
-        val word = pending.getOrNull(index) ?: return
+        val word = pending.getOrNull(index)?.takeIf { it.isNotEmpty() } ?: return
         val ic = currentInputConnection ?: return
         tap()
         if (toolMode == TOOL_CALC) {
