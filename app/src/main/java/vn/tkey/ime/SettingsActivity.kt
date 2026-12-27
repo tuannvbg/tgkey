@@ -2,197 +2,523 @@ package vn.tkey.ime
 
 import android.app.Activity
 import android.app.AlertDialog
-import android.os.Bundle
+import android.content.Intent
 import android.content.res.Configuration
+import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
+import android.net.Uri
+import android.os.Bundle
+import android.provider.Settings
 import android.util.TypedValue
-import android.view.ViewGroup
-import android.widget.LinearLayout
-import android.widget.RadioButton
-import android.widget.RadioGroup
-import android.widget.ArrayAdapter
-import android.widget.AdapterView
-import android.widget.Spinner
+import android.view.Gravity
 import android.view.View
+import android.view.inputmethod.InputMethodManager
+import android.widget.EditText
+import android.widget.FrameLayout
+import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.Switch
-import android.widget.EditText
 import android.widget.TextView
 import android.widget.Toast
 import vn.tkey.R
 import vn.tkey.engine.Method
 
-/** Man hinh Cai dat toi gian, khong phu thuoc thu vien ngoai. */
+/** Man hinh Cai dat: the bo goc, thanh dieu huong 4 tab, khong phu thuoc thu vien ngoai. */
+@Suppress("DEPRECATION")
 class SettingsActivity : Activity() {
 
     private lateinit var settings: KeyboardSettings
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
 
+    private lateinit var content: LinearLayout
+    private lateinit var nav: LinearLayout
+    private var tab = 0
+
+    private val tabTitles = listOf("Kiểu gõ", "Giao diện", "Gõ tắt", "Giới thiệu")
+    private val tabGlyphs = listOf("\u2328", "\u25D0", "\u270E", "\u24D8")
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         settings = KeyboardSettings(this)
         title = getString(R.string.settings_title)
+        actionBar?.hide()
+        tab = savedInstanceState?.getInt("tab") ?: 0
 
-        val page = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(dp(16), dp(12), dp(16), dp(24))
-        }
-        var box = section(page, R.string.settings_method)
+        val root = FrameLayout(this)
+        root.setBackgroundColor(bg())
 
-        box.addView(methodGroup())
-
-        box = section(page, R.string.settings_keyboard_theme)
-        val themes = KeyboardTheme.values()
-        box.addView(Spinner(this).apply {
-            adapter = ArrayAdapter(this@SettingsActivity, android.R.layout.simple_spinner_dropdown_item,
-                listOf(R.string.theme_system, R.string.theme_light, R.string.theme_dark, R.string.theme_blue)
-                    .map { getString(it) })
-            setSelection(settings.theme.ordinal)
-            onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
-                override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
-                    settings.theme = themes[position]
-                }
-                override fun onNothingSelected(parent: AdapterView<*>?) = Unit
-            }
-        })
-
-        box = section(page, R.string.settings_shortcuts)
-        box.addView(hint(getString(R.string.settings_shortcuts_hint)))
-        box.addView(action(getString(R.string.settings_shortcuts_edit)) {
-            editText(
-                title = getString(R.string.settings_shortcuts),
-                initial = shortcuts.asText(),
-                hint = "vn=Việt Nam",
-                deletionCount = { next ->
-                    val keys = next.lineSequence().filter { '=' in it && it.substringAfter('=').isNotBlank() }
-                        .map { it.substringBefore('=').trim().lowercase() }.toSet()
-                    shortcuts.all().keys.count { it !in keys }
-                }
-            ) {
-                shortcuts.replaceAll(it)
-                toast(getString(R.string.settings_saved))
-            }
-        })
-
-        box = section(page, R.string.settings_notes)
-        box.addView(action(getString(R.string.settings_notes_edit)) {
-            editText(
-                title = getString(R.string.settings_notes),
-                initial = notes.text,
-                hint = getString(R.string.tools_note_hint),
-                deletionCount = { next ->
-                    val remaining = next.lineSequence().map { it.trim() }.filter { it.isNotEmpty() }.toMutableList()
-                    notes.all().count { !remaining.remove(it) }
-                }
-            ) {
-                notes.text = it
-                toast(getString(R.string.settings_saved))
-            }
-        })
-
-        box = section(page, R.string.settings_switches)
-        box.addView(toggle(R.string.settings_english, settings.englishDetection) {
-            settings.englishDetection = it
-        })
-        box.addView(toggle(R.string.settings_validate, settings.validation) {
-            settings.validation = it
-        })
-        box.addView(toggle(R.string.settings_vibrate, settings.vibrate) {
-            settings.vibrate = it
-        })
-
-        box.addView(hint(getString(R.string.settings_note)))
-
-        setContentView(ScrollView(this).apply {
+        val scroll = ScrollView(this).apply {
             isFillViewport = true
-            setBackgroundColor(if (dark()) 0xFF101522.toInt() else 0xFFF0F4FA.toInt())
-            addView(page)
-        })
-    }
+            clipToPadding = false
+            setPadding(0, 0, 0, dp(110))
+        }
+        content = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(8), dp(16), dp(16))
+        }
+        scroll.addView(content)
+        root.addView(scroll, FrameLayout.LayoutParams(-1, -1))
 
-    private fun methodGroup(): RadioGroup {
-        val group = RadioGroup(this)
-        val options = listOf(
-            Method.TELEX to getString(R.string.method_telex),
-            Method.TELEX_SMART to getString(R.string.method_telex_smart),
-            Method.VNI to getString(R.string.method_vni),
-            Method.MICROSOFT to getString(R.string.method_microsoft)
-        )
-        options.forEachIndexed { index, (method, label) ->
-            val button = RadioButton(this).apply {
-                id = index + 1000
-                text = label
-                isChecked = settings.method == method
-                setOnCheckedChangeListener { _, checked -> if (checked) settings.method = method }
+        nav = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER
+            setPadding(dp(6), dp(6), dp(6), dp(6))
+            background = rounded(card(), dp(34), stroke = line())
+            elevation = dp(8).toFloat()
+        }
+        root.addView(
+            nav,
+            FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL).apply {
+                bottomMargin = dp(20)
             }
-            group.addView(button)
+        )
+
+        root.setOnApplyWindowInsetsListener { v, insets ->
+            v.setPadding(0, insets.systemWindowInsetTop, 0, insets.systemWindowInsetBottom)
+            insets
         }
-        return group
+        window.statusBarColor = bg()
+        window.decorView.systemUiVisibility =
+            if (dark()) 0 else View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
+        setContentView(root)
     }
 
-    private fun toggle(labelRes: Int, checked: Boolean, onChange: (Boolean) -> Unit): Switch =
-        Switch(this).apply {
-            setText(labelRes)
-            isChecked = checked
-            minHeight = dp(48)
-            setPadding(0, dp(8), 0, dp(8))
-            setOnCheckedChangeListener { _, value -> onChange(value) }
-        }
+    override fun onResume() {
+        super.onResume()
+        render()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putInt("tab", tab)
+    }
+
+    // ---------------------------------------------------------------- mau sac
 
     private fun dark(): Boolean =
         (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
 
-    private fun accent(): Int = if (dark()) 0xFFB2CAFF.toInt() else 0xFF244D98.toInt()
+    private fun bg() = if (dark()) 0xFF000000.toInt() else 0xFFF2F2F7.toInt()
+    private fun card() = if (dark()) 0xFF1C1C1E.toInt() else Color.WHITE
+    private fun ink() = if (dark()) Color.WHITE else 0xFF111114.toInt()
+    private fun muted() = if (dark()) 0xFF98989F.toInt() else 0xFF6C6C70.toInt()
+    private fun line() = if (dark()) 0xFF38383A.toInt() else 0xFFE5E5EA.toInt()
+    private fun accent() = 0xFF4C84FF.toInt()
+    private fun segmentBg() = if (dark()) 0xFF2C2C2E.toInt() else 0xFFE9E9EE.toInt()
 
-    private fun section(page: LinearLayout, title: Int): LinearLayout = LinearLayout(this).apply {
-        orientation = LinearLayout.VERTICAL
-        setPadding(dp(16), dp(12), dp(16), dp(12))
-        background = GradientDrawable().apply {
-            cornerRadius = dp(18).toFloat()
-            setColor(if (dark()) 0xFF1E293B.toInt() else 0xFFFFFFFF.toInt())
-            setStroke(dp(1), if (dark()) 0xFF334155.toInt() else 0xFFDBE4F0.toInt())
+    private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
+
+    private fun rounded(color: Int, radius: Int, stroke: Int? = null): GradientDrawable =
+        GradientDrawable().apply {
+            setColor(color)
+            cornerRadius = radius.toFloat()
+            if (stroke != null) setStroke(dp(1), stroke)
         }
-        addView(TextView(this@SettingsActivity).apply {
-            setText(title)
-            textSize = 17f
-            setTypeface(typeface, Typeface.BOLD)
+
+    // ---------------------------------------------------------------- khung trang
+
+    private fun render() {
+        content.removeAllViews()
+        content.addView(TextView(this).apply {
+            text = "\u2039  Quay lại"
+            textSize = 16f
             setTextColor(accent())
-            setPadding(0, 0, 0, dp(8))
+            gravity = Gravity.CENTER_VERTICAL
+            minHeight = dp(44)
+            isClickable = true
+            setOnClickListener { finish() }
         })
-        page.addView(this, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(12) })
-    }
+        content.addView(TextView(this).apply {
+            text = if (tab == 0) "TGKey" else if (tab == 2) "Gõ tắt & ghi chú" else tabTitles[tab]
+            textSize = 34f
+            setTypeface(typeface, Typeface.BOLD)
+            setTextColor(ink())
+            setPadding(dp(4), dp(4), 0, dp(8))
+        })
 
-    private fun hint(text: String): TextView = TextView(this).apply {
-        this.text = text
-        textSize = 14f
-        setPadding(0, dp(6), 0, dp(6))
-    }
-
-    private fun action(label: String, onTap: () -> Unit): TextView = TextView(this).apply {
-        text = "$label  ›"
-        textSize = 16f
-        setTextColor(accent())
-        setTypeface(typeface, Typeface.BOLD)
-        minHeight = dp(48)
-        gravity = android.view.Gravity.CENTER_VERTICAL
-        val ripple = TypedValue()
-        if (this@SettingsActivity.theme.resolveAttribute(android.R.attr.selectableItemBackground, ripple, true) && ripple.resourceId != 0) {
-            setBackgroundResource(ripple.resourceId)
+        when (tab) {
+            0 -> pageTyping()
+            1 -> pageTheme()
+            2 -> pageShortcuts()
+            else -> pageAbout()
         }
-        isFocusable = true
-        setPadding(0, dp(12), 0, dp(12))
-        isClickable = true
-        setOnClickListener { onTap() }
+        renderNav()
     }
 
-    private fun editText(title: String, initial: String, hint: String, deletionCount: (String) -> Int, onSave: (String) -> Unit) {
+    private fun renderNav() {
+        nav.removeAllViews()
+        for (i in tabTitles.indices) {
+            val selected = i == tab
+            val item = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                gravity = Gravity.CENTER
+                setPadding(dp(14), dp(7), dp(14), dp(7))
+                minimumWidth = dp(70)
+                background = if (selected) rounded(accent(), dp(28)) else null
+                isClickable = true
+                setOnClickListener {
+                    tab = i
+                    render()
+                }
+            }
+            item.addView(TextView(this).apply {
+                text = tabGlyphs[i]
+                textSize = 20f
+                gravity = Gravity.CENTER
+                setTextColor(if (selected) Color.WHITE else muted())
+            })
+            item.addView(TextView(this).apply {
+                text = tabTitles[i]
+                textSize = 11f
+                gravity = Gravity.CENTER
+                setTextColor(if (selected) Color.WHITE else muted())
+            })
+            nav.addView(item)
+        }
+    }
+
+    // ---------------------------------------------------------------- thanh phan
+
+    private fun caption(text: String): TextView = TextView(this).apply {
+        this.text = text.uppercase()
+        textSize = 13f
+        setTextColor(muted())
+        setPadding(dp(16), dp(20), dp(16), dp(8))
+    }
+
+    private fun footnote(text: String): TextView = TextView(this).apply {
+        this.text = text
+        textSize = 13f
+        setTextColor(muted())
+        setPadding(dp(16), dp(8), dp(16), 0)
+    }
+
+    private fun cardOf(vararg rows: View): LinearLayout = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        background = rounded(card(), dp(20))
+        clipToOutline = true
+        rows.forEachIndexed { index, view ->
+            if (index > 0) {
+                addView(View(this@SettingsActivity).apply { setBackgroundColor(line()) },
+                    LinearLayout.LayoutParams(-1, 1).apply { leftMargin = dp(16) })
+            }
+            addView(view, LinearLayout.LayoutParams(-1, -2))
+        }
+    }
+
+    private fun addCard(vararg rows: View) {
+        content.addView(cardOf(*rows), LinearLayout.LayoutParams(-1, -2))
+    }
+
+    private fun row(
+        title: String,
+        subtitle: String? = null,
+        trailing: View? = null,
+        onTap: (() -> Unit)? = null
+    ): LinearLayout = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        gravity = Gravity.CENTER_VERTICAL
+        minimumHeight = dp(58)
+        setPadding(dp(16), dp(10), dp(16), dp(10))
+        val labels = LinearLayout(this@SettingsActivity).apply {
+            orientation = LinearLayout.VERTICAL
+            addView(TextView(this@SettingsActivity).apply {
+                text = title
+                textSize = 17f
+                setTextColor(ink())
+            })
+            if (subtitle != null) {
+                addView(TextView(this@SettingsActivity).apply {
+                    text = subtitle
+                    textSize = 14f
+                    setTextColor(muted())
+                    setPadding(0, dp(2), 0, 0)
+                })
+            }
+        }
+        addView(labels, LinearLayout.LayoutParams(0, -2, 1f))
+        if (trailing != null) {
+            addView(trailing, LinearLayout.LayoutParams(-2, -2).apply { leftMargin = dp(12) })
+        }
+        if (onTap != null) {
+            isClickable = true
+            val value = TypedValue()
+            if (this@SettingsActivity.theme.resolveAttribute(android.R.attr.selectableItemBackground, value, true) &&
+                value.resourceId != 0
+            ) {
+                setBackgroundResource(value.resourceId)
+            }
+            setOnClickListener { onTap() }
+        }
+    }
+
+    private fun chevron(value: String? = null): TextView = TextView(this).apply {
+        text = if (value.isNullOrEmpty()) "\u203A" else "$value  \u203A"
+        textSize = 16f
+        setTextColor(muted())
+    }
+
+    private fun toggleRow(title: String, subtitle: String, checked: Boolean, onChange: (Boolean) -> Unit): LinearLayout {
+        val toggle = Switch(this).apply {
+            isChecked = checked
+            setOnCheckedChangeListener { _, value -> onChange(value) }
+        }
+        return row(title, subtitle, toggle) { toggle.isChecked = !toggle.isChecked }
+    }
+
+    private fun segmented(options: List<String>, selected: Int, onSelect: (Int) -> Unit): LinearLayout =
+        LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            setPadding(dp(3), dp(3), dp(3), dp(3))
+            background = rounded(segmentBg(), dp(13))
+            options.forEachIndexed { index, label ->
+                addView(TextView(this@SettingsActivity).apply {
+                    text = label
+                    textSize = 14f
+                    gravity = Gravity.CENTER
+                    minHeight = dp(40)
+                    setTypeface(typeface, if (index == selected) Typeface.BOLD else Typeface.NORMAL)
+                    setTextColor(if (index == selected) Color.WHITE else ink())
+                    if (index == selected) background = rounded(accent(), dp(10))
+                    isClickable = true
+                    setOnClickListener { onSelect(index) }
+                }, LinearLayout.LayoutParams(0, -2, 1f))
+            }
+        }
+
+    private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+
+    // ---------------------------------------------------------------- tab 1: kieu go
+
+    private fun isEnabled(): Boolean {
+        val manager = getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager
+        return manager.enabledInputMethodList.any { it.packageName == packageName }
+    }
+
+    private fun isDefault(): Boolean =
+        Settings.Secure.getString(contentResolver, Settings.Secure.DEFAULT_INPUT_METHOD)
+            ?.startsWith("$packageName/") == true
+
+    private fun pageTyping() {
+        val enabled = isEnabled()
+        val default = isDefault()
+        val badge = TextView(this).apply {
+            text = if (enabled && default) "\u2713" else "!"
+            textSize = 18f
+            setTypeface(typeface, Typeface.BOLD)
+            gravity = Gravity.CENTER
+            setTextColor(Color.WHITE)
+            background = GradientDrawable().apply {
+                shape = GradientDrawable.OVAL
+                setColor(if (enabled && default) 0xFF30D158.toInt() else 0xFFFF9F0A.toInt())
+            }
+            minWidth = dp(34)
+            minHeight = dp(34)
+        }
+        val status = when {
+            enabled && default -> "TGKey đang là bàn phím mặc định" to "Thử gõ ở bất kỳ ô nhập nào."
+            enabled -> "TGKey đã bật" to "Chọn TGKey làm bàn phím mặc định để dùng."
+            else -> "TGKey chưa được bật" to "Bật TGKey trong hệ thống để bắt đầu gõ."
+        }
+        addCard(
+            row(status.first, status.second, badge),
+            row("Bật TGKey trong hệ thống", "Mở danh sách bàn phím của máy", chevron()) {
+                startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
+            },
+            row("Chọn TGKey làm bàn phím mặc định", "Mở bảng chọn bàn phím", chevron()) {
+                (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).showInputMethodPicker()
+            }
+        )
+
+        content.addView(caption("Kiểu gõ"))
+        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT)
+        val labels = listOf("Telex", "Smart", "VNI", "Microsoft")
+        val descriptions = listOf(
+            "Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey.",
+            "Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới.",
+            "VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ.",
+            "Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh."
+        )
+        val current = methods.indexOf(settings.method).coerceAtLeast(0)
+        val box = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(12), dp(12), dp(12), dp(12))
+            addView(segmented(labels, current) { index ->
+                settings.method = methods[index]
+                render()
+            })
+            addView(TextView(this@SettingsActivity).apply {
+                text = descriptions[current]
+                textSize = 14f
+                setTextColor(muted())
+                setPadding(dp(4), dp(10), dp(4), dp(2))
+            })
+        }
+        addCard(box)
+
+        content.addView(caption("Tiện ích"))
+        addCard(
+            toggleRow("Nhận diện tiếng Anh", "Giữ nguyên từ tiếng Anh thông dụng", settings.englishDetection) {
+                settings.englishDetection = it
+            },
+            toggleRow("Kiểm tra âm tiết tiếng Việt", "Chỉ nhận chữ ghép thành âm tiết hợp lệ", settings.validation) {
+                settings.validation = it
+            },
+            toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
+                settings.vibrate = it
+            }
+        )
+        content.addView(footnote(getString(R.string.settings_note)))
+    }
+
+    // ---------------------------------------------------------------- tab 2: giao dien
+
+    private fun themeName(theme: KeyboardTheme): String = when (theme) {
+        KeyboardTheme.SYSTEM -> getString(R.string.theme_system)
+        KeyboardTheme.LIGHT -> getString(R.string.theme_light)
+        KeyboardTheme.DARK -> getString(R.string.theme_dark)
+        KeyboardTheme.BLUE -> getString(R.string.theme_blue)
+    }
+
+    /** Mau ban phim, phim thuong, phim chuc nang cua tung giao dien. */
+    private fun palette(theme: KeyboardTheme): Triple<Int, Int, Int> {
+        val night = when (theme) {
+            KeyboardTheme.SYSTEM -> dark()
+            KeyboardTheme.DARK -> true
+            else -> false
+        }
+        return when {
+            theme == KeyboardTheme.BLUE -> Triple(0xFFDCEBFA.toInt(), 0xFFF5FAFF.toInt(), 0xFFB7D3EF.toInt())
+            night -> Triple(0xFF1F1F23.toInt(), 0xFF3A3A40.toInt(), 0xFF2B2B30.toInt())
+            else -> Triple(0xFFE8EAEE.toInt(), Color.WHITE, 0xFFC9CDD4.toInt())
+        }
+    }
+
+    private fun keyboardPreview(theme: KeyboardTheme): View {
+        val (board, key, special) = palette(theme)
+        return LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(8), dp(8), dp(8), dp(8))
+            background = rounded(board, dp(14))
+            fun keyRow(count: Int, inset: Int = 0) {
+                addView(LinearLayout(this@SettingsActivity).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    setPadding(dp(inset), 0, dp(inset), 0)
+                    repeat(count) {
+                        addView(View(this@SettingsActivity).apply { background = rounded(key, dp(5)) },
+                            LinearLayout.LayoutParams(0, dp(26), 1f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
+                    }
+                })
+            }
+            keyRow(10)
+            keyRow(9, 8)
+            keyRow(7, 16)
+            addView(LinearLayout(this@SettingsActivity).apply {
+                orientation = LinearLayout.HORIZONTAL
+                addView(View(this@SettingsActivity).apply { background = rounded(special, dp(5)) },
+                    LinearLayout.LayoutParams(0, dp(26), 1.4f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
+                addView(View(this@SettingsActivity).apply { background = rounded(key, dp(5)) },
+                    LinearLayout.LayoutParams(0, dp(26), 5f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
+                addView(View(this@SettingsActivity).apply { background = rounded(accent(), dp(5)) },
+                    LinearLayout.LayoutParams(0, dp(26), 1.4f).apply { setMargins(dp(2), dp(3), dp(2), dp(3)) })
+            })
+        }
+    }
+
+    private fun pageTheme() {
+        addCard(LinearLayout(this).apply {
+            setPadding(dp(12), dp(12), dp(12), dp(12))
+            addView(keyboardPreview(settings.theme), LinearLayout.LayoutParams(-1, -2))
+        })
+        content.addView(footnote("Áp dụng ở lần mở bàn phím kế tiếp."))
+
+        content.addView(caption("Giao diện"))
+        val rows = KeyboardTheme.values().map { theme ->
+            val swatch = View(this).apply {
+                background = GradientDrawable().apply {
+                    shape = GradientDrawable.OVAL
+                    setColor(palette(theme).first)
+                    setStroke(dp(2), if (theme == settings.theme) accent() else line())
+                }
+            }
+            val mark = TextView(this).apply {
+                text = if (theme == settings.theme) "\u2713" else ""
+                textSize = 20f
+                setTypeface(typeface, Typeface.BOLD)
+                setTextColor(accent())
+                minWidth = dp(24)
+                gravity = Gravity.CENTER
+            }
+            row(themeName(theme), null, mark) {
+                settings.theme = theme
+                render()
+            }.also { view ->
+                view.addView(swatch, 0, LinearLayout.LayoutParams(dp(28), dp(28)).apply { rightMargin = dp(14) })
+            }
+        }
+        addCard(*rows.toTypedArray())
+    }
+
+    // ---------------------------------------------------------------- tab 3: go tat va ghi chu
+
+    private fun pageShortcuts() {
+        content.addView(caption("Gõ tắt"))
+        addCard(
+            row("Danh sách gõ tắt", "${shortcuts.all().size} mục", chevron()) {
+                editText(
+                    title = getString(R.string.settings_shortcuts),
+                    initial = shortcuts.asText(),
+                    hint = "vn=Việt Nam",
+                    deletionCount = { next ->
+                        val keys = next.lineSequence()
+                            .filter { '=' in it && it.substringAfter('=').isNotBlank() }
+                            .map { it.substringBefore('=').trim().lowercase() }.toSet()
+                        shortcuts.all().keys.count { it !in keys }
+                    }
+                ) {
+                    shortcuts.replaceAll(it)
+                    toast(getString(R.string.settings_saved))
+                    render()
+                }
+            }
+        )
+        content.addView(footnote(getString(R.string.settings_shortcuts_hint)))
+
+        content.addView(caption("Ghi chú"))
+        addCard(
+            row("Danh sách ghi chú", "${notes.all().size} ghi chú", chevron()) {
+                editText(
+                    title = getString(R.string.settings_notes),
+                    initial = notes.text,
+                    hint = getString(R.string.tools_note_hint),
+                    deletionCount = { next ->
+                        val remaining = next.lineSequence().map { it.trim() }.filter { it.isNotEmpty() }.toMutableList()
+                        notes.all().count { !remaining.remove(it) }
+                    }
+                ) {
+                    notes.text = it
+                    toast(getString(R.string.settings_saved))
+                    render()
+                }
+            }
+        )
+        content.addView(footnote("Bấm nút ghi chú bên trái thanh gợi ý để mở bảng ghi chú và bộ nhớ tạm khi đang gõ."))
+    }
+
+    private fun editText(
+        title: String,
+        initial: String,
+        hint: String,
+        deletionCount: (String) -> Int,
+        onSave: (String) -> Unit
+    ) {
         val input = EditText(this).apply {
             setText(initial)
             this.hint = hint
             minLines = 6
-            gravity = android.view.Gravity.TOP
+            gravity = Gravity.TOP
         }
         val dialog = AlertDialog.Builder(this)
             .setTitle(title)
@@ -214,15 +540,33 @@ class SettingsActivity : Activity() {
                         .setPositiveButton(R.string.confirm_delete) { _, _ ->
                             onSave(next)
                             dialog.dismiss()
-                        }.show()
+                        }
+                        .show()
                 }
             }
         }
         dialog.show()
     }
 
-    private fun toast(text: String) =
-        Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
+    // ---------------------------------------------------------------- tab 4: gioi thieu
 
-    private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
+    private fun pageAbout() {
+        val version = runCatching { packageManager.getPackageInfo(packageName, 0).versionName }
+            .getOrNull() ?: "?"
+        addCard(
+            row("Phiên bản", null, TextView(this).apply {
+                text = version
+                textSize = 16f
+                setTextColor(muted())
+            }),
+            row("Kiểu gõ hỗ trợ", null, TextView(this).apply {
+                text = "Telex · Smart · VNI · Microsoft"
+                textSize = 14f
+                setTextColor(muted())
+            }),
+            row("Mã nguồn trên GitHub", null, chevron()) {
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey")))
+            }
+        )
+    }
 }
