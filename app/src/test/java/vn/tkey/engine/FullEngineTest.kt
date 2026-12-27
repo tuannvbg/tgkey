@@ -139,6 +139,16 @@ class FullEngineTest {
         assertEquals("car", type(Method.TELEX, "carr"))
     }
 
+    @Test fun telexWTrenNguyenAmPhiaTruoc() {
+        val cases = mapOf(
+            "oiw" to "ơi", "toiw" to "tơi", "uiw" to "ưi", "uuw" to "ưu", "muaw" to "mưa",
+            "honw" to "hơn", "hown" to "hơn", "nguoiw" to "ngươi", "hoiw" to "hơi", "chuiw" to "chưi"
+        )
+        for ((keys, expected) in cases) {
+            assertEquals(expected, type(Method.TELEX, keys), "w: $keys")
+        }
+    }
+
     @Test fun telexWHaiLanRaChuW() {
         assertEquals("tư", type(Method.TELEX, "tw"))
         assertEquals("tw", type(Method.TELEX, "tww"))

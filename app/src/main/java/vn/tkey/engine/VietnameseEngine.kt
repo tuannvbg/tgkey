@@ -251,43 +251,56 @@ class VietnameseEngine(
             return render()
         }
 
+        if (spec.standaloneW && low == 'w') return applyW(isUpper)
+
         if (applyLetterRule(low, isUpper)) {
             replaceTone()
             return render()
         }
 
-        if (spec.standaloneW && low == 'w') {
-            // w bam lan hai ngay sau ư do chinh phim w tao ra: tra ve chu w that
-            if (bases.lastOrNull() == '\u01B0' && !mods.containsKey(bases.lastIndex)) {
-                bases[bases.lastIndex] = 'w'
-                forceAccept = true
-                return render()
-            }
-            // Telex: w có thể thêm móc sau phụ âm cuối, nếu tạo được âm tiết hợp lệ.
-            if (tone == null && bases.lastOrNull() in listOf('c', 'm', 'n', 'p', 't', 'g', 'h')) {
-                val beforeHorn = snapshot()
-                val target = bases.indexOfLast { it in "aeiouy" }
-                if (target >= 0 && mods[target] == null) {
-                    val base = bases[target]
-                    val modifier = spec.letterRules.firstOrNull { it.key == 'w' && it.onBase == base }?.modifier
-                    if (modifier != null) {
-                        mods[target] = modifier
-                        if (base == 'o' && target > 0 && bases[target - 1] == 'u' && mods[target - 1] == null) {
-                            mods[target - 1] = Modifier.HORN
-                        }
-                        if (tone != null) TonePlacer.place(bases, mods)?.let { toneIndex = it }
-                        if (SyllableValidator.isValid(render())) return render()
-                        restore(beforeHorn)
-                    }
-                }
-            }
-            bases.add('\u01B0')
-            upper.add(isUpper)
+        append(low, isUpper)
+        replaceTone()
+        return render()
+    }
+
+    /**
+     * Telex w: thanh ă, ơ, ư tren nguyen am phu hop, uu tien ra tieng Viet hop le.
+     * 1. Luat truc tiep tren chu cuoi (aw, ow, uw, uow), neu ra am tiet dung.
+     * 2. w bam lan hai ngay sau ư do chinh phim w tao ra: tra ve chu w that.
+     * 3. Tim nguyen am phia truoc de them moc/trang: oiw -> ơi, uiw -> ưi, uaw -> ưa, honw -> hơn.
+     * 4. Khong duoc thi w dung mot minh ra ư.
+     */
+    private fun applyW(isUpper: Boolean): String {
+        val saved = snapshot()
+        if (applyLetterRule('w', isUpper)) {
             replaceTone()
+            if (!validate || SyllableValidator.isAcceptable(render())) return render()
+            restore(saved)
+        }
+
+        if (bases.lastOrNull() == '\u01B0' && !mods.containsKey(bases.lastIndex)) {
+            bases[bases.lastIndex] = 'w'
+            forceAccept = true
             return render()
         }
 
-        append(low, isUpper)
+        if (tone == null) {
+            for (target in bases.indices.reversed()) {
+                val base = bases[target]
+                if (base !in "aou" || mods.containsKey(target)) continue
+                val modifier = spec.letterRules
+                    .firstOrNull { it.key == 'w' && it.onBase == base }?.modifier ?: continue
+                mods[target] = modifier
+                if (base == 'o' && target > 0 && bases[target - 1] == 'u' && !mods.containsKey(target - 1)) {
+                    mods[target - 1] = Modifier.HORN
+                }
+                if (SyllableValidator.isValid(render())) return render()
+                restore(saved)
+            }
+        }
+
+        bases.add('\u01B0')
+        upper.add(isUpper)
         replaceTone()
         return render()
     }
