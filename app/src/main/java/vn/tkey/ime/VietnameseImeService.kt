@@ -56,6 +56,7 @@ private const val TOOL_TEXT = 2
 private const val KIND_WORD = 0
 private const val KIND_EMOJI = 1
 private const val KIND_PHRASE = 2
+private const val KIND_PHRASE_MID = 3
 
 private data class ToolItem(
     val key: String,
@@ -1173,9 +1174,16 @@ class VietnameseImeService : InputMethodService() {
             if (word.isEmpty()) {
                 if (!toolCells() && !settings.englishMode) idleCells()
             } else {
-                addPending(word, KIND_WORD)
-                spell.correct(word)?.let { if (it !in pending) addPending(it, KIND_WORD) }
-                for (s in provider.suggest(word)) if (s !in pending) addPending(s, KIND_WORD)
+                val phrase = if (settings.phraseHints) midWordPhrase(word) else null
+                if (phrase != null) {
+                    // Nhu TKey: "co chi" -> o dau hien "chi thi nen" (tu dang go + phan con lai cua cum).
+                    addPending(phrase, KIND_PHRASE_MID)
+                } else {
+                    addPending(word, KIND_WORD)
+                }
+                spell.correct(word)?.let { if (it !in pending && it != word) addPending(it, KIND_WORD) }
+                for (s in provider.suggest(word)) if (s !in pending && s != word) addPending(s, KIND_WORD)
+                if (phrase != null && textCount() < 2) addPending(word, KIND_WORD)
                 if (settings.emojiHints) {
                     val emoji = EmojiHints.lookup(word.lowercase())
                     if (emoji != null && drawable(emoji)) addPending(emoji, KIND_EMOJI)
@@ -1184,6 +1192,14 @@ class VietnameseImeService : InputMethodService() {
         }
         if (toolMode == TOOL_NONE) layoutCells()
         renderSlots()
+    }
+
+    /** Cum thanh ngu bat dau bang cac tu vua go cong voi tu dang go: tra ve "tu dang go + phan con lai". */
+    private fun midWordPhrase(word: String): String? {
+        val typed = recent + word.lowercase()
+        val (matched, rests) = Idioms.match(typed, 1)
+        if (matched == 0 || rests.isEmpty()) return null
+        return word + " " + rests[0]
     }
 
     private fun textCount(): Int = pendingKind.count { it != KIND_EMOJI }
@@ -1216,7 +1232,9 @@ class VietnameseImeService : InputMethodService() {
             tv.visibility = if (text.isEmpty()) View.GONE else View.VISIBLE
             tv.textSize = if (emojiCell) 22f else 17f
             (tv.layoutParams as? LinearLayout.LayoutParams)?.weight = if (emojiCell) 0.5f else 1f
-            if (tv.text.toString() != text) tv.text = text
+            val kind = pendingKind.getOrNull(i) ?: KIND_WORD
+            val shown = if (laban && kind == KIND_PHRASE && recent.isNotEmpty()) recent.last() + " " + text else text
+            if (tv.text.toString() != shown) tv.text = shown
             startPing(tv, i)
         }
     }
@@ -1304,6 +1322,15 @@ class VietnameseImeService : InputMethodService() {
             }
             recent.clear()
             lastWord = ""
+            engine.reset()
+            composingEnd = null
+            updateSuggestions()
+            return
+        }
+        if (kind == KIND_PHRASE_MID) {
+            ic.commitText("$word ", 1)
+            for (part in word.split(' ')) pushRecent(part)
+            lastWord = word.substringAfterLast(' ')
             engine.reset()
             composingEnd = null
             updateSuggestions()

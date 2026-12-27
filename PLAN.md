@@ -74,3 +74,15 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 ## Chuyển VI / EN
 
 - [ ] Đã có bản vá, chờ CI và thử trên máy: chạm VI/EN để đổi ngôn ngữ, giữ để chọn kiểu gõ tiếng Việt.
+
+## 8. Từ ảnh chụp màn hình TKey (27/12 tối)
+
+- [x] Gợi ý thành ngữ ngay khi đang gõ dở: gõ "có chí" thì ô đầu hiện "chí thì nên", chạm để chèn cả cụm (đã viết, chờ build và thử)
+- [x] Ô gợi ý cụm hiển thị "từ vừa gõ + phần còn lại", chạm chỉ chèn phần còn lại (đã viết, chờ build và thử)
+- [ ] Gợi ý "từ hay đi sau" kèm từ bạn hay gõ: gõ xong "bão" hiện "bão táp", "bão lũ" (cần bảng từ kế tiếp)
+- [ ] Màn "Thành ngữ và cụm từ riêng": thêm, sửa, xóa, tìm; ẩn cụm có sẵn; nhập/xuất cùng tệp sao lưu
+- [ ] Màn "Emoji riêng cho từ": nhập từ hoặc cụm hai từ, chọn emoji bằng cách tìm theo tên; sửa, xóa, tìm
+- [ ] Màn "Xem và xóa từng từ" đã học, và nút "Xóa các từ đã học"
+- [ ] "Ngôn ngữ theo ứng dụng": mỗi ứng dụng nhớ VI hoặc EN riêng
+- [ ] Công tắc "Nút cài đặt trên dải gợi ý"
+- [ ] Nhãn "Kiểu gõ: Telex" ngắn trên dải gợi ý khi mới mở bàn phím (tùy chọn)
