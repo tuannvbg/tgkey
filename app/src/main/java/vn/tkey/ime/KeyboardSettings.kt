@@ -61,6 +61,10 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getInt(KEY_SCALE, 100).coerceIn(80, 130)
         set(value) = prefs.edit().putInt(KEY_SCALE, value.coerceIn(80, 130)).apply()
 
+    var englishMode: Boolean
+        get() = prefs.getBoolean("english_mode", false)
+        set(value) = prefs.edit().putBoolean("english_mode", value).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()

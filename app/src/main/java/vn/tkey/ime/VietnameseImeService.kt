@@ -926,7 +926,44 @@ class VietnameseImeService : InputMethodService() {
         repeatTask = null
     }
 
-    private fun methodLabel(): String = when (method) {
+    private fun languageKey(): TextView {
+        val english = settings.englishMode
+        val key = makeKey(if (english) "EN" else "VI", special = true, size = 14f) {
+            currentInputConnection?.finishComposingText()
+            resetWord()
+            lastWord = ""
+            settings.englishMode = !english
+            setInputView(onCreateInputView())
+        }
+        key.contentDescription = if (english) "Tiếng Anh, chạm để chuyển sang tiếng Việt"
+            else "Tiếng Việt, chạm để chuyển sang tiếng Anh"
+        key.setOnLongClickListener {
+            android.widget.PopupMenu(this, key).apply {
+                Method.values().forEachIndexed { index, value ->
+                    menu.add(0, index, index, methodLabel(value)).apply {
+                        isCheckable = true
+                        isChecked = value == method
+                    }
+                }
+                setOnMenuItemClickListener { item ->
+                    currentInputConnection?.finishComposingText()
+                    resetWord()
+                    lastWord = ""
+                    method = Method.values()[item.itemId]
+                    settings.method = method
+                    settings.englishMode = false
+                    rebuildEngine()
+                    setInputView(onCreateInputView())
+                    true
+                }
+                show()
+            }
+            true
+        }
+        return key
+    }
+
+    private fun methodLabel(value: Method = method): String = when (value) {
         Method.TELEX -> "Telex"
         Method.TELEX_SMART -> "Smart"
         Method.VNI -> "VNI"
@@ -1037,14 +1074,7 @@ class VietnameseImeService : InputMethodService() {
                 symbols = true
                 setInputView(onCreateInputView())
             }, 1.3f)
-            addKey(bottom, makeKey(methodLabel(), special = true, size = 14f) {
-                currentInputConnection?.finishComposingText()
-                resetWord()
-                method = Method.values()[(method.ordinal + 1) % Method.values().size]
-                settings.method = method
-                rebuildEngine()
-                setInputView(onCreateInputView())
-            }, 1.3f)
+            addKey(bottom, languageKey(), 1.3f)
             addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
             addKey(bottom, makeKey(getString(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
@@ -1078,7 +1108,7 @@ class VietnameseImeService : InputMethodService() {
         if (!literal && slots.isNotEmpty()) {
             val word = engine.text
             if (word.isEmpty()) {
-                if (!toolCells() && lastWord.isNotEmpty()) pending.addAll(provider.nextWord(lastWord))
+                if (!toolCells() && !settings.englishMode && lastWord.isNotEmpty()) pending.addAll(provider.nextWord(lastWord))
             } else {
                 pending.add(word)
                 spell.correct(word)?.let { if (it !in pending) pending.add(it) }
@@ -1196,6 +1226,10 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val ic = currentInputConnection ?: return
+        if (settings.englishMode) {
+            ic.commitText(c.toString(), 1)
+            return
+        }
         if (literal || !c.isLetterOrDigit()) {
             val word = engine.text
             // Go tat: go tu khoa roi bam dau cach hoac dau cau.

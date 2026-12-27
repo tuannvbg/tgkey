@@ -20,14 +20,14 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [x] Công cụ chữ khi bôi đen: bỏ dấu, Title Case, HOA, thường: `TextTools.kt`
 - [x] Hàng phím lập trình (Esc, Tab, Ctrl, mũi tên, / - |) và công tắc hàng số
 - [x] Caps Lock, ưu tiên tiếng Việt, sửa `hown`, `howw`, `oiw`
+- [x] Ưu tiên tuyệt đối tiếng Việt: cách đọc nào ra âm tiết hợp lệ thì luôn dùng (`bee` ra bê, `been` ra bên, `see` ra sê, `as` ra á); gõ `w` lần hai sau ơ/ư/ă thì ra chữ w (`howw` ra how). Chữ Anh chỉ được giữ khi không thể là tiếng Việt (smart, download, software)
+- [x] Chế độ một tay (trái/phải, nút đổi bên và về toàn chiều rộng) và cỡ phím 80-130% (đã viết, chờ build và thử)
 
-Cần thử trên máy: Ctrl+C trong Termux, bôi đen rồi chọn dạng chữ, xuất rồi nhập lại JSON, bật Termux trong danh sách ứng dụng tắt.
+Đã thử trên máy (27/12): máy tính nhanh (475.000 / 475000), công cụ chữ khi bôi đen, hàng phím lập trình hiện đúng. Cần thử: chế độ một tay, cỡ phím.
 
 ## 2. Việc kế tiếp (dễ, thay đổi bố cục)
 
-- [ ] Chế độ một tay (trái/phải) với thanh nút đổi bên và về toàn chiều rộng. Tham khảo `OneHandBar.kt`
-- [ ] Cỡ phím (thanh trượt) và cảm giác gõ. Tham khảo `TypingFeel.kt`
-- [ ] Nút cạnh phím cách: dấu chấm, mở cài đặt, mở ghi chú
+- [ ] Cảm giác gõ (độ nhạy). Tham khảo `TypingFeel.kt`
 - [ ] Gõ cách hai lần ra dấu chấm, tự viết hoa đầu câu (nếu chưa có đủ)
 - [ ] Giữ phím để ra ký tự phụ (ă â á ... đ), bong bóng xem trước phím
 
@@ -69,3 +69,7 @@ Cần thử trên máy: Ctrl+C trong Termux, bôi đen rồi chọn dạng chữ
 - [ ] Xoá `tgkey-theme-confirm-delete.patch` bị kéo nhầm vào repo (nếu còn)
 - [ ] Rút gọn dòng "Chọn TGKey làm bàn phím mặc định" cho vừa một dòng
 - [ ] Tăng padding cuối trang Cài đặt để thanh điều hướng dưới không che dòng cuối
+
+## Chuyển VI / EN
+
+- [ ] Đã có bản vá, chờ CI và thử trên máy: chạm VI/EN để đổi ngôn ngữ, giữ để chọn kiểu gõ tiếng Việt.
