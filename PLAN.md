@@ -1,0 +1,71 @@
+# PLAN.md - Kế hoạch đưa tính năng từ TKey sang TGKey
+
+Nguồn tham khảo: [tuannvbg/TKey](https://github.com/tuannvbg/TKey) (GPL-3.0), phát triển tiếp từ Vikey (Tony Dinh, GPL-3.0), dựa trên OpenKey (Tuyen Mai, GPL-3.0).
+
+Nguyên tắc làm việc:
+- Mỗi lần chỉ làm một nhóm nhỏ, push, chờ CI xanh rồi mới sang nhóm kế.
+- Chuyển mã thuần Kotlin của TKey thì giữ ghi chú nguồn ở đầu file. Không đưa C++/JNI hay mô hình `.bin` vào TGKey.
+- Mỗi mục xong phải thử trên máy thật rồi mới đánh dấu [x].
+
+Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói nghĩa là đã viết mã, chưa chắc đã build và thử trên máy.
+
+## 1. Đã làm
+
+- [x] Kiểu gõ: Telex, Telex Smart, VNI, Microsoft (đã gộp)
+- [x] Giao diện: 22 bảng màu (màu tham khảo từ VietTelex, MIT)
+- [x] Ghi chú, bộ nhớ tạm, gõ tắt kiểu TKey: 3 tab, ghim ★, tìm kiếm, sắp xếp, XOÁ HẾT bấm hai lần, giữ lâu để Sửa/Xoá có xác nhận, nhập liên tục và có thông báo khi lưu
+- [x] Ứng dụng tắt TGKey (Termux, game): `ExcludedApps.kt`
+- [x] Sao lưu / khôi phục JSON, định dạng theo TKey: `Backup.kt`
+- [x] Máy tính nhanh trên thanh gợi ý: `Calc.kt` (gõ `2+3=`)
+- [x] Công cụ chữ khi bôi đen: bỏ dấu, Title Case, HOA, thường: `TextTools.kt`
+- [x] Hàng phím lập trình (Esc, Tab, Ctrl, mũi tên, / - |) và công tắc hàng số
+- [x] Caps Lock, ưu tiên tiếng Việt, sửa `hown`, `howw`, `oiw`
+
+Cần thử trên máy: Ctrl+C trong Termux, bôi đen rồi chọn dạng chữ, xuất rồi nhập lại JSON, bật Termux trong danh sách ứng dụng tắt.
+
+## 2. Việc kế tiếp (dễ, thay đổi bố cục)
+
+- [ ] Chế độ một tay (trái/phải) với thanh nút đổi bên và về toàn chiều rộng. Tham khảo `OneHandBar.kt`
+- [ ] Cỡ phím (thanh trượt) và cảm giác gõ. Tham khảo `TypingFeel.kt`
+- [ ] Nút cạnh phím cách: dấu chấm, mở cài đặt, mở ghi chú
+- [ ] Gõ cách hai lần ra dấu chấm, tự viết hoa đầu câu (nếu chưa có đủ)
+- [ ] Giữ phím để ra ký tự phụ (ă â á ... đ), bong bóng xem trước phím
+
+## 3. Việc vừa (cần dữ liệu hoặc nhiều giao diện)
+
+- [ ] Gợi ý emoji trên thanh gợi ý ("mưa" ra 🌧). Tham khảo `EmojiHints.kt`, `EmojiIndex.kt`
+- [ ] Bảng emoji có tìm kiếm và danh mục. Tham khảo `EmojiKeyboardView.kt`
+- [ ] Emoji riêng của người dùng (từ -> emoji). Tham khảo `UserEmoji.kt`
+- [ ] Gợi ý cụm từ, thành ngữ, từ đã học. Tham khảo `Idioms.kt`, `UserWords.kt`, `NextWords.kt`
+- [ ] Ngôn ngữ riêng cho từng ứng dụng. Tham khảo `AppLangLock.kt`
+- [ ] Bỏ qua nội dung nhạy cảm (mật khẩu) khi lưu bộ nhớ tạm
+- [ ] Cảnh báo khi rời bảng ghi chú mà chưa lưu
+- [ ] Kéo trên phím cách để di chuyển con trỏ
+
+## 4. Việc nặng (làm sau cùng)
+
+- [ ] Tự sửa lỗi gõ trượt phím và mô hình chạm. Tham khảo `TapModel.kt`, `SuggestLM.kt`, `SuggestNN.kt` (cần mô hình dữ liệu lớn)
+- [ ] Bài tập gõ Telex/VNI và phòng thử "tự đóng dấu". Tham khảo `TypingLessonScreen.kt`, `SmartRoomScreen.kt`
+- [ ] Đa ngôn ngữ giao diện (TKey có 15 ngôn ngữ)
+- [ ] Hiệu ứng lễ hội, pháo hoa, âm phím. Tham khảo `Festivals.kt`, `SeasonalEffect.kt`, `Haptics.kt`
+
+## 5. Giấy phép và ghi công
+
+- [ ] Thêm file `LICENSE` (GPL-3.0) vào repo TGKey
+- [ ] Thêm mục "Ghi công" trong tab Giới thiệu: Vikey (Tony Dinh), OpenKey (Tuyen Mai), TKey (tuannvbg), VietTelex (Phil Trinh, MIT, chỉ bảng màu)
+- [ ] Giữ ghi chú nguồn ở đầu mọi file chuyển từ TKey
+
+## 6. Quy trình cho mỗi gói
+
+1. Giải nén gói vào `~/tgkey`, xem `git status --short`.
+2. `git add -A`, `git commit`, `git push`.
+3. `gh run list --limit 4`: chờ `test` và `build-apk` cùng xanh, đúng tiêu đề commit mới.
+4. Cài APK, thử các mục "cần thử trên máy" ở trên.
+5. Nếu đỏ: `gh run view --log-failed | grep -E "^e: " | head -20` rồi gửi dòng lỗi.
+6. Đánh dấu [x] khi đã thử trên máy.
+
+## 7. Dọn dẹp còn tồn
+
+- [ ] Xoá `tgkey-theme-confirm-delete.patch` bị kéo nhầm vào repo (nếu còn)
+- [ ] Rút gọn dòng "Chọn TGKey làm bàn phím mặc định" cho vừa một dòng
+- [ ] Tăng padding cuối trang Cài đặt để thanh điều hướng dưới không che dòng cuối
