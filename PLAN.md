@@ -33,10 +33,11 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 
 ## 3. Việc vừa (cần dữ liệu hoặc nhiều giao diện)
 
-- [ ] Gợi ý emoji trên thanh gợi ý ("mưa" ra 🌧). Tham khảo `EmojiHints.kt`, `EmojiIndex.kt`
+- [x] Gợi ý emoji trên thanh gợi ý ("mưa" ra 🌧): `EmojiHints.kt` (đã viết, chờ build và thử)
 - [ ] Bảng emoji có tìm kiếm và danh mục. Tham khảo `EmojiKeyboardView.kt`
 - [ ] Emoji riêng của người dùng (từ -> emoji). Tham khảo `UserEmoji.kt`
-- [ ] Gợi ý cụm từ, thành ngữ, từ đã học. Tham khảo `Idioms.kt`, `UserWords.kt`, `NextWords.kt`
+- [x] Gợi ý cụm từ và thành ngữ: `Idioms.kt` + `phrases_vi.txt` (đã viết, chờ build và thử)
+- [ ] Từ đã học từ tệp, gợi ý từ kế tiếp bằng mô hình (cần dữ liệu lớn). Tham khảo `UserWords.kt`, `NextWords.kt`
 - [ ] Ngôn ngữ riêng cho từng ứng dụng. Tham khảo `AppLangLock.kt`
 - [ ] Bỏ qua nội dung nhạy cảm (mật khẩu) khi lưu bộ nhớ tạm
 - [ ] Cảnh báo khi rời bảng ghi chú mà chưa lưu

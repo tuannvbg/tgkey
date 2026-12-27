@@ -48,6 +48,9 @@ import vn.tkey.engine.VietnameseEngine
 private const val TOOL_NONE = 0
 private const val TOOL_CALC = 1
 private const val TOOL_TEXT = 2
+private const val KIND_WORD = 0
+private const val KIND_EMOJI = 1
+private const val KIND_PHRASE = 2
 
 private data class ToolItem(
     val key: String,
@@ -114,6 +117,8 @@ class VietnameseImeService : InputMethodService() {
     private val letterKeys = ArrayList<Pair<TextView, Char>>()
     private val slots = ArrayList<TextView>()
     private val pending = ArrayList<String>()
+    private val pendingKind = ArrayList<Int>()
+    private val recent = ArrayList<String>()
 
     override fun onCreate() {
         super.onCreate()
@@ -139,6 +144,8 @@ class VietnameseImeService : InputMethodService() {
             )
         if (excludedApps.has(info?.packageName)) literal = true
         ctrlOn = false
+        recent.clear()
+        Idioms.load(this)
         upper = false
         capsLock = false
         lastWord = ""
@@ -978,6 +985,7 @@ class VietnameseImeService : InputMethodService() {
             currentInputConnection?.finishComposingText()
             resetWord()
             lastWord = ""
+            recent.clear()
             if (!sendDefaultEditorAction(true)) sendKeyChar('\n')
         }
     }
@@ -988,7 +996,7 @@ class VietnameseImeService : InputMethodService() {
         renderedRows = rowsKey()
         letterKeys.clear()
         slots.clear()
-        pending.clear()
+        clearPending()
 
         if (toolsPanel && toolsInput == null) return buildToolsPanel()
 
@@ -1013,6 +1021,7 @@ class VietnameseImeService : InputMethodService() {
             tv.gravity = Gravity.CENTER
             tv.textSize = 17f
             tv.maxLines = 1
+            tv.ellipsize = TextUtils.TruncateAt.END
             tv.setTextColor(textColor())
             tv.isClickable = true
             tv.setOnClickListener { pickSuggestion(i) }
@@ -1102,17 +1111,73 @@ class VietnameseImeService : InputMethodService() {
 
     // ---------------------------------------------------------------- goi y
 
-    private fun updateSuggestions() {
+    private fun clearPending() {
         pending.clear()
+        pendingKind.clear()
+    }
+
+    private fun addPending(text: String, kind: Int) {
+        pending.add(text)
+        pendingKind.add(kind)
+    }
+
+    private fun pushRecent(word: String) {
+        val clean = word.lowercase().trim()
+        if (clean.isEmpty()) return
+        recent.add(clean)
+        while (recent.size > 3) recent.removeAt(0)
+    }
+
+    private val glyphPaint by lazy { android.graphics.Paint() }
+
+    private fun drawable(emoji: String): Boolean =
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.M || glyphPaint.hasGlyph(emoji)
+
+    /** Emoji cho tu hoac cum hai tu vua go (cum dai truoc), chi khi may ve duoc. */
+    private fun emojiFor(words: List<String>): String? {
+        for (k in minOf(2, words.size) downTo 1) {
+            val found = EmojiHints.lookup(words.takeLast(k).joinToString(" "))
+            if (found != null && drawable(found)) return found
+        }
+        return null
+    }
+
+    /** Khi chua go chu nao: emoji cua tu vua go, phan con lai cua thanh ngu, roi tu ke tiep. */
+    private fun idleCells() {
+        if (settings.emojiHints) emojiFor(recent)?.let { addPending(it, KIND_EMOJI) }
+        if (settings.phraseHints && recent.isNotEmpty()) {
+            for (rest in Idioms.rest(recent, 2)) {
+                if (pending.size < 3 && rest !in pending) addPending(rest, KIND_PHRASE)
+            }
+        }
+        if (lastWord.isNotEmpty()) {
+            for (next in provider.nextWord(lastWord)) {
+                if (pending.size < 3 && next !in pending) addPending(next, KIND_WORD)
+            }
+        }
+    }
+
+    private fun updateSuggestions() {
+        clearPending()
         toolMode = TOOL_NONE
         if (!literal && slots.isNotEmpty()) {
             val word = engine.text
             if (word.isEmpty()) {
-                if (!toolCells() && !settings.englishMode && lastWord.isNotEmpty()) pending.addAll(provider.nextWord(lastWord))
+                if (!toolCells() && !settings.englishMode) idleCells()
             } else {
-                pending.add(word)
-                spell.correct(word)?.let { if (it !in pending) pending.add(it) }
-                for (s in provider.suggest(word)) if (s !in pending) pending.add(s)
+                addPending(word, KIND_WORD)
+                spell.correct(word)?.let { if (it !in pending) addPending(it, KIND_WORD) }
+                for (s in provider.suggest(word)) if (s !in pending) addPending(s, KIND_WORD)
+                if (settings.emojiHints) {
+                    val emoji = EmojiHints.lookup(word.lowercase())
+                    if (emoji != null && drawable(emoji)) {
+                        while (pending.size > 2) {
+                            pending.removeAt(pending.lastIndex)
+                            pendingKind.removeAt(pendingKind.lastIndex)
+                        }
+                        addPending(emoji, KIND_EMOJI)
+                    }
+                }
             }
         }
         for (i in slots.indices) slots[i].text = pending.getOrNull(i) ?: ""
@@ -1157,10 +1222,36 @@ class VietnameseImeService : InputMethodService() {
             ic.endBatchEdit()
             return
         }
+        val kind = pendingKind.getOrNull(index) ?: KIND_WORD
+        if (kind == KIND_EMOJI) {
+            val typed = engine.text
+            if (typed.isNotEmpty()) {
+                ic.commitText("$typed $word ", 1)
+                provider.learn(typed)
+            } else {
+                ic.commitText("$word ", 1)
+            }
+            recent.clear()
+            lastWord = ""
+            engine.reset()
+            composingEnd = null
+            updateSuggestions()
+            return
+        }
+        if (kind == KIND_PHRASE) {
+            ic.commitText("$word ", 1)
+            for (part in word.split(' ')) pushRecent(part)
+            lastWord = word.substringAfterLast(' ')
+            engine.reset()
+            composingEnd = null
+            updateSuggestions()
+            return
+        }
         ic.commitText(word + " ", 1)
         provider.learn(word)
         provider.learnPair(lastWord.ifEmpty { null }, word)
         lastWord = word
+        pushRecent(word)
         engine.reset()
         composingEnd = null
         updateSuggestions()
@@ -1209,6 +1300,7 @@ class VietnameseImeService : InputMethodService() {
         ic.finishComposingText()
         resetWord()
         lastWord = ""
+        recent.clear()
         ic.commitText(c.toString(), 1)
     }
 
@@ -1244,12 +1336,14 @@ class VietnameseImeService : InputMethodService() {
                 }
             }
             ic.finishComposingText()
+            if (!literal && c == ' ' && word.isNotEmpty()) pushRecent(word)
             if (!literal && c == ' ' && word.length >= 2) {
                 provider.learn(word)
                 provider.learnPair(lastWord.ifEmpty { null }, word)
                 lastWord = word
             } else if (c != ' ') {
                 lastWord = ""
+                recent.clear()
             }
             resetWord()
             ic.commitText(c.toString(), 1)
@@ -1282,6 +1376,8 @@ class VietnameseImeService : InputMethodService() {
             }
             return
         }
+        recent.clear()
+        lastWord = ""
         if (!ic.getSelectedText(0).isNullOrEmpty()) {
             ic.commitText("", 1)
             return

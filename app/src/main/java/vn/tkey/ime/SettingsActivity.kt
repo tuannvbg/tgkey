@@ -371,6 +371,12 @@ class SettingsActivity : Activity() {
             toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
                 settings.vibrate = it
             },
+            toggleRow("Gợi ý emoji", "Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn", settings.emojiHints) {
+                settings.emojiHints = it
+            },
+            toggleRow("Gợi ý cụm từ", "Gợi ý phần còn lại của thành ngữ, tục ngữ và cụm hay dùng", settings.phraseHints) {
+                settings.phraseHints = it
+            },
             toggleRow("Hàng số phía trên", "Hiện hàng 1–0 trên các chữ cái", settings.numberRow) {
                 settings.numberRow = it
             },

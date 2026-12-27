@@ -1,0 +1,61 @@
+package vn.tkey.ime
+
+// Chuyen tu TKey (tuannvbg/TKey, GPL-3.0), dua tren Vikey cua Tony Dinh.
+
+import android.content.Context
+import java.text.Normalizer
+
+/**
+ * Thanh ngu, tuc ngu va cum hay dung cho o goi y cum: sau mot hoac vai tu vua go, thanh goi y
+ * hien phan con lai cua mot cum bat dau bang chung ("mua" -> "dam tham lau").
+ * Danh sach nam trong assets/Idioms.txt, cum hay gap dung truoc.
+ */
+object Idioms {
+    @Volatile private var list: List<List<String>> = emptyList()
+    @Volatile private var loaded = false
+
+    /** Tu dau cum ma bat dau qua nhieu cum thi qua pho bien de goi y ("mot", "an"), tru khi da go hai tu. */
+    const val COMMON_START = 5
+
+    fun norm(s: String): String =
+        Normalizer.normalize(s, Normalizer.Form.NFC).lowercase().trim().replace(Regex("\\s+"), " ")
+
+    /** Dung cho kiem thu: nap danh sach co san. */
+    fun set(phrases: List<List<String>>) {
+        list = phrases
+        loaded = true
+    }
+
+    fun load(context: Context) {
+        if (loaded) return
+        synchronized(this) {
+            if (loaded) return
+            list = try {
+                context.assets.open("Idioms.txt").bufferedReader(Charsets.UTF_8).useLines { lines ->
+                    lines.map { norm(it) }
+                        .filter { it.isNotEmpty() && !it.startsWith("#") }
+                        .map { it.split(' ') }
+                        .toList()
+                }
+            } catch (e: Exception) {
+                emptyList()
+            }
+            loaded = true
+        }
+    }
+
+    /** Phan con lai cua toi da [limit] cum bat dau bang cac tu vua go (khop dai nhat truoc, toi da 3 tu). */
+    fun rest(typed: List<String>, limit: Int): List<String> = match(typed, limit).second
+
+    /** Nhu [rest], kem so tu da go khop voi cum (0 neu khong co cum nao). */
+    fun match(typed: List<String>, limit: Int): Pair<Int, List<String>> {
+        for (k in minOf(3, typed.size) downTo 1) {
+            val tail = typed.takeLast(k)
+            val hits = list.filter { it.size > k && it.subList(0, k) == tail }
+            if (hits.isEmpty()) continue
+            if (k == 1 && hits.size > COMMON_START) return 0 to emptyList()
+            return k to hits.map { it.drop(k).joinToString(" ") }.distinct().take(limit)
+        }
+        return 0 to emptyList()
+    }
+}

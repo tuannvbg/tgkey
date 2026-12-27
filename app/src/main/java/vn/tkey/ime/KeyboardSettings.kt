@@ -65,6 +65,16 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("english_mode", false)
         set(value) = prefs.edit().putBoolean("english_mode", value).apply()
 
+    /** Goi y emoji tren thanh goi y. */
+    var emojiHints: Boolean
+        get() = prefs.getBoolean("emoji_hints", true)
+        set(value) = prefs.edit().putBoolean("emoji_hints", value).apply()
+
+    /** Goi y phan con lai cua thanh ngu, cum tu. */
+    var phraseHints: Boolean
+        get() = prefs.getBoolean("phrase_hints", true)
+        set(value) = prefs.edit().putBoolean("phrase_hints", value).apply()
+
     var upperCase: Boolean
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()

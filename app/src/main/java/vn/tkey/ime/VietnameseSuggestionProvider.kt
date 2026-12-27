@@ -25,20 +25,39 @@ class VietnameseSuggestionProvider(context: Context) {
             .sorted()
     }
 
-    /** Tra ve toi da [limit] tu bat dau bang [prefix], uu tien tu da hoc. */
+    /** Cum tu va tu ghep hay dung (assets/phrases_vi.txt), chi dung de goi y, khong tinh vao chinh ta. */
+    private val phrases: List<String> by lazy {
+        try {
+            context.assets.open("phrases_vi.txt").bufferedReader(Charsets.UTF_8)
+                .readLines()
+                .map { it.trim() }
+                .filter { it.isNotEmpty() && !it.startsWith("#") }
+                .distinct()
+        } catch (e: Exception) {
+            emptyList()
+        }
+    }
+
+    private val foldedWords: List<String> by lazy { words.map { normalize(it) } }
+    private val foldedPhrases: List<String> by lazy { phrases.map { normalize(it) } }
+
+    /**
+     * Tra ve toi da [limit] tu hoac cum bat dau bang [prefix]: tu da hoc nhieu nhat truoc,
+     * roi tu khop ca dau, roi tu ngan.
+     */
     fun suggest(prefix: String, limit: Int = 3): List<String> {
         val key = normalize(prefix)
         if (key.isEmpty()) return emptyList()
-        val matches = ArrayList<String>(16)
-        for (word in words) {
-            val plain = normalize(word)
-            if (plain.startsWith(key)) {
-                matches.add(word)
-                if (matches.size >= 200) break
-            }
-        }
+        val exact = prefix.lowercase()
+        val matches = LinkedHashSet<String>()
+        for (i in words.indices) if (foldedWords[i].startsWith(key)) matches.add(words[i])
+        for (i in phrases.indices) if (foldedPhrases[i].startsWith(key)) matches.add(phrases[i])
         return matches
-            .sortedWith(compareByDescending<String> { weight(it) }.thenBy { it.length })
+            .sortedWith(
+                compareByDescending<String> { weight(it) }
+                    .thenByDescending { if (it.startsWith(exact)) 1 else 0 }
+                    .thenBy { it.length }
+            )
             .take(limit)
     }
 
