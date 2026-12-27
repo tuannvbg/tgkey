@@ -60,6 +60,7 @@ class VietnameseImeService : InputMethodService() {
     private val provider by lazy { VietnameseSuggestionProvider(this) }
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
+    private val excludedApps by lazy { ExcludedApps(this) }
     private val clips by lazy { Clips(this) }
     private val spell by lazy { VietnameseSpellCorrector(provider) }
     private val ui = Handler(Looper.getMainLooper())
@@ -125,6 +126,7 @@ class VietnameseImeService : InputMethodService() {
                 InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS,
                 InputType.TYPE_TEXT_VARIATION_URI
             )
+        if (excludedApps.has(info?.packageName)) literal = true
         upper = false
         capsLock = false
         lastWord = ""

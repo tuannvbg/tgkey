@@ -31,6 +31,7 @@ class SettingsActivity : Activity() {
     private lateinit var settings: KeyboardSettings
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
+    private val excluded by lazy { ExcludedApps(this) }
 
     private lateinit var content: LinearLayout
     private lateinit var nav: LinearLayout
@@ -494,6 +495,84 @@ class SettingsActivity : Activity() {
             }
         )
         content.addView(footnote("Bấm nút ghi chú bên trái thanh gợi ý để mở bảng ghi chú và bộ nhớ tạm khi đang gõ."))
+
+        content.addView(caption("Ứng dụng tắt TGKey"))
+        addCard(
+            row("Chọn ứng dụng", "${excluded.all().size} ứng dụng", chevron()) { pickExcludedApps() }
+        )
+        content.addView(footnote("Ở các ứng dụng này TGKey gõ đúng phím bấm: không Telex, không gợi ý. Hợp với Termux và game."))
+
+        content.addView(caption("Sao lưu"))
+        addCard(
+            row("Xuất ra tệp JSON", "Ghi chú, gõ tắt, ứng dụng tắt", chevron()) { startExport() },
+            row("Nhập từ tệp JSON", "Gộp vào dữ liệu hiện có, bỏ mục trùng", chevron()) { startImport() }
+        )
+        content.addView(footnote("Tệp sao lưu theo định dạng của TKey."))
+    }
+
+    private fun pickExcludedApps() {
+        val manager = packageManager
+        val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
+        val picked = excluded.all()
+        val listed = manager.queryIntentActivities(launcher, 0)
+            .map { it.loadLabel(manager).toString() to it.activityInfo.packageName }
+            .filter { it.second != packageName }
+            .distinctBy { it.second }
+        val known = listed.map { it.second }.toSet()
+        val apps = (listed + picked.filter { it !in known }.map { it to it })
+            .sortedWith(compareByDescending<Pair<String, String>> { it.second in picked }.thenBy { it.first.lowercase() })
+        val labels = apps.map { it.first }.toTypedArray()
+        val checked = BooleanArray(apps.size) { apps[it].second in picked }
+        AlertDialog.Builder(this)
+            .setTitle("Ứng dụng tắt TGKey")
+            .setMultiChoiceItems(labels, checked) { _, index, on -> excluded.set(apps[index].second, on) }
+            .setPositiveButton(android.R.string.ok, null)
+            .setOnDismissListener { render() }
+            .show()
+    }
+
+    private fun startExport() {
+        val stamp = java.text.SimpleDateFormat("yyyyMMdd-HHmm", java.util.Locale.US).format(java.util.Date())
+        val intent = Intent(Intent.ACTION_CREATE_DOCUMENT)
+            .addCategory(Intent.CATEGORY_OPENABLE)
+            .setType("application/json")
+            .putExtra(Intent.EXTRA_TITLE, "tgkey-backup-$stamp.json")
+        startActivityForResult(intent, REQ_EXPORT)
+    }
+
+    private fun startImport() {
+        val intent = Intent(Intent.ACTION_OPEN_DOCUMENT)
+            .addCategory(Intent.CATEGORY_OPENABLE)
+            .setType("*/*")
+        startActivityForResult(intent, REQ_IMPORT)
+    }
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        val uri = data?.data
+        if (resultCode != RESULT_OK || uri == null) return
+        when (requestCode) {
+            REQ_EXPORT -> {
+                val ok = runCatching {
+                    contentResolver.openOutputStream(uri)?.use {
+                        it.write(Backup.export(this).toByteArray(Charsets.UTF_8))
+                    } != null
+                }.getOrDefault(false)
+                toast(if (ok) "Đã xuất tệp sao lưu." else "Không ghi được tệp.")
+            }
+            REQ_IMPORT -> {
+                val text = runCatching {
+                    contentResolver.openInputStream(uri)?.use { it.readBytes().toString(Charsets.UTF_8) }
+                }.getOrNull()
+                val result = text?.let { Backup.import(this, it) }
+                if (result == null) {
+                    toast("Tệp không đúng định dạng.")
+                } else {
+                    toast("Đã nhập ${result.notes} ghi chú, ${result.shortcuts} gõ tắt, ${result.apps} ứng dụng mới.")
+                    render()
+                }
+            }
+        }
     }
 
     private fun editText(
@@ -557,5 +636,10 @@ class SettingsActivity : Activity() {
                 startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/tuannvbg/tgkey")))
             }
         )
+    }
+
+    companion object {
+        private const val REQ_EXPORT = 4101
+        private const val REQ_IMPORT = 4102
     }
 }

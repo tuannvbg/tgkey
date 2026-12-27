@@ -92,6 +92,25 @@ class Shortcuts(context: Context) {
 
     fun togglePin(trigger: String): Boolean = pins.toggle(trigger)
 
+    /** Them cac go tat chua co (de o cuoi), ghim theo [pinned]; tra ve so muc moi. */
+    fun merge(items: Map<String, String>, pinned: Collection<String>): Int {
+        val now = all().toMutableMap()
+        var added = 0
+        for ((trigger, value) in items) {
+            val key = trigger.trim().lowercase()
+            if (key.isNotEmpty() && value.isNotEmpty() && key !in now) {
+                now[key] = value
+                added++
+            }
+        }
+        if (added > 0) write(now)
+        for (item in pinned) {
+            val key = item.trim().lowercase()
+            if (key in now && !pins.has(key)) pins.toggle(key)
+        }
+        return added
+    }
+
     /** Xoa cac muc chua ghim; tra ve so muc da xoa. */
     fun clearUnpinned(): Int {
         val items = all()
@@ -158,6 +177,24 @@ class Notes(context: Context) {
     fun isPinned(note: String): Boolean = pins.has(note)
 
     fun togglePin(note: String): Boolean = pins.toggle(note)
+
+    /** Them cac ghi chu chua co (de o cuoi), ghim theo [pinned]; tra ve so ghi chu moi. */
+    fun merge(items: List<String>, pinned: Collection<String>): Int {
+        val now = all().toMutableList()
+        var added = 0
+        for (item in items) {
+            val clean = item.replace('\n', ' ').trim().take(2000)
+            if (clean.isNotEmpty() && clean !in now) {
+                now.add(clean)
+                added++
+            }
+        }
+        if (added > 0) text = now.joinToString("\n")
+        for (item in pinned) {
+            if (item in now && !pins.has(item)) pins.toggle(item)
+        }
+        return added
+    }
 
     fun clearUnpinned(): Int {
         val items = all()
