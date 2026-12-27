@@ -12,7 +12,7 @@ enum class Modifier(val mark: String) {
     CIRCUMFLEX("\u0302"), BREVE("\u0306"), HORN("\u031B")
 }
 
-enum class Method { TELEX, VNI, MICROSOFT_WINDOWS, MICROSOFT_UNIKEY }
+enum class Method { TELEX, TELEX_SMART, VNI, MICROSOFT }
 
 /**
  * Mot luat chu: bam [key] khi chu truoc co goc [onBase] thi gan [modifier].
@@ -30,7 +30,9 @@ data class MethodSpec(
     val toneKeys: Map<Char, Tone>,
     val letterRules: List<LetterRule>,
     /** Telex: phim w dung mot minh ra u. */
-    val standaloneW: Boolean = false
+    val standaloneW: Boolean = false,
+    /** Telex Smart: cho phep dat dau thanh truoc phim dau chu (toisw -> tới). */
+    val smart: Boolean = false
 )
 
 object RuleTables {
@@ -53,6 +55,12 @@ object RuleTables {
         standaloneW = true
     )
 
+    val TELEX_SMART = TELEX.copy(
+        method = Method.TELEX_SMART,
+        displayName = "Telex Smart",
+        smart = true
+    )
+
     val VNI = MethodSpec(
         method = Method.VNI,
         displayName = "VNI",
@@ -70,12 +78,13 @@ object RuleTables {
         )
     )
 
-    val MICROSOFT_WINDOWS = MethodSpec(
-        method = Method.MICROSOFT_WINDOWS,
-        displayName = "Microsoft (Windows)",
+    /** Bo cuc Vietnamese cua Windows: 1=ă 2=â 3=ê 4=ô, 5=huyền 6=hỏi 7=ngã 8=sắc 9=nặng. */
+    val MICROSOFT = MethodSpec(
+        method = Method.MICROSOFT,
+        displayName = "Microsoft",
         toneKeys = mapOf(
-            '8' to Tone.SAC, '5' to Tone.HUYEN, '6' to Tone.HOI,
-            '7' to Tone.NGA, '9' to Tone.NANG
+            '5' to Tone.HUYEN, '6' to Tone.HOI, '7' to Tone.NGA,
+            '8' to Tone.SAC, '9' to Tone.NANG
         ),
         letterRules = listOf(
             LetterRule('1', 'a', Modifier.BREVE),
@@ -85,22 +94,7 @@ object RuleTables {
         )
     )
 
-    val MICROSOFT_UNIKEY = MethodSpec(
-        method = Method.MICROSOFT_UNIKEY,
-        displayName = "Microsoft (UniKey)",
-        toneKeys = mapOf(
-            '8' to Tone.SAC, '5' to Tone.HUYEN, '6' to Tone.HOI,
-            '7' to Tone.NGA, '9' to Tone.NANG
-        ),
-        letterRules = listOf(
-            LetterRule('1', 'a', Modifier.BREVE),
-            LetterRule('2', 'a', Modifier.CIRCUMFLEX),
-            LetterRule('3', 'e', Modifier.CIRCUMFLEX),
-            LetterRule('4', 'o', Modifier.CIRCUMFLEX)
-        )
-    )
-
-    val ALL = listOf(TELEX, VNI, MICROSOFT_WINDOWS, MICROSOFT_UNIKEY)
+    val ALL = listOf(TELEX, TELEX_SMART, VNI, MICROSOFT)
 
     fun of(method: Method): MethodSpec = ALL.first { it.method == method }
 }
@@ -284,7 +278,7 @@ class VietnameseEngine(
             return render()
         }
 
-        if (tone == null) {
+        if (tone == null || spec.smart) {
             for (target in bases.indices.reversed()) {
                 val base = bases[target]
                 if (base !in "aou" || mods.containsKey(target)) continue
@@ -294,7 +288,10 @@ class VietnameseEngine(
                 if (base == 'o' && target > 0 && bases[target - 1] == 'u' && !mods.containsKey(target - 1)) {
                     mods[target - 1] = Modifier.HORN
                 }
-                if (SyllableValidator.isValid(render())) return render()
+                if (SyllableValidator.isValid(render())) {
+                    replaceTone()
+                    return render()
+                }
                 restore(saved)
             }
         }

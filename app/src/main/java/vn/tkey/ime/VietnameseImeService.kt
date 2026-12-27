@@ -277,11 +277,10 @@ class VietnameseImeService : InputMethodService() {
 
     private fun methodLabel(): String = when (method) {
         Method.TELEX -> "Telex"
+        Method.TELEX_SMART -> "Smart"
         Method.VNI -> "VNI"
-        Method.MICROSOFT_WINDOWS -> "MS-W"
-        Method.MICROSOFT_UNIKEY -> "MS-U"
+        Method.MICROSOFT -> "MS"
     }
-
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
         if (emojiSearch) {
             closeEmoji()

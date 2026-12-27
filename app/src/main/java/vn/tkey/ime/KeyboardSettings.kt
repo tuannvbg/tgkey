@@ -14,8 +14,12 @@ class KeyboardSettings(context: Context) {
     private val prefs = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
     var method: Method
-        get() = runCatching { Method.valueOf(prefs.getString(KEY_METHOD, null) ?: "") }
-            .getOrDefault(Method.TELEX)
+        get() = runCatching {
+            // Kieu Microsoft cu tung tach hai muc; gop ve mot.
+            val saved = (prefs.getString(KEY_METHOD, null) ?: "").replace("MICROSOFT_WINDOWS", "MICROSOFT")
+                .replace("MICROSOFT_UNIKEY", "MICROSOFT")
+            Method.valueOf(saved)
+        }.getOrDefault(Method.TELEX)
         set(value) = prefs.edit().putString(KEY_METHOD, value.name).apply()
 
     /** Bat nhan dien tieng Anh de khong ep dau tieng Viet. */

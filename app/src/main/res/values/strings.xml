@@ -10,9 +10,9 @@
     <string name="settings_vibrate">Rung khi bấm phím</string>
     <string name="settings_note">Thay đổi có hiệu lực từ lần gõ tiếp theo. Tắt nhận diện tiếng Anh thì "as" sẽ thành "á"; tắt kiểm tra âm tiết thì bộ gõ không từ chối chữ không hợp lệ.</string>
     <string name="method_telex">Telex</string>
+    <string name="method_telex_smart">Telex Smart</string>
     <string name="method_vni">VNI</string>
-    <string name="method_ms_windows">Microsoft (bố cục Windows)</string>
-    <string name="method_ms_unikey">Microsoft (UniKey)</string>
+    <string name="method_microsoft">Microsoft</string>
     <string name="key_space">Cách</string>
     <string name="key_enter">Xong</string>
     <string name="key_backspace">Xóa</string>

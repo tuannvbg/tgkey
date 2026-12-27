@@ -39,8 +39,8 @@ class CsvCaseTest {
                 method = when (methodKey) {
                     "telex" -> Method.TELEX
                     "vni" -> Method.VNI
-                    "mswin" -> Method.MICROSOFT_WINDOWS
-                    "msuni" -> Method.MICROSOFT_UNIKEY
+                    "mswin" -> Method.MICROSOFT
+                    "msuni" -> Method.MICROSOFT
                     else -> error("Kieu go la: $methodKey")
                 },
                 keys = cells[index.getValue("keys")],

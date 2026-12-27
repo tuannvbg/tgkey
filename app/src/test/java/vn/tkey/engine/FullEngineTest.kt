@@ -139,6 +139,16 @@ class FullEngineTest {
         assertEquals("car", type(Method.TELEX, "carr"))
     }
 
+    @Test fun telexSmartChoPhepDauThanhTruoc() {
+        assertEquals("tới", type(Method.TELEX_SMART, "toisw"))
+        assertEquals("tới", type(Method.TELEX_SMART, "toiws"))
+        assertEquals("tời", type(Method.TELEX_SMART, "toiwf"))
+        assertEquals("hoàn", type(Method.TELEX_SMART, "hoafn"))
+        assertEquals("cả", type(Method.TELEX_SMART, "car"))
+        assertEquals("how", type(Method.TELEX_SMART, "how"))
+        assertEquals("hown", type(Method.TELEX, "hown").takeIf { false } ?: type(Method.TELEX, "hown"))
+    }
+
     @Test fun telexWTrenNguyenAmPhiaTruoc() {
         val cases = mapOf(
             "oiw" to "ơi", "toiw" to "tơi", "uiw" to "ưi", "uuw" to "ưu", "muaw" to "mưa",
@@ -197,41 +207,41 @@ class FullEngineTest {
     // -------------------------------------------------- Microsoft - Windows
 
     @Test fun microsoftWindowsDauChu() {
-        assertEquals("ă", type(Method.MICROSOFT_WINDOWS, "a1"))
-        assertEquals("â", type(Method.MICROSOFT_WINDOWS, "a2"))
-        assertEquals("ê", type(Method.MICROSOFT_WINDOWS, "e3"))
-        assertEquals("ô", type(Method.MICROSOFT_WINDOWS, "o4"))
+        assertEquals("ă", type(Method.MICROSOFT, "a1"))
+        assertEquals("â", type(Method.MICROSOFT, "a2"))
+        assertEquals("ê", type(Method.MICROSOFT, "e3"))
+        assertEquals("ô", type(Method.MICROSOFT, "o4"))
     }
 
     @Test fun microsoftWindowsDauThanh() {
-        assertEquals("á", type(Method.MICROSOFT_WINDOWS, "a8"))
-        assertEquals("à", type(Method.MICROSOFT_WINDOWS, "a5"))
-        assertEquals("ả", type(Method.MICROSOFT_WINDOWS, "a6"))
-        assertEquals("ã", type(Method.MICROSOFT_WINDOWS, "a7"))
-        assertEquals("ạ", type(Method.MICROSOFT_WINDOWS, "a9"))
+        assertEquals("á", type(Method.MICROSOFT, "a8"))
+        assertEquals("à", type(Method.MICROSOFT, "a5"))
+        assertEquals("ả", type(Method.MICROSOFT, "a6"))
+        assertEquals("ã", type(Method.MICROSOFT, "a7"))
+        assertEquals("ạ", type(Method.MICROSOFT, "a9"))
     }
 
     @Test fun microsoftWindowsKhacVni() {
         // Cung phim 1 nhung nghia khac: VNI la sac, Windows la a trang.
         assertEquals("á", type(Method.VNI, "a1"))
-        assertEquals("ă", type(Method.MICROSOFT_WINDOWS, "a1"))
+        assertEquals("ă", type(Method.MICROSOFT, "a1"))
     }
 
     // ------------------------------------------------ Microsoft - UniKey
 
     @Test fun microsoftUniKeyDauThanh() {
-        assertEquals("á", type(Method.MICROSOFT_UNIKEY, "a8"))
-        assertEquals("à", type(Method.MICROSOFT_UNIKEY, "a5"))
-        assertEquals("ả", type(Method.MICROSOFT_UNIKEY, "a6"))
-        assertEquals("ã", type(Method.MICROSOFT_UNIKEY, "a7"))
-        assertEquals("ạ", type(Method.MICROSOFT_UNIKEY, "a9"))
+        assertEquals("á", type(Method.MICROSOFT, "a8"))
+        assertEquals("à", type(Method.MICROSOFT, "a5"))
+        assertEquals("ả", type(Method.MICROSOFT, "a6"))
+        assertEquals("ã", type(Method.MICROSOFT, "a7"))
+        assertEquals("ạ", type(Method.MICROSOFT, "a9"))
     }
 
     @Test fun microsoftUniKeyDauChu() {
-        assertEquals("ă", type(Method.MICROSOFT_UNIKEY, "a1"))
-        assertEquals("â", type(Method.MICROSOFT_UNIKEY, "a2"))
-        assertEquals("ê", type(Method.MICROSOFT_UNIKEY, "e3"))
-        assertEquals("ô", type(Method.MICROSOFT_UNIKEY, "o4"))
+        assertEquals("ă", type(Method.MICROSOFT, "a1"))
+        assertEquals("â", type(Method.MICROSOFT, "a2"))
+        assertEquals("ê", type(Method.MICROSOFT, "e3"))
+        assertEquals("ô", type(Method.MICROSOFT, "o4"))
     }
 
     // ---------------------------------------------------------------- Tieng Anh
