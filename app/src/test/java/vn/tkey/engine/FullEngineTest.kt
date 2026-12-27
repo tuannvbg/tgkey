@@ -86,6 +86,24 @@ class FullEngineTest {
         assertEquals("ddd", type(Method.TELEX, "ddd"))
     }
 
+    @Test fun telexViTriDauHaiNguyenAm() {
+        val cases = mapOf(
+            "chaof" to "chào", "caof" to "cào", "mias" to "mía", "muaf" to "mùa",
+            "haif" to "hài", "meof" to "mèo", "diuf" to "dìu", "giaf" to "già",
+            "gif" to "gì", "hoanf" to "hoàn", "huynhf" to "huỳnh", "ngoaif" to "ngoài",
+            "khoeof" to "khoèo", "quaasn" to "quấn"
+        )
+        for ((keys, expected) in cases) {
+            assertEquals(expected, type(Method.TELEX, keys), "vi tri dau: $keys")
+        }
+    }
+
+    @Test fun telexDauTruocPhuAmCuoi() {
+        assertEquals("hoàn", type(Method.TELEX, "hoafn"))
+        assertEquals("toán", type(Method.TELEX, "toasn"))
+        assertEquals("huỳnh", type(Method.TELEX, "huyfnh"))
+    }
+
     @Test fun telexChuKy() {
         assertEquals("ký", type(Method.TELEX, "kys"))
         assertEquals("kỳ", type(Method.TELEX, "kyf"))

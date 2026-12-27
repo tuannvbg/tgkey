@@ -197,7 +197,10 @@ class VietnameseEngine(
             return render()
         }
 
-        if (applyLetterRule(low, isUpper)) return render()
+        if (applyLetterRule(low, isUpper)) {
+            replaceTone()
+            return render()
+        }
 
         if (spec.standaloneW && low == 'w') {
             // w bam lan hai ngay sau ư do chinh phim w tao ra: tra ve chu w that
@@ -208,11 +211,19 @@ class VietnameseEngine(
             }
             bases.add('\u01B0')
             upper.add(isUpper)
+            replaceTone()
             return render()
         }
 
         append(low, isUpper)
+        replaceTone()
         return render()
+    }
+
+    /** Go them chu sau khi da co dau thanh: dat lai dau cho dung vi tri (hoafn -> hoàn). */
+    private fun replaceTone() {
+        if (tone == null) return
+        TonePlacer.place(bases, mods)?.let { toneIndex = it }
     }
 
     /** Lui dung mot buoc. Tra ve chuoi sau khi khoi phuc, hoac null neu khong con gi. */
@@ -318,7 +329,12 @@ object TonePlacer {
     private val VOWELS = "aeiouy".toSet()
 
     fun place(bases: List<Char>, mods: Map<Int, Modifier>): Int? {
-        val start = if (bases.size >= 2 && bases[0] == 'q' && bases[1] == 'u') 2 else 0
+        // qu va gi: u, i la phan cua phu am dau, khong mang dau
+        val start = when {
+            bases.size >= 2 && bases[0] == 'q' && bases[1] == 'u' -> 2
+            bases.size >= 3 && bases[0] == 'g' && bases[1] == 'i' && bases[2] in VOWELS -> 2
+            else -> 0
+        }
 
         val vowels = bases.indices.filter { it >= start && bases[it] in VOWELS }
         if (vowels.isEmpty()) return null
@@ -329,16 +345,13 @@ object TonePlacer {
         // nguyen am co dau chu: a e o co mu, a trang, o u co moc
         vowels.firstOrNull { mods.containsKey(it) }?.let { return it }
 
-        val last = vowels.last()
-        if (vowels.size >= 2 && (bases[last] == 'i' || bases[last] == 'y')) return vowels[vowels.size - 2]
-        if (vowels.size >= 3) return vowels[vowels.size - 2]
-
-        if (vowels.size == 2) {
-            val hasFinal = last < bases.lastIndex
-            val first = bases[vowels[0]]
-            if ((first == 'o' || first == 'u') && !hasFinal) return vowels[0]
-            return last
+        val hasFinal = vowels.last() < bases.lastIndex
+        return when {
+            vowels.size >= 3 -> vowels[vowels.size - 2]
+            // hai nguyen am: co phu am cuoi thi dau o nguyen am sau (toán, hoàn),
+            // khong co thi o nguyen am dau (chào, hòa, mía, mùa, hài)
+            vowels.size == 2 -> if (hasFinal) vowels[1] else vowels[0]
+            else -> vowels[0]
         }
-        return vowels[0]
     }
 }
