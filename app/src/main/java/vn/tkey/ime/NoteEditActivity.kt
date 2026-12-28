@@ -23,9 +23,9 @@ class NoteEditActivity : Activity() {
         val notes = Notes(this)
         val old = intent.getStringExtra("edit")
 
-        val head = TextView(this).apply { textSize = 20f; text = "Ghi ch\u00FA" }
+        val head = TextView(this).apply { textSize = 20f; text = tr("Ghi ch\u00FA") }
         val field = EditText(this).apply {
-            hint = "Nh\u1EADp ghi ch\u00FA\u2026"
+            hint = tr("Nh\u1EADp ghi ch\u00FA\u2026")
             gravity = Gravity.TOP
             minLines = 5
             filters = arrayOf(InputFilter.LengthFilter(2000))
@@ -37,9 +37,9 @@ class NoteEditActivity : Activity() {
         fun tryExit() {
             val text = field.text.toString().trim()
             if (text.isNotEmpty() && text != old.orEmpty()) {
-                AlertDialog.Builder(this).setMessage("Ghi ch\u00FA ch\u01B0a \u0111\u01B0\u1EE3c l\u01B0u. Tho\u00E1t kh\u00F4ng l\u01B0u?")
-                    .setPositiveButton("Tho\u00E1t") { _, _ -> finish() }
-                    .setNegativeButton("\u1EDE l\u1EA1i", null)
+                AlertDialog.Builder(this).setMessage(tr("Ghi ch\u00FA ch\u01B0a \u0111\u01B0\u1EE3c l\u01B0u. Tho\u00E1t kh\u00F4ng l\u01B0u?"))
+                    .setPositiveButton(tr("Tho\u00E1t")) { _, _ -> finish() }
+                    .setNegativeButton(tr("\u1EDE l\u1EA1i"), null)
                     .show()
             } else {
                 finish()
@@ -47,7 +47,7 @@ class NoteEditActivity : Activity() {
         }
 
         val paste = Button(this).apply {
-            text = "D\u00E1n"
+            text = tr("D\u00E1n")
             setOnClickListener {
                 val clip = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
                 val pasted = clip.primaryClip?.getItemAt(0)?.coerceToText(this@NoteEditActivity)?.toString().orEmpty()
@@ -55,24 +55,24 @@ class NoteEditActivity : Activity() {
             }
         }
         val delete = Button(this).apply {
-            text = "XO\u00C1"
+            text = tr("XO\u00C1")
             setOnClickListener {
                 notes.remove(old.orEmpty())
-                toast("\u0110\u00E3 xo\u00E1 ghi ch\u00FA.")
+                toast(tr("\u0110\u00E3 xo\u00E1 ghi ch\u00FA."))
                 finish()
             }
         }
-        val cancel = Button(this).apply { text = "H\u1EE6Y"; setOnClickListener { tryExit() } }
+        val cancel = Button(this).apply { text = tr("H\u1EE6Y"); setOnClickListener { tryExit() } }
         val save = Button(this).apply {
-            text = "L\u01AFU"
+            text = tr("L\u01AFU")
             setOnClickListener {
                 val text = field.text.toString().replace('\n', ' ').trim()
                 if (text.isEmpty()) {
-                    toast("Ghi ch\u00FA \u0111ang tr\u1ED1ng.")
+                    toast(tr("Ghi ch\u00FA \u0111ang tr\u1ED1ng."))
                     return@setOnClickListener
                 }
                 if (old != null) notes.replace(old, text) else notes.add(text)
-                toast("\u0110\u00E3 l\u01B0u ghi ch\u00FA.")
+                toast(tr("\u0110\u00E3 l\u01B0u ghi ch\u00FA."))
                 finish()
             }
         }

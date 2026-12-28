@@ -48,7 +48,7 @@ class SettingsActivity : Activity() {
     private lateinit var nav: LinearLayout
     private var tab = 0
 
-    private val tabTitles = listOf("Kiểu gõ", "Giao diện", "Gõ tắt", "Giới thiệu")
+    private val tabTitles get() = listOf(tr("Kiểu gõ"), tr("Giao diện"), tr("Gõ tắt"), tr("Giới thiệu"))
     private val tabGlyphs = listOf("\u2328", "\u25D0", "\u270E", "\u24D8")
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -134,7 +134,7 @@ class SettingsActivity : Activity() {
     private fun render() {
         content.removeAllViews()
         content.addView(TextView(this).apply {
-            text = "\u2039  Quay lại"
+            text = tr("\u2039  Quay lại")
             textSize = 16f
             setTextColor(accent())
             gravity = Gravity.CENTER_VERTICAL
@@ -143,7 +143,7 @@ class SettingsActivity : Activity() {
             setOnClickListener { finish() }
         })
         content.addView(TextView(this).apply {
-            text = if (tab == 0) "TGKey" else if (tab == 2) "Gõ tắt & ghi chú" else tabTitles[tab]
+            text = if (tab == 0) "TGKey" else if (tab == 2) tr("Gõ tắt & ghi chú") else tabTitles[tab]
             textSize = 34f
             setTypeface(typeface, Typeface.BOLD)
             setTextColor(ink())
@@ -382,25 +382,25 @@ class SettingsActivity : Activity() {
             minHeight = dp(34)
         }
         val status = when {
-            enabled && default -> "TGKey đang là bàn phím mặc định" to "Thử gõ ở bất kỳ ô nhập nào."
-            enabled -> "TGKey đã bật" to "Chọn TGKey làm bàn phím mặc định để dùng."
-            else -> "TGKey chưa được bật" to "Bật TGKey trong hệ thống để bắt đầu gõ."
+            enabled && default -> tr("TGKey đang là bàn phím mặc định") to tr("Thử gõ ở bất kỳ ô nhập nào.")
+            enabled -> tr("TGKey đã bật") to tr("Chọn TGKey làm bàn phím mặc định để dùng.")
+            else -> tr("TGKey chưa được bật") to tr("Bật TGKey trong hệ thống để bắt đầu gõ.")
         }
         addCard(
             row(status.first, status.second, badge),
-            row("Bật TGKey trong hệ thống", "Mở danh sách bàn phím của máy", chevron()) {
+            row(tr("Bật TGKey trong hệ thống"), tr("Mở danh sách bàn phím của máy"), chevron()) {
                 startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
             },
-            row("Chọn TGKey làm bàn phím mặc định", "Mở bảng chọn bàn phím", chevron()) {
+            row(tr("Chọn TGKey làm bàn phím mặc định"), tr("Mở bảng chọn bàn phím"), chevron()) {
                 (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).showInputMethodPicker()
             }
         )
 
-        content.addView(caption("Thử bàn phím"))
+        content.addView(caption(tr("Thử bàn phím")))
         addCard(LinearLayout(this).apply {
             setPadding(dp(12), dp(12), dp(12), dp(12))
             addView(EditText(this@SettingsActivity).apply {
-                hint = "Chạm vào đây, chọn TGKey bằng nút đổi bàn phím rồi gõ"
+                hint = tr("Chạm vào đây, chọn TGKey bằng nút đổi bàn phím rồi gõ")
                 textSize = 17f
                 minLines = 2
                 gravity = Gravity.TOP
@@ -411,14 +411,14 @@ class SettingsActivity : Activity() {
             }, LinearLayout.LayoutParams(-1, -2))
         })
 
-        content.addView(caption("Kiểu gõ"))
+        content.addView(caption(tr("Kiểu gõ")))
         val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT)
         val labels = listOf("Telex", "Smart", "VNI", "Microsoft")
         val descriptions = listOf(
-            "Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey.",
-            "Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới.",
-            "VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ.",
-            "Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh."
+            tr("Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey."),
+            tr("Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới."),
+            tr("VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ."),
+            tr("Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh.")
         )
         val current = methods.indexOf(settings.method).coerceAtLeast(0)
         val box = LinearLayout(this).apply {
@@ -439,25 +439,25 @@ class SettingsActivity : Activity() {
         addCard(box)
 
         addCard(
-            row("Học gõ tiếng Việt", "Luyện Telex hoặc VNI qua 19 dòng ngắn", chevron()) {
+            row(tr("Học gõ tiếng Việt"), tr("Luyện Telex hoặc VNI qua 19 dòng ngắn"), chevron()) {
                 startActivity(Intent(this, TypingLessonActivity::class.java))
             }
         )
 
-        content.addView(caption("Tiện ích"))
+        content.addView(caption(tr("Tiện ích")))
         addCard(
-            toggleRow("Nhận diện tiếng Anh", "Giữ nguyên từ tiếng Anh thông dụng", settings.englishDetection) {
+            toggleRow(tr("Nhận diện tiếng Anh"), tr("Giữ nguyên từ tiếng Anh thông dụng"), settings.englishDetection) {
                 settings.englishDetection = it
             },
             row(
-                "Đặt dấu",
-                "Vị trí dấu trên oa, oe, uy: kiểu mới (hoà, thuý) hoặc kiểu cũ (hòa, thúy).",
-                linkText(if (settings.modernTone) "hoà, thuý" else "hòa, thúy")
+                tr("Đặt dấu"),
+                tr("Vị trí dấu trên oa, oe, uy: kiểu mới (hoà, thuý) hoặc kiểu cũ (hòa, thúy)."),
+                linkText(if (settings.modernTone) tr("hoà, thuý") else tr("hòa, thúy"))
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Đặt dấu")
+                    .setTitle(tr("Đặt dấu"))
                     .setSingleChoiceItems(
-                        arrayOf("hoà, thuý (kiểu mới)", "hòa, thúy (kiểu cũ)"),
+                        arrayOf(tr("hoà, thuý (kiểu mới)"), tr("hòa, thúy (kiểu cũ)")),
                         if (settings.modernTone) 0 else 1
                     ) { d, which ->
                         settings.modernTone = which == 0
@@ -466,13 +466,13 @@ class SettingsActivity : Activity() {
                     }
                     .show()
             },
-            toggleRow("Kiểm tra chính tả", "Chỉ thêm dấu khi từ đúng quy tắc chính tả tiếng Việt.", settings.validation) {
+            toggleRow(tr("Kiểm tra chính tả"), tr("Chỉ thêm dấu khi từ đúng quy tắc chính tả tiếng Việt."), settings.validation) {
                 settings.validation = it
             },
-            toggleRow("Trả lại phím khi sai", "Khi gõ xong một từ không phải tiếng Việt hợp lệ, trả lại đúng các phím đã gõ. Cần bật Kiểm tra chính tả.", settings.restoreInvalid) {
+            toggleRow(tr("Trả lại phím khi sai"), tr("Khi gõ xong một từ không phải tiếng Việt hợp lệ, trả lại đúng các phím đã gõ. Cần bật Kiểm tra chính tả."), settings.restoreInvalid) {
                 settings.restoreInvalid = it
             },
-            toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
+            toggleRow(tr("Rung khi bấm phím"), tr("Rung nhẹ mỗi lần chạm phím"), settings.vibrate) {
                 settings.vibrate = it
             },
             toggleRow(getString(R.string.key_sound), getString(R.string.key_sound_tip), settings.keySound) {
@@ -491,13 +491,13 @@ class SettingsActivity : Activity() {
                 settings.typingStatus = it
             },
             row(
-                "Cách hiện dòng báo kiểu gõ",
-                "Default: luôn hiện để biết đang dùng kiểu gõ nào. TGKey: chỉ hiện ít giây khi mở bàn phím hoặc đổi kiểu gõ.",
+                tr("Cách hiện dòng báo kiểu gõ"),
+                tr("Default: luôn hiện để biết đang dùng kiểu gõ nào. TGKey: chỉ hiện ít giây khi mở bàn phím hoặc đổi kiểu gõ."),
                 linkText(if (settings.statusMode == 0) "Default" else "TGKey")
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Cách hiện dòng báo kiểu gõ")
-                    .setSingleChoiceItems(arrayOf("Default (luôn hiển thị)", "TGKey (hiện ít giây)"), settings.statusMode) { d, which ->
+                    .setTitle(tr("Cách hiện dòng báo kiểu gõ"))
+                    .setSingleChoiceItems(arrayOf(tr("Default (luôn hiển thị)"), tr("TGKey (hiện ít giây)")), settings.statusMode) { d, which ->
                         settings.statusMode = which
                         d.dismiss()
                         render()
@@ -525,20 +525,20 @@ class SettingsActivity : Activity() {
                 settings.autoMarks = it
             },
             smartMarksNote(),
-            toggleRow("Gợi ý emoji", "Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn", settings.emojiHints) {
+            toggleRow(tr("Gợi ý emoji"), tr("Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn"), settings.emojiHints) {
                 settings.emojiHints = it
             },
-            toggleRow("Gợi ý cụm từ", "Gợi ý phần còn lại của thành ngữ, tục ngữ và cụm hay dùng", settings.phraseHints) {
+            toggleRow(tr("Gợi ý cụm từ"), tr("Gợi ý phần còn lại của thành ngữ, tục ngữ và cụm hay dùng"), settings.phraseHints) {
                 settings.phraseHints = it
             },
             row(
-                "Cỡ emoji trong bảng",
-                "TGKey: emoji to, tăng theo chiều cao bàn phím. Vikey: kiểu gốc, 3 hàng và 7 cột.",
+                tr("Cỡ emoji trong bảng"),
+                tr("TGKey: emoji to, tăng theo chiều cao bàn phím. Vikey: kiểu gốc, 3 hàng và 7 cột."),
                 linkText(if (settings.emojiStyle == 1) "Vikey" else "TGKey")
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Cỡ emoji trong bảng")
-                    .setSingleChoiceItems(arrayOf("TGKey (to, chọn 3–6 hàng)", "Vikey (3 hàng, 7 cột)"), settings.emojiStyle) { d, which ->
+                    .setTitle(tr("Cỡ emoji trong bảng"))
+                    .setSingleChoiceItems(arrayOf(tr("TGKey (to, chọn 3–6 hàng)"), tr("Vikey (3 hàng, 7 cột)")), settings.emojiStyle) { d, which ->
                         settings.emojiStyle = which
                         d.dismiss()
                         render()
@@ -546,13 +546,13 @@ class SettingsActivity : Activity() {
                     .show()
             },
             row(
-                "Kiểu gợi ý cụm từ",
-                "TGKey: thành ngữ, tục ngữ (gõ chó: chó cắn áo rách). TKey: từ ghép hai chữ (chó con, chó mèo). Laban Key: hoàn thành chữ đang gõ (chóng, chóng mặt).",
+                tr("Kiểu gợi ý cụm từ"),
+                tr("TGKey: thành ngữ, tục ngữ (gõ chó: chó cắn áo rách). TKey: từ ghép hai chữ (chó con, chó mèo). Laban Key: hoàn thành chữ đang gõ (chóng, chóng mặt)."),
                 linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.suggestStyle])
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Kiểu gợi ý cụm từ")
-                    .setSingleChoiceItems(arrayOf("TGKey (mặc định): thành ngữ, tục ngữ", "TKey: từ ghép hai chữ", "Laban Key: hoàn thành chữ đang gõ"), settings.suggestStyle) { d, which ->
+                    .setTitle(tr("Kiểu gợi ý cụm từ"))
+                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định): thành ngữ, tục ngữ"), tr("TKey: từ ghép hai chữ"), tr("Laban Key: hoàn thành chữ đang gõ")), settings.suggestStyle) { d, which ->
                         settings.suggestStyle = which
                         d.dismiss()
                         render()
@@ -560,13 +560,13 @@ class SettingsActivity : Activity() {
                     .show()
             },
             row(
-                "Giao diện thanh gợi ý",
-                "TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt).",
+                tr("Giao diện thanh gợi ý"),
+                tr("TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt)."),
                 linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.barLayout])
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Giao diện thanh gợi ý")
-                    .setSingleChoiceItems(arrayOf("TGKey (mặc định)", "TKey: có vạch ngăn", "Laban Key: menu và emoji"), settings.barLayout) { d, which ->
+                    .setTitle(tr("Giao diện thanh gợi ý"))
+                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("TKey: có vạch ngăn"), tr("Laban Key: menu và emoji")), settings.barLayout) { d, which ->
                         settings.barLayout = which
                         d.dismiss()
                         render()
@@ -574,14 +574,14 @@ class SettingsActivity : Activity() {
                     .show()
             },
             row(
-                "Ngữ cảnh gợi ý",
-                "Chuẩn: giữ các từ đã gõ trước đó để gợi ý đúng cụm, kể cả ở ô chat. Nâng cao: thêm gợi ý từ tiếp theo theo cặp từ.",
-                linkText(if (settings.suggestContext == 1) "Nâng cao" else "Chuẩn")
+                tr("Ngữ cảnh gợi ý"),
+                tr("Chuẩn: giữ các từ đã gõ trước đó để gợi ý đúng cụm, kể cả ở ô chat. Nâng cao: thêm gợi ý từ tiếp theo theo cặp từ."),
+                linkText(if (settings.suggestContext == 1) tr("Nâng cao") else tr("Chuẩn"))
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Ngữ cảnh gợi ý")
+                    .setTitle(tr("Ngữ cảnh gợi ý"))
                     .setSingleChoiceItems(
-                        arrayOf("Chuẩn (giữ ngữ cảnh)", "Nâng cao (gợi ý từ tiếp theo theo cặp từ)"),
+                        arrayOf(tr("Chuẩn (giữ ngữ cảnh)"), tr("Nâng cao (gợi ý từ tiếp theo theo cặp từ)")),
                         settings.suggestContext
                     ) { d, which ->
                         settings.suggestContext = which
@@ -590,37 +590,37 @@ class SettingsActivity : Activity() {
                     }
                     .show()
             },
-            toggleRow("Học từ bạn hay gõ", "Gợi ý ưu tiên những từ và cụm từ bạn hay dùng. Chỉ lưu từ, ngay trên máy; bỏ qua ô mật khẩu, web, email.", settings.learnWords) {
+            toggleRow(tr("Học từ bạn hay gõ"), tr("Gợi ý ưu tiên những từ và cụm từ bạn hay dùng. Chỉ lưu từ, ngay trên máy; bỏ qua ô mật khẩu, web, email."), settings.learnWords) {
                 settings.learnWords = it
             },
-            toggleRow("Tôn trọng chế độ ẩn danh", "Khi ứng dụng yêu cầu bàn phím đừng học (ví dụ tab ẩn danh của trình duyệt), TGKey sẽ ngừng học các từ bạn gõ ở đó. Mặc định tắt: vẫn học ở mọi nơi trừ ô mật khẩu.", settings.respectIncognito) {
+            toggleRow(tr("Tôn trọng chế độ ẩn danh"), tr("Khi ứng dụng yêu cầu bàn phím đừng học (ví dụ tab ẩn danh của trình duyệt), TGKey sẽ ngừng học các từ bạn gõ ở đó. Mặc định tắt: vẫn học ở mọi nơi trừ ô mật khẩu."), settings.respectIncognito) {
                 settings.respectIncognito = it
             },
-            toggleRow("Gợi ý ở ô web và trình duyệt", "Bật: gợi ý, sửa chữ và học từ cả ở ô mà trang web yêu cầu không gợi ý (như Gemini, ô tìm kiếm). Ô mật khẩu, địa chỉ web và email vẫn bị bỏ qua.", settings.suggestInWeb) {
+            toggleRow(tr("Gợi ý ở ô web và trình duyệt"), tr("Bật: gợi ý, sửa chữ và học từ cả ở ô mà trang web yêu cầu không gợi ý (như Gemini, ô tìm kiếm). Ô mật khẩu, địa chỉ web và email vẫn bị bỏ qua."), settings.suggestInWeb) {
                 settings.suggestInWeb = it
             },
-            row("Xóa các từ đã học", null, linkText("Xóa")) {
+            row(tr("Xóa các từ đã học"), null, linkText(tr("Xóa"))) {
                 ManageDialogs(this).confirmForgetAll { }
             },
-            row("Xem và xóa từng từ", null, linkText("Mở")) {
+            row(tr("Xem và xóa từng từ"), null, linkText(tr("Mở"))) {
                 ManageDialogs(this).learnedDialog()
             },
-            row("Emoji riêng cho từ", "Chọn emoji riêng cho một từ hoặc cụm hai từ", linkText("Mở")) {
+            row(tr("Emoji riêng cho từ"), tr("Chọn emoji riêng cho một từ hoặc cụm hai từ"), linkText(tr("Mở"))) {
                 ManageDialogs(this).emojiDialog()
             },
-            row("Thành ngữ và cụm từ riêng", "Thêm, sửa, xóa cụm để thanh gợi ý đoán phần còn lại", linkText("Mở")) {
+            row(tr("Thành ngữ và cụm từ riêng"), tr("Thêm, sửa, xóa cụm để thanh gợi ý đoán phần còn lại"), linkText(tr("Mở"))) {
                 ManageDialogs(this).idiomDialog()
             },
-            toggleRow("Hàng số phía trên", "Hiện hàng 1–0 trên các chữ cái", settings.numberRow) {
+            toggleRow(tr("Hàng số phía trên"), tr("Hiện hàng 1–0 trên các chữ cái"), settings.numberRow) {
                 settings.numberRow = it
             },
-            toggleRow("Hàng phím lập trình", "Esc, Tab, Ctrl, mũi tên, / - | (hợp với Termux)", settings.devRow) {
+            toggleRow(tr("Hàng phím lập trình"), tr("Esc, Tab, Ctrl, mũi tên, / - | (hợp với Termux)"), settings.devRow) {
                 settings.devRow = it
             }
         )
-        content.addView(caption("Bố cục"))
+        content.addView(caption(tr("Bố cục")))
         val sizeLabel = TextView(this).apply {
-            text = "Cỡ phím: ${settings.keyScale}%"
+            text = tr("Cỡ phím: {0}%", settings.keyScale)
             textSize = 16f
             setTextColor(ink())
         }
@@ -631,7 +631,7 @@ class SettingsActivity : Activity() {
                 override fun onProgressChanged(bar: SeekBar?, value: Int, fromUser: Boolean) {
                     if (!fromUser) return
                     settings.keyScale = 80 + value
-                    sizeLabel.text = "Cỡ phím: ${80 + value}%"
+                    sizeLabel.text = tr("Cỡ phím: {0}%", 80 + value)
                 }
 
                 override fun onStartTrackingTouch(bar: SeekBar?) {}
@@ -649,18 +649,18 @@ class SettingsActivity : Activity() {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(12), dp(12), dp(12), dp(12))
             addView(TextView(this@SettingsActivity).apply {
-                text = "Chế độ một tay"
+                text = tr("Chế độ một tay")
                 textSize = 16f
                 setTextColor(ink())
                 setPadding(dp(4), 0, 0, dp(8))
             })
-            addView(segmented(listOf("Tắt", "Bên trái", "Bên phải"), settings.oneHand) { index ->
+            addView(segmented(listOf(tr("Tắt"), tr("Bên trái"), tr("Bên phải")), settings.oneHand) { index ->
                 settings.oneHand = index
                 render()
             })
         }
         addCard(sizeBox, handBox)
-        content.addView(footnote("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây."))
+        content.addView(footnote(tr("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây.")))
 
         content.addView(footnote(getString(R.string.settings_note)))
     }
@@ -711,9 +711,9 @@ class SettingsActivity : Activity() {
             setPadding(dp(12), dp(12), dp(12), dp(12))
             addView(keyboardPreview(current), LinearLayout.LayoutParams(-1, -2))
         })
-        content.addView(footnote("Áp dụng ở lần mở bàn phím kế tiếp. Một số bảng màu tham khảo từ VietTelex (MIT)."))
+        content.addView(footnote(tr("Áp dụng ở lần mở bàn phím kế tiếp. Một số bảng màu tham khảo từ VietTelex (MIT).")))
 
-        content.addView(caption("Giao diện"))
+        content.addView(caption(tr("Giao diện")))
         val rows = Themes.ALL.map { theme ->
             val selected = theme.id == current.id
             val colors = palette(theme)
@@ -732,7 +732,7 @@ class SettingsActivity : Activity() {
                 minWidth = dp(24)
                 gravity = Gravity.CENTER
             }
-            row(theme.name, null, mark) {
+            row(tr(theme.name), null, mark) {
                 settings.themeId = theme.id
                 render()
             }.also { view ->
@@ -745,13 +745,13 @@ class SettingsActivity : Activity() {
     // ---------------------------------------------------------------- tab 3: go tat va ghi chu
 
     private fun pageShortcuts() {
-        content.addView(caption("Gõ tắt"))
+        content.addView(caption(tr("Gõ tắt")))
         addCard(
-            row("Danh sách gõ tắt", "${shortcuts.all().size} mục", chevron()) {
+            row(tr("Danh sách gõ tắt"), tr("{0} mục", shortcuts.all().size), chevron()) {
                 editText(
                     title = getString(R.string.settings_shortcuts),
                     initial = shortcuts.asText(),
-                    hint = "vn=Việt Nam",
+                    hint = tr("vn=Việt Nam"),
                     deletionCount = { next ->
                         val keys = next.lineSequence()
                             .filter { '=' in it && it.substringAfter('=').isNotBlank() }
@@ -767,9 +767,9 @@ class SettingsActivity : Activity() {
         )
         content.addView(footnote(getString(R.string.settings_shortcuts_hint)))
 
-        content.addView(caption("Ghi chú"))
+        content.addView(caption(tr("Ghi chú")))
         addCard(
-            row("Danh sách ghi chú", "${notes.all().size} ghi chú", chevron()) {
+            row(tr("Danh sách ghi chú"), tr("{0} ghi chú", notes.all().size), chevron()) {
                 editText(
                     title = getString(R.string.settings_notes),
                     initial = notes.text,
@@ -785,47 +785,47 @@ class SettingsActivity : Activity() {
                 }
             }
         )
-        content.addView(footnote("Bấm nút ghi chú bên trái thanh gợi ý để mở bảng ghi chú và bộ nhớ tạm khi đang gõ."))
+        content.addView(footnote(tr("Bấm nút ghi chú bên trái thanh gợi ý để mở bảng ghi chú và bộ nhớ tạm khi đang gõ.")))
 
-        content.addView(caption("Ứng dụng tắt TGKey"))
+        content.addView(caption(tr("Ứng dụng tắt TGKey")))
         addCard(
-            row("Chọn ứng dụng", "${excluded.all().size} ứng dụng", chevron()) { showAppPicker(false) }
+            row(tr("Chọn ứng dụng"), tr("{0} ứng dụng", excluded.all().size), chevron()) { showAppPicker(false) }
         )
-        content.addView(footnote("Ở các ứng dụng này TGKey gõ đúng phím bấm: không Telex, không gợi ý. Hợp với Termux và game."))
+        content.addView(footnote(tr("Ở các ứng dụng này TGKey gõ đúng phím bấm: không Telex, không gợi ý. Hợp với Termux và game.")))
 
-        content.addView(caption("Ngôn ngữ theo ứng dụng"))
+        content.addView(caption(tr("Ngôn ngữ theo ứng dụng")))
         addCard(
-            row("Chọn ứng dụng", "${appLanguages.all().size} ứng dụng", chevron()) { showAppPicker(true) }
+            row(tr("Chọn ứng dụng"), tr("{0} ứng dụng", appLanguages.all().size), chevron()) { showAppPicker(true) }
         )
-        content.addView(footnote("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng."))
+        content.addView(footnote(tr("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.")))
 
-        content.addView(caption("Sao lưu"))
+        content.addView(caption(tr("Sao lưu")))
         addCard(
-            toggleRow("Xuất và nhập ghi chú", "Ghi chú và các ghi chú đã ghim.", settings.backupNotes) { setBackup(0, it) },
-            toggleRow("Xuất và nhập gõ tắt", "Gõ tắt, danh sách ứng dụng tắt TGKey và ngôn ngữ theo ứng dụng. Luôn phải bật ít nhất một mục.", settings.backupShortcuts) { setBackup(1, it) },
+            toggleRow(tr("Xuất và nhập ghi chú"), tr("Ghi chú và các ghi chú đã ghim."), settings.backupNotes) { setBackup(0, it) },
+            toggleRow(tr("Xuất và nhập gõ tắt"), tr("Gõ tắt, danh sách ứng dụng tắt TGKey và ngôn ngữ theo ứng dụng. Luôn phải bật ít nhất một mục."), settings.backupShortcuts) { setBackup(1, it) },
             toggleRow(
-                "Xuất và nhập từ đã học",
-                "Các từ bạn hay gõ, cùng emoji riêng cho từ (khoá \"emoji\") và thành ngữ riêng (khoá \"idioms\"); nhập gộp vào, không nhân đôi.",
+                tr("Xuất và nhập từ đã học"),
+                tr("Các từ bạn hay gõ, cùng emoji riêng cho từ (khoá \"emoji\") và thành ngữ riêng (khoá \"idioms\"); nhập gộp vào, không nhân đôi."),
                 settings.backupLearned
             ) { setBackup(2, it) },
-            row("Xuất " + backupNames() + " ra tệp", null, chevron()) { startExport() },
-            row("Nhập " + backupNames() + " từ tệp", "Gộp vào dữ liệu hiện có, bỏ mục trùng", chevron()) { startImport() }
+            row(tr("Xuất {0} ra tệp", backupNames()), null, chevron()) { startExport() },
+            row(tr("Nhập {0} từ tệp", backupNames()), tr("Gộp vào dữ liệu hiện có, bỏ mục trùng"), chevron()) { startImport() }
         )
-        content.addView(footnote("Xuất để giữ dữ liệu khi gỡ hoặc cài lại TGKey. Nhập chỉ lấy những mục đang bật, gộp vào và bỏ mục trùng."))
+        content.addView(footnote(tr("Xuất để giữ dữ liệu khi gỡ hoặc cài lại TGKey. Nhập chỉ lấy những mục đang bật, gộp vào và bỏ mục trùng.")))
     }
 
     private fun backupNames(): String =
         listOfNotNull(
-            "ghi chú".takeIf { settings.backupNotes },
-            "gõ tắt".takeIf { settings.backupShortcuts },
-            "từ đã học".takeIf { settings.backupLearned }
+            tr("ghi chú").takeIf { settings.backupNotes },
+            tr("gõ tắt").takeIf { settings.backupShortcuts },
+            tr("từ đã học").takeIf { settings.backupLearned }
         ).joinToString(", ")
 
     private fun setBackup(kind: Int, on: Boolean) {
         val flags = booleanArrayOf(settings.backupNotes, settings.backupShortcuts, settings.backupLearned)
         flags[kind] = on
         if (flags.none { it }) {
-            toast("Luôn phải bật ít nhất một mục.")
+            toast(tr("Luôn phải bật ít nhất một mục."))
         } else {
             settings.backupNotes = flags[0]
             settings.backupShortcuts = flags[1]
@@ -848,9 +848,9 @@ class SettingsActivity : Activity() {
     }
 
     private fun languageName(lang: String?): String = when (lang) {
-        "vi" -> "Tiếng Việt"
-        "en" -> "Tiếng Anh"
-        else -> "Mặc định"
+        "vi" -> tr("Tiếng Việt")
+        "en" -> tr("Tiếng Anh")
+        else -> tr("Mặc định")
     }
 
     private fun appRow(app: AppEntry, languages: Boolean, onChanged: () -> Unit): View {
@@ -909,11 +909,11 @@ class SettingsActivity : Activity() {
     /** Hop thoai chon ung dung co o tim kiem: [languages] = ngon ngu rieng, nguoc lai = ung dung tat TGKey. */
     private fun showAppPicker(languages: Boolean) {
         val apps = installedApps(if (languages) appLanguages.all().keys else excluded.all())
-        val title = if (languages) "Ngôn ngữ theo ứng dụng" else "Ứng dụng tắt TGKey"
+        val title = if (languages) tr("Ngôn ngữ theo ứng dụng") else tr("Ứng dụng tắt TGKey")
         val hint = if (languages) {
-            "Chọn ngôn ngữ gõ riêng cho từng ứng dụng. Mỗi lần mở ứng dụng, TGKey tự chuyển sang ngôn ngữ đó. \"Mặc định\" giữ nguyên ngôn ngữ bạn đang dùng."
+            tr("Chọn ngôn ngữ gõ riêng cho từng ứng dụng. Mỗi lần mở ứng dụng, TGKey tự chuyển sang ngôn ngữ đó. \"Mặc định\" giữ nguyên ngôn ngữ bạn đang dùng.")
         } else {
-            "Ở những ứng dụng bạn bật, bàn phím gõ thẳng đúng phím bạn nhấn: không Telex, không gợi ý, không sửa lỗi. Hợp với Termux hay game."
+            tr("Ở những ứng dụng bạn bật, bàn phím gõ thẳng đúng phím bạn nhấn: không Telex, không gợi ý, không sửa lỗi. Hợp với Termux hay game.")
         }
         fun count(): Int = if (languages) appLanguages.all().size else excluded.all().size
 
@@ -936,7 +936,7 @@ class SettingsActivity : Activity() {
         }
 
         val search = EditText(this).apply {
-            this.hint = "Tìm ứng dụng"
+            this.hint = tr("Tìm ứng dụng")
             setSingleLine()
             textSize = 16f
         }
@@ -1002,7 +1002,7 @@ class SettingsActivity : Activity() {
                         it.write(Backup.export(this, settings.backupNotes, settings.backupShortcuts, settings.backupLearned).toByteArray(Charsets.UTF_8))
                     } != null
                 }.getOrDefault(false)
-                toast(if (ok) "Đã xuất tệp sao lưu." else "Không ghi được tệp.")
+                toast(if (ok) tr("Đã xuất tệp sao lưu.") else tr("Không ghi được tệp."))
             }
             REQ_IMPORT -> {
                 val text = runCatching {
@@ -1010,9 +1010,9 @@ class SettingsActivity : Activity() {
                 }.getOrNull()
                 val result = text?.let { Backup.import(this, it, settings.backupNotes, settings.backupShortcuts, settings.backupLearned) }
                 if (result == null) {
-                    toast("Tệp không đúng định dạng.")
+                    toast(tr("Tệp không đúng định dạng."))
                 } else {
-                    toast("Đã nhập ${result.notes} ghi chú, ${result.shortcuts} gõ tắt, ${result.apps} ứng dụng, ${result.words} từ, ${result.emoji} emoji, ${result.idioms} cụm mới.")
+                    toast(tr("Đã nhập {0} ghi chú, {1} gõ tắt, {2} ứng dụng, {3} từ, {4} emoji, {5} cụm mới.", result.notes, result.shortcuts, result.apps, result.words, result.emoji, result.idioms))
                     render()
                 }
             }
@@ -1106,7 +1106,7 @@ class SettingsActivity : Activity() {
 
     private fun pickLanguage() {
         val codes = listOf(UiLanguage.SYSTEM) + UiLanguage.ALL.map { it.first }
-        val names = listOf("System / Theo m\u00E1y") + UiLanguage.ALL.map { it.second }
+        val names = listOf(tr("System / Theo m\u00E1y")) + UiLanguage.ALL.map { it.second }
         AlertDialog.Builder(this)
             .setTitle(getString(R.string.language_title))
             .setSingleChoiceItems(names.toTypedArray(), codes.indexOf(settings.uiLanguage).coerceAtLeast(0)) { dialog, which ->

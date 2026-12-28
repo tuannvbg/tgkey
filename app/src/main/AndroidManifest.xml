@@ -43,12 +43,12 @@
         <activity
             android:name="vn.tkey.ime.TypingLessonActivity"
             android:exported="false"
-            android:label="Học gõ tiếng Việt"
+            android:label="@string/learn_title"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name="vn.tkey.ime.SmartRoomActivity"
             android:exported="false"
-            android:label="Phòng gõ thử"
+            android:label="@string/room_title"
             android:windowSoftInputMode="adjustResize" />
             <activity
             android:name="vn.tkey.ime.ShortcutEditActivity"

@@ -151,8 +151,8 @@ class ManageDialogs(private val activity: Activity) {
             texts.addView(label(entry.title, 16f))
             if (entry.sub != null) texts.addView(label(entry.sub, 13f, muted()))
             row.addView(texts, LinearLayout.LayoutParams(0, -2, 1f))
-            if (onEdit != null) row.addView(link("S\u1EEDa") { onEdit.invoke(entry) })
-            row.addView(link("X\u00F3a") { onDelete(entry) })
+            if (onEdit != null) row.addView(link(activity.tr("S\u1EEDa")) { onEdit.invoke(entry) })
+            row.addView(link(activity.tr("X\u00F3a")) { onDelete(entry) })
             return row
         }
     }
@@ -191,16 +191,16 @@ class ManageDialogs(private val activity: Activity) {
         var editing: String? = null
 
         val title = label("", 22f)
-        val word = field("T\u1EEB ho\u1EB7c c\u1EE5m hai t\u1EEB")
-        val query = field("T\u00ECm emoji theo t\u00EAn (vd: b\u00E3o, m\u00E8o)")
+        val word = field(activity.tr("T\u1EEB ho\u1EB7c c\u1EE5m hai t\u1EEB"))
+        val query = field(activity.tr("T\u00ECm emoji theo t\u00EAn (vd: b\u00E3o, m\u00E8o)"))
         val picks = LinearLayout(activity).apply { orientation = LinearLayout.HORIZONTAL }
         val picksScroll = HorizontalScrollView(activity).apply {
             isHorizontalScrollBarEnabled = false
             addView(picks)
         }
-        val status = label("Ch\u01B0a ch\u1ECDn emoji", 13f, muted())
-        val save = styledButton("L\u01B0u").apply { isEnabled = false }
-        val filter = field("T\u00ECm trong danh s\u00E1ch")
+        val status = label(activity.tr("Ch\u01B0a ch\u1ECDn emoji"), 13f, muted())
+        val save = styledButton(activity.tr("L\u01B0u")).apply { isEnabled = false }
+        val filter = field(activity.tr("T\u00ECm trong danh s\u00E1ch"))
 
         lateinit var rows: Rows
 
@@ -212,12 +212,12 @@ class ManageDialogs(private val activity: Activity) {
         }
 
         fun refresh() {
-            title.text = "Emoji ri\u00EAng (" + UserEmoji.all(activity).size + ")"
+            title.text = activity.tr("Emoji ri\u00EAng ({0})", UserEmoji.all(activity).size)
             rows.show(entries())
         }
 
         fun updateSave() {
-            status.text = if (chosen == null) "Ch\u01B0a ch\u1ECDn emoji" else "\u0110\u00E3 ch\u1ECDn: " + chosen
+            status.text = if (chosen == null) activity.tr("Ch\u01B0a ch\u1ECDn emoji") else activity.tr("\u0110\u00E3 ch\u1ECDn: {0}", chosen.toString())
             save.isEnabled = chosen != null && UserEmoji.key(word.text.toString()) != null
             dim(save)
         }
@@ -236,7 +236,7 @@ class ManageDialogs(private val activity: Activity) {
                     }
                 })
             }
-            if (picks.childCount == 0) picks.addView(label("Kh\u00F4ng t\u00ECm th\u1EA5y", 13f, muted()))
+            if (picks.childCount == 0) picks.addView(label(activity.tr("Kh\u00F4ng t\u00ECm th\u1EA5y"), 13f, muted()))
         }
 
         rows = Rows(ListView(activity), { entry ->
@@ -248,7 +248,7 @@ class ManageDialogs(private val activity: Activity) {
             UserEmoji.remove(activity, entry.key)
             if (editing == entry.key) editing = null
             refresh()
-            toast("\u0110\u00E3 x\u00F3a")
+            toast(activity.tr("\u0110\u00E3 x\u00F3a"))
         }
 
         onChange(word) { updateSave() }
@@ -266,7 +266,7 @@ class ManageDialogs(private val activity: Activity) {
             editing = null
             updateSave()
             refresh()
-            toast("\u0110\u00E3 l\u01B0u")
+            toast(activity.tr("\u0110\u00E3 l\u01B0u"))
         }
 
         val content = LinearLayout(activity).apply { orientation = LinearLayout.VERTICAL }
@@ -295,10 +295,10 @@ class ManageDialogs(private val activity: Activity) {
     fun idiomDialog() {
         var editing: String? = null
         val title = label("", 22f)
-        val input = field("C\u1EE5m m\u1EDBi, t\u1EEB 2 \u0111\u1EBFn 12 t\u1EEB")
-        val hint = label("G\u00F5 c\u1EA3 c\u1EE5m, v\u00ED d\u1EE5: m\u01B0a d\u1EA7m th\u1EA5m l\u00E2u", 13f, muted())
-        val add = styledButton("Th\u00EAm").apply { isEnabled = false }
-        val filter = field("T\u00ECm trong danh s\u00E1ch")
+        val input = field(activity.tr("C\u1EE5m m\u1EDBi, t\u1EEB 2 \u0111\u1EBFn 12 t\u1EEB"))
+        val hint = label(activity.tr("G\u00F5 c\u1EA3 c\u1EE5m, v\u00ED d\u1EE5: m\u01B0a d\u1EA7m th\u1EA5m l\u00E2u"), 13f, muted())
+        val add = styledButton(activity.tr("Th\u00EAm")).apply { isEnabled = false }
+        val filter = field(activity.tr("T\u00ECm trong danh s\u00E1ch"))
 
         lateinit var rows: Rows
 
@@ -306,13 +306,13 @@ class ManageDialogs(private val activity: Activity) {
             val q = Idioms.norm(filter.text.toString())
             return Idioms.userPhrases(activity)
                 .filter { q.isEmpty() || it.contains(q) }
-                .map { Entry(it, it, "c\u1EE7a anh", null) }
+                .map { Entry(it, it, activity.tr("c\u1EE7a anh"), null) }
         }
 
         fun refresh() {
-            title.text = "Th\u00E0nh ng\u1EEF, c\u1EE5m t\u1EEB (" + Idioms.userPhrases(activity).size + ")"
+            title.text = activity.tr("Th\u00E0nh ng\u1EEF, c\u1EE5m t\u1EEB ({0})", Idioms.userPhrases(activity).size)
             rows.show(entries())
-            add.text = if (editing == null) "Th\u00EAm" else "L\u01B0u"
+            add.text = if (editing == null) activity.tr("Th\u00EAm") else activity.tr("L\u01B0u")
         }
 
         rows = Rows(ListView(activity), { entry ->
@@ -323,7 +323,7 @@ class ManageDialogs(private val activity: Activity) {
             Idioms.removeUser(activity, entry.key)
             if (editing == entry.key) editing = null
             refresh()
-            toast("\u0110\u00E3 x\u00F3a")
+            toast(activity.tr("\u0110\u00E3 x\u00F3a"))
         }
 
         onChange(input) {
@@ -336,7 +336,7 @@ class ManageDialogs(private val activity: Activity) {
             val text = input.text.toString()
             val clean = Idioms.cleanPhrase(text)
             if (clean == null) {
-                toast("C\u1EE5m c\u1EA7n t\u1EEB 2 \u0111\u1EBFn 12 t\u1EEB")
+                toast(activity.tr("C\u1EE5m c\u1EA7n t\u1EEB 2 \u0111\u1EBFn 12 t\u1EEB"))
                 return@setOnClickListener
             }
             val old = editing
@@ -345,9 +345,9 @@ class ManageDialogs(private val activity: Activity) {
                 input.setText("")
                 editing = null
                 refresh()
-                toast("\u0110\u00E3 l\u01B0u")
+                toast(activity.tr("\u0110\u00E3 l\u01B0u"))
             } else {
-                toast("C\u1EE5m \u0111\u00E3 c\u00F3")
+                toast(activity.tr("C\u1EE5m \u0111\u00E3 c\u00F3"))
             }
         }
 
@@ -373,7 +373,7 @@ class ManageDialogs(private val activity: Activity) {
     fun learnedDialog() {
         val provider = VietnameseSuggestionProvider(activity)
         val title = label("", 22f)
-        val filter = field("T\u00ECm trong danh s\u00E1ch")
+        val filter = field(activity.tr("T\u00ECm trong danh s\u00E1ch"))
         lateinit var rows: Rows
 
         fun entries(): List<Entry> {
@@ -384,7 +384,7 @@ class ManageDialogs(private val activity: Activity) {
         }
 
         fun refresh() {
-            title.text = "T\u1EEB \u0111\u00E3 h\u1ECDc (" + provider.learnedList().size + ")"
+            title.text = activity.tr("T\u1EEB \u0111\u00E3 h\u1ECDc ({0})", provider.learnedList().size)
             rows.show(entries())
         }
 
@@ -404,11 +404,11 @@ class ManageDialogs(private val activity: Activity) {
 
     fun confirmForgetAll(onDone: () -> Unit) {
         val dialog = AlertDialog.Builder(activity)
-            .setMessage("X\u00F3a to\u00E0n b\u1ED9 t\u1EEB v\u00E0 c\u1EB7p t\u1EEB \u0111\u00E3 h\u1ECDc tr\u00EAn m\u00E1y n\u00E0y?")
+            .setMessage(activity.tr("X\u00F3a to\u00E0n b\u1ED9 t\u1EEB v\u00E0 c\u1EB7p t\u1EEB \u0111\u00E3 h\u1ECDc tr\u00EAn m\u00E1y n\u00E0y?"))
             .setNegativeButton(android.R.string.cancel, null)
-            .setPositiveButton("X\u00F3a") { _, _ ->
+            .setPositiveButton(activity.tr("X\u00F3a")) { _, _ ->
                 VietnameseSuggestionProvider(activity).forgetAll()
-                toast("\u0110\u00E3 x\u00F3a")
+                toast(activity.tr("\u0110\u00E3 x\u00F3a"))
                 onDone()
             }
             .show()

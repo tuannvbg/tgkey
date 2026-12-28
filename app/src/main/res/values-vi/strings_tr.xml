@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">Giao diện</string>
+    <string name="tr_33f0741f9e26" formatted="false">Giới thiệu</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  Quay lại</string>
+    <string name="tr_68df5c34fdfa" formatted="false">Gõ tắt &amp; ghi chú</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey đang là bàn phím mặc định</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">Thử gõ ở bất kỳ ô nhập nào.</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey đã bật</string>
+    <string name="tr_807fdf73099c" formatted="false">Chọn TGKey làm bàn phím mặc định để dùng.</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey chưa được bật</string>
+    <string name="tr_67772c75ed08" formatted="false">Bật TGKey trong hệ thống để bắt đầu gõ.</string>
+    <string name="tr_981e6c9c225b" formatted="false">Bật TGKey trong hệ thống</string>
+    <string name="tr_bcd05df5396d" formatted="false">Mở danh sách bàn phím của máy</string>
+    <string name="tr_ca01a38deabe" formatted="false">Chọn TGKey làm bàn phím mặc định</string>
+    <string name="tr_ed878664e999" formatted="false">Mở bảng chọn bàn phím</string>
+    <string name="tr_1854205f6078" formatted="false">Thử bàn phím</string>
+    <string name="tr_84fc29f507e0" formatted="false">Chạm vào đây, chọn TGKey bằng nút đổi bàn phím rồi gõ</string>
+    <string name="tr_3285c728559f" formatted="false">Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh.</string>
+    <string name="tr_7c674527e605" formatted="false">Luyện Telex hoặc VNI qua 19 dòng ngắn</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">Giữ nguyên từ tiếng Anh thông dụng</string>
+    <string name="tr_addbb025003d" formatted="false">Đặt dấu</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">Vị trí dấu trên oa, oe, uy: kiểu mới (hoà, thuý) hoặc kiểu cũ (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (kiểu mới)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (kiểu cũ)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">Kiểm tra chính tả</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">Chỉ thêm dấu khi từ đúng quy tắc chính tả tiếng Việt.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">Trả lại phím khi sai</string>
+    <string name="tr_f805099c600e" formatted="false">Khi gõ xong một từ không phải tiếng Việt hợp lệ, trả lại đúng các phím đã gõ. Cần bật Kiểm tra chính tả.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">Rung nhẹ mỗi lần chạm phím</string>
+    <string name="tr_6e3de4c1d068" formatted="false">Cách hiện dòng báo kiểu gõ</string>
+    <string name="tr_3bcd14e713c9" formatted="false">Default: luôn hiện để biết đang dùng kiểu gõ nào. TGKey: chỉ hiện ít giây khi mở bàn phím hoặc đổi kiểu gõ.</string>
+    <string name="tr_3e324d949b05" formatted="false">Default (luôn hiển thị)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (hiện ít giây)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">Gợi ý emoji</string>
+    <string name="tr_37a6623e71cf" formatted="false">Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">Gợi ý cụm từ</string>
+    <string name="tr_69763f95e368" formatted="false">Gợi ý phần còn lại của thành ngữ, tục ngữ và cụm hay dùng</string>
+    <string name="tr_e99ce704b2ba" formatted="false">Cỡ emoji trong bảng</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: emoji to, tăng theo chiều cao bàn phím. Vikey: kiểu gốc, 3 hàng và 7 cột.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (to, chọn 3–6 hàng)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 hàng, 7 cột)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">Kiểu gợi ý cụm từ</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: thành ngữ, tục ngữ (gõ chó: chó cắn áo rách). TKey: từ ghép hai chữ (chó con, chó mèo). Laban Key: hoàn thành chữ đang gõ (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (mặc định): thành ngữ, tục ngữ</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: từ ghép hai chữ</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: hoàn thành chữ đang gõ</string>
+    <string name="tr_a90bd425436f" formatted="false">Giao diện thanh gợi ý</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (mặc định)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: có vạch ngăn</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: menu và emoji</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">Ngữ cảnh gợi ý</string>
+    <string name="tr_ad5e362bf825" formatted="false">Chuẩn: giữ các từ đã gõ trước đó để gợi ý đúng cụm, kể cả ở ô chat. Nâng cao: thêm gợi ý từ tiếp theo theo cặp từ.</string>
+    <string name="tr_c7166341c30e" formatted="false">Nâng cao</string>
+    <string name="tr_befebe121d2d" formatted="false">Chuẩn</string>
+    <string name="tr_492f861d828c" formatted="false">Chuẩn (giữ ngữ cảnh)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">Nâng cao (gợi ý từ tiếp theo theo cặp từ)</string>
+    <string name="tr_8e197babbdcb" formatted="false">Học từ bạn hay gõ</string>
+    <string name="tr_b31576f63113" formatted="false">Gợi ý ưu tiên những từ và cụm từ bạn hay dùng. Chỉ lưu từ, ngay trên máy; bỏ qua ô mật khẩu, web, email.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">Tôn trọng chế độ ẩn danh</string>
+    <string name="tr_d97e071558d9" formatted="false">Khi ứng dụng yêu cầu bàn phím đừng học (ví dụ tab ẩn danh của trình duyệt), TGKey sẽ ngừng học các từ bạn gõ ở đó. Mặc định tắt: vẫn học ở mọi nơi trừ ô mật khẩu.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">Gợi ý ở ô web và trình duyệt</string>
+    <string name="tr_aa5a7637911a" formatted="false">Bật: gợi ý, sửa chữ và học từ cả ở ô mà trang web yêu cầu không gợi ý (như Gemini, ô tìm kiếm). Ô mật khẩu, địa chỉ web và email vẫn bị bỏ qua.</string>
+    <string name="tr_ac8c400791d7" formatted="false">Xóa các từ đã học</string>
+    <string name="tr_4ed187a8456c" formatted="false">Xóa</string>
+    <string name="tr_994d8afca2c6" formatted="false">Xem và xóa từng từ</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">Mở</string>
+    <string name="tr_52cfa6251d08" formatted="false">Emoji riêng cho từ</string>
+    <string name="tr_67d473bffc9b" formatted="false">Chọn emoji riêng cho một từ hoặc cụm hai từ</string>
+    <string name="tr_e8b811cfd006" formatted="false">Thành ngữ và cụm từ riêng</string>
+    <string name="tr_af8d96d6d26e" formatted="false">Thêm, sửa, xóa cụm để thanh gợi ý đoán phần còn lại</string>
+    <string name="tr_87ec4546e2b7" formatted="false">Hàng số phía trên</string>
+    <string name="tr_96f0453dfb1d" formatted="false">Hiện hàng 1–0 trên các chữ cái</string>
+    <string name="tr_287e5bd92cd7" formatted="false">Hàng phím lập trình</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, mũi tên, / - | (hợp với Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">Bố cục</string>
+    <string name="tr_cce7dada4351" formatted="false">Cỡ phím: {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">Chế độ một tay</string>
+    <string name="tr_258f00b252b2" formatted="false">Tắt</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">Bên trái</string>
+    <string name="tr_5fe4c314f84e" formatted="false">Bên phải</string>
+    <string name="tr_d5f71ca601fd" formatted="false">Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">Áp dụng ở lần mở bàn phím kế tiếp. Một số bảng màu tham khảo từ VietTelex (MIT).</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">Danh sách gõ tắt</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} mục</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">Danh sách ghi chú</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} ghi chú</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">Bấm nút ghi chú bên trái thanh gợi ý để mở bảng ghi chú và bộ nhớ tạm khi đang gõ.</string>
+    <string name="tr_f788ec39ea57" formatted="false">Ứng dụng tắt TGKey</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">Chọn ứng dụng</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} ứng dụng</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">Ở các ứng dụng này TGKey gõ đúng phím bấm: không Telex, không gợi ý. Hợp với Termux và game.</string>
+    <string name="tr_318152bd60a3" formatted="false">Ngôn ngữ theo ứng dụng</string>
+    <string name="tr_2c75606b435c" formatted="false">Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.</string>
+    <string name="tr_ff61af5dd157" formatted="false">Sao lưu</string>
+    <string name="tr_4da20206ca71" formatted="false">Xuất và nhập ghi chú</string>
+    <string name="tr_1d1ab7b38274" formatted="false">Ghi chú và các ghi chú đã ghim.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">Xuất và nhập gõ tắt</string>
+    <string name="tr_41dca917cf90" formatted="false">Gõ tắt, danh sách ứng dụng tắt TGKey và ngôn ngữ theo ứng dụng. Luôn phải bật ít nhất một mục.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">Xuất và nhập từ đã học</string>
+    <string name="tr_cdd08ece2df3" formatted="false">Các từ bạn hay gõ, cùng emoji riêng cho từ (khoá \"emoji\") và thành ngữ riêng (khoá \"idioms\"); nhập gộp vào, không nhân đôi.</string>
+    <string name="tr_6344f903b4fa" formatted="false">Gộp vào dữ liệu hiện có, bỏ mục trùng</string>
+    <string name="tr_161b29a06cba" formatted="false">Xuất để giữ dữ liệu khi gỡ hoặc cài lại TGKey. Nhập chỉ lấy những mục đang bật, gộp vào và bỏ mục trùng.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">ghi chú</string>
+    <string name="tr_baeaf6615944" formatted="false">gõ tắt</string>
+    <string name="tr_feb29a8d8ded" formatted="false">từ đã học</string>
+    <string name="tr_ef5bd9069cea" formatted="false">Luôn phải bật ít nhất một mục.</string>
+    <string name="tr_ad35b2da797e" formatted="false">Tiếng Việt</string>
+    <string name="tr_8f1ead032c35" formatted="false">Tiếng Anh</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">Mặc định</string>
+    <string name="tr_69892ca30a58" formatted="false">Chọn ngôn ngữ gõ riêng cho từng ứng dụng. Mỗi lần mở ứng dụng, TGKey tự chuyển sang ngôn ngữ đó. \"Mặc định\" giữ nguyên ngôn ngữ bạn đang dùng.</string>
+    <string name="tr_31072f10aee3" formatted="false">Ở những ứng dụng bạn bật, bàn phím gõ thẳng đúng phím bạn nhấn: không Telex, không gợi ý, không sửa lỗi. Hợp với Termux hay game.</string>
+    <string name="tr_15e6c87a83de" formatted="false">Tìm ứng dụng</string>
+    <string name="tr_1d29929b6afc" formatted="false">Đã xuất tệp sao lưu.</string>
+    <string name="tr_be9354b76a07" formatted="false">Không ghi được tệp.</string>
+    <string name="tr_69716ad7aab4" formatted="false">Tệp không đúng định dạng.</string>
+    <string name="tr_4114392728f7" formatted="false">Đã nhập {0} ghi chú, {1} gõ tắt, {2} ứng dụng, {3} từ, {4} emoji, {5} cụm mới.</string>
+    <string name="tr_6289f98c21d6" formatted="false">System / Theo máy</string>
+    <string name="tr_9026a724b04f" formatted="false">Sửa</string>
+    <string name="tr_48fef36040e0" formatted="false">Từ hoặc cụm hai từ</string>
+    <string name="tr_b1e63c6c8054" formatted="false">Tìm emoji theo tên (vd: bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">Chưa chọn emoji</string>
+    <string name="tr_d4e25da365e7" formatted="false">Tìm trong danh sách</string>
+    <string name="tr_976e5d2f671b" formatted="false">Không tìm thấy</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">Đã xóa</string>
+    <string name="tr_655374ef1c3e" formatted="false">Đã lưu</string>
+    <string name="tr_5ece87433bb7" formatted="false">Cụm mới, từ 2 đến 12 từ</string>
+    <string name="tr_529bc966e3f0" formatted="false">Gõ cả cụm, ví dụ: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">Thêm</string>
+    <string name="tr_66037bda2668" formatted="false">của anh</string>
+    <string name="tr_402d5edffcce" formatted="false">Cụm cần từ 2 đến 12 từ</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">Cụm đã có</string>
+    <string name="tr_dd85c7d4968b" formatted="false">Xóa toàn bộ từ và cặp từ đã học trên máy này?</string>
+    <string name="tr_fe0b19f631af" formatted="false">Nhập ghi chú…</string>
+    <string name="tr_94db65304f39" formatted="false">Ghi chú chưa được lưu. Thoát không lưu?</string>
+    <string name="tr_8df314f50401" formatted="false">Thoát</string>
+    <string name="tr_55a74504201e" formatted="false">Ở lại</string>
+    <string name="tr_56391bf7d5bc" formatted="false">Dán</string>
+    <string name="tr_25bf8c8d219c" formatted="false">XOÁ</string>
+    <string name="tr_56c94d5574c4" formatted="false">Đã xoá ghi chú.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">HỦY</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">LƯU</string>
+    <string name="tr_96d759d32919" formatted="false">Đã lưu ghi chú.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">Từ viết tắt (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">Nội dung thay thế</string>
+    <string name="tr_69aabd1da71e" formatted="false">Gõ tắt chưa được lưu. Thoát không lưu?</string>
+    <string name="tr_a10840abe5ea" formatted="false">Đã xoá gõ tắt.</string>
+    <string name="tr_c8cc9637515b" formatted="false">Nhập cả từ viết tắt và nội dung.</string>
+    <string name="tr_a6788f2db5af" formatted="false">Đã lưu gõ tắt.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">Đã xoá mục.</string>
+    <string name="tr_acf62e8103a1" formatted="false">Đã xoá {0} mục (giữ các mục đã ghim).</string>
+    <string name="tr_6faf43e97376" formatted="false">GHI CHÚ</string>
+    <string name="tr_b462743ad6db" formatted="false">BẢNG NHỚ TẠM</string>
+    <string name="tr_948e1ca14905" formatted="false">GÕ TẮT</string>
+    <string name="tr_983f35179be3" formatted="false">Không tìm thấy.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">Chưa có mục nào.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">Tìm: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ để ghim · giữ lâu để xoá</string>
+    <string name="tr_2524bba6b77f" formatted="false">Mới nhất</string>
+    <string name="tr_e710d3a7ebde" formatted="false">BẤM LẠI ĐỂ XOÁ</string>
+    <string name="tr_4d386b94a01d" formatted="false">XOÁ HẾT</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">Xoá mục này?</string>
+    <string name="tr_9daba04f6694" formatted="false">Huỷ</string>
+    <string name="tr_7aa12994f2e4" formatted="false">Xoá ngay</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">Lưu ghi chú</string>
+    <string name="tr_cd56d21c571f" formatted="false">Đã lưu vào ghi chú.</string>
+    <string name="tr_73e699130fe3" formatted="false">Xoá</string>
+    <string name="tr_837e2b872a0f" formatted="false">Từ viết tắt (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">Nội dung thay cho “{0}”…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">Tìm…</string>
+    <string name="tr_d96780d9c474" formatted="false">Đã sửa ghi chú.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">Đã lưu ghi chú. Nhập tiếp hoặc bấm ✕ để quay lại.</string>
+    <string name="tr_4210a46a157f" formatted="false">Nhập từ viết tắt trước.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">Nhập nội dung thay thế.</string>
+    <string name="tr_59780e045877" formatted="false">Đã sửa gõ tắt.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">Đã lưu gõ tắt “{0}”. Nhập tiếp hoặc bấm ✕ để quay lại.</string>
+    <string name="tr_572107083c42" formatted="false">ứng dụng tạm tắt TGKey</string>
+    <string name="tr_96227508b2ae" formatted="false">ô mật khẩu, web hoặc email</string>
+    <string name="tr_3db493740cd4" formatted="false">ô yêu cầu không gợi ý</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · không gợi ý: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">Tiếng Anh, chạm để chuyển sang tiếng Việt</string>
+    <string name="tr_05db6aef9d4a" formatted="false">Tiếng Việt, chạm để chuyển sang tiếng Anh</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">Tìm emoji (Anh/Việt)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">Chưa có dữ liệu emoji</string>
+    <string name="tr_11234691c95b" formatted="false">Số hàng emoji</string>
+    <string name="tr_e7506036874f" formatted="false">{0} hàng emoji</string>
+    <string name="tr_54aacd6acd49" formatted="false">Chưa có emoji dùng gần đây</string>
+    <string name="tr_54370fa58313" formatted="false">Đang tải emoji…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">Tối OLED</string>
+    <string name="tr_ea8827efb5dc" formatted="false">Tương phản cao</string>
+    <string name="tr_1d62563822a1" formatted="false">Kiểu iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">Xám trung tính</string>
+    <string name="tr_eb6e7edcee90" formatted="false">Trời xanh</string>
+    <string name="tr_f7c66923af09" formatted="false">Bạc hà</string>
+    <string name="tr_51c424f0b950" formatted="false">Oải hương</string>
+    <string name="tr_5ed48951e8ca" formatted="false">Xanh lá</string>
+    <string name="tr_0de304c99209" formatted="false">Hồng đào</string>
+    <string name="tr_f605c2710718" formatted="false">Hồng</string>
+    <string name="tr_c08c6434556d" formatted="false">Biển</string>
+    <string name="tr_a116607ea892" formatted="false">Tết mai vàng</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">Giáng sinh tuyết</string>
+    <string name="tr_d6e4228cbc13" formatted="false">Giáng sinh</string>
+    <string name="tr_aeb318dd9095" formatted="false">Tết</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">Vũ trụ</string>
+    <string name="tr_328cec4fa30a" formatted="false">Emoji riêng ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">Đã chọn: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">Thành ngữ, cụm từ ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">Từ đã học ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">Xuất {0} ra tệp</string>
+    <string name="tr_c07743feb928" formatted="false">Nhập {0} từ tệp</string>
+</resources>

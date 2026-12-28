@@ -25,9 +25,9 @@ class ShortcutEditActivity : Activity() {
         val old = intent.getStringExtra("edit")
         val oldValue = old?.let { shortcuts.all()[it] }.orEmpty()
 
-        val head = TextView(this).apply { textSize = 20f; text = "G\u00F5 t\u1EAFt" }
+        val head = TextView(this).apply { textSize = 20f; text = tr("G\u00F5 t\u1EAFt") }
         val abbr = EditText(this).apply {
-            hint = "T\u1EEB vi\u1EBFt t\u1EAFt (a\u2013z, 0\u20139)"
+            hint = tr("T\u1EEB vi\u1EBFt t\u1EAFt (a\u2013z, 0\u20139)")
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
             filters = arrayOf(
                 InputFilter { src, _, _, _, _, _ ->
@@ -39,7 +39,7 @@ class ShortcutEditActivity : Activity() {
             setSelection(text.length)
         }
         val full = EditText(this).apply {
-            hint = "N\u1ED9i dung thay th\u1EBF"
+            hint = tr("N\u1ED9i dung thay th\u1EBF")
             gravity = Gravity.TOP
             minLines = 3
             filters = arrayOf(InputFilter.LengthFilter(2000))
@@ -50,9 +50,9 @@ class ShortcutEditActivity : Activity() {
         fun changed() = abbr.text.toString() != old.orEmpty() || full.text.toString().trim() != oldValue
         fun tryExit() {
             if (changed() && (abbr.text.isNotBlank() || full.text.isNotBlank())) {
-                AlertDialog.Builder(this).setMessage("G\u00F5 t\u1EAFt ch\u01B0a \u0111\u01B0\u1EE3c l\u01B0u. Tho\u00E1t kh\u00F4ng l\u01B0u?")
-                    .setPositiveButton("Tho\u00E1t") { _, _ -> finish() }
-                    .setNegativeButton("\u1EDE l\u1EA1i", null)
+                AlertDialog.Builder(this).setMessage(tr("G\u00F5 t\u1EAFt ch\u01B0a \u0111\u01B0\u1EE3c l\u01B0u. Tho\u00E1t kh\u00F4ng l\u01B0u?"))
+                    .setPositiveButton(tr("Tho\u00E1t")) { _, _ -> finish() }
+                    .setNegativeButton(tr("\u1EDE l\u1EA1i"), null)
                     .show()
             } else {
                 finish()
@@ -60,7 +60,7 @@ class ShortcutEditActivity : Activity() {
         }
 
         val paste = Button(this).apply {
-            text = "D\u00E1n"
+            text = tr("D\u00E1n")
             setOnClickListener {
                 val clip = getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
                 val pasted = clip.primaryClip?.getItemAt(0)?.coerceToText(this@ShortcutEditActivity)?.toString().orEmpty()
@@ -68,26 +68,26 @@ class ShortcutEditActivity : Activity() {
             }
         }
         val delete = Button(this).apply {
-            text = "XO\u00C1"
+            text = tr("XO\u00C1")
             setOnClickListener {
                 shortcuts.remove(old.orEmpty())
-                toast("\u0110\u00E3 xo\u00E1 g\u00F5 t\u1EAFt.")
+                toast(tr("\u0110\u00E3 xo\u00E1 g\u00F5 t\u1EAFt."))
                 finish()
             }
         }
-        val cancel = Button(this).apply { text = "H\u1EE6Y"; setOnClickListener { tryExit() } }
+        val cancel = Button(this).apply { text = tr("H\u1EE6Y"); setOnClickListener { tryExit() } }
         val save = Button(this).apply {
-            text = "L\u01AFU"
+            text = tr("L\u01AFU")
             setOnClickListener {
                 val key = abbr.text.toString().trim().lowercase()
                 val value = full.text.toString().trim()
                 if (key.isEmpty() || value.isEmpty()) {
-                    toast("Nh\u1EADp c\u1EA3 t\u1EEB vi\u1EBFt t\u1EAFt v\u00E0 n\u1ED9i dung.")
+                    toast(tr("Nh\u1EADp c\u1EA3 t\u1EEB vi\u1EBFt t\u1EAFt v\u00E0 n\u1ED9i dung."))
                     return@setOnClickListener
                 }
                 if (old != null && old != key) shortcuts.remove(old)
                 shortcuts.put(key, value)
-                toast("\u0110\u00E3 l\u01B0u g\u00F5 t\u1EAFt.")
+                toast(tr("\u0110\u00E3 l\u01B0u g\u00F5 t\u1EAFt."))
                 finish()
             }
         }

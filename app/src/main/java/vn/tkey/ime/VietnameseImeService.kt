@@ -455,7 +455,7 @@ class VietnameseImeService : InputMethodService() {
         }
         toolsSelected = null
         toolsConfirmDelete = false
-        toast("\u0110\u00E3 xo\u00E1 m\u1EE5c.")
+        toast(tr("\u0110\u00E3 xo\u00E1 m\u1EE5c."))
         refreshTools()
     }
 
@@ -466,7 +466,7 @@ class VietnameseImeService : InputMethodService() {
             else -> shortcuts.clearUnpinned()
         }
         toolsConfirmClear = false
-        toast("\u0110\u00E3 xo\u00E1 $removed m\u1EE5c (gi\u1EEF c\u00E1c m\u1EE5c \u0111\u00E3 ghim).")
+        toast(tr("\u0110\u00E3 xo\u00E1 {0} m\u1EE5c (gi\u1EEF c\u00E1c m\u1EE5c \u0111\u00E3 ghim).", removed))
         refreshTools()
     }
 
@@ -496,7 +496,7 @@ class VietnameseImeService : InputMethodService() {
         tabs.gravity = Gravity.CENTER_VERTICAL
         tabs.addView(toolsTextButton("\u2039", textColor(), 30f) { closeToolsPanel() },
             LinearLayout.LayoutParams(dp(44), dp(44)))
-        val names = listOf("GHI CH\u00DA", "B\u1EA2NG NH\u1EDA T\u1EA0M", "G\u00D5 T\u1EAET")
+        val names = listOf(tr("GHI CH\u00DA"), tr("B\u1EA2NG NH\u1EDA T\u1EA0M"), tr("G\u00D5 T\u1EAET"))
         for (index in names.indices) {
             val selected = index == toolsTab
             val column = LinearLayout(this)
@@ -534,7 +534,7 @@ class VietnameseImeService : InputMethodService() {
         val items = toolItems()
         if (items.isEmpty()) {
             list.addView(TextView(this).apply {
-                text = if (toolsQuery.isNotEmpty()) "Kh\u00F4ng t\u00ECm th\u1EA5y." else "Ch\u01B0a c\u00F3 m\u1EE5c n\u00E0o."
+                text = if (toolsQuery.isNotEmpty()) tr("Kh\u00F4ng t\u00ECm th\u1EA5y.") else tr("Ch\u01B0a c\u00F3 m\u1EE5c n\u00E0o.")
                 textSize = 15f
                 gravity = Gravity.CENTER
                 setTextColor(mutedColor())
@@ -565,7 +565,7 @@ class VietnameseImeService : InputMethodService() {
         left.gravity = Gravity.CENTER_VERTICAL
         left.setPadding(dp(10), 0, dp(4), 0)
         if (toolsQuery.isNotEmpty()) {
-            left.text = "T\u00ECm: $toolsQuery  \u2715"
+            left.text = tr("T\u00ECm: {0}  \u2715", toolsQuery)
             left.isClickable = true
             left.setOnClickListener {
                 tap()
@@ -573,9 +573,9 @@ class VietnameseImeService : InputMethodService() {
                 refreshTools()
             }
         } else if (toolsTab == 1) {
-            left.text = "\u2605 \u0111\u1EC3 ghim \u00B7 gi\u1EEF l\u00E2u \u0111\u1EC3 xo\u00E1"
+            left.text = tr("\u2605 \u0111\u1EC3 ghim \u00B7 gi\u1EEF l\u00E2u \u0111\u1EC3 xo\u00E1")
         } else {
-            left.text = if (toolsSortAz) "A \u2192 Z" else "M\u1EDBi nh\u1EA5t"
+            left.text = if (toolsSortAz) "A \u2192 Z" else tr("M\u1EDBi nh\u1EA5t")
         }
         row.addView(left, LinearLayout.LayoutParams(0, dp(40), 1f))
 
@@ -591,7 +591,7 @@ class VietnameseImeService : InputMethodService() {
             }, LinearLayout.LayoutParams(-2, dp(40)))
         }
 
-        val clearLabel = if (toolsConfirmClear) "B\u1EA4M L\u1EA0I \u0110\u1EC2 XO\u00C1" else "XO\u00C1 H\u1EBET"
+        val clearLabel = if (toolsConfirmClear) tr("B\u1EA4M L\u1EA0I \u0110\u1EC2 XO\u00C1") else tr("XO\u00C1 H\u1EBET")
         row.addView(toolsTextButton(clearLabel, if (toolsConfirmClear) 0xFFFF453A.toInt() else textColor()) {
             if (toolsConfirmClear) {
                 clearTab()
@@ -663,28 +663,28 @@ class VietnameseImeService : InputMethodService() {
         row.orientation = LinearLayout.HORIZONTAL
         if (toolsConfirmDelete) {
             row.addView(TextView(this).apply {
-                text = "Xo\u00E1 m\u1EE5c n\u00E0y?"
+                text = tr("Xo\u00E1 m\u1EE5c n\u00E0y?")
                 textSize = 14f
                 gravity = Gravity.CENTER_VERTICAL
                 setTextColor(textColor())
                 setPadding(dp(8), 0, dp(8), 0)
             }, LinearLayout.LayoutParams(0, dp(40), 1.2f))
-            addKey(row, makeKey("Hu\u1EF7", special = true, size = 14f) {
+            addKey(row, makeKey(tr("Hu\u1EF7"), special = true, size = 14f) {
                 toolsConfirmDelete = false
                 refreshTools()
             }, 1f, 40)
-            addKey(row, makeKey("Xo\u00E1 ngay", special = true, size = 14f) { deleteItem(item) }, 1f, 40)
+            addKey(row, makeKey(tr("Xo\u00E1 ngay"), special = true, size = 14f) { deleteItem(item) }, 1f, 40)
             return row
         }
         if (toolsTab == 1) {
-            addKey(row, makeKey("L\u01B0u ghi ch\u00FA", special = true, size = 14f) {
+            addKey(row, makeKey(tr("L\u01B0u ghi ch\u00FA"), special = true, size = 14f) {
                 notes.add(item.key)
-                toast("\u0110\u00E3 l\u01B0u v\u00E0o ghi ch\u00FA.")
+                toast(tr("\u0110\u00E3 l\u01B0u v\u00E0o ghi ch\u00FA."))
                 toolsSelected = null
                 refreshTools()
             }, 1.3f, 40)
         } else {
-            addKey(row, makeKey("S\u1EEDa", special = true, size = 14f) {
+            addKey(row, makeKey(tr("S\u1EEDa"), special = true, size = 14f) {
                 if (toolsTab == 0) {
                     launchToolEdit(false, item.key)
                 } else {
@@ -692,11 +692,11 @@ class VietnameseImeService : InputMethodService() {
                 }
             }, 1f, 40)
         }
-        addKey(row, makeKey("Xo\u00E1", special = true, size = 14f) {
+        addKey(row, makeKey(tr("Xo\u00E1"), special = true, size = 14f) {
             toolsConfirmDelete = true
             refreshTools()
         }, 1f, 40)
-        addKey(row, makeKey("Hu\u1EF7", special = true, size = 14f) {
+        addKey(row, makeKey(tr("Hu\u1EF7"), special = true, size = 14f) {
             toolsSelected = null
             refreshTools()
         }, 1f, 40)
@@ -735,10 +735,10 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun toolsHint(): String = when (toolsInput) {
-        ToolsInput.NOTE -> "Nh\u1EADp ghi ch\u00FA\u2026"
-        ToolsInput.SHORTCUT_ABBR -> "T\u1EEB vi\u1EBFt t\u1EAFt (a\u2013z, 0\u20139)\u2026"
-        ToolsInput.SHORTCUT_VALUE -> "N\u1ED9i dung thay cho \u201C$toolsAbbr\u201D\u2026"
-        ToolsInput.SEARCH -> "T\u00ECm\u2026"
+        ToolsInput.NOTE -> tr("Nh\u1EADp ghi ch\u00FA\u2026")
+        ToolsInput.SHORTCUT_ABBR -> tr("T\u1EEB vi\u1EBFt t\u1EAFt (a\u2013z, 0\u20139)\u2026")
+        ToolsInput.SHORTCUT_VALUE -> tr("N\u1ED9i dung thay cho \u201C{0}\u201D\u2026", toolsAbbr)
+        ToolsInput.SEARCH -> tr("T\u00ECm\u2026")
         null -> ""
     }
 
@@ -800,24 +800,24 @@ class VietnameseImeService : InputMethodService() {
         when (toolsInput) {
             ToolsInput.NOTE -> {
                 if (text.isEmpty()) {
-                    toast("Ghi ch\u00FA \u0111ang tr\u1ED1ng.")
+                    toast(tr("Ghi ch\u00FA \u0111ang tr\u1ED1ng."))
                     return
                 }
                 val old = toolsInputEdit
                 if (old != null) {
                     notes.replace(old, text)
-                    toast("\u0110\u00E3 s\u1EEDa ghi ch\u00FA.")
+                    toast(tr("\u0110\u00E3 s\u1EEDa ghi ch\u00FA."))
                     finishToolsInput()
                 } else {
                     notes.add(text)
-                    toast("\u0110\u00E3 l\u01B0u ghi ch\u00FA. Nh\u1EADp ti\u1EBFp ho\u1EB7c b\u1EA5m \u2715 \u0111\u1EC3 quay l\u1EA1i.")
+                    toast(tr("\u0110\u00E3 l\u01B0u ghi ch\u00FA. Nh\u1EADp ti\u1EBFp ho\u1EB7c b\u1EA5m \u2715 \u0111\u1EC3 quay l\u1EA1i."))
                     toolsText = ""
                     refreshToolsField()
                 }
             }
             ToolsInput.SHORTCUT_ABBR -> {
                 if (text.isEmpty()) {
-                    toast("Nh\u1EADp t\u1EEB vi\u1EBFt t\u1EAFt tr\u01B0\u1EDBc.")
+                    toast(tr("Nh\u1EADp t\u1EEB vi\u1EBFt t\u1EAFt tr\u01B0\u1EDBc."))
                     return
                 }
                 toolsAbbr = text.lowercase()
@@ -827,17 +827,17 @@ class VietnameseImeService : InputMethodService() {
             }
             ToolsInput.SHORTCUT_VALUE -> {
                 if (text.isEmpty()) {
-                    toast("Nh\u1EADp n\u1ED9i dung thay th\u1EBF.")
+                    toast(tr("Nh\u1EADp n\u1ED9i dung thay th\u1EBF."))
                     return
                 }
                 val old = toolsInputEdit
                 if (old != null && old != toolsAbbr) shortcuts.remove(old)
                 shortcuts.put(toolsAbbr, text)
                 if (old != null) {
-                    toast("\u0110\u00E3 s\u1EEDa g\u00F5 t\u1EAFt.")
+                    toast(tr("\u0110\u00E3 s\u1EEDa g\u00F5 t\u1EAFt."))
                     finishToolsInput()
                 } else {
-                    toast("\u0110\u00E3 l\u01B0u g\u00F5 t\u1EAFt \u201C$toolsAbbr\u201D. Nh\u1EADp ti\u1EBFp ho\u1EB7c b\u1EA5m \u2715 \u0111\u1EC3 quay l\u1EA1i.")
+                    toast(tr("\u0110\u00E3 l\u01B0u g\u00F5 t\u1EAFt \u201C{0}\u201D. Nh\u1EADp ti\u1EBFp ho\u1EB7c b\u1EA5m \u2715 \u0111\u1EC3 quay l\u1EA1i.", toolsAbbr))
                     toolsAbbr = ""
                     toolsInput = ToolsInput.SHORTCUT_ABBR
                     toolsText = ""
@@ -1035,12 +1035,12 @@ class VietnameseImeService : InputMethodService() {
         val base = localized(R.string.kb_status, label)
         // Cho biet vi sao thanh goi y dang tat o o nhap nay.
         val why = when {
-            excludedNow -> "\u1EE9ng d\u1EE5ng t\u1EA1m t\u1EAFt TGKey"
-            literal -> "\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email"
-            noSuggest -> "\u00F4 y\u00EAu c\u1EA7u kh\u00F4ng g\u1EE3i \u00FD"
+            excludedNow -> tr("\u1EE9ng d\u1EE5ng t\u1EA1m t\u1EAFt TGKey")
+            literal -> tr("\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email")
+            noSuggest -> tr("\u00F4 y\u00EAu c\u1EA7u kh\u00F4ng g\u1EE3i \u00FD")
             else -> null
         }
-        return if (why == null) base else "$base \u00B7 kh\u00F4ng g\u1EE3i \u00FD: $why"
+        return if (why == null) base else tr("{0} \u00B7 kh\u00F4ng g\u1EE3i \u00FD: {1}", base, why)
     }
 
     /** Hien dong bao kieu go vai giay roi an (khong doi chieu cao ban phim). */
@@ -1062,8 +1062,8 @@ class VietnameseImeService : InputMethodService() {
             effectiveEnglish = !english
             setInputView(onCreateInputView())
         }
-        key.contentDescription = if (english) "Tiếng Anh, chạm để chuyển sang tiếng Việt"
-            else "Tiếng Việt, chạm để chuyển sang tiếng Anh"
+        key.contentDescription = if (english) tr("Tiếng Anh, chạm để chuyển sang tiếng Việt")
+            else tr("Tiếng Việt, chạm để chuyển sang tiếng Anh")
         key.setOnLongClickListener {
             android.widget.PopupMenu(this, key).apply {
                 Method.values().forEachIndexed { index, value ->
@@ -1920,7 +1920,7 @@ class VietnameseImeService : InputMethodService() {
         val queryView = searchQueryView ?: return
         val box = searchResultsBox ?: return
         val text = searchText + engine.text
-        queryView.text = if (text.isEmpty()) "T\u00ECm emoji (Anh/Vi\u1EC7t)\u2026" else text
+        queryView.text = if (text.isEmpty()) tr("T\u00ECm emoji (Anh/Vi\u1EC7t)\u2026") else text
         queryView.alpha = if (text.isEmpty()) 0.5f else 1f
 
         val found: List<String> = if (text.isBlank()) {
@@ -1933,9 +1933,9 @@ class VietnameseImeService : InputMethodService() {
         if (found.isEmpty() && text.isNotBlank()) {
             val none = TextView(this)
             none.text = if (EmojiStore.ready && EmojiStore.items.isEmpty()) {
-                "Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji"
+                tr("Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji")
             } else {
-                "Kh\u00F4ng t\u00ECm th\u1EA5y"
+                tr("Kh\u00F4ng t\u00ECm th\u1EA5y")
             }
             none.gravity = Gravity.CENTER_VERTICAL
             none.textSize = 14f
@@ -1983,9 +1983,9 @@ class VietnameseImeService : InputMethodService() {
         val vikey = settings.emojiStyle == 1
         var rows = if (vikey) 3 else prefs.getInt("grid_rows", 6).coerceIn(3, 6)
         val rowPicker = Spinner(this).apply {
-            contentDescription = "Số hàng emoji"
+            contentDescription = tr("Số hàng emoji")
             adapter = ArrayAdapter(this@VietnameseImeService, android.R.layout.simple_spinner_item,
-                (3..6).map { "$it hàng emoji" }).apply {
+                (3..6).map { tr("{0} hàng emoji", it) }).apply {
                 setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
             }
             setSelection(rows - 3)
@@ -2020,9 +2020,9 @@ class VietnameseImeService : InputMethodService() {
             grid.visibility = if (empty) View.GONE else View.VISIBLE
             if (empty) {
                 note.text = when {
-                    emojiGroup < 0 -> "Ch\u01B0a c\u00F3 emoji d\u00F9ng g\u1EA7n \u0111\u00E2y"
-                    !EmojiStore.ready -> "\u0110ang t\u1EA3i emoji\u2026"
-                    else -> "Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji"
+                    emojiGroup < 0 -> tr("Ch\u01B0a c\u00F3 emoji d\u00F9ng g\u1EA7n \u0111\u00E2y")
+                    !EmojiStore.ready -> tr("\u0110ang t\u1EA3i emoji\u2026")
+                    else -> tr("Ch\u01B0a c\u00F3 d\u1EEF li\u1EC7u emoji")
                 }
             } else {
                 grid.adapter = EmojiAdapter(list, rows)
