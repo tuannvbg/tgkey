@@ -917,14 +917,20 @@ class SettingsActivity : Activity() {
         }
         fun count(): Int = if (languages) appLanguages.all().size else excluded.all().size
 
-        val holder = arrayOfNulls<AlertDialog>(1)
+        val titleView = TextView(this).apply {
+            text = title + " (" + count() + ")"
+            textSize = 22f
+            setTypeface(typeface, Typeface.BOLD)
+            setTextColor(ink())
+            setPadding(0, dp(22), 0, dp(10))
+        }
         var shown: List<AppEntry> = emptyList()
         val appAdapter = object : BaseAdapter() {
             override fun getCount(): Int = shown.size
             override fun getItem(position: Int): Any = shown[position]
             override fun getItemId(position: Int): Long = position.toLong()
             override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View =
-                appRow(shown[position], languages) { holder[0]?.setTitle(title + " (" + count() + ")") }
+                appRow(shown[position], languages) { titleView.text = title + " (" + count() + ")" }
         }
         fun applyFilter(query: String) {
             val needle = query.trim().lowercase()
@@ -939,6 +945,10 @@ class SettingsActivity : Activity() {
             this.hint = tr("Tìm ứng dụng")
             setSingleLine()
             textSize = 16f
+            setTextColor(ink())
+            setHintTextColor(muted())
+            setPadding(dp(14), dp(10), dp(14), dp(10))
+            background = rounded(Color.TRANSPARENT, dp(10), stroke = line())
         }
         search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
@@ -953,7 +963,8 @@ class SettingsActivity : Activity() {
 
         val body = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            setPadding(dp(20), dp(4), dp(20), 0)
+            setPadding(dp(24), 0, dp(24), 0)
+            addView(titleView)
             addView(TextView(this@SettingsActivity).apply {
                 text = hint
                 textSize = 13f
@@ -966,13 +977,13 @@ class SettingsActivity : Activity() {
         val style = if (dark()) android.R.style.Theme_DeviceDefault_Dialog_Alert
             else android.R.style.Theme_DeviceDefault_Light_Dialog_Alert
         val dialog = AlertDialog.Builder(this, style)
-            .setTitle(title + " (" + count() + ")")
             .setView(body)
-            .setPositiveButton("Xong", null)
+            .setPositiveButton(tr("Xong"), null)
             .setOnDismissListener { render() }
             .create()
-        holder[0] = dialog
+        dialog.window?.setBackgroundDrawable(rounded(card(), dp(24)))
         dialog.show()
+        dialog.getButton(AlertDialog.BUTTON_POSITIVE)?.setTextColor(accent())
     }
 
     private fun startExport() {

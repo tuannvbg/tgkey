@@ -176,7 +176,7 @@ class ManageDialogs(private val activity: Activity) {
         scroll.addView(column)
         val dialog = AlertDialog.Builder(activity)
             .setView(scroll)
-            .setPositiveButton("Xong", null)
+            .setPositiveButton(activity.tr("Xong"), null)
             .show()
         style(dialog)
         return dialog

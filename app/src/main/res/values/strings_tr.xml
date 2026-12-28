@@ -215,4 +215,5 @@
     <string name="tr_88c6a3e6ab08" formatted="false">Learned words ({0})</string>
     <string name="tr_7bf2fa265cc0" formatted="false">Export {0} to a file</string>
     <string name="tr_c07743feb928" formatted="false">Import {0} from a file</string>
+    <string name="tr_07363a215dba" formatted="false">Done</string>
 </resources>
