@@ -25,16 +25,31 @@ class VietnameseSuggestionProvider(context: Context) {
             .sorted()
     }
 
-    /** Cum tu va tu ghep hay dung (assets/phrases_vi.txt), chi dung de goi y, khong tinh vao chinh ta. */
+    /** Cum tu va tu ghep hay dung (assets/phrases_vi.txt + phrases_extra.txt), chi dung de goi y, khong tinh vao chinh ta. */
     private val phrases: List<String> by lazy {
+        val all = ArrayList<String>()
+        for (name in listOf("phrases_vi.txt", "phrases_extra.txt")) {
+            try {
+                context.assets.open(name).bufferedReader(Charsets.UTF_8).readLines().forEach { all.add(it) }
+            } catch (e: Exception) {
+                // thieu tep thi bo qua
+            }
+        }
+        all.map { it.trim() }
+            .filter { it.isNotEmpty() && !it.startsWith("#") }
+            .distinct()
+    }
+
+    /** Cum tu chon loc (phrases_vi.txt): xep truoc cum sinh tu dong trong phrases_extra.txt. */
+    private val curatedPhrases: Set<String> by lazy {
         try {
             context.assets.open("phrases_vi.txt").bufferedReader(Charsets.UTF_8)
                 .readLines()
                 .map { it.trim() }
                 .filter { it.isNotEmpty() && !it.startsWith("#") }
-                .distinct()
+                .toHashSet()
         } catch (e: Exception) {
-            emptyList()
+            emptySet()
         }
     }
 
@@ -116,6 +131,7 @@ class VietnameseSuggestionProvider(context: Context) {
             .sortedWith(
                 compareByDescending<String> { weight(it) }
                     .thenByDescending { if (it.startsWith(exact)) 1 else 0 }
+                    .thenBy { if (' ' !in it || it in curatedPhrases) 0 else 1 }
                     .thenBy { it.length }
             )
             .take(limit)
