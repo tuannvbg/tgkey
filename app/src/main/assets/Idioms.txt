@@ -19080,6 +19080,596 @@ phong thủy ngày khởi công
 phong thủy ngày nhập trạch
 phong thủy ngày cất nóc
 phong thủy hướng bàn làm việc
+# cum the thao
+bóng chuyền
+bóng rổ
+bóng bàn
+bóng đá
+bóng đá nam
+bóng đá nữ
+bóng đá trẻ
+bóng đá bundesliga
+bóng đá euro
+bóng đá asiad
+bóng đá olympic
+bóng đá phủi
+bóng đá việt nam
+bóng đá quốc tế
+bóng đá châu á
+bóng đá châu âu
+bóng đá thế giới
+bóng đá la liga
+bóng đá serie a
+bóng đá ligue một
+bóng đá v league
+bóng đá champions league
+bóng đá europa league
+bóng đá world cup
+bóng đá asian cup
+bóng đá sea games
+bóng đá aff cup
+bóng đá đá phạt
+bóng đá ngoại hạng anh
+bóng đá cúp quốc gia
+bóng đá cúp c một
+bóng đá đá phạt trực tiếp
+bàn thắng
+bàn gỡ
+bàn thua
+bàn thắng đẹp
+bàn thắng muộn
+bàn thắng sớm
+bàn thắng vàng
+bàn gỡ hòa
+bàn phản lưới
+bàn bị hủy
+bàn hợp lệ
+bàn thắng quyết định
+bàn mở tỉ số
+bàn nâng tỉ số
+bàn phản lưới nhà
+bàn bị từ chối
+bàn không hợp lệ
+bàn ấn định tỉ số
+bàn ấn định chiến thắng
+cầu lông
+cầu thủ
+cầu mây
+cầu may
+cầu thủ trẻ
+cầu thủ chính
+cầu thủ bóng đá
+cầu thủ xuất sắc
+cầu thủ hay nhất
+cầu thủ ghi bàn
+cầu thủ dự bị
+cầu thủ chủ lực
+cầu thủ trụ cột
+cầu thủ tiền đạo
+cầu thủ tiền vệ
+cầu thủ hậu vệ
+cầu thủ thủ môn
+cầu thủ đội trưởng
+cầu thủ nhập tịch
+cầu thủ nhập cư
+cầu thủ nước ngoài
+cầu thủ ngoại binh
+cầu thủ nội binh
+cầu thủ chấn thương
+cầu thủ hồi phục
+cầu thủ trở lại
+cầu thủ vắng mặt
+cầu thủ treo giò
+cầu thủ ghi bàn nhiều nhất
+huấn luyện viên trưởng
+huấn luyện viên bơi
+huấn luyện viên yoga
+huấn luyện viên bóng đá
+huấn luyện viên thể hình
+huấn luyện viên cầu lông
+huấn luyện viên quần vợt
+huấn luyện viên thể dục
+huấn luyện viên võ thuật
+huấn luyện viên cá nhân
+huấn luyện viên thể thao
+huấn luyện viên thủ môn
+đội tuyển
+đội nhà
+đội khách
+đội hình
+đội trưởng
+đội phó
+đội bóng
+đội đua
+đội mạnh
+đội yếu
+đội thắng
+đội thua
+đội hòa
+đội tuyển nữ
+đội tuyển trẻ
+đội tuyển u23
+đội tuyển u22
+đội tuyển u20
+đội tuyển u17
+đội bóng đá
+đội bóng chuyền
+đội bóng rổ
+đội bóng bàn
+đội cầu lông
+đội đua xe
+đội bơi lội
+đội điền kinh
+đội võ thuật
+đội cứu hộ
+đội cứu hỏa
+đội bảo vệ
+đội thanh niên
+đội thiếu niên
+đội hàng đầu
+đội đứng đầu
+đội dẫn đầu
+đội cuối bảng
+đội nhì bảng
+đội vô địch
+đội á quân
+đội hạng ba
+đội bất bại
+đội tuyển quốc gia
+đội tuyển việt nam
+đội hình xuất phát
+đội hình ra sân
+đội hình dự bị
+đội hình tiêu biểu
+đội thua liên tiếp
+đội thắng liên tiếp
+trận đấu
+trận derby
+trận đấu hay
+trận chung kết
+trận bán kết
+trận tứ kết
+trận lượt đi
+trận lượt về
+trận đấu kịch tính
+trận đấu hấp dẫn
+trận đấu căng thẳng
+trận đấu đáng nhớ
+trận đấu quyết định
+trận đấu mở màn
+trận đấu khai mạc
+trận đấu giao hữu
+trận đấu vòng loại
+trận đấu vòng bảng
+trận đấu play off
+giải bơi
+giải golf
+giải marathon
+giải mma
+giải trẻ
+giải nữ
+giải nam
+giải tỉnh
+giải huyện
+giải nhì
+giải ba
+giải vô địch
+giải bóng đá
+giải bóng chuyền
+giải bóng rổ
+giải bóng bàn
+giải cầu lông
+giải quần vợt
+giải điền kinh
+giải đua xe
+giải cờ vua
+giải cờ tướng
+giải chạy bộ
+giải đạp xe
+giải leo núi
+giải võ thuật
+giải quyền anh
+giải đá phủi
+giải phong trào
+giải nghiệp dư
+giải chuyên nghiệp
+giải mở rộng
+giải quốc tế
+giải quốc gia
+giải thành phố
+giải trường học
+giải sinh viên
+giải thiếu niên
+giải nhi đồng
+giải tổ chức
+giải khai mạc
+giải bế mạc
+giải khuyến khích
+giải thưởng lớn
+giải thưởng cao
+giải chạy marathon
+giải chạy trail
+giải chạy sapa
+giải chạy techcombank
+giải chạy manulife
+giải chạy đêm
+giải chạy bán marathon
+giải chạy việt dã
+giải chạy đường phố
+giải chạy hà nội
+giải chạy sài gòn
+giải chạy đà nẵng
+giải chạy nha trang
+giải chạy đà lạt
+giải chạy vnexpress marathon
+giải chạy hanoi midnight
+giải vô địch quốc gia
+giải vô địch thế giới
+giải vô địch châu á
+giải vô địch châu âu
+giải chạy tiền phong marathon
+giải chạy đêm hà nội
+giải chạy đêm sài gòn
+giải chạy ho chi minh city marathon
+giải chạy cự ly năm ki lô mét
+giải chạy cự ly mười ki lô mét
+mùa giải mới
+mùa giải này
+mùa giải trước
+mùa giải tới
+mùa giải vừa qua
+mùa giải tiếp theo
+mùa giải đầu tiên
+mùa giải cuối cùng
+mùa giải đáng nhớ
+mùa giải thăng hoa
+mùa giải bùng nổ
+mùa giải bế mạc
+mùa giải khai mạc
+mùa giải tạm dừng
+mùa giải bị hoãn
+mùa giải hủy bỏ
+mùa giải mở màn
+mùa giải la liga
+mùa giải serie a
+mùa giải v league
+mùa giải champions league
+mùa giải ngoại hạng anh
+mùa giải hai nghìn hai mươi sáu
+bảng điểm
+bảng đấu
+bảng a
+bảng b
+bảng c
+bảng d
+bảng vàng
+bảng bạc
+bảng đồng
+bảng tử thần
+bảng thành tích
+bảng tỉ số
+bảng tổng sắp
+bảng xếp hạng fifa
+bảng xếp hạng atp
+bảng xếp hạng bóng đá
+bảng tổng sắp huy chương
+huy chương vàng
+huy chương bạc
+huy chương đồng
+huy chương olympic
+huy chương asiad
+huy chương sea games
+huy chương thế giới
+huy chương châu á
+huy chương quốc gia
+huy chương thể thao
+huy chương thành tích
+huy chương bảng tổng sắp
+thể thao điện tử
+thể thao mạo hiểm
+thể thao dưới nước
+thể thao mùa đông
+thể thao mùa hè
+thể thao đồng đội
+thể thao cá nhân
+thể thao đối kháng
+thể thao quần chúng
+thể thao học đường
+thể thao chuyên nghiệp
+thể thao nghiệp dư
+thể thao phong trào
+thể thao việt nam
+thể thao quốc tế
+thể thao thế giới
+thể thao châu á
+thể thao trong nhà
+thể thao ngoài trời
+thể thao sức khỏe
+thể thao quốc gia
+thể thao địa phương
+thể thao văn hóa
+thể thao du lịch
+thể thao người khuyết tật
+thể thao thành tích cao
+tập gym
+tập boxing
+tập cardio
+tập thiền
+tập pilates
+tập aerobic
+tập zumba
+tập thể hình
+tập chạy bộ
+tập đạp xe
+tập tạ tay
+tập tạ đòn
+tập cơ bụng
+tập cơ ngực
+tập cơ tay
+tập cơ chân
+tập cơ vai
+tập cơ lưng
+tập bắp chân
+tập giãn cơ
+tập khởi động
+tập thả lỏng
+tập hít thở
+tập luyện nặng
+tập luyện nhóm
+tập luyện lịch
+tập luyện thể thao
+tập luyện thể dục
+tập luyện thể hình
+tập luyện hằng ngày
+tập luyện hằng tuần
+tập luyện đều đặn
+tập luyện chăm chỉ
+tập luyện vừa sức
+tập luyện nhẹ nhàng
+tập luyện chuyên sâu
+tập luyện cơ bản
+tập luyện nâng cao
+tập luyện cá nhân
+tập luyện tại nhà
+tập luyện ngoài trời
+tập luyện trong nhà
+tập luyện buổi sáng
+tập luyện buổi chiều
+tập luyện buổi tối
+tập luyện kế hoạch
+tập luyện giáo án
+tập luyện chế độ
+tập luyện hiệu quả
+tập luyện an toàn
+tập luyện sai cách
+tập luyện đúng cách
+tập luyện quá sức
+tập luyện chấn thương
+tập luyện đau nhức
+tập luyện mệt mỏi
+tập luyện hồi phục
+tập luyện nghỉ ngơi
+tập luyện cường độ cao
+tập luyện cường độ thấp
+tập luyện tại phòng gym
+tập luyện trước khi ăn
+tập luyện sau khi ăn
+tập luyện trước khi ngủ
+tập luyện chế độ ăn
+tập luyện ngủ đủ giấc
+tập luyện chế độ nghỉ ngơi
+phòng tập
+phòng tập gym
+phòng tập võ
+phòng tập nhảy
+phòng tập boxing
+phòng tập bơi
+phòng tắm nam
+phòng tắm nữ
+phòng y tế
+phòng hồi sức
+phòng thi đấu
+phòng họp báo
+phòng tập thể hình
+phòng tập khiêu vũ
+phòng tập cầu lông
+phòng thay đồ nam
+phòng thay đồ nữ
+phòng vật lý trị liệu
+phòng nghỉ vận động viên
+chạy đà
+chạy bộ chậm
+chạy bộ nhanh
+chạy bộ bền
+chạy bộ marathon
+chạy bộ trail
+chạy nước rút
+chạy vượt rào
+chạy đà nhảy
+chạy quanh sân
+chạy xe máy
+chạy xe đạp
+chạy bộ buổi sáng
+chạy bộ buổi tối
+chạy bộ quanh hồ
+chạy bộ trên máy
+chạy bộ ngoài trời
+chạy bộ đường dài
+chạy bộ đường ngắn
+chạy bộ nhẹ nhàng
+chạy bộ bán marathon
+chạy bộ việt dã
+chạy vòng quanh sân
+chạy bộ trong công viên
+chạy vượt chướng ngại vật
+bơi tự do
+bơi hỗn hợp
+bơi tiếp sức
+bơi đường dài
+bơi ở biển
+bơi ở sông
+bơi nghệ thuật
+bơi thuyền rồng
+bơi cự ly ngắn
+bơi cự ly dài
+quần vợt nam
+quần vợt nữ
+quần vợt đôi
+quần vợt đơn
+quần vợt giải
+quần vợt sân
+quần vợt vợt
+quần vợt bóng
+quần vợt volley
+quần vợt smash
+quần vợt set
+quần vợt game
+quần vợt thắng
+quần vợt thua
+quần vợt giải wimbledon
+quần vợt tay vợt
+quần vợt sân cỏ
+quần vợt sân cứng
+quần vợt bóng nảy
+quần vợt giao bóng
+quần vợt đỡ bóng
+quần vợt bắt bóng
+quần vợt đánh bóng
+quần vợt đập bóng
+quần vợt lên lưới
+quần vợt cuối sân
+quần vợt set một
+quần vợt set hai
+quần vợt tie break
+quần vợt trở lại
+quần vợt đôi nam nữ
+quần vợt giải grand slam
+quần vợt tay vợt nam
+quần vợt tay vợt nữ
+quần vợt bảng xếp hạng
+quần vợt sân đất nện
+quần vợt sân trong nhà
+quần vợt sân ngoài trời
+quần vợt set quyết định
+quần vợt giải úc mở rộng
+quần vợt giải pháp mở rộng
+quần vợt giải mỹ mở rộng
+quần vợt tay vợt hàng đầu
+quần vợt bảng xếp hạng atp
+quần vợt bảng xếp hạng wta
+vận động viên trẻ
+vận động viên nam
+vận động viên nữ
+vận động viên boxing
+vận động viên judo
+vận động viên taekwondo
+vận động viên karate
+vận động viên vovinam
+vận động viên chạy
+vận động viên doping
+vận động viên việt nam
+vận động viên quốc gia
+vận động viên quốc tế
+vận động viên chuyên nghiệp
+vận động viên nghiệp dư
+vận động viên khuyết tật
+vận động viên điền kinh
+vận động viên bơi lội
+vận động viên cử tạ
+vận động viên bắn súng
+vận động viên bắn cung
+vận động viên đấu kiếm
+vận động viên võ thuật
+vận động viên quyền anh
+vận động viên cầu lông
+vận động viên bóng bàn
+vận động viên quần vợt
+vận động viên cờ vua
+vận động viên đua xe
+vận động viên đạp xe
+vận động viên leo núi
+vận động viên trượt tuyết
+vận động viên chạy bộ
+vận động viên nhảy cao
+vận động viên nhảy xa
+vận động viên ném lao
+vận động viên ném tạ
+vận động viên tham dự
+vận động viên tham gia
+vận động viên thi đấu
+vận động viên tập luyện
+vận động viên tập trung
+vận động viên tập huấn
+vận động viên giải nghệ
+vận động viên nghỉ hưu
+vận động viên chấn thương
+vận động viên đạt thành tích
+vận động viên phá kỷ lục
+vận động viên giành huy chương
+vận động viên giành chiến thắng
+vận động viên bị treo giò
+vận động viên được vinh danh
+vận động viên được tuyên dương
+vận động viên được khen thưởng
+vận động viên thể dục dụng cụ
+vận động viên đoạt huy chương vàng
+vận động viên bị cấm thi đấu
+kỷ lục olympic
+kỷ lục mới
+kỷ lục cũ
+kỷ lục guinness
+kỷ lục thế giới
+kỷ lục châu á
+kỷ lục quốc gia
+kỷ lục sea games
+kỷ lục cũ bị phá
+cờ vua
+cờ tướng
+cờ vây
+cờ thế
+cờ tỷ phú
+đua xe
+đua ngựa
+đua chó
+đua thuyền
+đua bơi
+đua chạy
+đua xe máy
+đua xe đạp
+đua xe f1
+đua thuyền rồng
+đua ca nô
+đua thuyền buồm
+đua thuyền kayak
+đua xe ô tô
+đua xe địa hình
+đua xe việt dã
+đua xe đường trường
+đua xe đường phố
+đua xe tốc độ
+đua xe công thức
+đua xe công thức một
+võ thuật
+võ đường
+võ đài
+võ phục
+võ phục karate
+võ phục judo
+võ phục taekwondo
+võ phục vovinam
+võ phục boxing
+võ thuật mma
+võ thuật cổ truyền
+võ thuật việt nam
+võ thuật tổng hợp
+võ thuật tự vệ
+võ thuật dân tộc
+võ đài quốc tế
+võ đài thế giới
+võ đài quốc gia
+võ đài toàn quốc
+võ đài đối kháng
+võ đài biểu diễn
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
