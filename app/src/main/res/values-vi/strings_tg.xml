@@ -45,4 +45,6 @@
     <string name="about_source">Mã nguồn trên GitHub</string>
     <string name="about_styles">Kiểu gõ hỗ trợ</string>
     <string name="changelog">• 1.0.1 · Bộ gõ Microsoft có đủ ă â ê ô đ ư ơ: phím 1–4, 0, [ và ]; số đứng đầu từ vẫn là số\n• 1.0.1 · Học gõ tiếng Việt có thêm tab Microsoft\n• 1.0.1 · Phòng gõ thử cho Tự đóng mũ: 10 dòng, điểm trên 100, tốc độ gõ\n• 1.0.1 · Tự đóng mũ (thử nghiệm): ie, ye và uou tự thành iê, yê và ươu\n• 1.0.1 · Thư viện thành ngữ và cụm từ tăng lên hơn 600 cụm\n• 1.0.1 · Thêm, sửa, xóa emoji riêng, thành ngữ riêng và xem, xóa từng từ đã học\n• 1.0.1 · Sao lưu và phục hồi có từ đã học, emoji riêng và thành ngữ riêng\n• 1.0.1 · Tôn trọng chế độ ẩn danh, gợi ý ở ô web và cỡ emoji trong bảng\n• 1.0.1 · Dòng báo kiểu gõ trên bàn phím và tùy chọn khi chọn kiểu gõ\n• 1.0.1 · Gợi ý thành ngữ ngay khi đang gõ dở, như có chí → chí thì nên\n• 1.0.1 · Ô thử bàn phím và bài học gõ Telex, VNI\n• 1.0.1 · Giao diện 15 ngôn ngữ: đang dịch dần</string>
+    <string name="learn_finish">Bạn đã hoàn thành mọi bài. Gõ rất tốt!</string>
+    <string name="typing_status_tip">Một dòng nhỏ phía trên thanh gợi ý cho biết đang dùng kiểu gõ nào (Telex, VNI, Microsoft) và Tự đóng mũ có bật không. Dòng hiện ít giây khi mở bàn phím hoặc đổi kiểu gõ.</string>
 </resources>

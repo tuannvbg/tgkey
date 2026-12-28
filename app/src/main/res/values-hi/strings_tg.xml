@@ -37,4 +37,5 @@
     <string name="typing_status">टाइपिंग शैली दिखाएँ</string>
     <string name="room_intro">चिह्न स्वतः बंद चालू रखकर हर पंक्ति टाइप करें, Telex, VNI या दोनों में। स्कोर सही पंक्तियों का अनुपात है।</string>
     <string name="send_feedback">प्रतिक्रिया भेजें</string>
+    <string name="learn_finish">सभी पाठ पूरे हुए। बढ़िया टाइपिंग!</string>
 </resources>

@@ -37,4 +37,5 @@
     <string name="typing_status">ສະແດງຮູບແບບພິມ</string>
     <string name="room_intro">ພິມແຕ່ລະແຖວເມື່ອເປີດການປິດເຄື່ອງໝາຍອັດຕະໂນມັດ ດ້ວຍ Telex, VNI ຫຼືທັງສອງ. ຄະແນນຄືສ່ວນຂອງແຖວທີ່ຖືກ.</string>
     <string name="send_feedback">ສົ່ງຄຳຕິຊົມ</string>
+    <string name="learn_finish">ຮຽນຄົບທຸກບົດແລ້ວ. ພິມໄດ້ດີ!</string>
 </resources>

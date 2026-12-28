@@ -37,4 +37,5 @@
     <string name="typing_status">បង្ហាញរចនាប័ទ្មវាយ</string>
     <string name="room_intro">វាយគ្រប់ជួរ ពេលបើការបិទសញ្ញាស្វ័យប្រវត្តិ ជា Telex, VNI ឬទាំងពីរ។ ពិន្ទុគឺសមាមាត្រជួរដែលត្រឹមត្រូវ។</string>
     <string name="send_feedback">ផ្ញើមតិកែលម្អ</string>
+    <string name="learn_finish">បានបញ្ចប់មេរៀនទាំងអស់។ វាយបានល្អ!</string>
 </resources>

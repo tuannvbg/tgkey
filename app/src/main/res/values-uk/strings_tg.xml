@@ -37,4 +37,5 @@
     <string name="typing_status">Показувати стиль набору</string>
     <string name="room_intro">Набирайте кожен рядок із увімкненим автозакриттям знаків у Telex, VNI або в обох. Оцінка — частка правильних рядків.</string>
     <string name="send_feedback">Надіслати відгук</string>
+    <string name="learn_finish">Усі уроки пройдено. Чудовий набір!</string>
 </resources>

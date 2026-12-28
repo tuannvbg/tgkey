@@ -37,4 +37,5 @@
     <string name="typing_status">Afficher le style de saisie</string>
     <string name="room_intro">Tapez chaque ligne avec la fermeture auto des signes activée, en Telex, VNI ou les deux. Le score est la part de lignes justes.</string>
     <string name="send_feedback">Envoyer un avis</string>
+    <string name="learn_finish">Toutes les leçons sont terminées. Bien tapé !</string>
 </resources>

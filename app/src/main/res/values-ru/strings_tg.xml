@@ -37,4 +37,5 @@
     <string name="typing_status">Показывать стиль набора</string>
     <string name="room_intro">Набирайте каждую строку с включённым автозакрытием знаков в Telex, VNI или в обоих. Оценка — доля верных строк.</string>
     <string name="send_feedback">Отправить отзыв</string>
+    <string name="learn_finish">Все уроки пройдены. Отличный набор!</string>
 </resources>

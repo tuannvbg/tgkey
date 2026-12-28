@@ -37,4 +37,5 @@
     <string name="typing_status">Eingabestil anzeigen</string>
     <string name="room_intro">Tippe jede Zeile mit eingeschaltetem automatischem Schließen, in Telex, VNI oder beidem. Die Punktzahl ist der Anteil richtiger Zeilen.</string>
     <string name="send_feedback">Feedback senden</string>
+    <string name="learn_finish">Alle Lektionen geschafft. Gut getippt!</string>
 </resources>

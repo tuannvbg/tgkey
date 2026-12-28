@@ -37,4 +37,5 @@
     <string name="typing_status">显示输入方式</string>
     <string name="room_intro">开启自动闭合符号后，用 Telex、VNI 或两者混用输入每一行。得分是答对行数的比例。</string>
     <string name="send_feedback">发送反馈</string>
+    <string name="learn_finish">所有课程已完成。输入得很棒！</string>
 </resources>

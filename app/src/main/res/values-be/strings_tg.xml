@@ -37,4 +37,5 @@
     <string name="typing_status">Паказваць стыль набору</string>
     <string name="room_intro">Набірайце кожны радок з уключаным аўтазакрыццём знакаў у Telex, VNI або ў абодвух. Ацэнка — доля правільных радкоў.</string>
     <string name="send_feedback">Даслаць водгук</string>
+    <string name="learn_finish">Усе ўрокі пройдзены. Выдатны набор!</string>
 </resources>

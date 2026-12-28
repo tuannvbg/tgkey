@@ -37,4 +37,5 @@
     <string name="typing_status">入力スタイルを表示</string>
     <string name="room_intro">記号の自動閉じをオンにして、Telex・VNI・両方のどれでも各行を入力します。スコアは正解した行の割合です。</string>
     <string name="send_feedback">フィードバックを送る</string>
+    <string name="learn_finish">すべてのレッスンが完了しました。お見事です！</string>
 </resources>

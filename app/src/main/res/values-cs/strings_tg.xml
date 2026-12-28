@@ -37,4 +37,5 @@
     <string name="typing_status">Zobrazovat styl psaní</string>
     <string name="room_intro">Opisujte každý řádek se zapnutým automatickým uzavíráním značek v Telexu, VNI nebo obojím. Skóre je podíl správných řádků.</string>
     <string name="send_feedback">Odeslat zpětnou vazbu</string>
+    <string name="learn_finish">Všechny lekce hotovy. Pěkně napsáno!</string>
 </resources>

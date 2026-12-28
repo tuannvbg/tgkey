@@ -37,4 +37,5 @@
     <string name="typing_status">입력 방식 표시</string>
     <string name="room_intro">부호 자동 닫기를 켜고 Telex, VNI 또는 둘 다로 각 줄을 입력하세요. 점수는 맞힌 줄의 비율입니다.</string>
     <string name="send_feedback">의견 보내기</string>
+    <string name="learn_finish">모든 레슨을 마쳤습니다. 잘 입력했어요!</string>
 </resources>
