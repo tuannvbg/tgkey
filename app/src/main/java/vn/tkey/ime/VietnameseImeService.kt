@@ -86,7 +86,14 @@ class VietnameseImeService : InputMethodService() {
     private var engine = VietnameseEngine(method)
     private var literal = false
     /** O web, email hoac dia chi web: bat dau bang tieng Anh. */
+    private var webField = false
     private var webEnglishNow = false
+
+    private var effectiveEnglish: Boolean
+        get() = if (webField) webEnglishNow else settings.englishMode
+        set(value) {
+            if (webField) webEnglishNow = value else settings.englishMode = value
+        }
     private var clickTone: ToneGenerator? = null
     private var incognito = false
     private var noSuggest = false
@@ -154,22 +161,22 @@ class VietnameseImeService : InputMethodService() {
         cursor = info?.initialSelEnd?.takeIf { it >= 0 }
         val type = info?.inputType ?: 0
         val variation = type and InputType.TYPE_MASK_VARIATION
-        literal = (type and InputType.TYPE_MASK_CLASS) != InputType.TYPE_CLASS_TEXT ||
-            variation in setOf(
-                InputType.TYPE_TEXT_VARIATION_PASSWORD,
-                InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD,
-                InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD,
-                InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS,
-                InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS,
-                InputType.TYPE_TEXT_VARIATION_URI
-            )
-        webEnglishNow = settings.webEnglish && variation in setOf(
+        val isText = (type and InputType.TYPE_MASK_CLASS) == InputType.TYPE_CLASS_TEXT
+        val wasWebField = webField
+        webField = isText && variation in setOf(
             InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS,
             InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS,
             InputType.TYPE_TEXT_VARIATION_URI
         )
+        if (!restarting || !wasWebField || !webField) {
+            webEnglishNow = webField && (settings.webEnglish || settings.englishMode)
+        }
         excludedNow = excludedApps.has(info?.packageName)
-        if (excludedNow) literal = true
+        literal = excludedNow || !isText || variation in setOf(
+            InputType.TYPE_TEXT_VARIATION_PASSWORD,
+            InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD,
+            InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD
+        )
         incognito = settings.respectIncognito && info != null &&
             (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0
         noSuggest = !settings.suggestInWeb && (type and InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS) != 0
@@ -193,6 +200,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     override fun onFinishInput() {
+        webField = false
         webEnglishNow = false
         resetWord()
         cursor = null
@@ -841,7 +849,7 @@ class VietnameseImeService : InputMethodService() {
     private fun keyBackground(special: Boolean): StateListDrawable {
         val colors = palette()
         val normal = if (special) colors.special else colors.key
-        val pressed = mix(normal, colors.ink, 0.18f)
+        val pressed = mix(normal, Color.rgb(82, 155, 255), 0.48f)
         return StateListDrawable().apply {
             addState(intArrayOf(android.R.attr.state_pressed), shape(pressed))
             addState(intArrayOf(), shape(normal))
@@ -966,7 +974,7 @@ class VietnameseImeService : InputMethodService() {
         repeatTask = null
     }
 
-    private fun canLearn(): Boolean = settings.learnWords && !incognito && !noSuggest && !literal
+    private fun canLearn(): Boolean = settings.learnWords && !incognito && !noSuggest && !literal && !webField
 
     private fun learnWord(word: String) {
         if (canLearn()) provider.learn(word)
@@ -980,7 +988,7 @@ class VietnameseImeService : InputMethodService() {
     private fun localized(id: Int, vararg args: Any): String = UiLanguage.wrap(this).getString(id, *args)
 
     private fun statusText(): String {
-        if (settings.englishMode) return "EN"
+        if (effectiveEnglish && !literal) return "EN"
         val name = when (method) {
             Method.TELEX -> "Telex"
             Method.TELEX_SMART -> "Telex Smart"
@@ -1009,12 +1017,12 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun languageKey(): TextView {
-        val english = settings.englishMode
+        val english = effectiveEnglish
         val key = makeKey(if (english) "EN" else "VI", special = true, size = 14f) {
             currentInputConnection?.finishComposingText()
             resetWord()
             lastWord = ""
-            settings.englishMode = !english
+            effectiveEnglish = !english
             setInputView(onCreateInputView())
         }
         key.contentDescription = if (english) "Tiếng Anh, chạm để chuyển sang tiếng Việt"
@@ -1033,7 +1041,7 @@ class VietnameseImeService : InputMethodService() {
                     lastWord = ""
                     method = Method.values()[item.itemId]
                     settings.method = method
-                    if (settings.pickSwitchesToVi) settings.englishMode = false
+                    if (settings.pickSwitchesToVi) effectiveEnglish = false
                     rebuildEngine()
                     setInputView(onCreateInputView())
                     true
@@ -1267,7 +1275,7 @@ class VietnameseImeService : InputMethodService() {
         if (!literal && !noSuggest && slots.isNotEmpty()) {
             val word = engine.text
             if (word.isEmpty()) {
-                if (!toolCells() && !settings.englishMode) idleCells()
+                if (!toolCells() && !effectiveEnglish) idleCells()
             } else {
                 val phrase = if (settings.phraseHints) midWordPhrase(word) else null
                 if (phrase != null) {
@@ -1276,8 +1284,17 @@ class VietnameseImeService : InputMethodService() {
                 } else {
                     addPending(word, KIND_WORD)
                 }
-                spell.correct(word)?.let { if (it !in pending && it != word) addPending(it, KIND_WORD) }
-                for (s in provider.suggest(word)) if (s !in pending && s != word) addPending(s, KIND_WORD)
+                val suggestions = provider.suggest(word)
+                for (candidate in suggestions) {
+                    if (candidate !in pending && !candidate.equals(word, ignoreCase = true)) {
+                        addPending(candidate, KIND_WORD)
+                    }
+                }
+                if (textCount() < 2) {
+                    spell.correct(word)?.let {
+                        if (PrefixMatch.matches(it, word) && it !in pending && it != word) addPending(it, KIND_WORD)
+                    }
+                }
                 if (phrase != null && textCount() < 2) addPending(word, KIND_WORD)
                 if (settings.emojiHints) {
                     val emoji = EmojiHints.lookup(word.lowercase())
@@ -1527,7 +1544,7 @@ class VietnameseImeService : InputMethodService() {
     private fun put(c0: Char) {
         var c = c0
         val icForRules = currentInputConnection
-        if (icForRules != null && engine.text.isEmpty()) {
+        if (icForRules != null && !literal && !webField && engine.text.isEmpty()) {
             val before = icForRules.getTextBeforeCursor(2, 0)?.toString()
             if (TypingRules.doubleSpacePeriod(settings.doubleSpace, true, c, before)) {
                 icForRules.deleteSurroundingText(1, 0)
@@ -1554,7 +1571,7 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val ic = currentInputConnection ?: return
-        if (settings.englishMode || (webEnglishNow && c.isLetter())) {
+        if (effectiveEnglish) {
             ic.commitText(c.toString(), 1)
             return
         }

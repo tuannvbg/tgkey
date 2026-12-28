@@ -112,6 +112,8 @@ class VietnameseSuggestionProvider(context: Context) {
         learnedCache = null
     }
 
+    private val curatedOrder by lazy { curatedPhrases.withIndex().associate { it.value to it.index } }
+
     private val foldedWords: List<String> by lazy { words.map { normalize(it) } }
     private val foldedPhrases: List<String> by lazy { phrases.map { normalize(it) } }
 
@@ -144,7 +146,9 @@ class VietnameseSuggestionProvider(context: Context) {
         }
         return found
             .sortedWith(
-                compareByDescending<Cand> { if (it.text.startsWith(exact) && it.text.length > exact.length) 1 else 0 }
+                compareByDescending<Cand> { if (it.text.startsWith("$exact ") && it.text in curatedPhrases) 1 else 0 }
+                    .thenBy { if (it.text.startsWith("$exact ")) curatedOrder[it.text] ?: Int.MAX_VALUE else Int.MAX_VALUE }
+                    .thenByDescending { if (it.text.startsWith(exact) && it.text.length > exact.length) 1 else 0 }
                     .thenByDescending { weights[it.folded] ?: 0 }
                     .thenByDescending { if (it.text.startsWith(exact)) 1 else 0 }
                     .thenBy { it.rank }
