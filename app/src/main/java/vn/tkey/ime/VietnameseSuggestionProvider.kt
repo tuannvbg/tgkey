@@ -131,16 +131,16 @@ class VietnameseSuggestionProvider(context: Context) {
         val seen = HashSet<String>()
         val found = ArrayList<Cand>()
         for (i in words.indices) {
-            if (foldedWords[i].startsWith(key) && seen.add(words[i])) found.add(Cand(words[i], foldedWords[i], 0))
+            if (foldedWords[i].startsWith(key) && PrefixMatch.matches(words[i], prefix) && seen.add(words[i])) found.add(Cand(words[i], foldedWords[i], 0))
         }
         for (i in phrases.indices) {
-            if (foldedPhrases[i].startsWith(key) && seen.add(phrases[i])) {
+            if (foldedPhrases[i].startsWith(key) && PrefixMatch.matches(phrases[i], prefix) && seen.add(phrases[i])) {
                 found.add(Cand(phrases[i], foldedPhrases[i], if (phrases[i] in curatedPhrases) 0 else 1))
             }
         }
         for (w in learnedWords()) {
             val folded = normalize(w)
-            if (folded.startsWith(key) && seen.add(w)) found.add(Cand(w, folded, 0))
+            if (folded.startsWith(key) && PrefixMatch.matches(w, prefix) && seen.add(w)) found.add(Cand(w, folded, 0))
         }
         return found
             .sortedWith(
