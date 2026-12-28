@@ -216,4 +216,7 @@
     <string name="tr_7bf2fa265cc0" formatted="false">Export {0} to a file</string>
     <string name="tr_c07743feb928" formatted="false">Import {0} from a file</string>
     <string name="tr_07363a215dba" formatted="false">Done</string>
+    <string name="tr_1a691070b36b" formatted="false">Settings</string>
+    <string name="tr_65aa88c071f6" formatted="false">Tools</string>
+    <string name="tr_c4be013ba379" formatted="false">Features</string>
 </resources>

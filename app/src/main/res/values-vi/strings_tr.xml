@@ -216,4 +216,7 @@
     <string name="tr_7bf2fa265cc0" formatted="false">Xuất {0} ra tệp</string>
     <string name="tr_c07743feb928" formatted="false">Nhập {0} từ tệp</string>
     <string name="tr_07363a215dba" formatted="false">Xong</string>
+    <string name="tr_1a691070b36b" formatted="false">Cài đặt</string>
+    <string name="tr_65aa88c071f6" formatted="false">Tiện ích</string>
+    <string name="tr_c4be013ba379" formatted="false">Tính năng</string>
 </resources>

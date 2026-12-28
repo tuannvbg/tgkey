@@ -27,7 +27,6 @@ object Tr {
         "Kiểu gõ" to R.string.settings_method,
         "Gõ tắt" to R.string.settings_shortcuts,
         "Học gõ tiếng Việt" to R.string.learn_title,
-        "Tiện ích" to R.string.settings_switches,
         "Nhận diện tiếng Anh" to R.string.settings_english,
         "Rung khi bấm phím" to R.string.settings_vibrate,
         "Ghi chú" to R.string.settings_notes,

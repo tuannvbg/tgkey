@@ -48,7 +48,7 @@ class SettingsActivity : Activity() {
     private lateinit var nav: LinearLayout
     private var tab = 0
 
-    private val tabTitles get() = listOf(tr("Kiểu gõ"), tr("Giao diện"), tr("Gõ tắt"), tr("Giới thiệu"))
+    private val tabTitles get() = listOf(tr("Cài đặt"), tr("Giao diện"), tr("Tiện ích"), tr("Giới thiệu"))
     private val tabGlyphs = listOf("\u2328", "\u25D0", "\u270E", "\u24D8")
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -143,7 +143,7 @@ class SettingsActivity : Activity() {
             setOnClickListener { finish() }
         })
         content.addView(TextView(this).apply {
-            text = if (tab == 0) "TGKey" else if (tab == 2) tr("Gõ tắt & ghi chú") else tabTitles[tab]
+            text = if (tab == 0) "TGKey" else tabTitles[tab]
             textSize = 34f
             setTypeface(typeface, Typeface.BOLD)
             setTextColor(ink())
@@ -444,7 +444,7 @@ class SettingsActivity : Activity() {
             }
         )
 
-        content.addView(caption(tr("Tiện ích")))
+        content.addView(caption(tr("Tính năng")))
         addCard(
             toggleRow(tr("Nhận diện tiếng Anh"), tr("Giữ nguyên từ tiếng Anh thông dụng"), settings.englishDetection) {
                 settings.englishDetection = it
