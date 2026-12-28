@@ -1241,9 +1241,15 @@ class VietnameseImeService : InputMethodService() {
 
     private fun debugLine() {
         val view = statusView ?: return
-        view.text = "dbg w=[" + engine.text + "] lit=" + literal + " ns=" + noSuggest +
-            " p=" + pending.joinToString("|") + " " + dbgSel
         view.visibility = View.VISIBLE
+        view.text = "dbg w=[" + engine.text + "] " + dbgSel
+        view.post {
+            val slotInfo = slots.joinToString(" ") { tv ->
+                "v" + tv.visibility + " w" + tv.width + " h" + tv.height + " c" +
+                    Integer.toHexString(tv.currentTextColor) + ":" + tv.text
+            }
+            view.text = "dbg w=[" + engine.text + "] " + slotInfo
+        }
     }
 
     private fun updateSuggestions() {
