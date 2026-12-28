@@ -1773,6 +1773,11 @@ class VietnameseImeService : InputMethodService() {
         }
         recent.clear()
         lastWord = ""
+        if (literal) {
+            // Terminals (Termux) and raw-key fields ignore deleteSurroundingText.
+            sendDownUpKeyEvents(KeyEvent.KEYCODE_DEL)
+            return
+        }
         if (!ic.getSelectedText(0).isNullOrEmpty()) {
             ic.commitText("", 1)
             return
