@@ -140,6 +140,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getInt("emoji_style", 0).coerceIn(0, 1)
         set(value) = prefs.edit().putInt("emoji_style", value.coerceIn(0, 1)).apply()
 
+    /** Suggestion context: 0 = standard (keep the earlier words, also after the app resets), 1 = advanced (adds next-word pairs). */
+    var suggestContext: Int
+        get() = prefs.getInt("suggest_context", 0).coerceIn(0, 1)
+        set(value) = prefs.edit().putInt("suggest_context", value.coerceIn(0, 1)).apply()
+
     /** Muc nao duoc xuat va nhap trong tep sao luu. */
     var backupNotes: Boolean
         get() = prefs.getBoolean("backup_notes", true)

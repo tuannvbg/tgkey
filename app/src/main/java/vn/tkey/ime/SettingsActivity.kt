@@ -567,6 +567,23 @@ class SettingsActivity : Activity() {
                     }
                     .show()
             },
+            row(
+                "Ngữ cảnh gợi ý",
+                "Chuẩn: giữ các từ đã gõ trước đó để gợi ý đúng cụm, kể cả ở ô chat. Nâng cao: thêm gợi ý từ tiếp theo theo cặp từ.",
+                linkText(if (settings.suggestContext == 1) "Nâng cao" else "Chuẩn")
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle("Ngữ cảnh gợi ý")
+                    .setSingleChoiceItems(
+                        arrayOf("Chuẩn (giữ ngữ cảnh)", "Nâng cao (gợi ý từ tiếp theo theo cặp từ)"),
+                        settings.suggestContext
+                    ) { d, which ->
+                        settings.suggestContext = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
             toggleRow("Học từ bạn hay gõ", "Gợi ý ưu tiên những từ và cụm từ bạn hay dùng. Chỉ lưu từ, ngay trên máy; bỏ qua ô mật khẩu, web, email.", settings.learnWords) {
                 settings.learnWords = it
             },

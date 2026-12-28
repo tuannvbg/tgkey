@@ -1291,6 +1291,24 @@ class VietnameseImeService : InputMethodService() {
         while (recent.size > 3) recent.removeAt(0)
     }
 
+    /** Rebuilds the earlier words from the text before the cursor when the app made us forget them (chat boxes). */
+    private fun restoreContext() {
+        if (recent.isNotEmpty() || literal) return
+        val ic = currentInputConnection ?: return
+        val before = ic.getTextBeforeCursor(60, 0)?.toString() ?: return
+        val composing = engine.text.length
+        val head = if (composing in 0..before.length) before.dropLast(composing) else before
+        val line = head.substringAfterLast('\n')
+        if (line.isEmpty() || !line.last().isWhitespace()) return
+        val words = ArrayList<String>()
+        for (token in line.trim().split(Regex("\\s+")).asReversed()) {
+            if (token.isEmpty() || !token.all { it.isLetterOrDigit() } || words.size >= 3) break
+            words.add(0, token)
+        }
+        for (word in words) pushRecent(word)
+        if (lastWord.isEmpty() && words.isNotEmpty()) lastWord = words.last().lowercase()
+    }
+
     private val glyphPaint by lazy { android.graphics.Paint() }
 
     private fun drawable(emoji: String): Boolean =
@@ -1317,6 +1335,11 @@ class VietnameseImeService : InputMethodService() {
                 if (textCount() < 2 && rest !in pending) addPending(rest, KIND_PHRASE)
             }
         }
+        if (settings.suggestContext == 1 && recent.isNotEmpty()) {
+            for (next in provider.nextAfter(recent)) {
+                if (textCount() < 2 && next !in pending) addPending(next, KIND_WORD)
+            }
+        }
         if (lastWord.isNotEmpty()) {
             for (next in provider.nextWord(lastWord)) {
                 if (textCount() < 2 && next !in pending) addPending(next, KIND_WORD)
@@ -1341,6 +1364,7 @@ class VietnameseImeService : InputMethodService() {
         clearPending()
         toolMode = TOOL_NONE
         if (!literal && !noSuggest && slots.isNotEmpty()) {
+            restoreContext()
             val word = engine.text
             if (word.isEmpty()) {
                 if (!toolCells() && !effectiveEnglish) idleCells()

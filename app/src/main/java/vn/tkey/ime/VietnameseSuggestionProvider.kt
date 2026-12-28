@@ -170,6 +170,70 @@ class VietnameseSuggestionProvider(context: Context) {
         return counts
     }
 
+    /** Words that follow one or two earlier words in the phrase files, built once on a background thread. */
+    private val followers = HashMap<String, HashMap<String, Int>>()
+    @Volatile private var followersReady = false
+
+    private fun foldKey(text: String): String {
+        val nfd = java.text.Normalizer.normalize(text.lowercase(), java.text.Normalizer.Form.NFD)
+        val sb = StringBuilder()
+        for (c in nfd) if (c !in '\u0300'..'\u036f') sb.append(c)
+        return sb.toString().replace('\u0111', 'd')
+    }
+
+    private fun buildFollowers(context: Context) {
+        val map = HashMap<String, HashMap<String, Int>>()
+        fun add(tokens: List<String>, weight: Int) {
+            for (i in 1 until tokens.size) {
+                val next = tokens[i]
+                if (!next.all { it.isLetterOrDigit() }) continue
+                for (n in 1..2) {
+                    if (i - n < 0) continue
+                    val key = tokens.subList(i - n, i).joinToString(" ") { foldKey(it) }
+                    val counts = map.getOrPut(key) { HashMap() }
+                    counts[next] = (counts[next] ?: 0) + weight
+                }
+            }
+        }
+        for ((name, weight) in listOf("Idioms.txt" to 3, "phrases_vi.txt" to 2, "phrases_extra.txt" to 1)) {
+            try {
+                context.assets.open(name).bufferedReader(Charsets.UTF_8).useLines { lines ->
+                    for (line in lines) {
+                        val text = line.trim().lowercase()
+                        if (text.isEmpty() || text.startsWith("#")) continue
+                        add(text.split(' ').filter { it.isNotEmpty() }, weight)
+                    }
+                }
+            } catch (e: Exception) {
+                // a missing file only means fewer pairs
+            }
+        }
+        synchronized(followers) { followers.putAll(map) }
+        followersReady = true
+    }
+
+    /** Next-word suggestions from the last one or two words of [previous] (pairs first, then single words). */
+    fun nextAfter(previous: List<String>, limit: Int = 3): List<String> {
+        if (!followersReady || previous.isEmpty()) return emptyList()
+        val result = LinkedHashSet<String>()
+        for (n in minOf(2, previous.size) downTo 1) {
+            val key = previous.takeLast(n).joinToString(" ") { foldKey(it) }
+            followers[key]?.entries?.sortedByDescending { it.value }?.forEach { result.add(it.key) }
+            if (result.size >= limit) break
+        }
+        return result.take(limit)
+    }
+
+    init {
+        Thread {
+            try {
+                buildFollowers(context)
+            } catch (e: Throwable) {
+                // next-word pairs stay off
+            }
+        }.start()
+    }
+
     /** Tu da co trong tu dien chua, xet ca dang co dau va khong dau. */
     fun contains(word: String): Boolean {
         val key = normalize(word)
