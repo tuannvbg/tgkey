@@ -287,7 +287,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.statusMode}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -1074,12 +1074,19 @@ class VietnameseImeService : InputMethodService() {
 
     /** Thanh goi y theo kieu da chon: 0 TGKey, 1 TKey, 2 Laban Key. */
     private fun buildSuggestStrip(strip: LinearLayout) {
-        val style = settings.suggestStyle
-        val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
-        notesKey.contentDescription = localized(R.string.tools_notes)
-        strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
+        val layout = settings.barLayout
+        if (layout == 2) {
+            val menu = makeKey("\u2630", special = true, size = 18f) { openToolsPanel() }
+            menu.contentDescription = localized(R.string.tools_notes)
+            menu.setOnLongClickListener { openSettingsScreen(); true }
+            strip.addView(menu, LinearLayout.LayoutParams(dp(48), dp(44)))
+        } else {
+            val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
+            notesKey.contentDescription = localized(R.string.tools_notes)
+            strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
+        }
         for (i in 0 until 3) {
-            if (style == 1 && i > 0) {
+            if (layout == 1 && i > 0) {
                 val divider = View(this)
                 divider.setBackgroundColor(textColor())
                 divider.alpha = 0.25f
@@ -1098,7 +1105,11 @@ class VietnameseImeService : InputMethodService() {
         }
         val flex = View(this)
         strip.addView(flex, LinearLayout.LayoutParams(0, dp(40), 0.001f))
-        run {
+        if (layout == 2) {
+            val smile = makeKey("\uD83D\uDE0A", special = true, size = 20f) { openEmojiPanel() }
+            smile.setOnLongClickListener { openSettingsScreen(); true }
+            strip.addView(smile, LinearLayout.LayoutParams(dp(48), dp(44)))
+        } else {
             val gear = TextView(this)
             gear.text = "\u2699"
             gear.gravity = Gravity.CENTER

@@ -172,6 +172,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getInt("status_mode", 0).coerceIn(0, 1)
         set(value) = prefs.edit().putInt("status_mode", value.coerceIn(0, 1)).apply()
 
+    /** Giao dien thanh goi y: 0 TGKey (mac dinh), 1 TKey, 2 Laban Key. */
+    var barLayout: Int
+        get() = prefs.getInt("bar_layout", 0).coerceIn(0, 2)
+        set(value) = prefs.edit().putInt("bar_layout", value.coerceIn(0, 2)).apply()
+
     companion object {
         const val FILE = "tkey_settings"
         const val KEY_METHOD = "method"

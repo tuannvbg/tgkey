@@ -540,14 +540,28 @@ class SettingsActivity : Activity() {
                     .show()
             },
             row(
-                "Kiểu ô gợi ý",
+                "Kiểu gợi ý cụm từ",
                 "TGKey: thành ngữ, tục ngữ (gõ chó: chó cắn áo rách). TKey: từ ghép hai chữ (chó con, chó mèo). Laban Key: hoàn thành chữ đang gõ (chóng, chóng mặt).",
                 linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.suggestStyle])
             ) {
                 AlertDialog.Builder(this)
-                    .setTitle("Kiểu ô gợi ý")
+                    .setTitle("Kiểu gợi ý cụm từ")
                     .setSingleChoiceItems(arrayOf("TGKey (mặc định): thành ngữ, tục ngữ", "TKey: từ ghép hai chữ", "Laban Key: hoàn thành chữ đang gõ"), settings.suggestStyle) { d, which ->
                         settings.suggestStyle = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(
+                "Giao diện thanh gợi ý",
+                "TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt).",
+                linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.barLayout])
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle("Giao diện thanh gợi ý")
+                    .setSingleChoiceItems(arrayOf("TGKey (mặc định)", "TKey: có vạch ngăn", "Laban Key: menu và emoji"), settings.barLayout) { d, which ->
+                        settings.barLayout = which
                         d.dismiss()
                         render()
                     }
