@@ -143,6 +143,7 @@ class VietnameseImeService : InputMethodService() {
 
     private val letterKeys = ArrayList<Pair<TextView, Char>>()
     private val slots = ArrayList<TextView>()
+    private val slotDividers = ArrayList<View>()
     private val pending = ArrayList<String>()
     private val pendingKind = ArrayList<Int>()
     private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
@@ -1093,15 +1094,17 @@ class VietnameseImeService : InputMethodService() {
             strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
         for (i in 0 until 3) {
-            if (layout == 1 && i > 0) {
+            if (i > 0) {
                 val divider = View(this)
                 divider.setBackgroundColor(textColor())
                 divider.alpha = 0.25f
+                slotDividers.add(divider)
                 strip.addView(divider, LinearLayout.LayoutParams(dp(1), dp(20)).apply { gravity = Gravity.CENTER_VERTICAL })
             }
             val tv = TextView(this)
             tv.gravity = Gravity.CENTER
             tv.textSize = 17f
+            tv.setPadding(dp(10), 0, dp(10), 0)
             tv.maxLines = 1
             tv.setHorizontallyScrolling(true)
             tv.setTextColor(textColor())
@@ -1158,6 +1161,7 @@ class VietnameseImeService : InputMethodService() {
         for (anim in slotAnims) anim?.cancel()
         slotAnims.fill(null)
         slots.clear()
+        slotDividers.clear()
         clearPending()
 
         if (toolsPanel && toolsInput == null) return buildToolsPanel()
@@ -1465,6 +1469,7 @@ class VietnameseImeService : InputMethodService() {
             val text = pending.getOrNull(i) ?: ""
             val emojiCell = laban && i == 2
             tv.visibility = if (text.isEmpty()) View.GONE else View.VISIBLE
+            if (i > 0) slotDividers.getOrNull(i - 1)?.visibility = tv.visibility
             tv.textSize = if (emojiCell) 22f else 17f
             // Khong co emoji thi o 2 va 3 gop lai neu tu goi y dai.
             val noEmoji = laban && pending.getOrNull(2).isNullOrEmpty()
