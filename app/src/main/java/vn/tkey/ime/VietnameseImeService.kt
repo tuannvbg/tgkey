@@ -84,6 +84,7 @@ class VietnameseImeService : InputMethodService() {
     private var literal = false
     private var incognito = false
     private var noSuggest = false
+    private var excludedNow = false
     private var upper = false
     private var capsLock = false
     private var lastShiftTap = 0L
@@ -155,7 +156,8 @@ class VietnameseImeService : InputMethodService() {
                 InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS,
                 InputType.TYPE_TEXT_VARIATION_URI
             )
-        if (excludedApps.has(info?.packageName)) literal = true
+        excludedNow = excludedApps.has(info?.packageName)
+        if (excludedNow) literal = true
         incognito = settings.respectIncognito && info != null &&
             (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0
         noSuggest = !settings.suggestInWeb && (type and InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS) != 0
@@ -973,7 +975,15 @@ class VietnameseImeService : InputMethodService() {
             Method.MICROSOFT -> "Microsoft"
         }
         val label = if (settings.autoMarks) localized(R.string.kb_status_smart, name) else name
-        return localized(R.string.kb_status, label)
+        val base = localized(R.string.kb_status, label)
+        // Cho biet vi sao thanh goi y dang tat o o nhap nay.
+        val why = when {
+            excludedNow -> "\u1EE9ng d\u1EE5ng t\u1EA1m t\u1EAFt TGKey"
+            literal -> "\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email"
+            noSuggest -> "\u00F4 y\u00EAu c\u1EA7u kh\u00F4ng g\u1EE3i \u00FD"
+            else -> null
+        }
+        return if (why == null) base else "$base \u00B7 kh\u00F4ng g\u1EE3i \u00FD: $why"
     }
 
     /** Hien dong bao kieu go vai giay roi an (khong doi chieu cao ban phim). */
