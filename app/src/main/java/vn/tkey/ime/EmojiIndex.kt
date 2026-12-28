@@ -88,6 +88,20 @@ object EmojiCore {
         return out
     }
 
+    /**
+     * Emoji khop dung ten (vi hoac en) hoac cum go tat cua mot tu, de goi y o thu ba.
+     * Tra ve null neu khong co ket qua dung ten; khong dung tu khoa de tranh goi y nham.
+     */
+    fun exact(items: List<EmojiItem>, extra: Map<String, List<String>>, word: String): String? {
+        val q = fold(word).replace(Regex("\\s+"), " ")
+        if (q.length < 2) return null
+        for (ch in extra[q].orEmpty()) {
+            val found = items.firstOrNull { it.char == ch }
+            if (found != null) return found.char
+        }
+        return items.firstOrNull { q in it.names }?.char
+    }
+
     private fun score(item: EmojiItem, tokens: List<String>): Int {
         var total = 0
         for (t in tokens) {

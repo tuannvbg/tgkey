@@ -1238,6 +1238,10 @@ class VietnameseImeService : InputMethodService() {
             val found = EmojiHints.lookup(words.takeLast(k).joinToString(" "))
             if (found != null && drawable(found)) return found
         }
+        if (EmojiStore.ready && words.isNotEmpty()) {
+            val found = EmojiCore.exact(EmojiStore.items, EmojiStore.extra, words.last())
+            if (found != null && drawable(found)) return found
+        }
         return null
     }
 
@@ -1297,6 +1301,7 @@ class VietnameseImeService : InputMethodService() {
                 if (phrases.isNotEmpty() && textCount() < 2) addPending(word, KIND_WORD)
                 if (settings.emojiHints) {
                     val emoji = EmojiHints.lookup(word.lowercase())
+                        ?: if (EmojiStore.ready) EmojiCore.exact(EmojiStore.items, EmojiStore.extra, word) else null
                     if (emoji != null && drawable(emoji)) addPending(emoji, KIND_EMOJI)
                 }
             }
