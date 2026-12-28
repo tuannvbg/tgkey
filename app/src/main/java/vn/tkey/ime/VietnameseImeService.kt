@@ -1676,10 +1676,10 @@ class VietnameseImeService : InputMethodService() {
             // Go tat: go tu khoa roi bam dau cach hoac dau cau.
             if (!literal && word.isNotEmpty()) {
                 shortcuts.get(word)?.let { value ->
-                    ic.finishComposingText()
+                    // Commit while the shortcut is still composing so it is replaced.
+                    if (!ic.commitText(value + c, 1)) return
                     resetWord()
                     lastWord = word
-                    ic.commitText(value + c, 1)
                     setInputView(onCreateInputView())
                     return
                 }
