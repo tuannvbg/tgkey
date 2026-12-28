@@ -1075,20 +1075,9 @@ class VietnameseImeService : InputMethodService() {
     /** Thanh goi y theo kieu da chon: 0 TGKey, 1 TKey, 2 Laban Key. */
     private fun buildSuggestStrip(strip: LinearLayout) {
         val style = settings.suggestStyle
-        when (style) {
-            1 -> strip.addView(languageKey(), LinearLayout.LayoutParams(dp(56), dp(40)).apply { marginEnd = dp(4) })
-            2 -> {
-                val menu = makeKey("\u2630", special = true, size = 18f) { openToolsPanel() }
-                menu.contentDescription = localized(R.string.tools_notes)
-                menu.setOnLongClickListener { openSettingsScreen(); true }
-                strip.addView(menu, LinearLayout.LayoutParams(dp(48), dp(44)))
-            }
-            else -> {
-                val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
-                notesKey.contentDescription = localized(R.string.tools_notes)
-                strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
-            }
-        }
+        val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
+        notesKey.contentDescription = localized(R.string.tools_notes)
+        strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
         for (i in 0 until 3) {
             if (style == 1 && i > 0) {
                 val divider = View(this)
@@ -1119,7 +1108,6 @@ class VietnameseImeService : InputMethodService() {
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
             gear.setOnClickListener { openSettingsScreen() }
-            if (style == 1) gear.setOnLongClickListener { openToolsPanel(); true }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
     }
