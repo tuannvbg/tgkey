@@ -27190,6 +27190,104 @@ hành lang xanh đô thị
 mái nhà xanh
 tường xanh
 vườn trên mái
+# cum y te y duoc suc khoe
+khám sức khỏe định kỳ doanh nghiệp
+khám sức khỏe tuyển dụng
+khám sức khỏe xuất khẩu lao động
+khám sức khỏe học sinh
+khám sức khỏe người cao tuổi
+khám sức khỏe sinh sản
+khám sức khỏe tâm thần
+khám sức khỏe từ xa
+tư vấn sức khỏe trực tuyến
+tư vấn bác sĩ online
+đặt lịch khám online
+đặt lịch khám qua app
+hồ sơ sức khỏe điện tử
+sổ sức khỏe điện tử
+bệnh án điện tử
+kết quả xét nghiệm online
+tra cứu kết quả xét nghiệm
+nhận kết quả tại nhà
+lấy mẫu xét nghiệm tại nhà
+tiêm chủng tại nhà
+tiêm chủng dịch vụ
+khám bệnh tại nhà
+chăm sóc người bệnh tại nhà
+chăm sóc sau sinh tại nhà
+phục hồi chức năng tại nhà
+oxy y tế tại nhà
+máy thở tại nhà
+khí dung tại nhà
+truyền dịch tại nhà
+cấp cứu tại nhà
+xe cứu thương tư nhân
+dịch vụ xe cứu thương
+số điện thoại cấp cứu
+bệnh viện cao cấp
+phòng khám quốc tế
+phòng khám đa khoa quốc tế
+gói khám sức khỏe
+gói khám tổng quát
+gói tầm soát ung thư
+gói khám thai
+gói sinh trọn gói
+gói chăm sóc sau sinh
+bảo lãnh viện phí
+thanh toán viện phí
+tạm ứng viện phí
+hoàn ứng viện phí
+bảng giá dịch vụ y tế
+giá khám bệnh
+giá xét nghiệm
+giá siêu âm
+giá chụp x quang
+giá nội soi
+chi phí điều trị
+chi phí nằm viện
+chi phí sinh mổ
+chi phí sinh thường
+hỗ trợ viện phí
+quỹ hỗ trợ bệnh nhân
+quỹ bảo trợ bệnh nhân
+bệnh nhân nghèo
+bệnh nhân hiểm nghèo
+bệnh nhân ung thư
+bệnh nhân chạy thận
+bệnh nhân tim mạch
+bệnh nhân đái tháo đường
+người bệnh mạn tính
+người bệnh nặng
+người bệnh nhẹ
+người bệnh cấp cứu
+người bệnh nội trú
+người bệnh ngoại trú
+người nhà bệnh nhân
+thân nhân bệnh nhân
+chăm sóc tâm linh
+tư vấn di truyền
+xét nghiệm sàng lọc
+sàng lọc ung thư
+sàng lọc tim bẩm sinh
+sàng lọc thính lực
+sàng lọc thị lực
+sàng lọc trước sinh không xâm lấn
+xét nghiệm nipt
+xét nghiệm triple test
+xét nghiệm double test
+xét nghiệm beta hcg
+xét nghiệm tinh dịch đồ
+xét nghiệm amh
+xét nghiệm nội tiết
+xét nghiệm cúm
+xét nghiệm sốt xuất huyết
+xét nghiệm ký sinh trùng
+xét nghiệm lao
+xét nghiệm giang mai
+xét nghiệm lậu
+xét nghiệm đột biến gen
+xét nghiệm thai nhi
+xét nghiệm máu gót chân
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
