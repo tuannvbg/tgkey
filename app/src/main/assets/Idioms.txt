@@ -25677,6 +25677,203 @@ cruise control
 delay chuyến
 tàu container
 vật liệu composite
+# cum moi truong khi hau sinh thai
+khí hậu toàn cầu
+khí hậu nhiệt đới
+khí hậu ôn đới
+khí hậu hàn đới
+khí hậu gió mùa
+khí hậu lục địa
+khí hậu biển
+khí hậu địa phương
+khí hậu nóng ẩm
+khí hậu khắc nghiệt
+biến đổi khí hậu
+khủng hoảng khí hậu
+khí hậu cực đoan
+thời tiết cực đoan
+hiện tượng cực đoan
+nắng nóng kỷ lục
+rét đậm
+rét hại
+mưa lớn
+lũ quét
+lũ ống
+sạt lở đất
+hạn hán
+xâm nhập mặn
+ngập mặn
+nước biển dâng
+băng tan
+băng vĩnh cửu
+hiệu ứng nhà kính
+phát thải khí nhà kính
+phát thải carbon
+dấu chân carbon
+trung hòa carbon
+phát thải ròng bằng không
+tín chỉ carbon
+thị trường carbon
+thuế carbon
+hấp thụ carbon
+cắt giảm phát thải
+mục tiêu phát thải
+lộ trình phát thải
+kịch bản khí hậu
+mô hình khí hậu
+dự báo khí hậu
+thích ứng khí hậu
+giảm nhẹ khí hậu
+ứng phó biến đổi khí hậu
+tác động biến đổi khí hậu
+tổn thất và thiệt hại
+quỹ khí hậu
+tài chính khí hậu
+hội nghị khí hậu
+thỏa thuận paris
+nghị định thư kyoto
+cam kết khí hậu
+hệ sinh thái
+hệ sinh thái rừng
+hệ sinh thái biển
+hệ sinh thái nước ngọt
+hệ sinh thái đất ngập nước
+hệ sinh thái nông nghiệp
+hệ sinh thái đô thị
+hệ sinh thái tự nhiên
+hệ sinh thái nhân tạo
+hệ sinh thái ven biển
+hệ sinh thái rạn san hô
+hệ sinh thái cỏ biển
+sinh thái học
+cân bằng sinh thái
+dịch vụ hệ sinh thái
+chức năng hệ sinh thái
+suy thoái hệ sinh thái
+phục hồi hệ sinh thái
+bảo tồn hệ sinh thái
+đa dạng sinh học
+đa dạng loài
+đa dạng gen
+loài đặc hữu
+loài quý hiếm
+loài nguy cấp
+loài cực kỳ nguy cấp
+sách đỏ
+sách đỏ việt nam
+loài ngoại lai
+loài ngoại lai xâm hại
+xâm lấn sinh thái
+chuỗi thức ăn
+lưới thức ăn
+mắt xích thức ăn
+quần thể
+quần xã
+sinh cảnh
+nơi sống
+vùng phân bố
+di cư sinh thái
+hành lang sinh thái
+vùng đệm
+khu bảo tồn thiên nhiên
+vườn quốc gia
+khu dự trữ sinh quyển
+khu ramsar
+đất ngập nước
+rừng ngập mặn
+rừng nguyên sinh
+rừng thứ sinh
+rừng phòng hộ
+rừng đặc dụng
+rừng sản xuất
+phủ xanh đất trống
+khoanh nuôi tái sinh
+phòng cháy chữa cháy rừng
+cháy rừng
+phá rừng
+mất rừng
+suy thoái rừng
+khai thác gỗ trái phép
+lâm tặc
+lâm nghiệp
+lâm sản
+lâm sản ngoài gỗ
+gỗ hợp pháp
+chứng chỉ rừng
+ô nhiễm thuốc bảo vệ thực vật
+tràn dầu
+bụi pm hai phẩy năm
+khí thải giao thông
+xử lý nước thải
+xử lý khí thải
+xử lý chất thải
+chất thải rắn
+chất thải rắn sinh hoạt
+chất thải công nghiệp
+chất thải nguy hại
+chất thải y tế
+chất thải nhựa
+chất thải điện tử
+chất thải xây dựng
+chất thải hữu cơ
+chất thải thực phẩm
+rác thải đại dương
+phân loại rác
+phân loại rác tại nguồn
+thu gom rác
+vận chuyển rác
+chôn lấp rác
+đốt rác
+đốt rác phát điện
+tái chế rác
+tái sử dụng
+giảm thiểu rác
+tái chế nhựa
+tái chế giấy
+tái chế kim loại
+tái chế thủy tinh
+tái chế pin
+rác điện tử
+bãi chôn lấp
+nhà máy xử lý rác
+nhà máy điện rác
+sản phẩm thân thiện môi trường
+sản phẩm tái chế
+nhãn sinh thái
+chứng nhận xanh
+quy chuẩn môi trường
+đánh giá tác động môi trường
+giấy phép môi trường
+quan trắc môi trường
+trạm quan trắc
+chỉ số môi trường
+chỉ số chất lượng không khí
+chỉ số chất lượng nước
+quan trắc không khí
+quan trắc nước
+quan trắc đất
+xử phạt môi trường
+phí bảo vệ môi trường
+trách nhiệm môi trường
+cam kết môi trường
+báo cáo môi trường
+kiểm toán môi trường
+quản lý môi trường
+luật bảo vệ môi trường
+thảm họa môi trường
+phục hồi môi trường
+cải tạo môi trường
+làm sạch môi trường
+môi trường bền vững
+thành phố xanh
+tăng trưởng xanh
+chuyển đổi xanh
+giao thông xanh
+tiêu dùng xanh
+sống xanh
+lối sống xanh
+văn phòng xanh
+trường học xanh
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
