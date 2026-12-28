@@ -11,11 +11,15 @@ import java.text.Normalizer
  * Danh sach nam trong assets/Idioms.txt, cum hay gap dung truoc.
  */
 object Idioms {
+    @Volatile private var canonList: List<List<String>> = emptyList()
     @Volatile private var list: List<List<String>> = emptyList()
+        set(v) { field = v; canonList = canonAll(v) }
     @Volatile private var loaded = false
 
     /** Cum rieng cua nguoi dung; dung truoc cum co san. */
+    @Volatile private var canonUser: List<List<String>> = emptyList()
     @Volatile private var user: List<List<String>> = emptyList()
+        set(v) { field = v; canonUser = canonAll(v) }
     @Volatile private var userLoaded = false
     private const val USER_FILE = "user_idioms"
     private const val USER_KEY = "list"
@@ -75,6 +79,28 @@ object Idioms {
     /** Gioi han rong hon cho thanh goi y, vi danh sach da xep cum hay dung truoc. */
     const val UI_COMMON = 500
 
+    /** Tone-mark placement differs between styles (hoa with tone on o or on a); compare both as the same word. */
+    private val toneMove = Regex("([ouOU])([\\u0300\\u0301\\u0303\\u0309\\u0323])([aeyAEY])")
+
+    fun canon(s: String): String =
+        Normalizer.normalize(
+            toneMove.replace(Normalizer.normalize(s, Normalizer.Form.NFD)) { m ->
+                m.groupValues[1] + m.groupValues[3] + m.groupValues[2]
+            },
+            Normalizer.Form.NFC
+        )
+
+    private fun canonAll(l: List<List<String>>): List<List<String>> = l.map { p -> p.map { canon(it) } }
+
+    private fun hitsFor(raw: List<List<String>>, canonical: List<List<String>>, k: Int, tail: List<String>): List<List<String>> {
+        val out = ArrayList<List<String>>()
+        for (i in 0 until minOf(raw.size, canonical.size)) {
+            val c = canonical[i]
+            if (c.size > k && c.subList(0, k) == tail) out.add(raw[i])
+        }
+        return out
+    }
+
     fun norm(s: String): String =
         Normalizer.normalize(s, Normalizer.Form.NFC).lowercase().trim().replace(Regex("\\s+"), " ")
 
@@ -108,8 +134,8 @@ object Idioms {
     /** Nhu [rest], kem so tu da go khop voi cum (0 neu khong co cum nao). */
     fun match(typed: List<String>, limit: Int, cap: Int = COMMON_START): Pair<Int, List<String>> {
         for (k in minOf(3, typed.size) downTo 1) {
-            val tail = typed.takeLast(k)
-            val hits = (user.asSequence() + list.asSequence()).filter { it.size > k && it.subList(0, k) == tail }.toList()
+            val tail = typed.takeLast(k).map { canon(it) }
+            val hits = hitsFor(user, canonUser, k, tail) + hitsFor(list, canonList, k, tail)
             if (hits.isEmpty()) continue
             if (k == 1 && hits.size > cap) return 0 to emptyList()
             return k to hits.map { it.drop(k).joinToString(" ") }.distinct().take(limit)
