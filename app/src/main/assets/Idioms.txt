@@ -26755,6 +26755,165 @@ phát triển nghề nghiệp
 lộ trình nghề nghiệp
 bổ nhiệm
 quy hoạch cán bộ
+# cum tai chinh ngan hang dau tu
+dịch vụ ngân hàng số
+tài khoản số
+mở tài khoản online
+mở tài khoản trực tuyến
+xác thực điện tử
+nhận diện khuôn mặt
+vân tay
+sao kê điện tử
+thông báo biến động số dư
+quản lý tài khoản online
+chuyển khoản nhanh
+chuyển khoản liên ngân hàng
+chuyển tiền quốc tế online
+thanh toán hóa đơn online
+nạp tiền điện thoại
+thanh toán vé tàu
+thanh toán vé máy bay
+ngân hàng số toàn diện
+ngân hàng không chi nhánh
+chi nhánh số
+giao dịch không tiền mặt
+hạn chế tiền mặt
+xã hội không tiền mặt
+thanh toán không tiếp xúc
+thanh toán qua mã qr
+quét mã qr
+mã qr động
+thanh toán một chạm
+thanh toán bằng điện thoại
+thanh toán bằng đồng hồ
+thanh toán qua ví điện tử
+thanh toán qua thẻ
+thanh toán qua cổng
+cổng thanh toán
+cổng thanh toán trực tuyến
+thanh toán xuyên biên giới
+thanh toán định kỳ
+thanh toán tự động
+giao dịch không tiếp xúc
+xác nhận thanh toán
+biên lai điện tử
+hóa đơn thanh toán
+hoàn tiền giao dịch
+tra soát giao dịch
+khiếu nại giao dịch
+giao dịch bị trừ tiền
+giao dịch lỗi
+giao dịch gian lận
+gian lận thanh toán
+gian lận thẻ
+giả mạo giao dịch
+bảo mật thanh toán
+xác thực ba lớp
+ví viettel money
+ví vnpt money
+ví điện tử ngân hàng
+ví số
+liên kết ví
+liên kết ngân hàng
+xác thực ví
+nâng cấp ví
+hạn mức ví
+khuyến mãi ví
+hoàn tiền ví
+mã giảm giá ví
+thanh toán bằng ví
+nhận tiền ví
+lịch sử giao dịch ví
+công ty fintech
+giải pháp fintech
+công nghệ tài chính
+tài chính số
+dịch vụ tài chính số
+nền tảng tài chính
+ứng dụng tài chính
+siêu ứng dụng
+ngân hàng mở
+api ngân hàng mở
+dữ liệu mở ngân hàng
+tài chính nhúng
+cho vay ngang hàng
+p2p lending
+gọi vốn cộng đồng
+gọi vốn trực tuyến
+cho vay trực tuyến
+vay qua app
+thẩm định tín dụng tự động
+chấm điểm tín dụng
+điểm tín dụng thay thế
+dữ liệu tín dụng
+phân tích dữ liệu tài chính
+robo advisor
+quản lý tài sản tự động
+đầu tư tự động
+ứng dụng đầu tư
+sàn đầu tư
+đầu tư chứng khoán online
+mở tài khoản chứng khoán online
+giao dịch chứng khoán online
+mở tài khoản đầu tư
+tài khoản giao dịch
+đặt lệnh online
+lệnh giới hạn
+lệnh thị trường
+lệnh điều kiện
+lệnh dừng lỗ
+lệnh chốt lời
+tỷ trọng danh mục
+phân bổ danh mục
+tái cơ cấu danh mục
+nắm giữ dài hạn
+lướt sóng ngắn hạn
+đầu tư cổ phiếu
+đầu tư etf
+đầu tư ngoại hối
+đầu tư hàng hóa
+đầu tư phái sinh
+quỹ tư nhân
+quỹ phòng hộ
+quỹ tương hỗ
+quản lý quỹ hưu trí
+tích lũy hưu trí
+kế hoạch hưu trí
+tự do tài chính cá nhân
+mục tiêu tài chính
+kế hoạch tài chính cá nhân
+chuyên gia tài chính
+cố vấn tài chính
+môi giới chứng khoán
+công ty môi giới
+phí giao dịch chứng khoán
+thuế giao dịch chứng khoán
+quyền mua cổ phiếu
+chào bán cổ phiếu
+kỳ phiếu
+bảo hiểm trực tuyến
+mua bảo hiểm online
+hợp đồng bảo hiểm điện tử
+chứng nhận bảo hiểm điện tử
+đại lý bảo hiểm số
+so sánh bảo hiểm
+báo giá bảo hiểm
+phí bảo hiểm xe
+phí bảo hiểm nhân thọ
+quyền lợi bảo hiểm nhân thọ
+bảo hiểm liên kết đầu tư
+bảo hiểm giáo dục
+bảo hiểm nằm viện
+bảo hiểm ngoại trú
+bảo hiểm thai sản
+thời gian chờ bảo hiểm
+loại trừ bảo hiểm
+tái tục bảo hiểm
+đáo hạn bảo hiểm
+rút trước hạn bảo hiểm
+startup fintech
+tín phiếu
+vay nhanh
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
