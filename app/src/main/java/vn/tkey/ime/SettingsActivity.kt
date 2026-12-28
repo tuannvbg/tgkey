@@ -443,8 +443,28 @@ class SettingsActivity : Activity() {
             toggleRow("Nhận diện tiếng Anh", "Giữ nguyên từ tiếng Anh thông dụng", settings.englishDetection) {
                 settings.englishDetection = it
             },
-            toggleRow("Kiểm tra âm tiết tiếng Việt", "Chỉ nhận chữ ghép thành âm tiết hợp lệ", settings.validation) {
+            row(
+                "Đặt dấu",
+                "Vị trí dấu trên oa, oe, uy: kiểu mới (hoà, thuý) hoặc kiểu cũ (hòa, thúy).",
+                linkText(if (settings.modernTone) "hoà, thuý" else "hòa, thúy")
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle("Đặt dấu")
+                    .setSingleChoiceItems(
+                        arrayOf("hoà, thuý (kiểu mới)", "hòa, thúy (kiểu cũ)"),
+                        if (settings.modernTone) 0 else 1
+                    ) { d, which ->
+                        settings.modernTone = which == 0
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            toggleRow("Kiểm tra chính tả", "Chỉ thêm dấu khi từ đúng quy tắc chính tả tiếng Việt.", settings.validation) {
                 settings.validation = it
+            },
+            toggleRow("Trả lại phím khi sai", "Khi gõ xong một từ không phải tiếng Việt hợp lệ, trả lại đúng các phím đã gõ. Cần bật Kiểm tra chính tả.", settings.restoreInvalid) {
+                settings.restoreInvalid = it
             },
             toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
                 settings.vibrate = it

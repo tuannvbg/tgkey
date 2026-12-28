@@ -99,6 +99,7 @@ class VietnameseImeService : InputMethodService() {
     private var emojiPanel = false
     private var ctrlOn = false
     private var engineAuto = false
+    private var engineModern = false
     private var statusView: TextView? = null
     private val hideStatus = Runnable { statusView?.visibility = View.INVISIBLE }
     private var ctrlKey: TextView? = null
@@ -190,7 +191,7 @@ class VietnameseImeService : InputMethodService() {
         super.onWindowShown()
         captureClip()
         flashStatus()
-        if (settings.method != method || engineAuto != settings.autoMarks) {
+        if (settings.method != method || engineAuto != settings.autoMarks || engineModern != settings.modernTone) {
             method = settings.method
             currentInputConnection?.finishComposingText()
             rebuildEngine()
@@ -1448,11 +1449,13 @@ class VietnameseImeService : InputMethodService() {
     private fun rebuildEngine(keepWord: Boolean = false) {
         val word = if (keepWord) engine.text else ""
         engineAuto = settings.autoMarks
+        engineModern = settings.modernTone
         engine = VietnameseEngine(
             method,
             validate = settings.validation,
             englishDetection = settings.englishDetection,
-            autoMarks = engineAuto
+            autoMarks = engineAuto,
+            modernTone = engineModern
         )
         if (word.isNotEmpty()) {
             for (c in word) engine.feed(c)
@@ -1512,7 +1515,7 @@ class VietnameseImeService : InputMethodService() {
         }
         val letterLike = c.isLetterOrDigit() || (method == Method.MICROSOFT && (c == '[' || c == ']'))
         if (literal || !letterLike) {
-            val word = engine.text
+            var word = engine.text
             // Go tat: go tu khoa roi bam dau cach hoac dau cau.
             if (!literal && word.isNotEmpty()) {
                 shortcuts.get(word)?.let { value ->
@@ -1522,6 +1525,12 @@ class VietnameseImeService : InputMethodService() {
                     ic.commitText(value + c, 1)
                     setInputView(onCreateInputView())
                     return
+                }
+            }
+            if (!literal && settings.validation && settings.restoreInvalid && word.isNotEmpty()) {
+                val raw = engine.rawText
+                if (raw.isNotEmpty() && raw != word && !vn.tkey.engine.SyllableValidator.isAcceptable(word)) {
+                    if (ic.setComposingText(raw, 1)) word = raw
                 }
             }
             ic.finishComposingText()

@@ -143,7 +143,9 @@ class VietnameseEngine(
     private val validate: Boolean = true,
     private val englishDetection: Boolean = true,
     /** Tu dong dong mu (thu nghiem): ie, ye thanh iê, yê va uou thanh ươu. */
-    private val autoMarks: Boolean = false
+    private val autoMarks: Boolean = false,
+    /** New tone placement (as in Vikey/TKey): the mark goes on the second vowel of oa, oe, uy (hoa+f gives hoà, thuý). */
+    private val modernTone: Boolean = false
 ) {
 
     private val spec: MethodSpec = RuleTables.of(method)
@@ -169,6 +171,9 @@ class VietnameseEngine(
     private var rawKept = false
 
     val text: String get() = render()
+
+    /** The keys pressed for the current word, exactly as typed. */
+    val rawText: String get() = rawKeys.toString()
 
     /** Vi tri dat dau thanh trong tu dang go, null neu khong co dau. */
     val tonePosition: Int? get() = toneIndex
@@ -218,7 +223,7 @@ class VietnameseEngine(
 
     /** Go lai cac phim goc nhu tieng Viet; tra ve null neu khong ra am tiet hop le. */
     private fun vietnameseFromRaw(raw: String): VietnameseEngine? {
-        val replay = VietnameseEngine(spec.method, validate, englishDetection = false, autoMarks = autoMarks)
+        val replay = VietnameseEngine(spec.method, validate, englishDetection = false, autoMarks = autoMarks, modernTone = modernTone)
         for (c in raw) replay.feed(c)
         val text = replay.render()
         if (text.isEmpty()) return null
@@ -383,7 +388,7 @@ class VietnameseEngine(
     /** Go them chu sau khi da co dau thanh: dat lai dau cho dung vi tri (hoafn -> hoàn). */
     private fun replaceTone() {
         if (tone == null) return
-        TonePlacer.place(bases, mods)?.let { toneIndex = it }
+        TonePlacer.place(bases, mods, modernTone)?.let { toneIndex = it }
     }
 
     /** Lui dung mot buoc. Tra ve chuoi sau khi khoi phuc, hoac null neu khong con gi. */
@@ -413,7 +418,7 @@ class VietnameseEngine(
             if (low.isLetter()) forceAccept = true
             return
         }
-        val idx = TonePlacer.place(bases, mods)
+        val idx = TonePlacer.place(bases, mods, modernTone)
         if (idx == null) {
             append(low, isUpper)
         } else {
@@ -500,7 +505,10 @@ object TonePlacer {
 
     private val VOWELS = "aeiouy".toSet()
 
-    fun place(bases: List<Char>, mods: Map<Int, Modifier>): Int? {
+    private fun isOpenGlide(a: Char, b: Char): Boolean =
+        (a == 'o' && (b == 'a' || b == 'e')) || (a == 'u' && b == 'y')
+
+    fun place(bases: List<Char>, mods: Map<Int, Modifier>, modernStyle: Boolean = false): Int? {
         // qu va gi: u, i la phan cua phu am dau, khong mang dau
         val start = when {
             bases.size >= 2 && bases[0] == 'q' && bases[1] == 'u' -> 2
@@ -522,7 +530,7 @@ object TonePlacer {
             vowels.size >= 3 -> vowels[vowels.size - 2]
             // hai nguyen am: co phu am cuoi thi dau o nguyen am sau (toán, hoàn),
             // khong co thi o nguyen am dau (chào, hòa, mía, mùa, hài)
-            vowels.size == 2 -> if (hasFinal) vowels[1] else vowels[0]
+            vowels.size == 2 -> if (hasFinal || (modernStyle && isOpenGlide(bases[vowels[0]], bases[vowels[1]]))) vowels[1] else vowels[0]
             else -> vowels[0]
         }
     }

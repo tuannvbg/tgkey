@@ -80,6 +80,16 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("auto_marks", false)
         set(value) = prefs.edit().putBoolean("auto_marks", value).apply()
 
+    /** Dat dau kieu moi nhu Vikey: hoa, thuy (dau o nguyen am sau). */
+    var modernTone: Boolean
+        get() = prefs.getBoolean("old_tone", false)
+        set(value) = prefs.edit().putBoolean("old_tone", value).apply()
+
+    /** Het tu ma khong phai am tiet tieng Viet thi tra lai dung cac phim da go. */
+    var restoreInvalid: Boolean
+        get() = prefs.getBoolean("restore_invalid", false)
+        set(value) = prefs.edit().putBoolean("restore_invalid", value).apply()
+
     /** Dong nho bao kieu go tren ban phim. */
     var typingStatus: Boolean
         get() = prefs.getBoolean("typing_status", true)
