@@ -95,4 +95,5 @@
     <string name="typing_status_tip">Eine dünne Linie über der Vorschlagsleiste zeigt den aktuellen Eingabestil (Telex, VNI, Microsoft) und ob das automatische Schließen von Zeichen aktiv ist. Sie erscheint kurz beim Öffnen der Tastatur oder beim Wechsel des Stils. Wenn Sie sie ausschalten, behält die Leiste ihre gewohnte Höhe.</string>
     <string name="web_english">Englisch für Web und E-Mail</string>
     <string name="web_english_tip">In Feldern für Webadresse, E-Mail und Websuche startet TGKey auf Englisch und kehrt beim Verlassen des Feldes zur vorherigen Sprache zurück.</string>
+    <string name="about_text">TGKey ist eine vietnamesische Tastatur, von Grund auf in Kotlin geschrieben. Sie lernt von TKey von Tuấn Nguyễn (tuannvbg), Vikey von Tony Dinh und OpenKey von Tuyen Mai und übernimmt deren Ideen. Einige Daten (Redewendungen, Emoji-Hinweise) und Übersetzungen der Oberfläche stammen unter der GPL-3.0-Lizenz aus TKey. TGKey entsteht gemeinsam mit Perplexity AI. Open Source unter der GPL-3.0-Lizenz. Einige Farbschemata der Designs sind von VietTelex von Phil Trinh (MIT-Lizenz) übernommen.</string>
 </resources>

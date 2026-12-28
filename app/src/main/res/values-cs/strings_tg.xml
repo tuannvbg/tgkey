@@ -95,4 +95,5 @@
     <string name="typing_status_tip">Tenká čára nad pruhem návrhů ukazuje aktuální způsob psaní (Telex, VNI, Microsoft) a zda je zapnuté automatické uzavírání značek. Objeví se krátce při otevření klávesnice nebo změně způsobu. Po vypnutí si pruh návrhů zachová obvyklou výšku.</string>
     <string name="web_english">Angličtina pro web a e-mail</string>
     <string name="web_english_tip">V polích adresy, e-mailu a webového vyhledávání začíná TGKey v angličtině a po opuštění pole se vrací k předchozímu jazyku.</string>
+    <string name="about_text">TGKey je vietnamská klávesnice napsaná od nuly v Kotlinu. Učí se a bere nápady z TKey od Tuấn Nguyễn (tuannvbg), Vikey od Tony Dinh a OpenKey od Tuyen Mai. Některá data (idiomy, nápovědy emoji) a překlady rozhraní jsou převzaty z TKey pod licencí GPL-3.0. TGKey vzniká společně s Perplexity AI. Open source pod licencí GPL-3.0. Některé barevné palety motivů jsou upraveny z VietTelex od Phil Trinh (licence MIT).</string>
 </resources>

@@ -95,4 +95,5 @@
     <string name="typing_status_tip">候補バーの上に細い線が表示され、現在の入力方式（Telex、VNI、Microsoft）と自動閉じ記号がオンかどうかがわかります。キーボードを開いたときや入力方式を切り替えたときに短時間表示されます。オフにすると候補バーは通常の高さのままです。</string>
     <string name="web_english">ウェブとメールで英語</string>
     <string name="web_english_tip">URL、メール、ウェブ検索の欄では TGKey が英語で起動し、欄を離れると元の言語に戻ります。</string>
+    <string name="about_text">TGKey は Kotlin で一から書かれたベトナム語キーボードです。Tuấn Nguyễn（tuannvbg）の TKey、Tony Dinh の Vikey、Tuyen Mai の OpenKey から学び、その考えを取り入れています。一部のデータ（慣用句、絵文字のヒント）と画面の翻訳は、GPL-3.0 ライセンスのもとで TKey から再利用しています。TGKey は Perplexity AI とともに作られています。GPL-3.0 ライセンスで公開しています。一部のテーマ配色は Phil Trinh の VietTelex（MIT ライセンス）を元にしています。</string>
 </resources>

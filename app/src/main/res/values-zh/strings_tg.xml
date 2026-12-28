@@ -95,4 +95,5 @@
     <string name="typing_status_tip">建议栏上方的一条细线会显示当前的输入方式（Telex、VNI、Microsoft）以及自动收尾符号是否开启。键盘打开或切换输入方式时会短暂出现。关闭后建议栏保持原有高度。</string>
     <string name="web_english">网页和电子邮件使用英语</string>
     <string name="web_english_tip">在网址、电子邮件和网页搜索栏中，TGKey 会以英语启动，离开该栏后恢复之前的语言。</string>
+    <string name="about_text">TGKey 是用 Kotlin 从零编写的越南语键盘。它借鉴了 Tuấn Nguyễn（tuannvbg）的 TKey、Tony Dinh 的 Vikey 和 Tuyen Mai 的 OpenKey 的想法。部分数据（成语、表情提示）和界面翻译在 GPL-3.0 许可下复用自 TKey。TGKey 与 Perplexity AI 共同开发。以 GPL-3.0 许可开源。部分主题配色改编自 Phil Trinh 的 VietTelex（MIT 许可）。</string>
 </resources>
