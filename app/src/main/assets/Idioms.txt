@@ -4327,6 +4327,2035 @@ cảm ơn mọi người đã quan tâm
 cảm ơn quý khách đã tin tưởng
 cảm ơn quý khách đã ủng hộ
 cảm ơn quý khách đã mua hàng
+# cum chuyen nganh ky thuat
+máy bơm
+máy khoan
+máy tiện
+máy phay
+máy hàn
+máy cắt
+máy ép
+máy mài
+máy đo
+máy quét
+máy chiếu
+máy ảo
+máy sấy
+máy xay
+máy nổ
+máy kéo
+máy ủi
+máy xúc
+máy cẩu
+máy dập
+máy rèn
+máy nghiền
+máy phát điện
+máy biến áp
+máy nén khí
+máy điều hòa
+máy hút bụi
+máy ủi đất
+máy quay phim
+máy đóng gói
+máy chủ web
+máy chủ ảo
+máy chủ tệp
+máy chủ chính
+máy trộn bê tông
+máy chủ dữ liệu
+máy chủ tên miền
+máy chủ ứng dụng
+máy chủ lưu trữ
+máy chủ đám mây
+máy chủ dự phòng
+máy ảnh kỹ thuật số
+máy chủ thư điện tử
+máy chủ cơ sở dữ liệu
+mạng quang
+mạng cáp
+mạng nội bộ
+mạng không dây
+mạng riêng ảo
+mạng máy tính
+mạng lưới điện
+mạng cục bộ
+mạng di động
+mạng truyền thông
+mạng thần kinh
+mạng nơ ron
+cơ khí
+cơ điện
+cơ sở
+cơ cấu
+cơ chế
+cơ học
+cơ động
+cơ năng
+cơ bản
+cơ quan
+cơ điện tử
+cơ cấu cam
+cơ giới hóa
+cơ khí hàn
+cơ sở dữ liệu
+cơ sở hạ tầng
+cơ sở vật chất
+cơ sở sản xuất
+cơ sở kỹ thuật
+cơ học kết cấu
+cơ cấu chấp hành
+cơ cấu truyền động
+cơ cấu tay quay
+cơ cấu thanh truyền
+cơ chế tạo máy
+cơ khí chính xác
+cơ cấu bốn khâu
+cơ cấu bánh răng
+cơ khí chế tạo
+cơ khí ô tô
+cơ khí xây dựng
+cơ khí nông nghiệp
+cơ khí gia công
+cơ khí lắp ráp
+cơ khí sửa chữa
+cơ khí bảo trì
+cơ khí thiết kế
+cơ khí công nghiệp
+cơ khí hàng không
+cơ khí tàu thủy
+cơ điện tử viễn thông
+cơ khí tự động hóa
+dữ liệu lớn
+dữ liệu thô
+dữ liệu mẫu
+dữ liệu đầu vào
+dữ liệu đầu ra
+dữ liệu nhạy cảm
+dữ liệu cá nhân
+dữ liệu người dùng
+dữ liệu thống kê
+dữ liệu huấn luyện
+dữ liệu kiểm thử
+dữ liệu đồng bộ
+dữ liệu sao lưu
+dữ liệu thời gian thực
+dữ liệu có cấu trúc
+dữ liệu phi cấu trúc
+sao lưu dữ liệu
+sao lưu tự động
+sao lưu định kỳ
+sao lưu đám mây
+sao lưu toàn phần
+sao lưu tăng dần
+sao lưu hệ thống
+sao lưu thủ công
+sao lưu ngoại tuyến
+phục hồi dữ liệu
+phục hồi hệ thống
+phục hồi mật khẩu
+phục hồi tài khoản
+phục hồi chức năng
+phục hồi cài đặt gốc
+phục hồi sau thảm họa
+phục hồi tệp đã xóa
+bảo trì
+bảo dưỡng
+bảo hành
+bảo hiểm
+bảo mật
+bảo vệ
+bảo đảm
+bảo quản
+bảo tồn
+bảo mật mạng
+bảo mật cao
+bảo mật thấp
+bảo trì mạng
+bảo trì điện
+bảo dưỡng xe
+bảo dưỡng máy
+bảo dưỡng đường
+bảo vệ rừng
+bảo mật thông tin
+bảo mật dữ liệu
+bảo mật hệ thống
+bảo mật hai lớp
+bảo mật đa lớp
+bảo mật tài khoản
+bảo mật mật khẩu
+bảo mật ứng dụng
+bảo mật đám mây
+bảo mật tuyệt đối
+bảo mật điện toán
+bảo trì định kỳ
+bảo trì phòng ngừa
+bảo trì khắc phục
+bảo trì dự đoán
+bảo trì hệ thống
+bảo trì thiết bị
+bảo trì máy móc
+bảo trì phần mềm
+bảo trì nhà xưởng
+bảo dưỡng định kỳ
+bảo dưỡng thiết bị
+bảo hành chính hãng
+bảo hành sản phẩm
+bảo hành tại nhà
+bảo hành điện tử
+bảo hành mở rộng
+bảo hiểm xây dựng
+bảo hiểm máy móc
+bảo hiểm kỹ thuật
+bảo vệ môi trường
+bảo đảm chất lượng
+bảo đảm an toàn
+bảo đảm tiến độ
+bảo đảm chủ quyền
+bảo quản thiết bị
+bảo quản hàng hóa
+bảo quản sản phẩm
+bảo quản hồ sơ
+bảo quản dữ liệu
+bảo hành có thời hạn
+mã hóa
+mã nguồn
+mã độc
+mã vạch
+mã qr
+mã lỗi
+mã số
+mã máy
+mã hiệu
+mã nguồn mở
+mã nguồn đóng
+mã nguồn gốc
+mã hóa dữ liệu
+mã hóa đầu cuối
+mã nguồn tham khảo
+mã nguồn ứng dụng
+mã nguồn chương trình
+mã nguồn phần mềm
+mã nguồn dự án
+phần mềm nhúng
+phần mềm ứng dụng
+phần mềm hệ thống
+phần mềm độc hại
+phần mềm diệt virus
+phần mềm kế toán
+phần mềm văn phòng
+phần mềm miễn phí
+phần cứng máy tính
+phần mềm quản lý
+phần mềm bản quyền
+phần mềm trung gian
+phần mềm tiện ích
+phần mềm đồ họa
+phần mềm thiết kế
+phần mềm nguồn mở
+phần mềm mã nguồn mở
+hệ thống
+hệ số
+hệ điều hành
+hệ thống điện
+hệ thống mạng
+hệ thống treo
+hệ quản trị
+hệ thống nhúng
+hệ thống phanh
+hệ thống lái
+hệ thống thông tin
+hệ thống làm mát
+hệ thống quản lý
+hệ thống an ninh
+hệ thống phân tán
+hệ thống tập tin
+hệ thống tọa độ
+hệ thống tuần hoàn
+hệ thống bôi trơn
+hệ thống truyền động
+hệ thống điện lạnh
+hệ thống báo cháy
+hệ thống chiếu sáng
+hệ điều hành windows
+hệ điều hành linux
+hệ điều hành android
+hệ điều hành ios
+hệ điều hành macos
+hệ điều hành nhúng
+hệ thống điều khiển
+hệ thống tự động
+hệ thống giám sát
+hệ thống thoát nước
+hệ thống cấp nước
+hệ thống thông gió
+hệ thống lưu trữ
+hệ thống tên miền
+hệ điều hành di động
+hệ điều hành máy chủ
+hệ điều hành thời gian thực
+hệ điều hành mã nguồn mở
+hệ thống điều hòa không khí
+hệ thống quản lý nội dung
+hệ thống quản lý học tập
+hệ thống quản lý bán hàng
+lập trình
+lập lịch
+lập trình viên
+lập trình web
+lập trình hàm
+lập kế hoạch
+lập phương trình
+lập trình mạng
+lập trình nhúng
+lập trình game
+lập trình ứng dụng
+lập trình song song
+lập trình di động
+lập trình hệ thống
+lập trình trò chơi
+lập trình đồ họa
+lập trình an toàn
+lập trình cơ bản
+lập trình nâng cao
+lập trình đồng thời
+lập trình hướng đối tượng
+lập trình bất đồng bộ
+ngôn ngữ máy
+ngôn ngữ lập trình
+ngôn ngữ tự nhiên
+ngôn ngữ đánh dấu
+ngôn ngữ truy vấn
+ngôn ngữ kịch bản
+ngôn ngữ bậc cao
+ngôn ngữ bậc thấp
+ngôn ngữ mô hình hóa
+thuật toán
+thuật ngữ
+thuật toán nén
+thuật toán băm
+thuật ngữ chuyên ngành
+thuật toán sắp xếp
+thuật toán tìm kiếm
+thuật toán mã hóa
+thuật toán học máy
+thuật toán đồ thị
+thuật toán tối ưu
+thuật toán phân loại
+thuật toán đệ quy
+thuật toán tham lam
+thuật toán di truyền
+thuật toán mật mã
+thuật toán nén dữ liệu
+thuật toán quy hoạch động
+thuật toán chia để trị
+trí nhớ đệm
+trí nhớ trong
+trí nhớ ngoài
+trí nhớ flash
+trí tuệ nhân tạo
+trí nhớ máy tính
+trí tuệ cảm xúc
+trí tuệ kinh doanh
+trí tuệ nhân tạo mạnh
+trí tuệ nhân tạo tạo sinh
+học máy
+học sâu
+học thuật
+học tăng cường
+học chuyển giao
+học liên kết
+học trực tuyến
+học máy sâu
+học có giám sát
+học không giám sát
+học máy tăng cường
+học máy thống kê
+học máy ứng dụng
+học máy cơ bản
+học máy nâng cao
+học máy có giám sát
+học máy không giám sát
+mô hình
+mô phỏng
+mô tả
+mô đun
+mô hình hóa
+mô đun nhỏ
+mô hình mạng
+mô đun điều khiển
+mô hình dữ liệu
+mô hình học máy
+mô hình ba chiều
+mô hình ba lớp
+mô hình khách chủ
+mô hình tham chiếu
+mô hình toán học
+mô hình mô phỏng
+mô hình dự đoán
+mô hình phân loại
+mô hình thác nước
+mô hình linh hoạt
+mô hình kinh doanh
+mô hình ngôn ngữ lớn
+mô hình thông tin công trình
+giao diện
+giao thức
+giao tiếp
+giao thức mạng
+giao diện web
+giao thức internet
+giao diện tối
+giao diện sáng
+giao diện người dùng
+giao diện lập trình
+giao diện đồ họa
+giao diện dòng lệnh
+giao thức truyền tệp
+giao thức bảo mật
+giao diện thân thiện
+giao diện hiện đại
+giao diện di động
+giao diện quản trị
+giao thức truyền tin
+giao thức định tuyến
+giao thức kết nối
+giao thức xác thực
+giao thức không dây
+giao thức truyền thông
+giao diện lập trình ứng dụng
+giao thức điều khiển truyền tải
+địa chỉ ip
+địa chỉ mac
+địa chỉ email
+địa chỉ mạng
+địa chỉ web
+địa chỉ nhà
+địa chỉ logic
+địa chỉ tĩnh
+địa chỉ động
+địa chỉ tên miền
+địa chỉ vật lý
+địa chỉ bộ nhớ
+tên miền
+tên tệp
+tên biến
+tên hàm
+tên lớp
+tên người dùng
+tên đầy đủ
+băng thông
+băng tần
+băng tải
+băng rộng
+băng chuyền
+băng dính
+băng từ
+băng tần cao
+băng tần thấp
+băng thông mạng
+băng thông cao
+băng thông thấp
+băng chuyền tải
+băng rộng cáp quang
+đường truyền
+đường dẫn
+đường ray
+đường cong
+đường thẳng
+đường kính
+đường chéo
+đường tắt
+đường truyền internet
+đường ống nước
+đường cao tốc
+đường dẫn điện
+đường dẫn nhiệt
+đường ống thoát nước
+đường ống dẫn khí
+truyền thông
+truyền tải
+truyền dẫn
+truyền động
+truyền hình
+truyền nhiệt
+truyền nhiễm
+truyền tin
+truyền tải điện
+truyền động xích
+truyền động đai
+truyền thông xã hội
+truyền động bánh răng
+truyền thông đa phương tiện
+truyền thông kỹ thuật số
+tín hiệu số
+tín hiệu điện
+tín hiệu nhiễu
+tín hiệu yếu
+tín hiệu mạnh
+tín hiệu vào
+tín hiệu ra
+tín hiệu xung
+tín hiệu vô tuyến
+tín hiệu âm thanh
+tín hiệu hình ảnh
+tín hiệu điều khiển
+tín hiệu đồng hồ
+tín hiệu kích hoạt
+tín hiệu phản hồi
+tín hiệu hình sin
+điện áp
+điện trở
+điện dung
+điện cảm
+điện từ
+điện lượng
+điện trường
+điện tích
+điện cực
+điện cơ
+điện lạnh
+điện gió
+điện giải
+điện ly
+điện môi
+điện phân
+điện mặt trời
+điện hạt nhân
+điện một chiều
+điện xoay chiều
+điện ba pha
+điện một pha
+điện động lực
+điện dân dụng
+điện hạ thế
+điện cao thế
+điện áp cao
+điện áp thấp
+điện áp nguồn
+điện áp rơi
+điện áp ngưỡng
+điện áp pha
+điện áp dây
+điện áp đỉnh
+điện trở nhiệt
+điện trở than
+điện trở tải
+điện trở suất
+điện trở đất
+điện trở quang
+điện áp một chiều
+điện áp xoay chiều
+điện áp định mức
+điện áp trung bình
+điện áp đầu vào
+điện áp đầu ra
+điện áp danh định
+điện trở biến thiên
+điện trở cầu chì
+điện trở màng mỏng
+điện trở dây quấn
+điện trở nối tiếp
+điện trở song song
+điện trở tương đương
+điện trở cách điện
+dòng điện
+dòng lệnh
+dòng chảy
+dòng mã
+dòng họ
+dòng điện rò
+dòng điện tải
+dòng điện pha
+dòng thời gian
+dòng điện một chiều
+dòng điện xoay chiều
+dòng điện định mức
+dòng điện ngắn mạch
+dòng điện khởi động
+dòng điện cực đại
+dòng điện không tải
+công suất
+công tắc
+công trường
+công xưởng
+công tắc điện
+công tắc nguồn
+công nghệ mới
+công nghệ in
+công trình ngầm
+công suất bơm
+công suất tải
+công suất nhiệt
+công nghệ nano
+công nghệ xanh
+công nghệ blockchain
+công nghệ nhúng
+công nghệ pin
+công nghệ 5g
+công trình tạm
+công trình điện
+công suất định mức
+công suất tiêu thụ
+công suất phản kháng
+công suất hữu ích
+công tắc cảm ứng
+công tắc hành trình
+công nghệ sinh học
+công nghệ chế tạo
+công trình xây dựng
+công trình dân dụng
+công trình công nghiệp
+công trình giao thông
+công trình thủy lợi
+công nhân kỹ thuật
+công nhân lành nghề
+công nhân vận hành
+công suất tối đa
+công suất tối thiểu
+công suất thiết kế
+công suất lắp đặt
+công suất phát điện
+công suất máy phát
+công suất động cơ
+công suất đầu ra
+công suất đầu vào
+công suất ánh sáng
+công suất tức thời
+công suất trung bình
+công nghệ đám mây
+công nghệ không dây
+công nghệ hiển thị
+công nghệ sạc nhanh
+công nghệ nhận diện
+công nghệ in 3d
+công trình phụ trợ
+công trình kiến trúc
+công trình cầu đường
+công trình cấp nước
+công trình thoát nước
+công trình hạ tầng
+công trình văn hóa
+công trình thể thao
+công trình cao tầng
+công trình trọng điểm
+công trình thi công
+công trình nghiệm thu
+công nghệ thực tế ảo
+công nghệ internet vạn vật
+công nghệ thực tế tăng cường
+cầu chì
+cầu dao
+cầu trục
+cầu cạn
+cầu vượt
+cầu treo
+cầu dầm
+cầu vòm
+cầu phao
+cầu thang
+cầu nối
+cầu dao điện
+cầu trục tháp
+cầu dây văng
+cầu thang máy
+cầu thang cuốn
+cầu thang bộ
+cầu dao tổng
+cầu dao cách ly
+cầu chì tự động
+cầu trục di chuyển
+cầu trục bánh xích
+cầu trục bánh lốp
+cầu dao tự động
+cầu dao chống giật
+cầu dao chuyển nguồn
+cầu dao đảo chiều
+cầu dao an toàn
+cầu dao ba pha
+cầu dao một pha
+cầu dao rò điện
+dây điện
+dây dẫn
+dây cáp
+dây pha
+dây đồng
+dây nhôm
+dây mạng
+dây curoa
+dây xích
+dây chuyền
+dây đai
+dây đeo
+dây bện
+dây nóng
+dây rút
+dây nối đất
+dây trung tính
+dây cáp điện
+dây cáp quang
+dây cáp mạng
+dây tải điện
+dây đồng trần
+dây điện từ
+dây dẫn điện
+cáp quang
+cáp mạng
+cáp điện
+cáp ngầm
+cáp treo
+cáp usb
+cáp hdmi
+cáp sạc
+cáp nguồn
+cáp vga
+cáp ethernet
+cáp đồng trục
+cáp điện lực
+ổ cắm
+ổ cứng
+ổ đĩa
+ổ bi
+ổ trục
+ổ cắm điện
+ổ đĩa cứng
+ổ đĩa ssd
+ổ đĩa quang
+ổ cứng ssd
+ổ cứng hdd
+ổ cứng ngoài
+ổ cứng trong
+ổ cứng nvme
+ổ cứng sata
+ổ cắm nối dài
+ổ cứng di động
+ổ cắm âm tường
+ổ cắm chống giật
+ổ cứng máy chủ
+ổ cứng bị lỗi
+ổ cứng bị hỏng
+ổ cứng dung lượng lớn
+bộ nhớ
+bộ nguồn
+bộ lọc
+bộ đếm
+bộ phát
+bộ thu
+bộ chia
+bộ sạc
+bộ pin
+bộ đàm
+bộ đo
+bộ phận
+bộ môn
+bộ trưởng
+bộ xử lý
+bộ điều khiển
+bộ chuyển đổi
+bộ khuếch đại
+bộ cộng hưởng
+bộ giải mã
+bộ định thời
+bộ truyền động
+bộ thu phát
+bộ cấp nguồn
+bộ lưu điện
+bộ ổn áp
+bộ đếm giờ
+bộ định tuyến
+bộ phát wifi
+bộ chuyển mạch
+bộ nhớ đệm
+bộ nhớ trong
+bộ nhớ ngoài
+bộ nhớ ram
+bộ nhớ rom
+bộ nhớ flash
+bộ nhớ cache
+bộ nhớ ảo
+bộ nhớ chính
+bộ nhớ phụ
+bộ nhớ tạm
+bộ nhớ đầy
+bộ nhớ thấp
+bộ vi xử lý
+bộ khởi động mềm
+bộ nhớ bị đầy
+bộ nhớ dung lượng
+bộ nhớ điện thoại
+bộ nhớ thẻ nhớ
+bộ nhớ dùng chung
+bộ xử lý ảnh
+bộ điều khiển nhúng
+bộ điều khiển logic
+bộ nguồn máy tính
+bộ nguồn ổn áp
+bộ nguồn một chiều
+bộ nguồn xoay chiều
+bộ nguồn dự phòng
+bộ nguồn liên tục
+bộ nguồn chuyển mạch
+bộ nguồn tuyến tính
+bộ nguồn di động
+bộ lưu điện ups
+bộ lưu điện mini
+bộ định tuyến wifi
+bộ định tuyến mạng
+bộ định tuyến ảo
+bộ định tuyến 4g
+bộ định tuyến 5g
+bộ xử lý trung tâm
+bộ xử lý đồ họa
+bộ xử lý đa lõi
+bộ xử lý đơn lõi
+bộ xử lý di động
+bộ xử lý máy chủ
+bộ xử lý âm thanh
+bộ điều khiển lập trình
+bộ điều khiển nhiệt độ
+bộ điều khiển tốc độ
+bộ điều khiển tự động
+bộ điều khiển từ xa
+bộ điều khiển trung tâm
+bộ điều khiển cầm tay
+bộ điều khiển động cơ
+bộ điều khiển tỷ lệ
+bộ điều khiển thông minh
+bộ điều khiển quá trình
+bộ điều khiển độ ẩm
+bộ nguồn không gián đoạn
+bộ lưu điện dự phòng
+bộ lưu điện máy tính
+bộ lưu điện văn phòng
+bộ lưu điện trực tuyến
+bộ lưu điện ngoại tuyến
+bộ định tuyến không dây
+bộ định tuyến doanh nghiệp
+bộ định tuyến cáp quang
+bộ định tuyến di động
+bộ xử lý tín hiệu số
+bộ xử lý tốc độ cao
+bộ lưu điện công suất lớn
+bộ định tuyến băng thông rộng
+biến áp
+biến tần
+biến trở
+biến thế
+biến đổi
+biến dạng
+biến hình
+biến số
+biến thiên
+biến chứng
+biến cục bộ
+biến toàn cục
+biến đầu vào
+biến đầu ra
+biến trở than
+biến áp xung
+biến áp nguồn
+biến áp lực
+biến đổi nhiệt
+biến đổi điện
+biến đổi dòng
+biến tần điều khiển
+biến áp một pha
+biến áp ba pha
+biến áp tự ngẫu
+biến áp cách ly
+biến áp đo lường
+biến áp phân phối
+biến đổi tần số
+biến áp hạ thế
+động cơ
+động lực
+động năng
+động học
+động từ
+động đất
+động tác
+động vật
+động mạch
+động cơ điện
+động cơ xăng
+động cơ diesel
+động cơ bước
+động cơ servo
+động cơ nhiệt
+động lực học
+động cơ hybrid
+động cơ turbo
+động cơ đốt trong
+động cơ xoay chiều
+động cơ phản lực
+động cơ hơi nước
+động cơ ba pha
+động cơ một pha
+động cơ giảm tốc
+động cơ điện tử
+động cơ ô tô
+động cơ tăng áp
+động cơ một chiều
+động cơ điện từ
+động cơ tuyến tính
+động cơ cảm ứng
+động cơ từ trở
+động cơ chổi than
+động cơ đồng bộ
+động cơ hai thì
+động cơ bốn thì
+động cơ điện một chiều
+động cơ không đồng bộ
+động cơ servo điều khiển
+cảm biến
+cảm biến khí
+cảm biến lực
+cảm biến mức
+cảm biến từ
+cảm ứng từ
+cảm ứng điện
+cảm ứng nhiệt
+cảm biến khói
+cảm biến cửa
+cảm biến mưa
+cảm biến lùi
+cảm biến nhiệt độ
+cảm biến áp suất
+cảm biến ánh sáng
+cảm biến tiệm cận
+cảm biến chuyển động
+cảm biến độ ẩm
+cảm biến siêu âm
+cảm biến hồng ngoại
+cảm biến vân tay
+cảm biến hình ảnh
+cảm biến vị trí
+cảm biến góc quay
+cảm biến lưu lượng
+cảm biến gia tốc
+cảm biến con quay
+cảm ứng điện từ
+cảm ứng một chạm
+cảm ứng đa điểm
+cảm ứng điện dung
+cảm ứng điện trở
+cảm biến từ trường
+cảm biến va chạm
+cảm biến quang điện
+cảm biến nhiệt điện
+cảm biến áp điện
+cảm biến điện trở
+cảm biến con quay hồi chuyển
+cảm biến tiệm cận điện dung
+cảm biến tiệm cận cảm ứng
+cảm biến mã hóa vòng quay
+van bi
+van cầu
+van bướm
+van cổng
+van xả
+van chặn
+van kim
+van màng
+van cánh
+van xoay
+van trượt
+van phao
+van nước
+van hơi
+van dầu
+van gas
+van điện từ
+van một chiều
+van an toàn
+van giảm áp
+van tiết lưu
+van khí nén
+van thủy lực
+van xả khí
+van ba ngả
+van hai ngả
+van xả nước
+van đảo chiều
+van xả nhiên liệu
+van an toàn áp suất
+van tiết lưu một chiều
+bơm nước
+bơm dầu
+bơm piston
+bơm màng
+bơm nhiệt
+bơm hút
+bơm đẩy
+bơm chìm
+bơm điện
+bơm xăng
+bơm mỡ
+bơm hơi
+bơm nén
+bơm chân không
+bơm ly tâm
+bơm bánh răng
+bơm thủy lực
+bơm cánh gạt
+bơm tăng áp
+bơm giếng khoan
+bơm nhiên liệu
+bơm nhiệt gió
+bơm bánh xe
+ống dẫn
+ống nước
+ống khói
+ống thép
+ống nhựa
+ống đồng
+ống gió
+ống xả
+ống hút
+ống mềm
+ống cứng
+ống nhôm
+ống gang
+ống inox
+ống nối
+ống kính
+ống nghiệm
+ống tuýp
+ống pvc
+ống hdpe
+ống ppr
+ống lồng
+ống dẫn khí
+ống dẫn dầu
+ống dẫn nước
+ống thoát nước
+ống cấp nước
+ống thép đúc
+ống thép hàn
+ống giảm thanh
+ống xả khí
+ống nước pvc
+ống nước nhựa
+ống nước sắt
+ống nước inox
+ống nước đồng
+ống nước nóng
+ống nước lạnh
+ống nước chính
+ống nước nhánh
+ống nước thải
+ống nước cấp
+ống nước thoát
+ống nước ppr
+ống nước hdpe
+ống nước gang
+ống nước âm tường
+ống nước bị rò
+ống nước bị vỡ
+ống nước bị tắc
+áp suất
+áp lực
+áp tải
+áp đảo
+áp giá
+áp kế
+áp đặt
+áp sát
+áp điện
+áp thấp
+áp cao
+áp phích
+áp chế
+áp bức
+áp lực kế
+áp suất dầu
+áp suất nước
+áp suất hơi
+áp suất lốp
+áp suất cao
+áp suất thấp
+áp suất âm
+áp suất dương
+áp suất thử
+áp suất kế
+áp suất máu
+áp suất khí quyển
+áp suất thủy tĩnh
+áp suất thủy lực
+áp suất khí nén
+áp suất tuyệt đối
+áp suất tương đối
+áp suất làm việc
+áp suất tối đa
+áp suất định mức
+áp suất đầu ra
+áp suất đầu vào
+áp suất không khí
+nhiệt độ
+nhiệt điện
+nhiệt lượng
+nhiệt năng
+nhiệt học
+nhiệt kế
+nhiệt dung
+nhiệt hạch
+nhiệt lực
+nhiệt đới
+nhiệt độ cao
+nhiệt độ thấp
+nhiệt độ phòng
+nhiệt động học
+nhiệt điện trở
+nhiệt điện lạnh
+nhiệt độ sôi
+nhiệt độ tối đa
+nhiệt điện mặt trời
+nhiệt độ thiết kế
+nhiệt độ làm việc
+nhiệt độ môi trường
+nhiệt độ nóng chảy
+nhiệt độ cơ thể
+thủy lực
+thủy điện
+thủy văn
+thủy lợi
+thủy sản
+thủy tinh
+thủy triều
+thủy thủ
+thủy lôi
+thủy quân
+thủy ngân
+thủy động học
+thủy tĩnh học
+thủy điện nhỏ
+thủy điện lớn
+thủy thủ công
+thủy phi cơ
+thủy điện tích năng
+khí nén
+khí thải
+khí gas
+khí đốt
+khí hậu
+khí tượng
+khí quyển
+khí cụ
+khí tài
+khí thế
+khí áp
+khí hóa
+khí độc
+khí oxy
+khí lạnh
+khí động học
+khí tĩnh học
+khí thiên nhiên
+khí hóa lỏng
+khí nhà kính
+khí mê tan
+khí nén tăng áp
+khí thải công nghiệp
+chế tạo
+chế độ
+chế biến
+chế tác
+chế ngự
+chế tạo máy
+chế độ nhiệt
+chế độ ăn
+chế độ tối
+chế độ chờ
+chế độ ngủ
+chế độ lái
+chế độ làm việc
+chế độ bảo hành
+chế độ bảo dưỡng
+chế độ đãi ngộ
+chế độ hoạt động
+chế độ tiết kiệm
+chế độ ban đêm
+chế độ máy bay
+chế độ im lặng
+chế độ khẩn cấp
+chế độ tự động
+chế độ thủ công
+gia công
+gia tốc
+gia cố
+gia tăng
+gia nhiệt
+gia nhập
+gia hạn
+gia truyền
+gia trọng
+gia cầm
+gia công cnc
+gia công tiện
+gia công phay
+gia công mài
+gia công hàn
+gia công cắt
+gia công nhiệt
+gia công ép
+gia công laser
+gia công thô
+gia công tinh
+gia tốc kế
+gia công cơ khí
+gia công kim loại
+gia công chính xác
+gia công áp lực
+gia công tia lửa điện
+tiện ích
+tiện lợi
+tiện nghi
+tiện dụng
+tiện tay
+tiện ren
+tiện côn
+tiện trụ
+tiện rãnh
+tiện tinh
+tiện thô
+tiện bóng
+tiện mặt đầu
+tiện ích văn phòng
+hàn tig
+hàn mig
+hàn mag
+hàn điện
+hàn hơi
+hàn xì
+hàn laser
+hàn điểm
+hàn đắp
+hàn vảy
+hàn thiếc
+hàn nhôm
+hàn inox
+hàn thép
+hàn đồng
+hàn chảy
+hàn que
+hàn dây
+hàn mối
+hàn đường
+hàn chì
+hàn hồ quang
+hàn ma sát
+hàn siêu âm
+hàn vảy cứng
+cnc tiện
+cnc phay
+cnc router
+cnc laser
+cnc plasma
+cnc mài
+cnc cắt kim loại
+thép carbon
+thép tấm
+thép hình
+thép ống
+thép cuộn
+thép tròn
+thép tôi
+thép gió
+thép hộp
+thép ray
+thép thanh
+thép không gỉ
+thép hợp kim
+thép cán nóng
+thép cán nguội
+thép mạ kẽm
+thép chịu nhiệt
+thép chịu lực
+thép đặc biệt
+thép tấm lợp
+thép cường độ cao
+bê tông
+bê bối
+bê tông tươi
+bê tông nhựa
+bê tông nhẹ
+bê tông asphalt
+bê tông cốt thép
+bê tông xi măng
+bê tông đúc sẵn
+bê tông ứng lực
+bê tông đầm lăn
+bê tông cường độ cao
+bê tông dự ứng lực
+xi măng
+xi lanh
+xi nhan
+xi măng trắng
+xi lanh phanh
+xi lanh chính
+xi măng đen
+xi lanh thủy lực
+xi lanh khí nén
+móng nhà
+móng băng
+móng đơn
+móng bè
+móng cọc
+móng nông
+móng sâu
+móng tường
+móng cột
+móng cầu
+móng tay
+móng vuốt
+móng guốc
+móng heo
+móng cọc khoan nhồi
+cọc tiêu
+cọc thép
+cọc ép
+cọc đóng
+cọc tre
+cọc cừ
+cọc cát
+cọc đá
+cọc sắt
+cọc nhồi
+cọc tràm
+cọc ván
+cọc khoan nhồi
+cọc bê tông
+cọc ép sẵn
+cốt thép
+cốt pha
+cốt liệu
+cốt truyện
+cốt cách
+cốt lõi
+cốt nhục
+cốt tử
+cốt khí
+cốt thép đai
+cốt thép sàn
+cốt thép móng
+cốt thép dầm
+cốt thép cột
+cốt thép tường
+cốt thép mũ
+cốt thép chủ
+cốt thép phi
+cốt thép chịu lực
+cốt thép cấu tạo
+cột điện
+cột buồm
+cột cờ
+cột sống
+cột trụ
+cột nhà
+cột thép
+cột đèn
+cột chống
+cột tròn
+cột vuông
+cột bê tông
+cột ăng ten
+cột thu lôi
+cột mốc giới
+cột thu sóng
+cột đèn đường
+cột chống sét
+cột đèn cao áp
+cột điện hạ thế
+cột điện cao thế
+cột nhà bê tông
+dầm sàn
+dầm chính
+dầm phụ
+dầm thép
+dầm cầu
+dầm mái
+dầm kèo
+dầm móng
+dầm giằng
+dầm hộp
+dầm ngang
+dầm dọc
+dầm biên
+dầm đỡ
+dầm chìm
+dầm nổi
+dầm bê tông
+dầm đơn giản
+dầm liên tục
+dầm cầu trục
+dầm bê tông cốt thép
+sàn nhà
+sàn gỗ
+sàn nhựa
+sàn đá
+sàn gạch
+sàn thép
+sàn diễn
+sàn nâng
+sàn phẳng
+sàn bê tông
+sàn giao dịch
+sàn nâng điện
+sàn thao tác
+sàn nâng hạ
+sàn giao dịch chứng khoán
+tường gạch
+tường bao
+tường ngăn
+tường chắn
+tường rào
+tường lửa
+tường vây
+tường kính
+tường trình
+tường đúc
+tường ngoài
+tường trong
+tường bê tông
+tường chịu lực
+tường chắn đất
+tường ngăn cách
+tường chắn sóng
+tường gạch ống
+tường gạch đặc
+tường thạch cao
+tường chống thấm
+tường chắn nước
+tường chống ồn
+tường chống cháy
+mái nhà
+mái tôn
+mái ngói
+mái bằng
+mái dốc
+mái vòm
+mái kính
+mái thép
+mái che
+mái hiên
+mái nhựa
+mái tóc
+mái ấm
+mái che sân
+mái bê tông
+mái tôn lạnh
+mái che mưa nắng
+mái tôn cách nhiệt
+thi công
+thi công điện
+thi công nước
+thi công móng
+thi công trình
+thi công xây dựng
+thi công cơ khí
+thi công nội thất
+thi công lắp đặt
+thi công cầu đường
+thi công phần thô
+thi công hoàn thiện
+thi công cẩn thận
+thi công an toàn
+thi công chất lượng
+thi hành pháp luật
+thi công đúng tiến độ
+xây dựng
+xây thô
+xây nhà
+xây cất
+xây dựng tường
+xây dựng móng
+xây dựng dân dụng
+xây dựng công nghiệp
+xây dựng cơ bản
+xây dựng nhà ở
+xây dựng cầu đường
+xây dựng nông thôn mới
+dự toán
+dự án điện
+dự toán công trình
+dự toán chi phí
+dự toán xây dựng
+dự án đầu tư
+dự án xây dựng
+dự án phần mềm
+dự án khả thi
+dự án trọng điểm
+dự án nhà ở
+dự án giao thông
+dự án thủy điện
+dự án năng lượng
+dự án đầu tư công
+kỹ thuật viên
+kỹ thuật số
+kỹ thuật điện
+kỹ thuật mạng
+kỹ thuật nhiệt
+kỹ thuật lạnh
+kỹ thuật mới
+kỹ thuật cao
+kỹ sư điện
+kỹ sư trưởng
+kỹ sư hóa
+kỹ sư mạng
+kỹ thuật sư
+kỹ thuật điện tử
+kỹ thuật cơ khí
+kỹ thuật xây dựng
+kỹ thuật ô tô
+kỹ thuật hóa học
+kỹ thuật y tế
+kỹ thuật hạt nhân
+kỹ thuật hàng không
+kỹ thuật phần mềm
+kỹ thuật dữ liệu
+kỹ thuật môi trường
+kỹ thuật hạ tầng
+kỹ thuật an toàn
+kỹ thuật chính xác
+kỹ sư cơ khí
+kỹ sư xây dựng
+kỹ sư phần mềm
+kỹ sư giám sát
+kỹ sư thiết kế
+kỹ sư kết cấu
+kỹ sư công trình
+kỹ thuật thông số
+kỹ thuật tiêu chuẩn
+kỹ thuật bảo trì
+kỹ thuật hỗ trợ
+kỹ thuật sản xuất
+kỹ thuật bản vẽ
+kỹ thuật hướng dẫn
+kỹ thuật quy trình
+kỹ thuật dịch vụ
+thông số
+thông gió
+thông khí
+thông đường
+thông hiểu
+thông qua
+thông hành
+thông thoáng
+thông tư
+thông lượng
+thông thái
+thông tin quang
+thông lượng mạng
+thông lượng cao
+thông báo lỗi
+thông số điện
+thông số nhiệt
+thông số chính
+thông số kỹ thuật
+thông tin liên lạc
+thông tin di động
+thông tin vệ tinh
+thông tin vô tuyến
+thông tin băng rộng
+thông tin dữ liệu
+thông lượng dữ liệu
+thông lượng tối đa
+thông số cấu hình
+thông số thiết kế
+thông số vận hành
+thông số đầu vào
+thông số đầu ra
+thông số môi trường
+thông số cơ học
+thông số tiêu chuẩn
+thông số định mức
+thông số cài đặt
+thông số hiệu chỉnh
+thông số chi tiết
+tiêu chuẩn
+tiêu thụ
+tiêu hao
+tiêu chí
+tiêu điểm
+tiêu cự
+tiêu đề
+tiêu hóa
+tiêu độc
+tiêu diệt
+tiêu dùng
+tiêu khiển
+tiêu sầu
+tiêu biểu
+tiêu ngữ
+tiêu chuẩn iso
+tiêu chuẩn ngành
+tiêu thụ điện
+tiêu chuẩn hóa
+tiêu chuẩn kỹ thuật
+tiêu chuẩn quốc gia
+tiêu chuẩn quốc tế
+tiêu chuẩn việt nam
+tiêu chuẩn an toàn
+tiêu chuẩn chất lượng
+tiêu chuẩn môi trường
+tiêu chuẩn thiết kế
+tiêu chuẩn xây dựng
+tiêu chuẩn công nghiệp
+tiêu thụ năng lượng
+tiêu thụ nhiên liệu
+tiêu hao năng lượng
+tiêu hao nhiên liệu
+tiêu chí kỹ thuật
+tiêu chí đánh giá
+tiêu chuẩn cơ sở
+tiêu chuẩn châu âu
+tiêu chuẩn hoa kỳ
+tiêu chuẩn nhật bản
+tiêu chuẩn bắt buộc
+tiêu chuẩn tự nguyện
+tiêu chuẩn đánh giá
+tiêu chuẩn thử nghiệm
+tiêu chuẩn kết nối
+tiêu chuẩn truyền thông
+tiêu chuẩn an ninh
+tiêu chuẩn an toàn điện
+tiêu chuẩn phòng cháy chữa cháy
+kiểm tra
+kiểm định
+kiểm soát
+kiểm nghiệm
+kiểm thử
+kiểm toán
+kiểm duyệt
+kiểm kê
+kiểm dịch
+kiểm lâm
+kiểm sát
+kiểm chứng
+kiểm tra điện
+kiểm tra lỗi
+kiểm tra mạng
+kiểm thử tải
+kiểm thử api
+kiểm thử web
+kiểm tra chất lượng
+kiểm tra kỹ thuật
+kiểm tra định kỳ
+kiểm tra an toàn
+kiểm tra thiết bị
+kiểm tra hệ thống
+kiểm tra kết nối
+kiểm tra cập nhật
+kiểm định chất lượng
+kiểm định thiết bị
+kiểm định an toàn
+kiểm định hiệu chuẩn
+kiểm nghiệm chất lượng
+kiểm nghiệm hàng hóa
+kiểm soát chất lượng
+kiểm soát an toàn
+kiểm soát nội bộ
+kiểm thử tự động
+kiểm thử đơn vị
+kiểm thử tích hợp
+kiểm thử hiệu năng
+kiểm thử bảo mật
+kiểm thử phần mềm
+kiểm thử xâm nhập
+kiểm thử thủ công
+kiểm thử hệ thống
+kiểm thử chấp nhận
+kiểm thử hồi quy
+kiểm thử chức năng
+kiểm thử giao diện
+kiểm thử di động
+kiểm thử hộp đen
+kiểm thử hộp trắng
+sửa chữa
+sửa đổi
+sửa sai
+sửa soạn
+sửa mình
+sửa lỗi
+sửa chữa điện
+sửa chữa nhà
+sửa chữa tivi
+sửa chữa nhanh
+sửa chữa lỗi
+sửa chữa chữ
+sửa chữa bài
+sửa chữa máy tính
+sửa chữa điện thoại
+sửa chữa điện lạnh
+sửa chữa ô tô
+sửa chữa xe máy
+sửa chữa đường ống
+sửa chữa máy giặt
+sửa chữa tủ lạnh
+sửa chữa điều hòa
+sửa chữa tại nhà
+lỗi mạng
+lỗi logic
+lỗi chạy
+lỗi 404
+lỗi 500
+lỗi tệp
+lỗi lầm
+lỗi hẹn
+lỗi kỹ thuật
+lỗi hệ thống
+lỗi phần mềm
+lỗi phần cứng
+lỗi kết nối
+lỗi cú pháp
+lỗi biên dịch
+lỗi bộ nhớ
+lỗi đọc ghi
+lỗi xác thực
+lỗi đăng nhập
+lỗi cập nhật
+lỗi cài đặt
+lỗi sao chép
+lỗi tải xuống
+lỗi thanh toán
+lỗi hiển thị
+lỗi âm thanh
+lỗi in ấn
+lỗi không xác định
+lỗi thời gian chờ
+lỗi quyền truy cập
+lỗi hệ điều hành
+sự cố
+sự thật
+sự việc
+sự nghiệp
+sự cố điện
+sự cố mạng
+sự cố sập
+sự cố gắng
+sự cố kỹ thuật
+sự cố hệ thống
+sự cố giao thông
+sự cố lao động
+sự cố cháy nổ
+sự cố bất ngờ
+sự cố nghiêm trọng
+sự cố xảy ra
+sự cố đáng tiếc
+sự cố mất điện
+sự cố rò rỉ
+sự cố tràn dầu
+sự cố chập điện
+sự cố an toàn
+sự cố môi trường
+sự cố máy móc
+sự cố thiết bị
+sự cố chất lượng
+sự cố ngoài ý muốn
+sự cố đang xử lý
+sự cố an ninh mạng
+sự cố đã được khắc phục
+an toàn điện
+an toàn mạng
+an ninh mạng
+an toàn cao
+an toàn thấp
+an toàn bay
+an toàn lao động
+an toàn thông tin
+an toàn thực phẩm
+an toàn giao thông
+an toàn cháy nổ
+an toàn hóa chất
+an toàn bức xạ
+an toàn hạt nhân
+an toàn dữ liệu
+an toàn hệ thống
+an toàn thiết bị
+an toàn công trình
+an toàn kỹ thuật
+an ninh thông tin
+an ninh quốc gia
+an ninh hệ thống
+an toàn tuyệt đối
+an toàn tối đa
+an toàn khẩn cấp
+an toàn môi trường
+an toàn sức khỏe
+an toàn vệ sinh lao động
+an toàn tại nơi làm việc
+an toàn trên không gian mạng
+phòng cháy
+phòng máy
+phòng server
+phòng sạch
+phòng lab
+phòng vệ
+phòng không
+phòng tuyến
+phòng ngự
+phòng xa
+phòng hờ
+phòng bị
+phòng thân
+phòng nổ
+phòng thí nghiệm
+phòng điều khiển
+phòng kỹ thuật
+phòng chống cháy
+phòng chống sét
+phòng chống nổ
+phòng chống thấm
+phòng chống nhiễu
+phòng cháy chữa cháy
+phòng kỹ thuật điện
+phòng họp trực tuyến
+phòng chống ăn mòn
+chống sét
+chống thấm
+chống cháy
+chống nổ
+chống gỉ
+chống rung
+chống ồn
+chống nóng
+chống nước
+chống bụi
+chống giật
+chống trộm
+chống trượt
+chống nhiễu
+chống đỡ
+chống lại
+chống cự
+chống chọi
+chống đối
+chống phá
+chống chế
+chống án
+chống ngập
+chống nắng
+chống ăn mòn
+chống tĩnh điện
+chống va đập
+chống thấm ngược
+chống cháy lan
+chống sét lan truyền
+nhà xưởng
+nhà thầu
+nhà kính
+nhà lưới
+nhà thầu phụ
+nhà máy điện
+nhà kho lạnh
+nhà kho hàng
+nhà điều hành
+nhà máy thép
+nhà máy giấy
+nhà máy đường
+nhà máy bia
+nhà máy sữa
+nhà máy nhiệt điện
+nhà máy thủy điện
+nhà máy lọc dầu
+nhà máy sản xuất
+nhà máy chế biến
+nhà xưởng cơ khí
+nhà xưởng sản xuất
+nhà kho vật tư
+nhà ở xã hội
+nhà thép tiền chế
+nhà kết cấu thép
+nhà máy điện gió
+nhà máy xi măng
+nhà máy dệt may
+nhà máy ô tô
+nhà máy thông minh
+nhà máy lắp ráp
+nhà máy đóng tàu
+nhà máy hóa chất
+nhà máy phân bón
+nhà máy rác thải
+nhà máy nước sạch
+nhà máy dược phẩm
+nhà máy xử lý nước
+nhà máy điện mặt trời
+nhà máy điện hạt nhân
+nhà máy xử lý nước thải
+nhà máy chế biến thực phẩm
+năng lượng
+năng suất
+năng lực
+năng khiếu
+năng động
+năng nổ
+năng lượng gió
+năng lượng sạch
+năng lượng xanh
+năng lượng điện
+năng lượng nhiệt
+năng suất cao
+năng lượng tái tạo
+năng lượng mặt trời
+năng lượng hạt nhân
+năng lượng sinh khối
+năng lượng tiêu thụ
+năng lượng hiệu quả
+năng suất lao động
+năng suất thiết bị
+năng lực sản xuất
+năng lực cạnh tranh
+năng lực làm việc
+năng lượng tiết kiệm
+năng lượng dự trữ
+năng lượng cơ học
+năng lượng hóa học
+năng lượng nội năng
+năng lượng thủy điện
+năng lượng địa nhiệt
+năng lượng sóng biển
+năng lượng lưu trữ
+năng lượng thông minh
+năng lượng quốc gia
+năng lượng an ninh
+năng lượng chuyển đổi
+năng lượng bền vững
+năng lượng hóa thạch
+năng lượng pin lưu trữ
+tiết kiệm
+tiết lưu
+tiết diện
+tiết chế
+tiết độ
+tiết tấu
+tiết mục
+tiết canh
+tiết hạnh
+tiết nghĩa
+tiết thực
+tiết kiệm điện
+tiết kiệm nước
+tiết kiệm giấy
+tiết kiệm pin
+tiết kiệm năng lượng
+tiết kiệm nhiên liệu
+tiết kiệm chi phí
+tiết kiệm thời gian
+tiết kiệm điện năng
+tiết kiệm tài nguyên
+tiết kiệm dữ liệu
+tiết kiệm bộ nhớ
+tiết kiệm tối đa
+tiết kiệm tối ưu
+tiết kiệm hiệu quả
+tiết kiệm thông minh
+tiết kiệm vật tư
+tiết kiệm không gian
+tự động
+tự hành
+tự lái
+tự nhiên
+tự động hóa
+tự động lưu
+tự động điền
+tự động ngắt
+tự động đóng
+tự động mở
+tự động tắt
+tự động bật
+tự động chuyển
+tự động lái
+tự động dừng
+tự động lọc
+tự động điều khiển
+tự động cập nhật
+tự động sao lưu
+tự động đăng nhập
+tự động sửa lỗi
+tự động nhận diện
+tự động phát hiện
+tự động cảnh báo
+tự động báo cáo
+tự động kiểm tra
+tự động thử nghiệm
+tự động tải xuống
+tự động đồng bộ
+tự hành điều khiển
+tự động ngắt điện
+tự động chuyển nguồn
+tự động khởi động
+tự động hiệu chỉnh
+tự động điều chỉnh
+tự động căn chỉnh
+tự động phân loại
+tự động đóng gói
+tự động hóa công nghiệp
+tự động hóa quá trình
+tự động hóa văn phòng
+tự động hóa nhà máy
+tự động hóa tòa nhà
+tự động hóa quy trình
+tự động hóa kiểm thử
+tự động phát hiện lỗi
+điều khiển
+điều chỉnh
+điều hòa
+điều hành
+điều tra
+điều tốc
+điều phối
+điều độ
+điều khiển logic
+điều khiển số
+điều khiển pid
+điều khiển mờ
+điều chỉnh góc
+điều hành máy
+điều hành trạm
+điều hành mạng
+điều phối điện
+điều khiển từ xa
+điều khiển tự động
+điều khiển lập trình
+điều khiển nhiệt độ
+điều khiển tốc độ
+điều khiển động cơ
+điều khiển trung tâm
+điều khiển công nghiệp
+điều khiển thông minh
+điều khiển thích nghi
+điều khiển tối ưu
+điều chỉnh âm lượng
+điều chỉnh độ sáng
+điều chỉnh nhiệt độ
+điều chỉnh tốc độ
+điều chỉnh tần số
+điều chỉnh điện áp
+điều chỉnh áp suất
+điều chỉnh lưu lượng
+điều chỉnh vị trí
+điều chỉnh độ cao
+điều hòa nhiệt độ
+điều hòa không khí
+điều hòa hai chiều
+điều hòa một chiều
+điều hòa âm trần
+điều hòa tủ đứng
+điều hòa di động
+điều hòa trung tâm
+điều hòa công nghiệp
+điều hành hệ thống
+điều hành thiết bị
+điều hành từ xa
+điều hành sản xuất
+điều hành tự động
+điều hành bằng tay
+điều hành nhà máy
+điều hành lưới điện
+điều hành thị trường
+điều khiển bằng giọng nói
+điều khiển bằng cử chỉ
+điều khiển từ xa qua mạng
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
