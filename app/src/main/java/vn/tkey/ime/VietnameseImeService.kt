@@ -1236,6 +1236,19 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun updateSuggestions() {
+        try {
+            updateSuggestionsCore()
+        } catch (e: Throwable) {
+            // Chan doan: hien ten loi o o dau tien thay vi de thanh goi y trong.
+            clearPending()
+            toolMode = TOOL_NONE
+            addPending("\u26A0 " + e.javaClass.simpleName, KIND_WORD)
+            layoutCells()
+            renderSlots()
+        }
+    }
+
+    private fun updateSuggestionsCore() {
         clearPending()
         toolMode = TOOL_NONE
         if (!literal && !noSuggest && slots.isNotEmpty()) {

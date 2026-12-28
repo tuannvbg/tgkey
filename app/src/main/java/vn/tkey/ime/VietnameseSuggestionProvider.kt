@@ -123,18 +123,34 @@ class VietnameseSuggestionProvider(context: Context) {
         val key = normalize(prefix)
         if (key.isEmpty()) return emptyList()
         val exact = prefix.lowercase()
-        val matches = LinkedHashSet<String>()
-        for (i in words.indices) if (foldedWords[i].startsWith(key)) matches.add(words[i])
-        for (i in phrases.indices) if (foldedPhrases[i].startsWith(key)) matches.add(phrases[i])
-        for (w in learnedWords()) if (normalize(w).startsWith(key)) matches.add(w)
-        return matches
+        val weights = HashMap<String, Int>()
+        for ((name, value) in prefs.all) {
+            if (name.startsWith("word:") && value is Int) weights[name.removePrefix("word:")] = value
+        }
+        class Cand(val text: String, val folded: String, val rank: Int)
+        val seen = HashSet<String>()
+        val found = ArrayList<Cand>()
+        for (i in words.indices) {
+            if (foldedWords[i].startsWith(key) && seen.add(words[i])) found.add(Cand(words[i], foldedWords[i], 0))
+        }
+        for (i in phrases.indices) {
+            if (foldedPhrases[i].startsWith(key) && seen.add(phrases[i])) {
+                found.add(Cand(phrases[i], foldedPhrases[i], if (phrases[i] in curatedPhrases) 0 else 1))
+            }
+        }
+        for (w in learnedWords()) {
+            val folded = normalize(w)
+            if (folded.startsWith(key) && seen.add(w)) found.add(Cand(w, folded, 0))
+        }
+        return found
             .sortedWith(
-                compareByDescending<String> { weight(it) }
-                    .thenByDescending { if (it.startsWith(exact)) 1 else 0 }
-                    .thenBy { if (' ' !in it || it in curatedPhrases) 0 else 1 }
-                    .thenBy { it.length }
+                compareByDescending<Cand> { weights[it.folded] ?: 0 }
+                    .thenByDescending { if (it.text.startsWith(exact)) 1 else 0 }
+                    .thenBy { it.rank }
+                    .thenBy { it.text.length }
             )
             .take(limit)
+            .map { it.text }
     }
 
     /** Goi y theo tu vua go xong, dung khi nguoi dung bam dau cach. */
@@ -191,6 +207,19 @@ class VietnameseSuggestionProvider(context: Context) {
     }
 
     private fun weight(word: String): Int = prefs.getInt("word:" + normalize(word), 0)
+
+    init {
+        // Nap san va chuan hoa tu dien o luong nen de lan go dau tien khong bi khung.
+        Thread {
+            try {
+                foldedWords.size
+                foldedPhrases.size
+                curatedPhrases.size
+            } catch (e: Throwable) {
+                // bo qua
+            }
+        }.start()
+    }
 
     private fun normalize(text: String): String {
         val nfd = Normalizer.normalize(text.lowercase(), Normalizer.Form.NFD)
