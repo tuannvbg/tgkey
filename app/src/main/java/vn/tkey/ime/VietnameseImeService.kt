@@ -1245,8 +1245,9 @@ class VietnameseImeService : InputMethodService() {
         view.text = "dbg w=[" + engine.text + "] " + dbgSel
         view.post {
             val slotInfo = slots.joinToString(" ") { tv ->
-                "v" + tv.visibility + " w" + tv.width + " h" + tv.height + " c" +
-                    Integer.toHexString(tv.currentTextColor) + ":" + tv.text
+                val lw = tv.layout?.getLineWidth(0)?.toInt() ?: -1
+                "v" + tv.visibility + "x" + tv.x.toInt() + "s" + tv.scrollX + "l" + lw +
+                    "w" + tv.width + "a" + (tv.alpha * 10).toInt() + "t" + tv.text.length
             }
             view.text = "dbg w=[" + engine.text + "] " + slotInfo
         }
