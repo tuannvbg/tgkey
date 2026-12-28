@@ -26451,6 +26451,166 @@ nhóm trị liệu
 phục hồi tâm thần
 hòa nhập cộng đồng
 trầm cảm tuổi teen
+# cum nong nghiep nong thon thuy san
+nông nghiệp tái sinh
+nông nghiệp số
+nông nghiệp chính xác
+nông nghiệp ven đô
+nông nghiệp hàng hóa
+nông nghiệp nhỏ lẻ
+trang trại lớn
+liên kết sản xuất
+chuỗi liên kết
+chuỗi giá trị nông sản
+vùng chuyên canh
+vùng nguyên liệu
+cánh đồng lớn
+cánh đồng mẫu lớn
+cơ giới hóa nông nghiệp
+số hóa nông nghiệp
+truy xuất nguồn gốc
+tem truy xuất
+mã vùng trồng
+mã cơ sở đóng gói
+chứng nhận vietgap
+chứng nhận globalgap
+chứng nhận hữu cơ
+tiêu chuẩn hữu cơ
+nông sản sạch
+nông sản hữu cơ
+nông sản xuất khẩu
+nông sản chủ lực
+nông sản địa phương
+nông sản đặc sản
+thương hiệu nông sản
+chỉ dẫn địa lý
+bảo hộ chỉ dẫn địa lý
+sở hữu trí tuệ nông sản
+xúc tiến thương mại nông sản
+hội chợ nông sản
+sàn thương mại điện tử nông sản
+giá nông sản
+dự báo giá nông sản
+giải cứu nông sản
+được mùa mất giá
+mùa vụ
+thời vụ
+lịch thời vụ
+khung thời vụ
+gieo trồng
+xuống giống
+chăm sóc cây trồng
+phòng trừ sâu bệnh
+dự báo dịch hại
+thuốc bảo vệ thực vật sinh học
+tưới nhỏ giọt
+tưới phun mưa
+tưới tiết kiệm
+màng phủ nông nghiệp
+giá thể
+thủy canh
+khí canh
+nông nghiệp trên cao
+vườn treo
+nông nghiệp ban công
+nông thôn mới nâng cao
+nông thôn kiểu mẫu
+tái nghèo
+sinh kế bền vững
+đa dạng sinh kế
+thu nhập nông thôn
+việc làm nông thôn
+lao động nông thôn
+thanh niên nông thôn
+phụ nữ nông thôn
+nông dân trẻ
+nông dân chuyên nghiệp
+hội nông dân
+tổ hợp tác
+kinh tế hộ
+trang trại hộ gia đình
+chủ trang trại
+nghề phụ
+nghề thủ công
+sản phẩm làng nghề
+chợ đầu mối nông sản
+nhà văn hóa thôn
+thiết chế văn hóa
+vệ sinh môi trường nông thôn
+nhà tiêu hợp vệ sinh
+xử lý rác nông thôn
+nước thải làng nghề
+ô nhiễm làng nghề
+di dân
+chuyển dịch lao động
+ly nông bất ly hương
+xuất khẩu lao động nông thôn
+khai thác thủy sản
+nuôi biển
+nuôi biển xa bờ
+nuôi bể
+nuôi sinh thái
+nuôi tôm thẻ chân trắng
+nuôi cá mú
+nuôi cá chẽm
+nuôi cá bớp
+nuôi cá nước ngọt
+nuôi cá nước lợ
+nuôi cá nước mặn
+nuôi ốc hương
+nuôi cua biển
+nuôi rong biển
+trồng rong biển
+thức ăn thủy sản
+thức ăn công nghiệp
+thức ăn tự chế
+men vi sinh
+chế phẩm sinh học
+xử lý nước ao
+quạt nước
+sục khí
+máy cho ăn tự động
+đo oxy hòa tan
+đo độ mặn
+đo ph
+dịch bệnh thủy sản
+bệnh đốm trắng
+bệnh gan tụy
+bệnh hoại tử gan tụy cấp
+bệnh ehp
+bệnh ký sinh trùng
+kiểm dịch thủy sản
+giống thủy sản
+trại giống
+sản xuất giống
+ương giống
+thả giống
+mật độ thả
+tỷ lệ sống
+năng suất nuôi
+sản lượng thủy sản
+thu hoạch thủy sản
+bảo quản sau thu hoạch
+cấp đông
+chế biến thủy sản
+nhà máy chế biến thủy sản
+chứng nhận asc
+chứng nhận bap
+tiêu chuẩn haccp
+truy xuất nguồn gốc thủy sản
+thẻ vàng iuu
+gỡ thẻ vàng
+chống khai thác bất hợp pháp
+tàu cá vỏ thép
+giám sát hành trình tàu cá
+nhật ký khai thác
+cảng cá
+ngư trường
+ngư dân
+âu thuyền
+khu neo đậu tránh trú bão
+nuôi cá basa
+tàu cá vỏ composite
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
