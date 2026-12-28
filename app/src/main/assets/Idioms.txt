@@ -26181,6 +26181,276 @@ hàng xuất khẩu
 hàng tồn
 hàng chờ thông quan
 xe limousine
+# cum y te y hoc suc khoe
+y học cổ truyền
+y học hiện đại
+y học dự phòng
+y học lâm sàng
+y học cận lâm sàng
+y học chuyên sâu
+y học tổng quát
+y học gia đình
+y học cộng đồng
+y học thể thao
+y học hàng không
+y học quân sự
+y học pháp y
+y học tâm thần
+y học nhi khoa
+y học sản khoa
+y học nội khoa
+y học ngoại khoa
+y học ung bướu
+y học tim mạch
+y học thần kinh
+y học hô hấp
+y học tiêu hóa
+y học thận học
+y học nội tiết
+y học huyết học
+y học da liễu
+y học phục hồi chức năng
+y học vật lý trị liệu
+y học dinh dưỡng lâm sàng
+y học gây mê hồi sức
+y học chẩn đoán hình ảnh
+y học giải phẫu bệnh
+y học vi sinh
+y học ký sinh trùng
+y học miễn dịch
+y học di truyền
+y học sinh học phân tử
+y học chính xác
+y học cá thể hóa
+y học từ xa
+y học số
+y học bằng chứng
+nghiên cứu y học
+thử nghiệm lâm sàng
+đạo đức y học
+bệnh viện hạng đặc biệt
+bệnh viện hạng nhất
+bệnh viện hạng hai
+bệnh viện hạng ba
+bệnh viện vệ tinh
+bệnh viện đại học
+bệnh viện chỉnh hình
+bệnh viện tim
+khoa khám bệnh
+khoa nội
+khoa ngoại
+khoa nhi
+khoa sản
+khoa hồi sức tích cực
+khoa gây mê hồi sức
+khoa xét nghiệm
+khoa chẩn đoán hình ảnh
+khoa dược
+khoa dinh dưỡng
+khoa vật lý trị liệu
+khoa phục hồi chức năng
+phòng mổ
+phòng hồi tỉnh
+buồng bệnh
+khu khám bệnh
+khu điều trị nội trú
+khu điều trị ngoại trú
+khu kỹ thuật cao
+kho dược
+ngân hàng máu
+đơn vị máu
+trung tâm xét nghiệm
+máy siêu âm
+máy x quang
+máy chụp ct
+máy chụp mri
+máy xạ trị
+máy gia tốc
+máy thở
+máy gây mê
+máy theo dõi bệnh nhân
+máy điện tim
+máy đo huyết áp
+máy đo đường huyết
+máy xét nghiệm sinh hóa
+máy xét nghiệm huyết học
+máy ly tâm
+tủ lạnh bảo quản vắc xin
+tủ an toàn sinh học
+nồi hấp tiệt trùng
+giường hồi sức
+đèn mổ
+bàn mổ
+dụng cụ phẫu thuật
+ống thông
+ống nội soi
+kim tiêm
+bơm tiêm
+kim luồn
+dây truyền dịch
+máy truyền dịch
+bình oxy
+máy tạo oxy
+máy khí dung
+máy đo nồng độ oxy
+ống nghe
+đèn khám
+bộ dụng cụ sơ cứu
+vật tư tiêu hao
+vật tư y tế
+trang thiết bị y tế
+thiết bị y tế thông minh
+thiết bị đeo sức khỏe
+dược lâm sàng
+dược động học
+dược lực học
+bào chế thuốc
+sản xuất thuốc
+kiểm nghiệm thuốc
+đăng ký thuốc
+lưu hành thuốc
+giá thuốc
+đấu thầu thuốc
+chuỗi nhà thuốc
+nhà thuốc tây
+nhà thuốc đông y
+hiệu thuốc
+quầy thuốc bệnh viện
+trình dược viên
+tư vấn thuốc
+bán thuốc theo đơn
+thuốc thiết yếu
+danh mục thuốc
+thuốc đấu thầu
+thuốc nhập khẩu
+thuốc sản xuất trong nước
+thuốc đông dược
+thuốc nam chữa bệnh
+bài thuốc
+bài thuốc nam
+thang thuốc
+vị thuốc
+thảo dược
+trồng dược liệu
+chế biến dược liệu
+cao dược liệu
+tinh dầu
+thực phẩm bảo vệ sức khỏe
+điều dưỡng viên
+điều dưỡng trưởng
+hộ sinh
+kỹ thuật viên xét nghiệm
+kỹ thuật viên hình ảnh
+chăm sóc bệnh nhân
+chăm sóc toàn diện
+chăm sóc giảm nhẹ
+chăm sóc cuối đời
+chăm sóc vết thương
+thay băng
+theo dõi sinh hiệu
+đo sinh hiệu
+chăm sóc hậu phẫu
+chăm sóc trước mổ
+chăm sóc sau sinh
+chăm sóc trẻ sơ sinh
+chăm sóc người bệnh nặng
+quy trình điều dưỡng
+kế hoạch chăm sóc
+phiếu chăm sóc
+bệnh án điều dưỡng
+an toàn người bệnh
+kiểm soát nhiễm khuẩn
+vệ sinh bệnh viện
+phòng ngừa té ngã
+phòng ngừa loét
+dinh dưỡng bệnh nhân
+phục hồi vận động
+phục hồi sau phẫu thuật
+phục hồi chức năng tim
+phục hồi chức năng hô hấp
+phục hồi chức năng thần kinh
+phục hồi chức năng chỉnh hình
+ngôn ngữ trị liệu
+hoạt động trị liệu
+kỹ thuật viên vật lý trị liệu
+bài tập phục hồi
+bài tập kéo giãn
+bài tập tăng sức mạnh
+bài tập thăng bằng
+bài tập đi lại
+dụng cụ hỗ trợ đi lại
+khung tập đi
+xe lăn
+máy tập phục hồi
+điện trị liệu
+siêu âm trị liệu
+nhiệt trị liệu
+thủy trị liệu
+xoa bóp
+châm cứu
+bấm huyệt
+giác hơi
+cứu ngải
+xoa bóp bấm huyệt
+cạo gió
+đánh cảm
+bó thuốc
+đắp thuốc
+ngâm chân
+xông hơi
+xông thuốc
+bài thuốc dân gian
+cây thuốc nam
+vị thuốc bắc
+thang thuốc bắc
+cao đen
+mật ong
+tổ yến
+đông trùng hạ thảo
+nhân sâm
+linh chi
+tam thất
+hà thủ ô
+táo đỏ
+kỷ tử
+hoàng kỳ
+đương quy
+bạch truật
+xuyên khung
+thục địa
+cam thảo
+quế chi
+gừng khô
+phụ tử
+bán hạ
+trần bì
+chỉ xác
+hậu phác
+rối loạn tâm thần
+rối loạn trầm cảm
+rối loạn lưỡng cực
+rối loạn hoảng sợ
+rối loạn ám ảnh cưỡng chế
+rối loạn stress sau sang chấn
+rối loạn ăn uống
+chứng nghiện
+nghiện rượu
+nghiện thuốc lá
+nghiện ma túy
+nghiện mạng xã hội
+tự kỷ
+tăng động giảm chú ý
+hoang tưởng
+ảo giác
+căng thẳng sau sang chấn
+sang chấn tâm lý
+can thiệp tâm lý
+trị liệu nhận thức hành vi
+trị liệu gia đình
+nhóm trị liệu
+phục hồi tâm thần
+hòa nhập cộng đồng
+trầm cảm tuổi teen
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
