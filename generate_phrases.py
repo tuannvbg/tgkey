@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh assets/phrases_extra.txt: tu ghep 2-3 am tiet tu danh sach cong khai (MIT).
+"""Sinh assets/phrases_extra.txt: tu ghep 2-3 am tiet tu danh sach cong khai (GPL-2.0).
 
 Nguon: duyet/vietnamese-wordlist. Cach dung:
     curl -fsSL -o Viet22K.txt https://vietnamese-wordlist.duyet.net/Viet22K.txt

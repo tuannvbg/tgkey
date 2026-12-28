@@ -144,7 +144,8 @@ class VietnameseSuggestionProvider(context: Context) {
         }
         return found
             .sortedWith(
-                compareByDescending<Cand> { weights[it.folded] ?: 0 }
+                compareByDescending<Cand> { if (it.text.startsWith(exact) && it.text.length > exact.length) 1 else 0 }
+                    .thenByDescending { weights[it.folded] ?: 0 }
                     .thenByDescending { if (it.text.startsWith(exact)) 1 else 0 }
                     .thenBy { it.rank }
                     .thenBy { it.text.length }

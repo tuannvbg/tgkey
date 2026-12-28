@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sinh tu dien cho ban phim tu danh sach tu tieng Viet cong khai.
 
-Nguon: duyet/vietnamese-wordlist (Viet22K.txt), giay phep MIT.
+Nguon: duyet/vietnamese-wordlist (Viet22K.txt), giay phep GPL-2.0 (danh sach goc cua Ho Ngoc Duc).
 Tai ve, loc lay am tiet don, kiem tra hop le, roi ghi ra assets/words_vi.txt.
 
 Cach dung:

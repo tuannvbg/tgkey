@@ -37,15 +37,15 @@ APK nằm ở `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Giới hạn hiện tại
 
-- Từ điển khởi điểm khoảng 900 âm tiết. Chạy `python3 generate_dictionary.py`
-  để sinh bản lớn hơn từ danh sách công khai.
+- Từ điển có khoảng 8.700 âm tiết (`generate_dictionary.py`) và hơn 54.000 từ ghép dùng để gợi ý
+  (`generate_phrases.py`), sinh từ danh sách công khai.
 - Chưa có bộ gợi ý theo ngữ cảnh câu.
 - Chưa hỗ trợ gõ tắt và macro.
 
 ## Ghi công
 
-Danh sách từ tham khảo từ dự án [duyet/vietnamese-wordlist](https://github.com/duyet/vietnamese-wordlist), giấy phép MIT.
+Danh sách từ tham khảo từ dự án [duyet/vietnamese-wordlist](https://github.com/duyet/vietnamese-wordlist), giấy phép GPL-2.0 (danh sách gốc của Ho Ngoc Duc).
 
 ## Giấy phép
 
-MIT. Xem file LICENSE.
+GPL-3.0 hoặc mới hơn. Xem file LICENSE và NOTICE.
