@@ -20882,6 +20882,420 @@ nhiệt thăng hoa
 đo lường độ chính xác
 đo lường độ phân giải
 đo lường đồng hồ vạn năng
+# cum hanh chinh chinh tri ngoai giao quan su
+hành chính tư
+hành chính địa phương
+hành chính trung ương
+hành chính cư trú
+hành chính quốc tịch
+chính trị trị
+chính sách công
+chính sách vùng
+chính sách kinh tế
+chính sách quốc phòng
+chính sách an ninh
+chính sách đối ngoại
+chính sách thương mại
+chính sách tài khóa
+chính sách tín dụng
+chính sách phát triển
+chính sách bền vững
+chính sách bao trùm
+chính sách quốc gia
+chính sách địa phương
+chính sách công nghiệp
+chính sách số hóa
+chính sách công nghệ
+chính sách khởi nghiệp
+chính sách đầu tư
+chính sách xuất khẩu
+chính sách nhập khẩu
+chính sách chuyển đổi số
+chính sách đổi mới sáng tạo
+ngoại giao asean
+ngoại giao apec
+ngoại giao asem
+ngoại giao wto
+ngoại giao oda
+ngoại giao đồng minh
+ngoại giao thỏa thuận
+ngoại giao tùy viên
+ngoại giao tuyên bố chung
+ngoại giao thông cáo chung
+ngoại giao bản ghi nhớ
+ngoại giao nghị định thư
+ngoại giao tổng lãnh sự
+ngoại giao thỏa thuận quốc tế
+quân sự sư đoàn
+quân sự tiểu đoàn
+quân sự tiểu đội
+quân sự lữ đoàn
+quân sự pháo binh
+quân sự thiết giáp
+quân sự đặc công
+quân sự biên phòng
+quân đội nhân dân
+quân đội hiện đại
+quân sự cảnh sát biển
+nhà nước nước
+nhà nước pháp quyền
+nhà nước dân chủ
+nhà nước cộng hòa
+nhà nước liên bang
+nhà nước đơn nhất
+nhà nước quân chủ
+nhà nước chuyên chính
+nhà nước toàn trị
+nhà nước lệ phí
+nhà nước xã hội chủ nghĩa
+nhà nước quân chủ lập hiến
+thủ tục phí
+thủ tục cấp phép
+thủ tục thu hồi
+thủ tục xác nhận
+thủ tục lệ phí
+thủ tục liên thông
+thủ tục cắt giảm
+thủ tục cải cách
+thủ tục minh bạch
+thủ tục công khai
+thủ tục niêm yết
+thủ tục hướng dẫn
+thủ tục biểu mẫu
+thủ tục tờ khai
+thủ tục đơn từ
+thủ tục đơn xin
+thủ tục trả kết quả
+thủ tục nộp trực tuyến
+thủ tục đơn giản hóa
+thủ tục giấy đề nghị
+thủ tục tiếp nhận hồ sơ
+thủ tục xử lý hồ sơ
+thủ tục hẹn trả kết quả
+thủ tục thời hạn giải quyết
+thủ tục hồ sơ trực tuyến
+thủ tục dịch vụ công trực tuyến
+văn bản kế hoạch
+văn bản chương trình
+văn bản đề án
+văn bản dự án
+bầu cử địa phương
+bầu cử tổng thống
+bầu cử nghị viện
+bầu cử cấp bang
+bầu cử cử tri
+bầu cử hộ khẩu
+bầu cử lá phiếu
+bầu cử tranh luận
+bầu cử đắc cử
+bầu cử thất cử
+bầu cử rút lui
+bầu cử từ chức
+bầu cử giữa nhiệm kỳ
+bầu cử điểm bỏ phiếu
+bầu cử kiểm phiếu lại
+bầu cử tái đắc cử
+bầu cử danh sách ứng cử
+bầu cử vận động tranh cử
+bầu cử kết quả sơ bộ
+bầu cử kết quả chính thức
+đại sứ quán lãnh sự quán
+đại sứ quán tổng lãnh sự quán
+chiến tranh lạnh
+chiến tranh nóng
+chiến tranh mạng
+chiến tranh thế giới
+chiến tranh tổng lực
+chiến tranh cục bộ
+chiến tranh khu vực
+chiến tranh du kích
+chiến tranh nhân dân
+chiến tranh cách mạng
+chiến tranh giải phóng
+chiến tranh chống phá
+chiến tranh xâm lược
+chiến tranh phi nghĩa
+chiến tranh chính nghĩa
+chiến tranh tự vệ
+chiến tranh phòng thủ
+chiến tranh tiến công
+chiến tranh tấn công
+chiến tranh phủ đầu
+chiến tranh chớp nhoáng
+chiến tranh tranh chấp
+chiến tranh xung đột
+chiến tranh vũ trang
+chiến tranh thông tin
+chiến tranh điện tử
+chiến tranh hạt nhân
+chiến tranh hóa học
+chiến tranh sinh học
+chiến tranh không gian
+chiến tranh trên không
+chiến tranh trên biển
+chiến tranh dưới nước
+chiến tranh trên bộ
+chiến tranh thế giới thứ nhất
+chiến tranh thế giới thứ hai
+phòng chống tham nhũng
+phòng chống tiêu cực
+phòng chống lãng phí
+phòng chống tội phạm
+phòng chống ma túy
+phòng chống buôn người
+phòng chống buôn lậu
+phòng chống gian lận
+phòng chống lừa đảo
+phòng chống rửa tiền
+phòng chống khủng bố
+phòng chống thiên tai
+phòng chống lũ lụt
+phòng chống dịch bệnh
+phòng chống cháy nổ
+phòng chống tai nạn
+phòng chống ô nhiễm
+phòng chống phá rừng
+phòng chống hạn hán
+phòng chống sạt lở
+phòng chống xâm nhập mặn
+phòng chống tai nạn giao thông
+phòng chống buôn bán động vật hoang dã
+cán bộ công chức
+thủ tục hành chính công
+cải cách hành chính công
+cổng dịch vụ công quốc gia
+hồ sơ trực tuyến
+trả kết quả hồ sơ
+hẹn trả kết quả
+thời hạn giải quyết hồ sơ
+giải quyết thủ tục hành chính
+cắt giảm thủ tục hành chính
+đơn giản hóa thủ tục
+công khai minh bạch
+niêm yết công khai
+một cửa liên thông
+cơ chế một cửa
+chính quyền điện tử
+chính phủ điện tử
+chính phủ số
+dữ liệu dân cư
+cơ sở dữ liệu quốc gia
+định danh điện tử
+tài khoản định danh
+căn cước công dân gắn chip
+thị thực điện tử
+miễn thị thực
+gia hạn thị thực
+tạm trú tạm vắng
+xác nhận thông tin cư trú
+phiếu lý lịch tư pháp
+cấp phiếu lý lịch tư pháp
+sao y bản chính
+hợp pháp hóa lãnh sự
+thuế thu nhập cá nhân
+đại biểu quốc hội
+đại biểu hội đồng nhân dân
+tiếp xúc cử tri
+tiếp xúc cử tri định kỳ
+chất vấn tại nghị trường
+trả lời chất vấn
+bỏ phiếu tín nhiệm
+lấy phiếu tín nhiệm
+miễn nhiệm chức vụ
+bãi nhiệm đại biểu
+tỷ lệ cử tri đi bầu
+danh sách cử tri
+thẻ cử tri
+hòm phiếu
+điểm bỏ phiếu
+tổ bầu cử
+hội đồng bầu cử quốc gia
+kết quả kiểm phiếu
+tuyên bố đắc cử
+đắc cử tổng thống
+tái đắc cử
+thất cử
+rút khỏi cuộc đua
+liên minh cầm quyền
+đảng cầm quyền
+đảng đối lập
+đối lập chính trị
+hệ thống chính trị
+thể chế chính trị
+thượng tôn pháp luật
+tam quyền phân lập
+kiểm soát quyền lực
+minh bạch ngân sách
+trách nhiệm giải trình
+tự do báo chí
+nghĩa vụ công dân
+bình đẳng trước pháp luật
+quan hệ ngoại giao
+quan hệ song phương
+quan hệ đa phương
+quan hệ quốc tế
+đối tác chiến lược toàn diện
+đối tác toàn diện
+đối tác chiến lược
+tuyên bố chung
+thông cáo chung
+biên bản ghi nhớ
+hiệp định hợp tác
+hiệp ước hữu nghị
+thỏa thuận quốc tế
+công hàm ngoại giao
+quốc thư
+đại sứ đặc mệnh toàn quyền
+đại sứ quán
+tổng lãnh sự quán
+lãnh sự danh dự
+đoàn ngoại giao
+bộ ngoại giao
+ngoại trưởng
+thứ trưởng ngoại giao
+hội nghị thượng đỉnh
+hội nghị cấp cao
+hội đàm cấp cao
+đàm phán hòa bình
+đàm phán thương mại
+ký kết hiệp định
+trao đổi ngoại giao
+thăm chính thức
+thăm cấp nhà nước
+chuyến thăm cấp cao
+lễ đón chính thức
+chiêu đãi quốc yến
+nghi thức ngoại giao
+lễ tân ngoại giao
+quốc huy
+biên giới quốc gia
+cột mốc biên giới
+phân giới cắm mốc
+tranh chấp biển đảo
+chủ quyền biển đảo
+công ước quốc tế
+liên hợp quốc
+asean
+apec
+diễn đàn hợp tác
+hợp tác quốc tế
+viện trợ phát triển
+fdi
+kiều bào
+người việt nam ở nước ngoài
+bảo hộ công dân
+cộng đồng quốc tế
+dư luận quốc tế
+trừng phạt kinh tế
+cấm vận
+bao vây cô lập
+quốc phòng toàn dân
+chiến tranh hiện đại
+xung đột vũ trang
+xung đột khu vực
+ngừng bắn
+đình chiến
+hiệp định hòa bình
+lực lượng gìn giữ hòa bình
+quân khu
+quân đoàn
+sư đoàn
+lữ đoàn
+trung đoàn
+tiểu đoàn
+đại đội
+trung đội
+tiểu đội
+binh chủng hợp thành
+lục quân
+phòng không không quân
+bộ đội biên phòng
+cảnh sát biển
+dân quân tự vệ
+lực lượng vũ trang
+sĩ quan quân đội
+quân nhân chuyên nghiệp
+hạ sĩ quan
+chiến sĩ
+tướng lĩnh
+thượng tướng
+đại tướng
+trung tướng
+thiếu tướng
+đại tá
+thượng tá
+trung tá
+thiếu tá
+đại úy
+thượng úy
+trung úy
+thiếu úy
+chuẩn úy
+quân hàm
+quân hiệu
+cấp bậc quân hàm
+chức vụ chỉ huy
+tổng tham mưu trưởng
+bộ tổng tham mưu
+tác chiến
+huấn luyện quân sự
+diễn tập quân sự
+thao diễn
+duyệt binh
+lễ duyệt binh
+vũ khí hạng nặng
+vũ khí hạng nhẹ
+vũ khí thông minh
+vũ khí hủy diệt hàng loạt
+vũ khí hạt nhân
+vũ khí hóa học
+vũ khí sinh học
+đạn dược
+khí tài quân sự
+trang bị quân sự
+xe tăng
+xe bọc thép
+máy bay chiến đấu
+máy bay ném bom
+máy bay trinh sát
+tàu chiến
+tàu sân bay
+tàu ngầm
+tên lửa đạn đạo
+tên lửa hành trình
+tên lửa phòng không
+ra đa
+vệ tinh quân sự
+trinh sát
+do thám
+phản gián
+bảo vệ tổ quốc
+sẵn sàng chiến đấu
+chiến dịch quân sự
+chiến thuật
+chiến lược quốc phòng
+học thuyết quân sự
+thế trận phòng thủ
+tấn công
+phản công
+rút lui
+bao vây
+giải vây
+tiếp viện
+hậu cần
+hậu phương
+tiền phương
+chiến trường
+mặt trận
+thương vong
+tù binh
+tù nhân chiến tranh
+liệt sĩ
+gia đình liệt sĩ
+chính sách hậu phương
+đền ơn đáp nghĩa
+nghĩa trang liệt sĩ
+đài tưởng niệm
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
