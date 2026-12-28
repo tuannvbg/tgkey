@@ -25094,6 +25094,218 @@ cao đẳng nghề
 trung cấp nghề
 chứng chỉ nghề
 bằng nghề
+# cum kinh te tai chinh chung khoan
+chỉ số vn index
+chỉ số vn ba mươi
+chỉ số hnx index
+niêm yết cổ phiếu
+hủy niêm yết
+chào sàn chứng khoán
+mở tài khoản chứng khoán
+đặt lệnh mua
+đặt lệnh bán
+khớp lệnh
+phiên khớp lệnh
+phiên atc
+phiên liên tục
+bước giá
+khối lượng giao dịch
+giá trị giao dịch
+dư mua
+dư bán
+bảng giá trực tuyến
+ngày giao dịch không hưởng quyền
+ngày chốt quyền
+tỷ lệ chia cổ tức
+đại hội cổ đông thường niên
+biên lợi nhuận
+chỉ số p e
+chỉ số p b
+chỉ số roe
+chỉ số roa
+định giá cổ phiếu
+phân tích cơ bản
+phân tích kỹ thuật
+phân tích ngành
+khuyến nghị mua
+khuyến nghị bán
+khuyến nghị nắm giữ
+giá mục tiêu
+đa dạng hóa danh mục
+cắt lỗ
+chốt lời
+call margin
+force sell
+lệnh stop loss
+tăng trần
+giảm sàn
+đầu tư tổ chức
+đầu tư trung hạn
+đầu tư bền vững
+đầu tư chủ động
+đầu tư định kỳ
+đầu tư nhỏ lẻ
+đầu tư quy mô lớn
+quỹ chỉ số
+công ty quản lý quỹ
+mục tiêu đầu tư
+khẩu vị rủi ro
+tỷ suất sinh lời
+thời gian đầu tư
+phân bổ tài sản
+tái cân bằng danh mục
+tích lũy đầu tư
+đầu tư ngoại tệ
+chi nhánh ngân hàng
+phòng giao dịch
+cây atm
+máy atm
+máy pos
+sổ tiết kiệm
+tiền gửi tiết kiệm
+tiền gửi có kỳ hạn
+tiền gửi không kỳ hạn
+vay vốn ngân hàng
+hồ sơ vay
+thẩm định hồ sơ
+giải ngân
+trả nợ trước hạn
+nợ quá hạn
+nợ xấu
+nhóm nợ
+lịch sử tín dụng
+điểm tín dụng
+xếp hạng tín nhiệm
+bảo lãnh ngân hàng
+thư tín dụng
+chuyển tiền quốc tế
+dự trữ ngoại hối
+quỹ khẩn cấp
+tự do tài chính
+độc lập tài chính
+an toàn tài chính
+lành mạnh tài chính
+giáo dục tài chính
+kiến thức tài chính
+thói quen chi tiêu
+ghi chép chi tiêu
+ứng dụng quản lý chi tiêu
+theo dõi thu chi
+cân đối thu chi
+thặng dư ngân sách
+mua trả góp
+lãi suất trả góp
+phí trả trước hạn
+hạn mức tín dụng
+dư nợ thẻ
+thanh toán tối thiểu
+phí thường niên
+miễn phí thường niên
+ưu đãi hoàn tiền
+tích điểm thẻ
+thuế thu nhập doanh nghiệp
+thuế tiêu thụ đặc biệt
+thuế sử dụng đất
+thuế chuyển nhượng
+thuế trước bạ
+thuế nhà thầu
+thuế chuyển nhượng chứng khoán
+thuế thu nhập từ chứng khoán
+thuế thu nhập từ bất động sản
+thuế thu nhập từ tiền lương
+giảm trừ gia cảnh
+người phụ thuộc
+khai thuế
+hoàn thuế
+truy thu thuế
+trốn thuế
+gian lận thuế
+mã số thuế
+mã số thuế cá nhân
+tờ khai thuế
+chi cục thuế
+cục thuế
+tổng cục thuế
+biểu thuế
+mức thuế
+miễn thuế
+giảm thuế
+ưu đãi thuế
+gia hạn nộp thuế
+bảo hiểm nhà
+bảo hiểm tín dụng
+phí bảo hiểm
+định kỳ đóng phí
+thời hạn bảo hiểm
+điều khoản loại trừ
+người được bảo hiểm
+người thụ hưởng
+đại lý bảo hiểm
+yêu cầu bồi thường
+hồ sơ bồi thường
+giải quyết bồi thường
+đáo hạn hợp đồng
+tái tục hợp đồng
+hủy hợp đồng bảo hiểm
+đóng phí bảo hiểm
+giá trị hoàn lại
+tín dụng vi mô
+dư nợ tín dụng
+siết tín dụng
+nới lỏng tín dụng
+điều kiện tín dụng
+xếp hạng tín dụng
+tổ chức tín dụng
+công ty tài chính
+thẩm định tín dụng
+phê duyệt tín dụng
+giải ngân tín dụng
+xử lý nợ
+mua bán nợ
+bán nợ
+khoanh nợ
+giãn nợ
+cơ cấu lại nợ
+nợ khó đòi
+trích lập dự phòng
+lãi suất vay mua nhà
+lãi suất vay tiêu dùng
+lãi suất tái cấp vốn
+lãi đơn
+lãi vay
+lãi tiết kiệm
+kỳ hạn gửi
+kỳ hạn vay
+đáo hạn
+tất toán
+tất toán trước hạn
+biểu lãi suất
+bảng lãi suất
+so sánh lãi suất
+tính lãi suất
+công cụ tính lãi
+lạm phát toàn phần
+siêu lạm phát
+rổ hàng hóa
+giá tiêu dùng
+giá lương thực
+giá năng lượng
+tác động lạm phát
+kiểm soát lạm phát
+kìm chế lạm phát
+đẩy lùi lạm phát
+sức mua
+trượt giá
+chỉ số hóa
+tỷ giá chợ đen
+tỷ giá yên
+biên độ tỷ giá
+can thiệp tỷ giá
+mua ngoại tệ
+bán ngoại tệ
+đổi ngoại tệ
+quy đổi ngoại tệ
+chênh lệch tỷ giá
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
