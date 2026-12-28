@@ -1106,10 +1106,9 @@ class VietnameseImeService : InputMethodService() {
             slots.add(tv)
             strip.addView(tv, LinearLayout.LayoutParams(0, dp(40), 1f))
         }
-        if (style == 2) {
-            val smile = makeKey("\uD83D\uDE0A", special = true, size = 20f) { openEmojiPanel() }
-            strip.addView(smile, LinearLayout.LayoutParams(dp(48), dp(44)))
-        } else {
+        val flex = View(this)
+        strip.addView(flex, LinearLayout.LayoutParams(0, dp(40), 0.001f))
+        run {
             val gear = TextView(this)
             gear.text = "\u2699"
             gear.gravity = Gravity.CENTER
