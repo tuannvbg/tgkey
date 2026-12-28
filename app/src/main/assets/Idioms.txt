@@ -24769,6 +24769,331 @@ bệnh alzheimer
 bệnh parkinson
 thuốc sirô
 garo cầm máu
+# cum giao duc truong hoc hoc tap
+giáo dục trung học cơ sở
+giáo dục trung học phổ thông
+giáo dục chuyên nghiệp
+giáo dục công lập
+giáo dục tư thục
+giáo dục song ngữ
+giáo dục suốt đời
+giáo dục kỹ năng
+giáo dục hướng nghiệp
+giáo dục giới
+giáo dục cộng đồng
+giáo dục vùng cao
+giáo dục miền núi
+giáo dục nông thôn
+giáo dục đổi mới
+giáo dục cải cách
+chuẩn quốc gia
+phổ cập giáo dục
+công bằng giáo dục
+bình đẳng giáo dục
+giáo dục bao trùm
+giáo dục bền vững
+hệ thống giáo dục
+ngành giáo dục
+bộ giáo dục và đào tạo
+sở giáo dục và đào tạo
+phòng giáo dục và đào tạo
+trường mẫu giáo
+trường phổ thông
+trường năng khiếu
+trường dân tộc nội trú
+trường hạnh phúc
+trường xanh
+trường thông minh
+trường số
+trường an toàn
+trường thân thiện
+trường trọng điểm
+trường chất lượng cao
+trường đạt chuẩn quốc gia
+cơ sở vật chất trường học
+thư viện trường
+sân trường
+cổng trường
+khuôn viên trường
+hiệu trưởng
+hiệu phó
+phụ huynh học sinh
+ban đại diện phụ huynh
+hội phụ huynh
+đoàn trường
+sao đỏ
+tổ trưởng
+bí thư chi đoàn
+liên đội
+đại hội đoàn
+lễ khai giảng
+lễ bế giảng
+tổng kết năm học
+sơ kết học kỳ
+sổ liên lạc
+bằng tốt nghiệp
+học tập trên lớp
+học tập ở nhà
+học tập kết hợp
+học tập cá nhân
+tự học
+tự nghiên cứu
+học tập khoa học
+học tập đều đặn
+học tập chăm chỉ
+học tập nghiêm túc
+học tập tập trung
+mất tập trung
+căng thẳng học tập
+quá tải học tập
+phương pháp học tập
+kỹ năng học tập
+thói quen học tập
+động lực học tập
+mục tiêu học tập
+kế hoạch học tập
+thời khóa biểu
+đề cương ôn tập
+đề thi
+lời giải
+sách bài tập
+sách tham khảo
+vở ghi
+vở bài tập
+từ điển
+tài liệu học tập
+ghi chú
+sơ đồ tư duy
+thẻ ghi nhớ
+học kèm
+gia sư
+trung tâm luyện thi
+học trước
+học lại
+lưu ban
+ở lại lớp
+chuyển trường
+chuyển lớp
+nghỉ học
+gián đoạn học tập
+kỳ thi quốc gia
+kỳ thi tốt nghiệp
+thi tuyển sinh lớp mười
+thi quốc tế
+thi tiếng anh
+phòng thi
+hội đồng thi
+giám thị
+cán bộ coi thi
+số báo danh
+giấy báo dự thi
+thẻ dự thi
+quy chế thi
+gian lận thi cử
+vi phạm quy chế thi
+đình chỉ thi
+điểm sàn
+nguyện vọng một
+nguyện vọng hai
+xét tuyển
+tuyển sinh
+hồ sơ tuyển sinh
+hồ sơ xét tuyển
+trúng tuyển
+trượt đại học
+kết quả thi
+phúc khảo bài thi
+công bố điểm thi
+công bố điểm chuẩn
+trường sau đại học
+thạc sĩ
+tiến sĩ
+chính quy
+tại chức
+vừa làm vừa học
+học từ xa
+liên thông đại học
+văn bằng hai
+tư thục
+công lập
+dân lập
+trọng điểm
+top đầu
+xét tuyển đại học
+tuyển sinh đại học
+điểm chuẩn đại học
+ngành học
+chuyên ngành
+khoa
+giảng viên
+phó giáo sư
+tiến sĩ khoa học
+trợ giảng
+cựu sinh viên
+tín chỉ
+chuẩn đầu ra
+đồ án tốt nghiệp
+bảo vệ luận văn
+bảo vệ luận án
+hội đồng chấm
+phản biện
+miễn học phí
+giảm học phí
+vay vốn học tập
+ký túc xá
+câu lạc bộ sinh viên
+đoàn thanh niên
+hội sinh viên
+lễ tốt nghiệp
+bằng đại học
+học phí đại học
+học phí công lập
+học phí tư thục
+học phí quốc tế
+học phí mầm non
+học phí tiểu học
+học phí trung học
+học phí trường chuyên
+học phí trường nghề
+học phí theo tín chỉ
+học phí theo năm
+học phí theo tháng
+tăng học phí
+miễn giảm học phí
+hỗ trợ học phí
+trợ cấp học phí
+đóng học phí
+nộp học phí
+hoàn học phí
+chậm học phí
+nợ học phí
+chính sách học phí
+khung học phí
+mức thu học phí
+lộ trình tăng học phí
+học phí năm học mới
+học bổng du học
+học bổng trao đổi
+học bổng nghiên cứu
+học bổng của trường
+học bổng quốc tế
+học bổng úc
+học bổng nhật bản
+học bổng hàn quốc
+học bổng mỹ
+học bổng châu âu
+điều kiện học bổng
+tiêu chí học bổng
+hồ sơ học bổng
+đơn xin học bổng
+nộp hồ sơ học bổng
+phỏng vấn học bổng
+kết quả học bổng
+nhận học bổng
+gia hạn học bổng
+mất học bổng
+du học nghề
+du học tại chỗ
+du học canada
+du học nhật bản
+du học hàn quốc
+du học singapore
+du học new zealand
+du học đài loan
+tư vấn du học
+trung tâm du học
+công ty du học
+hồ sơ du học
+chuẩn bị du học
+điều kiện du học
+chi phí du học
+visa du học
+thư mời nhập học
+ielts du học
+chứng minh tài chính
+nhà ở du học
+cuộc sống du học
+cựu du học sinh
+về nước sau du học
+giáo viên trung học phổ thông
+giáo viên dạy giỏi
+giáo viên nước ngoài
+giáo viên tiếng anh
+giáo viên dạy thêm
+giảng viên đại học
+giảng viên cao cấp
+nghiên cứu viên
+tuyển dụng giáo viên
+lương giáo viên
+phụ cấp giáo viên
+đào tạo giáo viên
+bồi dưỡng giáo viên
+ngày nhà giáo
+tri ân thầy cô
+trao đổi với phụ huynh
+liên hệ phụ huynh
+thông báo cho phụ huynh
+phụ huynh quan tâm
+phụ huynh bận rộn
+phụ huynh đưa đón
+đưa con đi học
+đưa đón con
+chăm sóc con
+hỗ trợ con học tập
+kèm con học
+kỳ vọng của cha mẹ
+lựa chọn trường cho con
+chuyển trường cho con
+học thêm cho con
+kỹ năng đọc
+kỹ năng viết
+kỹ năng nghe
+kỹ năng nói
+kỹ năng thuyết trình
+kỹ năng ghi chú
+kỹ năng quản lý thời gian
+kỹ năng lập kế hoạch
+kỹ năng giải quyết vấn đề
+kỹ năng tư duy phản biện
+kỹ năng tư duy sáng tạo
+kỹ năng làm việc nhóm
+kỹ năng tự học
+kỹ năng đọc hiểu
+kỹ năng viết luận
+kỹ năng ôn thi
+kỹ năng ghi nhớ
+phương pháp pomodoro
+phương pháp ghi nhớ
+ghi chú thông minh
+học qua dự án
+học qua trải nghiệm
+học qua trò chơi
+tư vấn hướng nghiệp
+chọn nghề
+chọn ngành
+chọn trường
+chọn ngành nghề
+định hướng nghề nghiệp
+định hướng tương lai
+khám phá bản thân
+trắc nghiệm hướng nghiệp
+trắc nghiệm tính cách
+ngày hội hướng nghiệp
+ngày hội tuyển sinh
+tư vấn tuyển sinh
+thông tin tuyển sinh
+ngành hot
+ngành triển vọng
+ngành dễ xin việc
+ngành khó xin việc
+cơ hội nghề nghiệp
+nhu cầu nhân lực
+kỹ năng nghề
+học nghề miễn phí
+cao đẳng nghề
+trung cấp nghề
+chứng chỉ nghề
+bằng nghề
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
