@@ -212,10 +212,12 @@ class VietnameseImeService : InputMethodService() {
         cursor = end.takeIf { it >= 0 }
         selStart = start
         selEnd = end
+        dbgSel = "sel=$start,$end cand=$candidatesStart..$candidatesEnd"
         if (engine.text.isNotEmpty() &&
             (start != end || candidatesEnd < 0 || end != candidatesEnd)
         ) {
             currentInputConnection?.finishComposingText()
+            dbgSel += " RESET"
             resetWord()
         }
             if (start != end || oldStart != oldEnd) updateSuggestions()
@@ -1235,9 +1237,19 @@ class VietnameseImeService : InputMethodService() {
         }
     }
 
+    private var dbgSel = ""
+
+    private fun debugLine() {
+        val view = statusView ?: return
+        view.text = "dbg w=[" + engine.text + "] lit=" + literal + " ns=" + noSuggest +
+            " p=" + pending.joinToString("|") + " " + dbgSel
+        view.visibility = View.VISIBLE
+    }
+
     private fun updateSuggestions() {
         try {
             updateSuggestionsCore()
+            debugLine()
         } catch (e: Throwable) {
             // Chan doan: hien ten loi o o dau tien thay vi de thanh goi y trong.
             clearPending()
