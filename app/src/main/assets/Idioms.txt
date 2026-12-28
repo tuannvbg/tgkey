@@ -25874,6 +25874,163 @@ sống xanh
 lối sống xanh
 văn phòng xanh
 trường học xanh
+# cum nang luong dien luc nhien lieu
+năng lượng sơ cấp
+năng lượng thứ cấp
+năng lượng không tái tạo
+năng lượng sinh học
+năng lượng thủy triều
+khí sinh học
+nhiên liệu sinh học
+nhiên liệu hóa thạch
+nhiên liệu hạt nhân
+tấm pin mặt trời
+tấm pin năng lượng
+điện gió trên bờ
+trang trại gió
+cột điện gió
+đập thủy điện
+hồ chứa thủy điện
+nhà máy điện than
+nhà máy điện khí
+nhà máy điện sinh khối
+trạm phát điện
+tổ máy phát điện
+tua bin hơi
+lò phản ứng hạt nhân
+thanh nhiên liệu
+chất thải phóng xạ
+phụ tải điện
+biểu đồ phụ tải
+phụ tải đỉnh
+giờ cao điểm
+giờ thấp điểm
+biểu giá điện
+giá điện bậc thang
+giá điện sinh hoạt
+giá điện kinh doanh
+giá điện sản xuất
+giá bán điện
+giá mua điện
+hợp đồng mua bán điện
+hợp đồng mua bán điện trực tiếp
+cơ chế mua bán điện trực tiếp
+quy hoạch điện
+quy hoạch phát triển điện lực
+quy hoạch điện tám
+lưới điện quốc gia
+lưới điện truyền tải
+lưới điện phân phối
+hành lang an toàn lưới điện
+tổn thất điện năng
+tổn thất truyền tải
+sa thải phụ tải
+điều độ hệ thống điện
+trung tâm điều độ
+huy động nguồn điện
+dự phòng công suất
+công suất đặt
+sản lượng điện
+điện thương phẩm
+điện năng tiêu thụ
+sử dụng điện hiệu quả
+chỉ số tiếp cận điện năng
+độ tin cậy cung cấp điện
+cắt điện luân phiên
+lịch cắt điện
+thông báo cắt điện
+đấu nối điện
+hòa lưới điện
+bán điện dư
+công tơ điện tử
+công tơ thông minh
+chỉ số công tơ
+hóa đơn tiền điện
+tra cứu tiền điện
+nợ tiền điện
+dầu diesel
+dầu hỏa
+dầu mazut
+dầu nhờn
+dầu thô
+khí tự nhiên
+khí dầu mỏ hóa lỏng
+bình gas
+trạm gas
+trạm xăng
+cây xăng
+cửa hàng xăng dầu
+đại lý xăng dầu
+giá xăng
+giá gas
+điều chỉnh giá xăng
+quỹ bình ổn giá
+thuế bảo vệ môi trường xăng dầu
+chiết khấu xăng dầu
+kinh doanh xăng dầu
+kho xăng dầu
+tổng kho xăng dầu
+dự trữ xăng dầu
+dự trữ chiến lược
+nguồn cung xăng dầu
+thiếu xăng dầu
+khan hiếm xăng dầu
+buôn lậu xăng dầu
+gian lận xăng dầu
+cây xăng tự động
+trụ bơm xăng
+bồn chứa xăng
+thăm dò dầu khí
+khai thác dầu khí
+mỏ dầu
+mỏ khí
+giàn khoan dầu khí
+giàn khoan biển
+khoan thăm dò
+khoan khai thác
+khai thác dầu thô
+khai thác khí đốt
+lọc dầu
+hóa dầu
+sản phẩm hóa dầu
+khí đồng hành
+khí thiên nhiên hóa lỏng
+kho lng
+cảng lng
+đường ống dẫn dầu
+tuyến ống
+trạm nén khí
+trạm phân phối khí
+hợp đồng dầu khí
+chia sản phẩm dầu khí
+trữ lượng dầu khí
+sản lượng khai thác
+quỹ bình ổn xăng dầu
+tập đoàn dầu khí
+tổng công ty dầu khí
+tiết kiệm xăng
+sử dụng năng lượng tiết kiệm
+sử dụng năng lượng hiệu quả
+hiệu quả năng lượng
+nhãn năng lượng
+nhãn tiết kiệm năng lượng
+dán nhãn năng lượng
+sản phẩm tiết kiệm điện
+thiết bị tiết kiệm điện
+đèn led tiết kiệm điện
+điều hòa inverter
+tủ lạnh inverter
+máy giặt inverter
+kiểm toán điện năng
+tòa nhà tiết kiệm năng lượng
+công trình xanh
+chứng nhận công trình xanh
+chuyển dịch năng lượng
+chuyển đổi năng lượng
+lộ trình chuyển dịch năng lượng
+cam kết giảm phát thải
+mục tiêu phát thải ròng bằng không
+năng lượng hydro
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
