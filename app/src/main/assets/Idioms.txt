@@ -26914,6 +26914,194 @@ rút trước hạn bảo hiểm
 startup fintech
 tín phiếu
 vay nhanh
+# cum cong nghe thong tin vien thong so hoa
+hạ tầng công nghệ thông tin
+chuyên viên phân tích
+phân tích nghiệp vụ
+trưởng nhóm kỹ thuật
+giám đốc thông tin
+phòng máy chủ
+công cụ tìm kiếm
+gia hạn tên miền
+chứng chỉ ssl
+lưu trữ web
+phục hồi thảm họa
+dự phòng hệ thống
+giám sát hệ thống
+cảnh báo hệ thống
+nhật ký hệ thống
+treo hệ thống
+sập hệ thống
+quá tải hệ thống
+nâng cấp hệ thống
+vá lỗi bảo mật
+hệ thống phát hiện xâm nhập
+đánh giá an toàn thông tin
+chính sách bảo mật
+quản lý truy cập
+phân quyền truy cập
+quản lý danh tính
+đăng nhập một lần
+mạng diện rộng
+mạng có dây
+mạng doanh nghiệp
+wifi khách
+wifi sáu
+wifi năm
+wifi bốn
+bộ khuếch đại sóng
+đầu nối mạng
+cổng mạng
+dải ip
+ip tĩnh
+ip động
+máy chủ dns
+máy chủ dhcp
+cổng kết nối
+độ trễ mạng
+mất gói tin
+nghẽn mạng
+rớt mạng
+mất kết nối mạng
+chập chờn mạng
+mạng yếu
+mạng chậm
+kiểm tra tốc độ mạng
+đo tốc độ mạng
+đo ping
+tốc độ tải xuống
+tốc độ tải lên
+gói cước internet
+hợp đồng internet
+lắp đặt internet
+cáp quang gia đình
+cáp quang doanh nghiệp
+dữ liệu di động
+gói data
+hết data
+mua thêm data
+chia sẻ data
+phát wifi từ điện thoại
+nhà mạng di động
+nhà mạng quốc tế
+mạng di động ảo
+sim điện thoại
+sim trả trước
+sim trả sau
+sim data
+sim du lịch
+chuẩn hóa thông tin thuê bao
+xác thực thuê bao
+khóa sim
+mở khóa sim
+đổi sim
+gói cước di động
+cước viễn thông
+cước thuê bao
+cước gọi
+cước nhắn tin
+cước data
+cước chuyển vùng
+chuyển vùng quốc tế
+gọi quốc tế
+gọi nội mạng
+gọi ngoại mạng
+nhắn tin quốc tế
+tin nhắn quảng cáo
+cuộc gọi lừa đảo
+chặn cuộc gọi
+chặn tin nhắn
+danh sách chặn
+tổng đài
+số điện thoại bàn
+số điện thoại di động
+đầu số
+đầu số dịch vụ
+đầu số tổng đài
+mã vùng
+trạm thu phát sóng
+phủ sóng di động
+cáp quang biển
+cáp quang xuyên biên giới
+sự cố cáp quang
+đứt cáp quang
+trạm mặt đất
+ăng ten
+đấu giá băng tần
+cấp phép băng tần
+phổ tần số
+quản lý tần số
+cơ quan quản lý viễn thông
+số hóa tài liệu
+số hóa hồ sơ
+số hóa dữ liệu
+số hóa quy trình
+số hóa doanh nghiệp
+số hóa giáo dục
+số hóa y tế
+số hóa ngân hàng
+số hóa chính phủ
+số hóa văn hóa
+số hóa di sản
+số hóa thư viện
+số hóa bảo tàng
+số hóa lưu trữ
+lưu trữ điện tử
+tài liệu điện tử
+văn bản điện tử
+chữ ký điện tử
+sổ sách điện tử
+dịch vụ công điện tử
+cổng thông tin điện tử
+hệ thống một cửa điện tử
+giáo dục điện tử
+học liệu điện tử
+sách điện tử
+thư viện số
+bảo tàng số
+văn hóa số
+năng lực số
+tiếp cận số
+bình đẳng số
+khoảng cách số
+lộ trình chuyển đổi số
+chiến lược chuyển đổi số
+chỉ số chuyển đổi số
+đánh giá mức độ chuyển đổi số
+tổ chức chuyển đổi số
+ngày chuyển đổi số quốc gia
+cuộc thi chuyển đổi số
+vòng đeo tay thông minh
+tai nghe không dây
+loa thông minh
+card đồ họa
+nguồn máy tính
+vỏ máy tính
+quạt tản nhiệt
+tản nhiệt nước
+cổng usb
+cổng hdmi
+cổng type c
+củ sạc nhanh
+thay pin
+thay màn hình
+thay bàn phím
+vệ sinh máy tính
+cài lại windows
+gỡ cài đặt phần mềm
+máy tính bị chậm
+máy tính bị treo
+máy tính bị nóng
+máy tính không lên nguồn
+lỗi ổ cứng
+lỗi ram
+lỗi nguồn
+lỗi driver
+bảo hành máy tính
+trung tâm bảo hành
+quản trị website
+sóng năm g
+pin laptop
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
