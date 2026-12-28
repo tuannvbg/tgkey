@@ -26031,6 +26031,156 @@ lộ trình chuyển dịch năng lượng
 cam kết giảm phát thải
 mục tiêu phát thải ròng bằng không
 năng lượng hydro
+# cum giao thong van tai logistics
+giao thông đường bộ
+giao thông đường sắt
+giao thông đường thủy
+giao thông đường hàng không
+giao thông đường biển
+giao thông nông thôn
+giao thông công cộng
+giao thông cá nhân
+giao thông bền vững
+trật tự giao thông
+tắc đường
+kẹt xe
+va chạm giao thông
+biển số xe
+phí đường bộ
+vé lượt
+làn đường
+phần đường
+hầm chui
+vòng xuyến
+quốc lộ
+tỉnh lộ
+huyện lộ
+đường tránh
+cầu đường bộ
+bến phà
+buýt điện
+tàu hỏa
+ga tàu
+giờ tàu
+chậm tàu
+trễ tàu
+vận tải hành khách
+vận tải hàng hóa
+vận tải đường bộ
+vận tải đường sắt
+vận tải đường thủy
+vận tải đường biển
+vận tải hàng không
+vận tải đa phương thức
+vận tải nội địa
+vận tải quốc tế
+vận tải công cộng
+vận tải cá nhân
+vận tải chuyên dụng
+vận tải lạnh
+vận tải container
+vận tải siêu trường
+vận tải siêu trọng
+vận tải quá khổ
+vận tải quá tải
+vận tải đường dài
+vận tải đường ngắn
+vận tải chặng cuối
+vận tải liên tỉnh
+vận tải nội thành
+vận tải nông thôn
+vận tải miền núi
+vận tải hải đảo
+phương tiện vận tải
+đầu kéo
+rơ moóc
+sơ mi rơ moóc
+xe tải nhẹ
+xe tải nặng
+xe container
+xe ben
+xe đông lạnh
+xe bồn
+xe chuyên dụng
+xe giường nằm
+xe trung chuyển
+xe công nghệ
+xe ba gác
+xích lô
+quản lý chuỗi cung ứng
+chuỗi cung ứng lạnh
+chuỗi cung ứng toàn cầu
+quản lý kho
+kho hàng
+kho bãi
+kho ngoại quan
+kho lạnh
+kho thông minh
+kho tự động
+bãi container
+cảng cạn
+trung tâm logistics
+trung tâm phân phối
+trung tâm trung chuyển
+giao nhận hàng hóa
+giao nhận quốc tế
+đại lý giao nhận
+hãng vận tải
+đơn vị giao hàng
+đơn hàng online
+mã vận đơn
+vận đơn đường biển
+vận đơn hàng không
+chứng từ xuất nhập khẩu
+tờ khai hải quan
+thông quan
+kiểm hóa
+đóng gói hàng hóa
+đóng hàng
+đóng container
+xếp dỡ
+bốc xếp
+nâng hạ container
+lưu kho
+lưu bãi
+phí lưu bãi
+phí lưu container
+phí nâng hạ
+phí hải quan
+thuế xuất nhập khẩu
+quá cảnh
+trung chuyển hàng hóa
+giao hàng nhanh
+giao hàng tiêu chuẩn
+giao hàng hỏa tốc
+giao hàng trong ngày
+giao hàng liên tỉnh
+giao hàng quốc tế
+giao hàng chặng cuối
+giao hàng tận nơi
+nhận hàng tại điểm
+theo dõi đơn hàng
+tra cứu vận đơn
+thời gian giao hàng
+phí vận chuyển
+phí giao hàng
+miễn phí giao hàng
+hàng dễ vỡ
+hàng giá trị cao
+hàng cồng kềnh
+hàng quá khổ
+hàng nguy hiểm
+hàng tươi sống
+hàng đông lạnh
+hàng dược phẩm
+hàng điện tử
+hàng may mặc
+hàng nông sản
+hàng thủy sản
+hàng xuất khẩu
+hàng tồn
+hàng chờ thông quan
+xe limousine
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
