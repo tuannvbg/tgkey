@@ -25306,6 +25306,165 @@ bán ngoại tệ
 đổi ngoại tệ
 quy đổi ngoại tệ
 chênh lệch tỷ giá
+# cum phap luat hanh chinh thu tuc
+luật ngân sách
+luật bảo hiểm
+luật giáo dục
+luật y tế
+luật biển
+pháp lệnh
+nghị định
+áp dụng pháp luật
+thực thi pháp luật
+chế tài xử phạt
+xử lý vi phạm
+giải quyết tranh chấp
+tòa án cấp huyện
+tòa án cấp tỉnh
+tòa án tối cao
+chấp hành án
+bản án của tòa
+kháng cáo
+kháng nghị
+phúc thẩm
+giám đốc thẩm
+tái thẩm
+sơ thẩm
+nguyên đơn
+bị đơn
+người có quyền lợi liên quan
+trợ giúp pháp lý
+dịch vụ pháp lý
+văn phòng luật sư
+hồ sơ khởi kiện
+thụ lý vụ án
+phiên tòa
+phiên xét xử
+tuyên án
+tù chung thân
+tử hình
+cải tạo không giam giữ
+cấm đi khỏi nơi cư trú
+tạm giam
+tạm giữ
+khởi tố
+truy tố
+xét hỏi
+tranh luận tại tòa
+bào chữa
+suy đoán vô tội
+bằng chứng
+chứng cứ
+vật chứng
+đăng ký giám hộ
+đăng ký nuôi con nuôi
+xác nhận cư trú
+xác nhận độc thân
+xác nhận tình trạng hôn nhân
+cấp giấy phép xây dựng
+sổ đỏ
+sổ hồng
+trích lục bản đồ
+trích sao hồ sơ
+cấp lại giấy tờ
+cấp đổi giấy tờ
+gia hạn giấy phép
+hợp đồng nguyên tắc
+hợp đồng khung
+hợp đồng song ngữ
+giao kết hợp đồng
+thực hiện hợp đồng
+chấm dứt hợp đồng
+thanh lý hợp đồng
+hủy hợp đồng
+đơn phương chấm dứt
+ký quỹ
+bảo lãnh
+phụ lục hợp đồng
+giải thích hợp đồng
+khiếu nại hành chính
+người khiếu nại
+người bị khiếu nại
+người tố cáo
+người bị tố cáo
+thẩm quyền giải quyết
+hồ sơ khiếu nại
+xử lý khiếu nại
+giải quyết khiếu nại
+khiếu nại tiếp
+khởi kiện hành chính
+khởi kiện ra tòa
+kiện hành chính
+đối thoại
+bảo vệ quyền lợi
+bảo vệ người tiêu dùng
+bảo vệ người lao động
+bảo vệ quyền trẻ em
+bảo vệ quyền phụ nữ
+quyền sở hữu nhà ở
+chuyển nhượng đất
+chuyển nhượng nhà
+tặng cho đất
+thừa kế đất
+thừa kế nhà
+thế chấp đất
+thế chấp nhà
+đền bù giải phóng mặt bằng
+bồi thường đất
+tái định cư
+quy hoạch đất
+bảng giá đất
+tiền sử dụng đất
+lệ phí trước bạ đất
+đo đạc đất
+cắm mốc đất
+tranh chấp đất
+lấn chiếm đất
+sử dụng đất sai mục đích
+đất công
+đất tư
+đất lúa
+đất ven biển
+đất tái định cư
+tranh chấp ly hôn
+mức cấp dưỡng
+chia tài sản chung
+chia tài sản sau ly hôn
+tài sản chung vợ chồng
+di chúc
+hàng thừa kế
+người thừa kế
+khai nhận di sản
+từ chối nhận di sản
+phân chia di sản
+giám hộ
+nuôi con nuôi
+nhận con nuôi
+xác nhận cha mẹ
+xác định cha cho con
+khai sinh cho con
+đổi họ cho con
+đăng ký thành lập
+giấy chứng nhận đầu tư
+mã số doanh nghiệp
+mã số thuế doanh nghiệp
+góp vốn điều lệ
+chuyển nhượng vốn
+tăng vốn điều lệ
+giảm vốn điều lệ
+thành viên góp vốn
+đại hội đồng cổ đông
+hội đồng quản trị
+ban giám đốc
+người đại diện pháp luật
+con dấu doanh nghiệp
+thay đổi đăng ký kinh doanh
+thay đổi người đại diện
+tạm ngừng kinh doanh
+hồ sơ phá sản
+thanh lý tài sản
+đăng ký chi nhánh
+đăng ký văn phòng đại diện
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
