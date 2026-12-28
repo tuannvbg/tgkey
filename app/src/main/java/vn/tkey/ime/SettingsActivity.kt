@@ -525,6 +525,20 @@ class SettingsActivity : Activity() {
                     }
                     .show()
             },
+            row(
+                "Kiểu ô gợi ý",
+                "TGKey: thành ngữ, tục ngữ (gõ chó: chó cắn áo rách). TKey: từ ghép hai chữ (chó con, chó mèo). Laban Key: hoàn thành chữ đang gõ (chóng, chóng mặt).",
+                linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.suggestStyle])
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle("Kiểu ô gợi ý")
+                    .setSingleChoiceItems(arrayOf("TGKey (mặc định): thành ngữ, tục ngữ", "TKey: từ ghép hai chữ", "Laban Key: hoàn thành chữ đang gõ"), settings.suggestStyle) { d, which ->
+                        settings.suggestStyle = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
             toggleRow("Học từ bạn hay gõ", "Gợi ý ưu tiên những từ và cụm từ bạn hay dùng. Chỉ lưu từ, ngay trên máy; bỏ qua ô mật khẩu, web, email.", settings.learnWords) {
                 settings.learnWords = it
             },

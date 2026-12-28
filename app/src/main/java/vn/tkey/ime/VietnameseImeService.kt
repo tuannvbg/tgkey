@@ -103,6 +103,7 @@ class VietnameseImeService : InputMethodService() {
     private var lastShiftTap = 0L
     private var shiftKey: TextView? = null
     private var symbols = false
+    private var symbolsPage = 0
     private var composingEnd: Int? = null
     private var cursor: Int? = null
     private var lastWord = ""
@@ -286,7 +287,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -1053,6 +1054,76 @@ class VietnameseImeService : InputMethodService() {
         return key
     }
 
+    /** Giu kieu hoa cua tu dang go: "Huyet" -> "Huyet ap", "HUYET" -> "HUYET AP". */
+    private fun matchCase(word: String, candidate: String): String {
+        if (word.isEmpty() || candidate.isEmpty()) return candidate
+        val letters = word.filter { it.isLetter() }
+        if (letters.length > 1 && letters.all { it.isUpperCase() }) return candidate.uppercase()
+        if (word[0].isUpperCase() && candidate[0].isLowerCase()) return candidate.replaceFirstChar { it.uppercaseChar() }
+        return candidate
+    }
+
+    private fun openSettingsScreen() {
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        val open = Intent(this, SettingsActivity::class.java)
+        open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        startActivity(open)
+    }
+
+    /** Thanh goi y theo kieu da chon: 0 TGKey, 1 TKey, 2 Laban Key. */
+    private fun buildSuggestStrip(strip: LinearLayout) {
+        val style = settings.suggestStyle
+        when (style) {
+            1 -> strip.addView(languageKey(), LinearLayout.LayoutParams(dp(56), dp(40)).apply { marginEnd = dp(4) })
+            2 -> {
+                val menu = makeKey("\u2630", special = true, size = 18f) { openToolsPanel() }
+                menu.contentDescription = localized(R.string.tools_notes)
+                menu.setOnLongClickListener { openSettingsScreen(); true }
+                strip.addView(menu, LinearLayout.LayoutParams(dp(48), dp(44)))
+            }
+            else -> {
+                val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
+                notesKey.contentDescription = localized(R.string.tools_notes)
+                strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
+            }
+        }
+        for (i in 0 until 3) {
+            if (style == 1 && i > 0) {
+                val divider = View(this)
+                divider.setBackgroundColor(textColor())
+                divider.alpha = 0.25f
+                strip.addView(divider, LinearLayout.LayoutParams(dp(1), dp(20)).apply { gravity = Gravity.CENTER_VERTICAL })
+            }
+            val tv = TextView(this)
+            tv.gravity = Gravity.CENTER
+            tv.textSize = 17f
+            tv.maxLines = 1
+            tv.setHorizontallyScrolling(true)
+            tv.setTextColor(textColor())
+            tv.isClickable = true
+            tv.setOnClickListener { pickSuggestion(i) }
+            slots.add(tv)
+            strip.addView(tv, LinearLayout.LayoutParams(0, dp(40), 1f))
+        }
+        if (style == 2) {
+            val smile = makeKey("\uD83D\uDE0A", special = true, size = 20f) { openEmojiPanel() }
+            strip.addView(smile, LinearLayout.LayoutParams(dp(48), dp(44)))
+        } else {
+            val gear = TextView(this)
+            gear.text = "\u2699"
+            gear.gravity = Gravity.CENTER
+            gear.textSize = 20f
+            gear.setTextColor(textColor())
+            gear.isClickable = true
+            gear.isFocusable = true
+            gear.contentDescription = localized(R.string.settings_title)
+            gear.setOnClickListener { openSettingsScreen() }
+            if (style == 1) gear.setOnLongClickListener { openToolsPanel(); true }
+            strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
+        }
+    }
+
     private fun methodLabel(value: Method = method): String = when (value) {
         Method.TELEX -> "Telex"
         Method.TELEX_SMART -> "Smart"
@@ -1111,37 +1182,7 @@ class VietnameseImeService : InputMethodService() {
         } else if (emojiSearch) {
             buildSearchStrip(strip)
         } else {
-        val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
-        notesKey.contentDescription = localized(R.string.tools_notes)
-        strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
-        for (i in 0 until 3) {
-            val tv = TextView(this)
-            tv.gravity = Gravity.CENTER
-            tv.textSize = 17f
-            tv.maxLines = 1
-            tv.setHorizontallyScrolling(true)
-            tv.setTextColor(textColor())
-            tv.isClickable = true
-            tv.setOnClickListener { pickSuggestion(i) }
-            slots.add(tv)
-            strip.addView(tv, LinearLayout.LayoutParams(0, dp(40), 1f))
-        }
-        val gear = TextView(this)
-        gear.text = "\u2699"
-        gear.gravity = Gravity.CENTER
-        gear.textSize = 20f
-        gear.setTextColor(textColor())
-        gear.isClickable = true
-        gear.isFocusable = true
-        gear.contentDescription = localized(R.string.settings_title)
-        gear.setOnClickListener {
-            currentInputConnection?.finishComposingText()
-            resetWord()
-            val open = Intent(this, SettingsActivity::class.java)
-            open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            startActivity(open)
-        }
-        strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
+        buildSuggestStrip(strip)
         }
 
         if (settings.devRow && toolsInput == null && !emojiSearch) buildDevRow(box)
@@ -1188,13 +1229,30 @@ class VietnameseImeService : InputMethodService() {
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
-            symbolRow(box, "@#\$%&-+()/")
-            val r3 = newRow(box)
-            for (c in "*\"':;!?") addKey(r3, makeKey(c.toString()) { putLiteral(c) }, 1f)
+            val r3: LinearLayout
+            if (symbolsPage == 0) {
+                symbolRow(box, "@#\$%&-+()/")
+                r3 = newRow(box)
+                addKey(r3, makeKey("=\\<", special = true, size = 14f) {
+                    symbolsPage = 1
+                    setInputView(onCreateInputView())
+                }, 1.4f)
+                for (c in "*\"':;!?") addKey(r3, makeKey(c.toString()) { putLiteral(c) }, 1f)
+            } else {
+                symbolRow(box, "[]{}#%^*+=")
+                symbolRow(box, "_\\|~<>\u20AC\u00A3\u00A5\u2022")
+                r3 = newRow(box)
+                addKey(r3, makeKey("?123", special = true, size = 14f) {
+                    symbolsPage = 0
+                    setInputView(onCreateInputView())
+                }, 1.4f)
+                for (c in ".,?!'") addKey(r3, makeKey(c.toString()) { putLiteral(c) }, 1f)
+            }
             addKey(r3, backspaceKey(), 1.4f)
             val bottom = newRow(box)
             addKey(bottom, makeKey("ABC", special = true, size = 14f) {
                 symbols = false
+                symbolsPage = 0
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
@@ -1288,14 +1346,15 @@ class VietnameseImeService : InputMethodService() {
                 if (textCount() < 2) {
                     for (candidate in provider.suggest(word)) {
                         if (textCount() >= 2) break
-                        if (candidate !in pending && !candidate.equals(word, ignoreCase = true)) {
-                            addPending(candidate, KIND_WORD)
+                        val shownCandidate = matchCase(word, candidate)
+                        if (shownCandidate !in pending && !candidate.equals(word, ignoreCase = true)) {
+                            addPending(shownCandidate, KIND_WORD)
                         }
                     }
                 }
                 if (textCount() < 2) {
                     spell.correct(word)?.let {
-                        if (PrefixMatch.matches(it, word) && it !in pending && it != word) addPending(it, KIND_WORD)
+                        if (PrefixMatch.matches(it, word) && matchCase(word, it) !in pending && it != word) addPending(matchCase(word, it), KIND_WORD)
                     }
                 }
                 if (phrases.isNotEmpty() && textCount() < 2) addPending(word, KIND_WORD)
@@ -1312,10 +1371,40 @@ class VietnameseImeService : InputMethodService() {
 
     /** Cum thanh ngu bat dau bang cac tu vua go cong voi tu dang go: tra ve "tu dang go + phan con lai". */
     private fun midWordPhrases(word: String): List<String> {
+        when (settings.suggestStyle) {
+            1 -> return tkeyPhrases(word)
+            2 -> return labanPhrases(word)
+        }
         val typed = recent + word.lowercase()
         val (matched, rests) = Idioms.match(typed, 2, Idioms.UI_COMMON)
         if (matched == 0) return emptyList()
         return rests.map { word + " " + it }
+    }
+
+    /** Kieu TKey: tu ghep hai chu bat dau bang chu dang go ("cho" -> "cho con", "cho meo"). */
+    private fun tkeyPhrases(word: String): List<String> {
+        val out = LinkedHashSet<String>()
+        val typed = recent + word.lowercase()
+        val (matched, rests) = Idioms.match(typed, 60, Idioms.UI_COMMON)
+        if (matched >= 1) for (rest in rests) if (!rest.contains(' ')) out.add(word + " " + rest)
+        for (candidate in provider.suggest(word, 40)) {
+            if (out.size >= 3) break
+            val parts = candidate.split(' ')
+            if (parts.size == 2 && parts[0].equals(word, ignoreCase = true)) out.add(matchCase(word, candidate))
+        }
+        return out.take(3)
+    }
+
+    /** Kieu Laban Key: hoan thanh chu dang go ("cho" -> "chong mat", "chong"). */
+    private fun labanPhrases(word: String): List<String> {
+        val out = LinkedHashSet<String>()
+        val key = EmojiCore.fold(word)
+        for (candidate in provider.suggest(word, 40)) {
+            if (out.size >= 3) break
+            val first = EmojiCore.fold(candidate.substringBefore(' '))
+            if (first.startsWith(key) && first.length > key.length) out.add(matchCase(word, candidate))
+        }
+        return out.toList()
     }
 
     private fun textCount(): Int = pendingKind.count { it != KIND_EMOJI }

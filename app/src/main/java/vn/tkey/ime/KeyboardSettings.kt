@@ -162,6 +162,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_UPPER, false)
         set(value) = prefs.edit().putBoolean(KEY_UPPER, value).apply()
 
+    /** Kieu o goi y: 0 TGKey (mac dinh), 1 TKey, 2 Laban Key. */
+    var suggestStyle: Int
+        get() = prefs.getInt("suggest_style", 0).coerceIn(0, 2)
+        set(value) = prefs.edit().putInt("suggest_style", value.coerceIn(0, 2)).apply()
+
     companion object {
         const val FILE = "tkey_settings"
         const val KEY_METHOD = "method"
