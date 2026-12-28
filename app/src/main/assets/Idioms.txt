@@ -25465,6 +25465,218 @@ hồ sơ phá sản
 thanh lý tài sản
 đăng ký chi nhánh
 đăng ký văn phòng đại diện
+# cum khoa hoc cong nghe ky thuat
+kỹ thuật tự động hóa
+kỹ thuật điều khiển
+kỹ thuật giao thông
+kỹ thuật tàu thủy
+kỹ thuật sinh học
+kỹ thuật vật liệu
+kỹ thuật năng lượng
+kỹ thuật hệ thống
+kỹ thuật công nghiệp
+kỹ thuật nông nghiệp
+kỹ thuật y sinh
+kỹ thuật thực phẩm
+kỹ thuật khai thác
+kỹ thuật luyện kim
+kỹ thuật dệt may
+kỹ thuật in ấn
+kỹ thuật thủy lực
+kỹ thuật khí nén
+dung sai kỹ thuật
+vật liệu cơ khí
+nhựa kỹ thuật
+máy cnc
+dây chuyền sản xuất
+độ chính xác gia công
+nhiệt luyện
+xử lý bề mặt
+hệ thống thủy lực
+hệ thống khí nén
+khuôn ép
+khuôn đúc
+hộp số
+bánh răng
+vòng bi
+khớp nối
+xy lanh
+piston
+máy nén
+máy thủy lực
+công suất điện
+tụ điện
+cuộn cảm
+mạch điện
+mạch in
+nguồn điện
+ắc quy
+tủ điện
+tủ điều khiển
+rơ le
+bộ điều khiển plc
+relay
+đèn led
+chiếu sáng
+hệ thống điện mặt trời
+lưới điện
+trạm biến áp
+đường dây tải điện
+chập điện
+quá tải điện
+nối đất
+hệ thống scada
+màn hình hmi
+hệ thống dcs
+iot công nghiệp
+giám sát từ xa
+lập trình plc
+tối ưu quy trình
+nâng cao năng suất
+an toàn vận hành
+xe con
+xe bán tải
+xe điện
+xe hybrid
+xe xăng
+xe dầu
+hộp số tự động
+hộp số sàn
+ly hợp
+phanh abs
+giảm xóc
+lốp xe
+vành xe
+ắc quy xe
+sạc xe điện
+pin xe điện
+điều hòa ô tô
+túi khí
+camera 360
+bảo dưỡng ô tô
+thay dầu
+thay lốp
+kiểm tra phanh
+phụ tùng ô tô
+phụ kiện ô tô
+nội thất ô tô
+chăm sóc xe
+bằng lái xe
+tai nạn giao thông
+gara ô tô
+máy bay dân dụng
+máy bay quân sự
+máy bay thương mại
+máy bay phản lực
+máy bay cánh quạt
+trực thăng
+sân bay
+cảng hàng không
+đường băng
+đài kiểm soát
+kiểm soát không lưu
+chuyến bay nối chuyến
+giờ bay
+hoãn chuyến
+hủy chuyến
+thủ tục bay
+check in sân bay
+an ninh hàng không
+phi công
+tiếp viên hàng không
+kỹ thuật viên hàng không
+bảo dưỡng máy bay
+tai nạn hàng không
+hàng không vũ trụ
+tàu biển
+tàu chở dầu
+tàu chở khách
+phà biển
+ca nô
+du thuyền
+cảng biển
+bến cảng
+cầu cảng
+luồng lạch
+hải đồ
+định vị vệ tinh
+ra đa hàng hải
+thuyền trưởng
+thuyền viên
+hoa tiêu
+đăng kiểm tàu
+giấy chứng nhận tàu
+an toàn hàng hải
+phao cứu sinh
+áo phao
+chìm tàu
+tai nạn hàng hải
+đóng tàu
+sửa chữa tàu
+vận tải biển
+logistics biển
+vật liệu kim loại
+vật liệu phi kim
+vật liệu polymer
+vật liệu ceramic
+hợp kim
+cao su
+vật liệu nano
+vật liệu thông minh
+vật liệu tiên tiến
+vật liệu xây dựng
+vật liệu cách nhiệt
+vật liệu chống cháy
+vật liệu siêu nhẹ
+vật liệu siêu bền
+vật liệu tái chế
+vật liệu xanh
+thử nghiệm vật liệu
+độ bền vật liệu
+độ cứng
+độ dẻo
+chống oxy hóa
+xử lý nhiệt
+mạ điện
+tuabin gió
+tuabin hơi
+lò hơi
+lò phản ứng
+pin nhiên liệu
+tấm pin
+lưu trữ năng lượng
+trạm sạc
+hiệu suất năng lượng
+kiểm toán năng lượng
+lưới điện thông minh
+đồng hồ điện tử
+quản lý năng lượng
+tàu điện ngầm
+tàu điện
+xe buýt nhanh
+cầu đường
+hầm giao thông
+nút giao thông
+đèn tín hiệu
+biển báo giao thông
+vạch kẻ đường
+camera giao thông
+trạm thu phí
+thu phí không dừng
+hệ thống giao thông thông minh
+điều khiển giao thông
+ùn tắc giao thông
+quy hoạch giao thông
+hạ tầng giao thông
+đường sắt đô thị
+tàu cao tốc
+pin lithium
+aptomat
+contactor
+cruise control
+delay chuyến
+tàu container
+vật liệu composite
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
