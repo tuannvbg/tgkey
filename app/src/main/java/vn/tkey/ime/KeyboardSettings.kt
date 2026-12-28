@@ -85,6 +85,26 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("old_tone", false)
         set(value) = prefs.edit().putBoolean("old_tone", value).apply()
 
+    /** Tu viet hoa chu dau cau. */
+    var autoCapital: Boolean
+        get() = prefs.getBoolean("auto_capital", true)
+        set(value) = prefs.edit().putBoolean("auto_capital", value).apply()
+
+    /** Bam dau cach hai lan ra dau cham va dau cach. */
+    var doubleSpace: Boolean
+        get() = prefs.getBoolean("double_space", true)
+        set(value) = prefs.edit().putBoolean("double_space", value).apply()
+
+    /** O dia chi web, email va tim kiem bat dau bang tieng Anh. */
+    var webEnglish: Boolean
+        get() = prefs.getBoolean("web_english", true)
+        set(value) = prefs.edit().putBoolean("web_english", value).apply()
+
+    /** Tieng click ngan theo moi phim, theo am luong he thong. */
+    var keySound: Boolean
+        get() = prefs.getBoolean("key_sound", true)
+        set(value) = prefs.edit().putBoolean("key_sound", value).apply()
+
     /** Het tu ma khong phai am tiet tieng Viet thi tra lai dung cac phim da go. */
     var restoreInvalid: Boolean
         get() = prefs.getBoolean("restore_invalid", false)

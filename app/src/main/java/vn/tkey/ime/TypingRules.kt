@@ -1,0 +1,24 @@
+package vn.tkey.ime
+
+/**
+ * Small, testable rules shared by the keyboard service.
+ *
+ * Kept free of Android types so the unit tests can run on the JVM.
+ */
+object TypingRules {
+
+    /** True when the next letter should start a new sentence. */
+    fun startsSentence(before: String?): Boolean {
+        val text = before.orEmpty().trimEnd()
+        if (text.isEmpty()) return true
+        return text.last() in ".!?\u2026\n"
+    }
+
+    /** True when this letter must be typed in upper case. */
+    fun capitalize(enabled: Boolean, wordEmpty: Boolean, letter: Char, before: String?): Boolean =
+        enabled && wordEmpty && letter.isLetter() && startsSentence(before)
+
+    /** True when a space press should replace the previous space with ". ". */
+    fun doubleSpacePeriod(enabled: Boolean, wordEmpty: Boolean, key: Char, before: String?): Boolean =
+        enabled && wordEmpty && key == ' ' && before == " "
+}

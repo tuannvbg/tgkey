@@ -469,6 +469,18 @@ class SettingsActivity : Activity() {
             toggleRow("Rung khi bấm phím", "Rung nhẹ mỗi lần chạm phím", settings.vibrate) {
                 settings.vibrate = it
             },
+            toggleRow(getString(R.string.key_sound), getString(R.string.key_sound_tip), settings.keySound) {
+                settings.keySound = it
+            },
+            toggleRow(getString(R.string.autocap), getString(R.string.autocap_tip), settings.autoCapital) {
+                settings.autoCapital = it
+            },
+            toggleRow(getString(R.string.double_space), getString(R.string.double_space_tip), settings.doubleSpace) {
+                settings.doubleSpace = it
+            },
+            toggleRow(getString(R.string.web_english), getString(R.string.web_english_tip), settings.webEnglish) {
+                settings.webEnglish = it
+            },
             toggleRow(getString(R.string.typing_status), getString(R.string.typing_status_tip), settings.typingStatus) {
                 settings.typingStatus = it
             },

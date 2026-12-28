@@ -1,6 +1,8 @@
 package vn.tkey.ime
 
 import android.app.AlertDialog
+import android.media.AudioManager
+import android.media.ToneGenerator
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -35,6 +37,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.view.animation.LinearInterpolator
 import android.view.inputmethod.EditorInfo
+import android.view.inputmethod.InputConnection
 import android.widget.AdapterView
 import android.widget.ArrayAdapter
 import android.widget.Spinner
@@ -82,6 +85,9 @@ class VietnameseImeService : InputMethodService() {
     private var method = Method.TELEX
     private var engine = VietnameseEngine(method)
     private var literal = false
+    /** O web, email hoac dia chi web: bat dau bang tieng Anh. */
+    private var webEnglishNow = false
+    private var clickTone: ToneGenerator? = null
     private var incognito = false
     private var noSuggest = false
     private var excludedNow = false
@@ -157,6 +163,11 @@ class VietnameseImeService : InputMethodService() {
                 InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS,
                 InputType.TYPE_TEXT_VARIATION_URI
             )
+        webEnglishNow = settings.webEnglish && variation in setOf(
+            InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS,
+            InputType.TYPE_TEXT_VARIATION_WEB_EMAIL_ADDRESS,
+            InputType.TYPE_TEXT_VARIATION_URI
+        )
         excludedNow = excludedApps.has(info?.packageName)
         if (excludedNow) literal = true
         incognito = settings.respectIncognito && info != null &&
@@ -182,6 +193,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     override fun onFinishInput() {
+        webEnglishNow = false
         resetWord()
         cursor = null
         super.onFinishInput()
@@ -1471,11 +1483,28 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun tap() {
-        if (!settings.vibrate) return
-        val vibrator = getSystemService(Vibrator::class.java) ?: return
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            vibrator.vibrate(VibrationEffect.createOneShot(12, VibrationEffect.DEFAULT_AMPLITUDE))
+        if (settings.vibrate) {
+            getSystemService(Vibrator::class.java)?.let { vibrator ->
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    vibrator.vibrate(VibrationEffect.createOneShot(12, VibrationEffect.DEFAULT_AMPLITUDE))
+                }
+            }
         }
+        if (settings.keySound) playClick()
+    }
+
+    /** Short click, silent when the phone is on vibrate or silent. */
+    private fun playClick() {
+        val audio = getSystemService(AudioManager::class.java) ?: return
+        if (audio.ringerMode != AudioManager.RINGER_MODE_NORMAL) return
+        val tone = clickTone ?: ToneGenerator(AudioManager.STREAM_SYSTEM, 35).also { clickTone = it }
+        tone.startTone(ToneGenerator.TONE_PROP_BEEP, 18)
+    }
+
+    override fun onDestroy() {
+        clickTone?.release()
+        clickTone = null
+        super.onDestroy()
     }
 
     private fun putLiteral(c: Char) {
@@ -1495,7 +1524,23 @@ class VietnameseImeService : InputMethodService() {
         ic.commitText(c.toString(), 1)
     }
 
-    private fun put(c: Char) {
+    private fun put(c0: Char) {
+        var c = c0
+        val icForRules = currentInputConnection
+        if (icForRules != null && engine.text.isEmpty()) {
+            val before = icForRules.getTextBeforeCursor(2, 0)?.toString()
+            if (TypingRules.doubleSpacePeriod(settings.doubleSpace, true, c, before)) {
+                icForRules.deleteSurroundingText(1, 0)
+                icForRules.commitText(". ", 1)
+                resetWord()
+                lastWord = ""
+                recent.clear()
+                return
+            }
+            if (TypingRules.capitalize(settings.autoCapital, true, c, before)) {
+                c = c.uppercaseChar()
+            }
+        }
         if (toolsInput != null) {
             toolsPut(c)
             return
@@ -1509,7 +1554,7 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val ic = currentInputConnection ?: return
-        if (settings.englishMode) {
+        if (settings.englishMode || (webEnglishNow && c.isLetter())) {
             ic.commitText(c.toString(), 1)
             return
         }
