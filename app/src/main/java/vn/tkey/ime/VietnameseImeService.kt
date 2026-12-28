@@ -1245,7 +1245,7 @@ class VietnameseImeService : InputMethodService() {
     private fun idleCells() {
         if (settings.emojiHints) emojiFor(recent)?.let { addPending(it, KIND_EMOJI) }
         if (settings.phraseHints && recent.isNotEmpty()) {
-            for (rest in Idioms.rest(recent, 2)) {
+            for (rest in Idioms.rest(recent, 2, Idioms.UI_COMMON)) {
                 if (textCount() < 2 && rest !in pending) addPending(rest, KIND_PHRASE)
             }
         }
@@ -1277,17 +1277,16 @@ class VietnameseImeService : InputMethodService() {
             if (word.isEmpty()) {
                 if (!toolCells() && !effectiveEnglish) idleCells()
             } else {
-                val phrase = if (settings.phraseHints) midWordPhrase(word) else null
-                if (phrase != null) {
-                    // Nhu TKey: "co chi" -> o dau hien "chi thi nen" (tu dang go + phan con lai cua cum).
-                    addPending(phrase, KIND_PHRASE_MID)
-                } else {
-                    addPending(word, KIND_WORD)
-                }
-                val suggestions = provider.suggest(word)
-                for (candidate in suggestions) {
-                    if (candidate !in pending && !candidate.equals(word, ignoreCase = true)) {
-                        addPending(candidate, KIND_WORD)
+                // Thu tu uu tien: cum rieng cua nguoi dung, thanh ngu co san, roi moi toi goi y tu dien.
+                val phrases = if (settings.phraseHints) midWordPhrases(word) else emptyList()
+                for (phrase in phrases) addPending(phrase, KIND_PHRASE_MID)
+                if (phrases.isEmpty()) addPending(word, KIND_WORD)
+                if (textCount() < 2) {
+                    for (candidate in provider.suggest(word)) {
+                        if (textCount() >= 2) break
+                        if (candidate !in pending && !candidate.equals(word, ignoreCase = true)) {
+                            addPending(candidate, KIND_WORD)
+                        }
                     }
                 }
                 if (textCount() < 2) {
@@ -1295,7 +1294,7 @@ class VietnameseImeService : InputMethodService() {
                         if (PrefixMatch.matches(it, word) && it !in pending && it != word) addPending(it, KIND_WORD)
                     }
                 }
-                if (phrase != null && textCount() < 2) addPending(word, KIND_WORD)
+                if (phrases.isNotEmpty() && textCount() < 2) addPending(word, KIND_WORD)
                 if (settings.emojiHints) {
                     val emoji = EmojiHints.lookup(word.lowercase())
                     if (emoji != null && drawable(emoji)) addPending(emoji, KIND_EMOJI)
@@ -1307,11 +1306,11 @@ class VietnameseImeService : InputMethodService() {
     }
 
     /** Cum thanh ngu bat dau bang cac tu vua go cong voi tu dang go: tra ve "tu dang go + phan con lai". */
-    private fun midWordPhrase(word: String): String? {
+    private fun midWordPhrases(word: String): List<String> {
         val typed = recent + word.lowercase()
-        val (matched, rests) = Idioms.match(typed, 1)
-        if (matched == 0 || rests.isEmpty()) return null
-        return word + " " + rests[0]
+        val (matched, rests) = Idioms.match(typed, 2, Idioms.UI_COMMON)
+        if (matched == 0) return emptyList()
+        return rests.map { word + " " + it }
     }
 
     private fun textCount(): Int = pendingKind.count { it != KIND_EMOJI }
@@ -1343,7 +1342,10 @@ class VietnameseImeService : InputMethodService() {
             val emojiCell = laban && i == 2
             tv.visibility = if (text.isEmpty()) View.GONE else View.VISIBLE
             tv.textSize = if (emojiCell) 22f else 17f
-            (tv.layoutParams as? LinearLayout.LayoutParams)?.weight = if (emojiCell) 0.5f else 1f
+            // Khong co emoji thi o 2 va 3 gop lai neu tu goi y dai.
+            val noEmoji = laban && pending.getOrNull(2).isNullOrEmpty()
+            val merged = laban && i == 1 && noEmoji && text.length > 14
+            (tv.layoutParams as? LinearLayout.LayoutParams)?.weight = if (emojiCell) 0.5f else if (merged) 2f else 1f
             val kind = pendingKind.getOrNull(i) ?: KIND_WORD
             val shown = if (laban && kind == KIND_PHRASE && recent.isNotEmpty()) recent.last() + " " + text else text
             if (tv.text.toString() != shown) tv.text = shown

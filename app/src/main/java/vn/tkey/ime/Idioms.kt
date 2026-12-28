@@ -72,6 +72,9 @@ object Idioms {
     /** Tu dau cum ma bat dau qua nhieu cum thi qua pho bien de goi y ("mot", "an"), tru khi da go hai tu. */
     const val COMMON_START = 5
 
+    /** Gioi han rong hon cho thanh goi y, vi danh sach da xep cum hay dung truoc. */
+    const val UI_COMMON = 500
+
     fun norm(s: String): String =
         Normalizer.normalize(s, Normalizer.Form.NFC).lowercase().trim().replace(Regex("\\s+"), " ")
 
@@ -100,15 +103,15 @@ object Idioms {
     }
 
     /** Phan con lai cua toi da [limit] cum bat dau bang cac tu vua go (khop dai nhat truoc, toi da 3 tu). */
-    fun rest(typed: List<String>, limit: Int): List<String> = match(typed, limit).second
+    fun rest(typed: List<String>, limit: Int, cap: Int = COMMON_START): List<String> = match(typed, limit, cap).second
 
     /** Nhu [rest], kem so tu da go khop voi cum (0 neu khong co cum nao). */
-    fun match(typed: List<String>, limit: Int): Pair<Int, List<String>> {
+    fun match(typed: List<String>, limit: Int, cap: Int = COMMON_START): Pair<Int, List<String>> {
         for (k in minOf(3, typed.size) downTo 1) {
             val tail = typed.takeLast(k)
             val hits = (user.asSequence() + list.asSequence()).filter { it.size > k && it.subList(0, k) == tail }.toList()
             if (hits.isEmpty()) continue
-            if (k == 1 && hits.size > COMMON_START) return 0 to emptyList()
+            if (k == 1 && hits.size > cap) return 0 to emptyList()
             return k to hits.map { it.drop(k).joinToString(" ") }.distinct().take(limit)
         }
         return 0 to emptyList()

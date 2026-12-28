@@ -1,4 +1,2036 @@
 # thành ngữ, tục ngữ và cụm hay dùng, mỗi dòng một cụm (chữ thường); cụm đứng trước được gợi ý trước
+# cum ghep va cum hay dung (uu tien truoc), roi thanh ngu cu
+chân thành
+chân chính
+chân thật
+chân dài
+chân trời
+chân dung
+chân lý
+chân tình
+chân tay
+chân tâm
+chân không
+chân đất
+chân mây
+chân phương
+chân kính
+tình yêu
+tình cảm
+tình nghĩa
+tình thương
+tình bạn
+tình hình
+tình trạng
+tình nguyện
+tình huống
+tình báo
+yêu thương
+yêu quý
+yêu mến
+yêu đời
+yêu nước
+yêu cầu
+yêu sách
+yêu nhau
+thương yêu
+thương nhớ
+thương mến
+thương hiệu
+thương mại
+thương binh
+thương xá
+thương tích
+nhớ nhung
+nhớ thương
+nhớ mong
+nhớ lại
+nhớ ra
+nhớ đến
+hạnh phúc
+hạnh kiểm
+hạnh ngộ
+may mắn
+may quá
+may rủi
+may mặc
+may sẵn
+bình yên
+bình an
+bình thường
+bình tĩnh
+bình minh
+bình luận
+bình dân
+bình nguyên
+an toàn
+an ninh
+an bình
+an tâm
+an lành
+an ổn
+an khang
+an ủi
+an phận
+hòa bình
+hòa thuận
+hòa hợp
+hòa nhập
+hòa nhã
+hòa đồng
+vui vẻ
+vui tươi
+vui mừng
+vui lòng
+vui đùa
+vui chơi
+vui sướng
+buồn bã
+buồn tẻ
+buồn rầu
+buồn ngủ
+buồn cười
+buồn chán
+buồn phiền
+sợ hãi
+sợ sệt
+sợ chết
+sợ nhát
+sợ rằng
+lo lắng
+lo sợ
+lo âu
+lo toan
+lo liệu
+lo ngại
+lo xa
+sức khỏe
+sức mạnh
+sức lực
+sức ép
+sức chứa
+sức bền
+cảm ơn
+cảm xúc
+cảm giác
+cảm động
+cảm thông
+cảm phục
+cảm mến
+cảm tình
+cảm ứng
+xin lỗi
+xin chào
+xin phép
+xin chúc
+xin mời
+xin hỏi
+xin giúp
+chúc mừng
+chúc tụng
+chúc phúc
+chúc sức khỏe
+chào mừng
+chào hỏi
+chào tạm biệt
+chào buổi sáng
+tạm biệt
+tạm thời
+tạm dừng
+tạm trú
+gặp gỡ
+gặp lại
+gặp mặt
+gặp nhau
+gặp may
+đi học
+đi làm
+đi chơi
+đi ngủ
+đi về
+đi đến
+đi tiếp
+đi qua
+đi lại
+đi bộ
+đi xa
+đi đâu
+học sinh
+học tập
+học hành
+học giỏi
+học bài
+học phí
+học vấn
+học kỳ
+làm việc
+làm ăn
+làm bài
+làm quen
+làm giàu
+làm sao
+làm gì
+làm ơn
+làm chủ
+làm người
+công việc
+công ty
+công an
+công nhân
+công bằng
+công chức
+công lao
+công danh
+công viên
+công trình
+công nghệ
+công thức
+công cộng
+công sở
+việc làm
+việc nhà
+việc gì
+việc riêng
+việc nặng
+việc đầu
+nhà cửa
+nhà máy
+nhà trường
+nhà nước
+nhà hàng
+nhà thơ
+nhà văn
+nhà báo
+nhà tắm
+nhà bếp
+nhà ga
+nhà ở
+nhà khách
+gia đình
+gia đạo
+gia tộc
+gia sản
+gia vị
+gia tài
+gia súc
+ăn cơm
+ăn uống
+ăn chơi
+ăn mặc
+ăn ở
+ăn nói
+ăn năn
+ăn ý
+ăn cắp
+ăn trộm
+uống nước
+uống trà
+uống cà phê
+uống rượu
+uống bia
+uống thuốc
+ngủ ngon
+ngủ nghỉ
+ngủ say
+ngủ gật
+ngủ trưa
+ngủ đông
+nghỉ ngơi
+nghỉ phép
+nghỉ hè
+nghỉ trưa
+nghỉ lễ
+nghỉ việc
+nghỉ hưu
+thời gian
+thời tiết
+thời trang
+thời đại
+thời điểm
+thời cơ
+thời buổi
+hôm nay
+hôm qua
+hôm sau
+hôm nào
+hôm kia
+ngày mai
+ngày mốt
+ngày nay
+ngày xưa
+ngày tháng
+ngày thường
+ngày lễ
+ngày nghỉ
+buổi sáng
+buổi trưa
+buổi chiều
+buổi tối
+buổi học
+buổi họp
+buổi tiệc
+năm nay
+năm ngoái
+năm mới
+năm học
+năm tháng
+năm xưa
+năm sau
+sinh nhật
+sinh viên
+sinh hoạt
+sinh thái
+sinh sống
+sinh ra
+sinh đẻ
+sinh vật
+sinh học
+sinh lý
+việt nam
+việt ngữ
+việt kiều
+việt bắc
+việt sử
+thành phố
+thành công
+thành thật
+thành tâm
+thành viên
+thành tích
+thành đạt
+thành lập
+thành thị
+thành ngữ
+thành quả
+đất nước
+đất đai
+đất liền
+đất đỏ
+đất trời
+đất sét
+đất hiếm
+nước mắt
+nước ngoài
+nước nhà
+nước ngọt
+nước mặn
+nước sôi
+nước uống
+nước hoa
+nước mưa
+nước biển
+nước đá
+nước lèo
+nước cờ
+nước ta
+trời đất
+trời mưa
+trời nắng
+trời xanh
+trời ơi
+trời sinh
+trời đêm
+mưa gió
+mưa rào
+mưa đá
+mưa bão
+mưa phùn
+mưa rơi
+nắng mưa
+nắng nóng
+nắng ấm
+nắng hạ
+nắng gắt
+gió mùa
+gió lạnh
+gió bão
+gió thổi
+gió heo may
+hoa hồng
+hoa sen
+hoa cúc
+hoa mai
+hoa đào
+hoa lan
+hoa quả
+hoa hậu
+hoa mắt
+hoa lá
+hoa tươi
+cây cối
+cây cảnh
+cây xanh
+cây cỏ
+cây cầu
+cây số
+cây bút
+cây thông
+con người
+con gái
+con trai
+con cái
+con mèo
+con chó
+con nít
+con đường
+con số
+con mắt
+con tim
+con nhà
+người yêu
+người ta
+người lớn
+người thân
+người ngoài
+người nhà
+người dân
+người lạ
+người già
+người bệnh
+người đẹp
+người tốt
+bạn bè
+bạn thân
+bạn gái
+bạn trai
+bạn học
+bạn đời
+bạn đọc
+bạn hữu
+bạn tình
+anh em
+anh hùng
+anh chị
+anh trai
+anh ấy
+anh yêu
+anh đào
+anh minh
+em gái
+em bé
+em yêu
+em trai
+em ơi
+em cưng
+chị em
+chị gái
+chị dâu
+chị hai
+chị ấy
+mẹ con
+mẹ kế
+mẹ ơi
+mẹ chồng
+mẹ nuôi
+mẹ yêu
+bố mẹ
+bố con
+bố ơi
+bố vợ
+ông bà
+ông nội
+ông ngoại
+ông trời
+ông già
+ông chủ
+ông tổ
+ông bố
+cô giáo
+cô gái
+cô đơn
+cô độc
+cô bé
+cô dâu
+cô ấy
+thầy giáo
+thầy cô
+thầy trò
+thầy thuốc
+thầy bói
+thầy cúng
+trường học
+trường hợp
+trường tồn
+trường thành
+trường sinh
+trường đại học
+trường mầm non
+trường hạng
+đại học
+đại gia
+đại sứ
+đại diện
+đại dương
+đại hội
+đại lộ
+đại bàng
+đại ca
+đại loại
+tiếng việt
+tiếng anh
+tiếng nói
+tiếng động
+tiếng tăm
+tiếng cười
+tiếng lòng
+tiếng ồn
+tiếng mẹ đẻ
+sách vở
+sách giáo khoa
+sách báo
+sách lược
+sách nhiễu
+báo cáo
+báo chí
+báo đài
+báo thức
+báo hiệu
+báo động
+báo giá
+tin tức
+tin tưởng
+tin nhắn
+tin cậy
+tin vui
+tin đồn
+tin học
+tin dùng
+tin buồn
+điện thoại
+điện ảnh
+điện tử
+điện máy
+điện lực
+điện thư
+điện năng
+điện biên
+máy tính
+máy bay
+máy ảnh
+máy móc
+máy giặt
+máy lạnh
+máy in
+máy chủ
+máy quay
+máy bộ
+xe máy
+xe đạp
+xe hơi
+xe buýt
+xe ôm
+xe tải
+xe cộ
+xe lửa
+xe khách
+đường phố
+đường đi
+đường bộ
+đường sắt
+đường cái
+đường dài
+đường ống
+đường hầm
+đường dây
+phố phường
+phố xá
+phố cổ
+phố núi
+phố đi bộ
+tiền bạc
+tiền lương
+tiền vàng
+tiền mặt
+tiền tệ
+tiền đồ
+tiền sử
+tiền thưởng
+giá cả
+giá trị
+giá đình
+giá sách
+giá thành
+giá vàng
+giá rẻ
+mua bán
+mua sắm
+mua chuộc
+mua vui
+mua sỉ
+mua lẻ
+bán hàng
+bán kính
+bán đảo
+bán lẻ
+bán buôn
+bán nước
+bán mạng
+bán dạo
+hàng ngày
+hàng hóa
+hàng xóm
+hàng quán
+hàng không
+hàng rào
+hàng loạt
+hàng xách
+hàng hải
+hàng lang
+thị trường
+thị xã
+thị trấn
+thị giác
+thị thực
+thị phi
+sản phẩm
+sản xuất
+sản lượng
+sản nghiệp
+sản khoa
+kinh tế
+kinh doanh
+kinh nghiệm
+kinh thành
+kinh đô
+kinh nguyệt
+xã hội
+xã giao
+xã luận
+chính phủ
+chính trị
+chính xác
+chính thức
+chính sách
+chính quyền
+chính đáng
+chính tả
+chính nghĩa
+chính trực
+pháp luật
+pháp lý
+pháp chế
+pháp y
+pháp sư
+pháp định
+pháp đình
+quốc gia
+quốc tế
+quốc ca
+quốc hội
+quốc kỳ
+quốc phòng
+quốc tịch
+quốc doanh
+quốc khánh
+dân tộc
+dân chủ
+dân số
+dân gian
+dân sinh
+dân cư
+dân quân
+dân chúng
+dân ca
+dân tình
+khoa học
+khoa cử
+khoa bảng
+khoa trương
+kỹ thuật
+kỹ năng
+kỹ sư
+kỹ lưỡng
+kỹ càng
+suy nghĩ
+suy tư
+suy diễn
+suy yếu
+suy thoái
+nghĩ ngợi
+nghĩ bụng
+nghĩ lại
+nghĩ kỹ
+hiểu biết
+hiểu rõ
+hiểu lầm
+hiểu ý
+hiểu nhầm
+biết ơn
+biết điều
+biết rõ
+biết tay
+biết thân
+biết nhau
+thích hợp
+thích thú
+thích nghi
+thích ứng
+muốn ăn
+muốn đi
+muốn gặp
+muốn nói
+muốn biết
+muốn khóc
+cần thiết
+cần thơ
+cần cù
+cần câu
+cần trục
+cần gấp
+cần mẫn
+không gian
+không khí
+không bao giờ
+không thể
+không phải
+không những
+không biết
+không sao
+không có gì
+không quân
+không cần
+được rồi
+được không
+được việc
+được mùa
+được lòng
+được ăn cả
+được chưa
+bao giờ
+bao nhiêu
+bao lâu
+bao quát
+bao gồm
+bao bì
+bao che
+tại sao
+tại chỗ
+tại vì
+tại gia
+tại ngũ
+vì sao
+vì thế
+vì vậy
+vì sự
+vì nể
+vì tình
+vì lẽ
+nếu như
+nếu không
+nếu vậy
+nếu có
+bởi vì
+bởi thế
+bởi vậy
+tuy nhiên
+tuy vậy
+tuy rằng
+mặc dù
+mặc kệ
+mặc định
+mặc áo
+mặc nhiên
+mặc cả
+thế nào
+thế giới
+thế hệ
+thế thì
+thế mạnh
+thế nhân
+thế kỷ
+thế vận hội
+thế giá
+như thế nào
+như vậy
+như thường
+như ý
+như là
+như cũ
+như một
+như thế
+cùng nhau
+cùng lúc
+cùng với
+cùng cực
+cùng đường
+cùng hưởng
+rất nhiều
+rất tốt
+rất vui
+rất hay
+rất đẹp
+rất cảm ơn
+rất tiếc
+quá khứ
+quá trình
+quá đáng
+quá tải
+quá mức
+quá độ
+quá lời
+quá giang
+tốt bụng
+tốt đẹp
+tốt nghiệp
+tốt lành
+tốt hơn
+đẹp trai
+đẹp gái
+đẹp đẽ
+đẹp mắt
+đẹp lòng
+đẹp lão
+xinh xắn
+xinh đẹp
+xinh tươi
+xinh gái
+thông minh
+thông tin
+thông báo
+thông thường
+thông cảm
+thông suốt
+thông thạo
+thông dịch
+tập trung
+tập thể
+tập hợp
+tập đoàn
+tập quán
+tập luyện
+phát triển
+phát hiện
+phát biểu
+phát minh
+phát sinh
+phát hành
+phát ngôn
+phát tài
+phát âm
+phát thanh
+thực hiện
+thực tế
+thực phẩm
+thực tập
+thực sự
+thực thi
+thực hành
+thực đơn
+quản lý
+quản trị
+quản gia
+quản giáo
+quản đốc
+dự án
+dự định
+dự báo
+dự kiến
+dự tính
+dự thi
+dự bị
+kế hoạch
+kế toán
+kế tiếp
+kế thừa
+hoạt động
+hoạt hình
+hoạt bát
+hoạt náo
+vận động
+vận chuyển
+vận hành
+vận mệnh
+vận tải
+vận may
+vận đơn
+thể thao
+thể dục
+thể hiện
+thể loại
+thể lực
+thể tích
+thể chất
+âm nhạc
+âm thanh
+âm lịch
+âm dương
+âm mưu
+âm thầm
+âm u
+phim ảnh
+phim truyện
+phim trường
+phim hoạt hình
+ca sĩ
+ca nhạc
+ca dao
+ca khúc
+ca từ
+hát hay
+hát ru
+hát bội
+hát xẩm
+múa hát
+múa rối
+múa lân
+múa may
+vẽ tranh
+vẽ vời
+vẽ chuyện
+vẽ đẹp
+đọc sách
+đọc báo
+đọc hiểu
+đọc thầm
+đọc truyện
+đọc lại
+đọc giả
+viết văn
+viết thư
+viết tay
+viết lách
+viết chữ
+viết báo
+viết tắt
+nói chuyện
+nói dối
+nói thật
+nói năng
+nói nhỏ
+nói to
+nói lái
+nói phét
+nói chung
+nói láo
+nói thẳng
+nghe nhạc
+nghe nói
+nghe lời
+nghe thấy
+nghe lén
+nghe ngóng
+nghe đài
+xem phim
+xem bói
+xem mặt
+xem tướng
+xem xét
+xem lại
+xem thường
+xem bóng đá
+xem trộm
+nhìn thấy
+nhìn nhận
+nhìn lại
+nhìn xa
+nhìn lên
+thấy rằng
+thấy mệt
+thấy lạ
+thấy nhớ
+thấy ngon
+thấy mà
+tìm kiếm
+tìm hiểu
+tìm việc
+tìm lại
+tìm đường
+giúp đỡ
+giúp ích
+giúp sức
+giúp việc
+cho phép
+cho biết
+cho mượn
+cho vay
+cho nên
+cho rằng
+cho dù
+cho mình
+cho tôi
+cho hỏi
+gửi lời
+gửi thư
+gửi tiền
+gửi xe
+gửi gắm
+gửi lại
+gửi hàng
+nhận được
+nhận xét
+nhận ra
+nhận lời
+nhận thưởng
+nhận diện
+nhận thức
+nhận định
+nhận lấy
+trả lời
+trả lại
+trả tiền
+trả giá
+trả nợ
+trả bài
+trả góp
+mở cửa
+mở đầu
+mở rộng
+mở bài
+mở lòng
+mở đường
+mở ra
+đóng cửa
+đóng góp
+đóng gói
+đóng vai
+đóng phim
+đóng thuế
+đóng dấu
+đóng đinh
+đặt tên
+đặt hàng
+đặt câu hỏi
+đặt chỗ
+đặt cược
+đặt vé
+đặt trước
+đặt lịch
+bắt đầu
+bắt buộc
+bắt tay
+bắt chước
+bắt gặp
+bắt nạt
+bắt cóc
+lấy chồng
+lấy vợ
+lấy làm
+lấy lòng
+lấy cớ
+lấy được
+lấy lại
+giữ gìn
+giữ lời
+giữ chỗ
+giữ chân
+giữ bình tĩnh
+giữ gìn sức khỏe
+cố gắng
+cố định
+cố vấn
+cố tình
+cố ý
+cố đô
+cố nhân
+cố hương
+ngon lành
+ngon miệng
+ngon giấc
+ngon mắt
+ngon cơm
+lạnh lùng
+lạnh lẽo
+lạnh nhạt
+lạnh người
+lạnh buốt
+lạnh tanh
+lạnh toát
+nóng bức
+nóng nảy
+nóng vội
+nóng lòng
+nóng giận
+nóng ruột
+nóng bỏng
+đau đầu
+đau bụng
+đau khổ
+đau lòng
+đau thương
+đau răng
+đau mắt
+đau ốm
+đau lưng
+bệnh viện
+bệnh nhân
+bệnh tật
+bệnh án
+bệnh lý
+thuốc men
+thuốc lá
+thuốc bổ
+thuốc ho
+thuốc tây
+thuốc nam
+thuốc độc
+thuốc súng
+bác sĩ
+bác học
+bác ái
+bác bỏ
+bác cổ
+khám bệnh
+khám phá
+khám xét
+khám nghiệm
+chữa bệnh
+chữa trị
+chữa lành
+chữa cháy
+chữa lại
+tai nạn
+tai họa
+tai nghe
+tai biến
+tai mắt
+tai hại
+xuân hạ
+xuân thu
+xuân đông
+xuân sang
+xuân phân
+xuân tình
+xuân về
+xuân xanh
+xuân mới
+tết nguyên đán
+tết đến
+tết nhất
+tết trung thu
+tết âm lịch
+trung thu
+trung thực
+trung thành
+trung tâm
+trung bình
+trung quốc
+trung học
+trung niên
+trung ương
+trung cấp
+thu nhập
+thu thập
+thu hoạch
+thu âm
+thu hồi
+thu phí
+thu gọn
+thu xếp
+thu ngân
+đông dương
+đông đảo
+đông đúc
+đông y
+đông sang
+đông chí
+đông nam
+nam bắc
+nam giới
+nam nữ
+nam tính
+nam cực
+nam tiến
+nam thanh
+bắc kinh
+bắc cực
+bắc bộ
+bắc giang
+bắc ninh
+bắc thang
+tay chân
+tay nghề
+tay nải
+tay áo
+tay lái
+tay cầm
+tay trắng
+tay ba
+mắt kính
+mắt xích
+mắt thấy
+mắt nhìn
+mắt mũi
+mắt tai
+tim mạch
+tim đen
+tim gan
+tim phổi
+tim đập
+đầu tiên
+đầu tư
+đầu tóc
+đầu óc
+đầu đuôi
+đầu gối
+đầu ngón
+đầu mối
+đầu năm
+đầu tháng
+lòng tốt
+lòng thương
+lòng biết ơn
+lòng hiếu thảo
+lòng tin
+lòng tự trọng
+lòng yêu nước
+trái tim
+trái đất
+trái đào
+trái cây
+trái lại
+trái ngược
+trái tai
+trái ngang
+phải lòng
+phải chăng
+phải quấy
+phải đạo
+phải cái
+phúc lợi
+phúc đức
+phúc hậu
+phúc âm
+phúc đáp
+vàng bạc
+vàng ròng
+vàng mười
+vàng son
+vàng đen
+vàng ngọc
+ngọc ngà
+ngọc trai
+ngọc bích
+ngọc lan
+ngọc hoàng
+ngọc trinh
+bạc tình
+bạc nghĩa
+bạc phận
+bạc đãi
+bạc mệnh
+bạc hà
+bạc hạnh
+tâm sự
+tâm hồn
+tâm lý
+tâm trạng
+tâm tình
+tâm huyết
+tâm đắc
+tâm thành
+tâm tư
+trí tuệ
+trí nhớ
+trí óc
+trí thức
+trí não
+hy vọng
+hy sinh
+mong muốn
+mong đợi
+mong ước
+mong nhớ
+mong chờ
+ước mơ
+ước muốn
+ước nguyện
+ước tính
+ước lượng
+ước mong
+cười tươi
+cười nụ
+cười mỉm
+cười nhạt
+cười khẩy
+cười ngất
+cười đùa
+cười lớn
+khóc lóc
+khóc thầm
+khóc nức nở
+khóc ròng
+khóc than
+khóc thét
+giận dữ
+giận dỗi
+giận hờn
+giận lẫy
+ghét bỏ
+ghét nhau
+nhẹ nhàng
+nhẹ nhõm
+nhẹ dạ
+nhẹ tênh
+nặng nề
+nặng lời
+nặng tình
+nặng lòng
+nặng tay
+nặng mùi
+mạnh mẽ
+mạnh khỏe
+mạnh dạn
+mạnh tay
+mạnh bạo
+mạnh giỏi
+yếu đuối
+yếu ớt
+yếu kém
+yếu tố
+yếu điểm
+yếu thế
+yếu lược
+cao ráo
+cao thượng
+cao cả
+cao siêu
+cao nguyên
+cao độ
+cao kiến
+cao tầng
+cao thủ
+cao đẳng
+thấp bé
+thấp thỏm
+thấp kém
+thấp tầng
+thấp thoáng
+rộng rãi
+rộng lượng
+rộng mở
+rộng lớn
+rộng bao la
+nhỏ nhắn
+nhỏ nhẹ
+nhỏ bé
+nhỏ con
+nhỏ mọn
+nhỏ to
+lớn lao
+lớn mạnh
+lớn tuổi
+lớn khôn
+lớn dần
+lớn lên
+lớn nhất
+xa xôi
+xa lạ
+xa cách
+xa vời
+xa hoa
+xa lánh
+xa gần
+gần gũi
+gần xa
+gần như
+gần đây
+gần nhà
+gần kề
+sáng tạo
+sáng suốt
+sáng ngời
+sáng sủa
+sáng dạ
+sáng nay
+sáng mai
+sáng tác
+tối nay
+tối qua
+tối hôm
+tối tân
+tối thiểu
+tối đa
+tối ưu
+tối giản
+sớm mai
+sớm tối
+sớm hôm
+sớm muộn
+sớm khuya
+sớm chiều
+khuya khoắt
+khuya sớm
+khuya nay
+khuya lắm
+đêm khuya
+đêm tối
+đêm hôm
+đêm ngày
+đêm trăng
+đêm qua
+đêm nay
+trăng sao
+trăng tròn
+trăng non
+trăng rằm
+trăng mật
+trăng hoa
+sao chổi
+sao mai
+sao kim
+sao thủy
+sao vậy
+sao nữa
+sông núi
+sông nước
+sông ngòi
+sông suối
+sông biển
+sông hồ
+sông dài
+sông sâu
+núi non
+núi rừng
+núi đồi
+núi lửa
+núi cao
+núi đá
+biển cả
+biển đông
+biển khơi
+biển xanh
+biển sâu
+biển người
+biển bạc
+rừng núi
+rừng vàng
+rừng già
+rừng xanh
+rừng cây
+rừng rậm
+rừng thẳm
+quê hương
+quê nhà
+quê mùa
+quê quán
+quê cha đất tổ
+tổ quốc
+tổ tiên
+tổ ấm
+tổ chức
+tổ hợp
+tổ tông
+tổ sư
+thủ đô
+thủ tướng
+thủ tục
+thủ công
+thủ lĩnh
+thủ khoa
+thủ quỹ
+thủ thư
+thủ đoạn
+hà nội
+hà nam
+hà giang
+hà tĩnh
+hà tây
+hà đông
+sài gòn
+đà nẵng
+đà lạt
+đà điểm
+hải phòng
+hải dương
+hải quân
+hải sản
+hải cảng
+hải đảo
+hải âu
+quảng ninh
+quảng bình
+quảng nam
+quảng trị
+quảng ngãi
+quảng cáo
+quảng trường
+nghệ an
+nghệ sĩ
+nghệ thuật
+nghệ nhân
+thanh hóa
+thanh niên
+thanh xuân
+thanh tra
+thanh lịch
+thanh bình
+thanh thiếu niên
+thanh toán
+thanh nhã
+thanh tịnh
+cảm ơn nhiều
+cảm ơn bạn
+cảm ơn anh
+cảm ơn chị
+cảm ơn cô
+cảm ơn chú
+xin chào cô
+xin chào thầy
+chúc mừng sinh nhật
+chúc mừng bạn
+chúc mừng anh
+chúc mừng chị
+chúc mừng em
+sinh nhật hạnh phúc
+sinh nhật lần thứ
+sinh nhật bạn
+sinh nhật mẹ
+năm mới hạnh phúc
+năm mới an khang
+năm mới thịnh vượng
+năm mới bình an
+tạm biệt bạn
+tạm biệt nhé
+tạm biệt các bạn
+tạm biệt hẹn gặp lại
+hẹn gặp lại
+hẹn hò
+hẹn giờ
+hẹn ước
+hẹn mai
+không sao đâu
+không sao cả
+không sao hết
+không sao đâu nhé
+không có chi
+không có ai
+không có thể
+không có phải
+không có thời gian
+không có tiền
+không có việc gì
+không biết làm sao
+không biết nói gì
+không biết phải làm gì
+không biết ai
+không biết nữa
+không biết đâu
+không biết chừng nào
+bao nhiêu tiền
+bao nhiêu tuổi
+bao nhiêu người
+bao nhiêu lâu
+bao nhiêu cân
+bao nhiêu ký
+bao nhiêu mét
+làm gì vậy
+làm gì đó
+làm gì thế
+làm gì đấy
+làm gì ở đó
+ở đâu vậy
+ở đâu thế
+ở đâu đó
+ở đâu đấy
+ở đâu ra
+ở đâu về
+tại sao lại
+tại sao vậy
+tại sao thế
+tại sao không
+tại sao thế nào
+thế nào vậy
+thế nào rồi
+thế nào nhỉ
+thế nào cũng được
+thế nào thì tốt
+như thế này
+như thế vậy
+như thế thì
+như thế nào cũng được
+có thể nào
+có thể được
+có thể là
+có thể không
+có thể nói
+có thể hiểu
+có lẽ là
+có lẽ nào
+có lẽ không
+có lẽ vậy
+có lẽ sẽ
+có ai không
+có ai đó
+có ai ở đó
+có ai ở nhà
+có ai biết
+có ai nhớ
+có gì không
+có gì vui
+có gì lạ
+có gì mới
+có gì đâu
+có gì quan trọng
+có phải không
+có phải vậy
+có phải thế
+có phải là
+có phải rằng
+mọi người
+mọi việc
+mọi thứ
+mọi nơi
+mọi lúc
+mọi khi
+mọi chuyện
+mọi cách
+tất cả
+tất nhiên
+tất yếu
+tất bật
+tất tay
+tất tần tật
+cả nhà
+cả ngày
+cả đời
+cả thế giới
+cả đêm
+cả năm
+cả lớp
+cả nước
+mỗi ngày
+mỗi người
+mỗi lần
+mỗi năm
+mỗi tháng
+mỗi sáng
+mỗi tuần
+mỗi khi
+mỗi buổi
+mỗi một
+mới nhất
+mới đây
+mới rồi
+mới mẻ
+mới toanh
+mới lạ
+mới cưới
+cũ kỹ
+cũ rích
+cũ xì
+cũ càng
+cũ người
+cũ nghĩa
+trước đây
+trước kia
+trước khi
+trước tiên
+trước mắt
+trước hết
+trước sau
+trước đó
+trước giờ
+trước sau như một
+sau này
+sau đó
+sau cùng
+sau khi
+sau lưng
+sau đây
+sau hết
+sau nữa
+bây giờ là
+bây giờ thì
+bây giờ đang
+bây giờ còn
+bây giờ mới
+bây giờ vẫn
+bây giờ đã
+lúc nào
+lúc này
+lúc đó
+lúc trước
+lúc sau
+lúc nãy
+lúc ấy
+lúc nhỏ
+lúc đầu
+lúc cuối
+lúc nào cũng
+khi nào
+khi nãy
+khi đó
+khi đã
+khi còn
+khi mà
+khi nhỏ
+khi rảnh
+khi cần
+khi đi
+khi về
+nhiều lắm
+nhiều hơn
+nhiều người
+nhiều khi
+nhiều chuyện
+nhiều thứ
+nhiều nơi
+nhiều năm
+ít nhất
+ít ỏi
+ít người
+ít nhiều
+ít khi
+ít lời
+ít ai
+ít hơn
+đủ loại
+đủ thứ
+đủ kiểu
+đủ điều
+đủ sức
+đủ dùng
+đủ ăn
+đủ mặc
+đủ chỗ
+tất cả mọi người
+tất cả các bạn
+tất cả chúng ta
+tất cả mọi thứ
+tất cả đều
+tất cả những gì
+chúng ta
+chúng tôi
+chúng mình
+chúng em
+chúng nó
+chúng sinh
+chúng tộc
+chúng nhân
+chúng khẩu
+các bạn
+các anh
+các chị
+các em
+các cháu
+các cô
+các chú
+các bác
+các thầy
+các nước
+những người
+những gì
+những ai
+những điều
+những lúc
+những ngày
+những năm
+những thứ
+những ngày tháng
+những tháng ngày
+một lần
+một mình
+một chút
+một ít
+một số
+một nửa
+một cách
+một ngày
+một khi
+một hôm
+một thời
+một đời
+một người
+hai mươi
+hai người
+hai bên
+hai lần
+hai tay
+hai chân
+hai mặt
+ba mẹ
+ba má
+ba người
+ba mươi
+ba đào
+ba lần
+ba hoa
+ba tháng
+ba ngày
+bốn phương
+bốn mùa
+bốn bể
+bốn bề
+bốn mươi
+bốn người
+mười phần
+mười hai
+mười lăm
+mười mấy
+mười năm
+mười tám
+mười ngàn
+trăm năm
+trăm họ
+trăm nghìn
+trăm ngàn
+trăm tuổi
+trăm phần trăm
+nghìn năm
+nghìn lần
+nghìn thu
+nghìn trùng
+nghìn vàng
+triệu phú
+triệu năm
+triệu đô
+triệu người
+triệu lần
+sức khỏe là nhất
+an khang thịnh vượng
+phát tài phát lộc
+tiền vào như nước
+mã đáo thành công
+sống lâu trăm tuổi
+cung chúc tân xuân
+chúc một ngày tốt lành
+chúc thành công
+chúc bạn luôn vui vẻ
+chúc bạn hạnh phúc
+cảm ơn bạn nhiều
+cảm ơn anh chị
+xin lỗi bạn
+xin lỗi vì đã làm phiền
+xin lỗi đã để bạn đợi
+không có gì đâu
+không thành vấn đề
+đừng lo lắng
+đừng buồn nữa
+đừng quên nhé
+đừng bỏ cuộc
+đừng sợ hãi
+hẹn gặp lại bạn
+hẹn gặp bạn sau
+hẹn gặp lại các bạn
+hẹn gặp lại vào ngày mai
+mình đang trên đường đến
+mình sẽ đến ngay
+mình sẽ gọi lại sau
+mình đang bận một chút
+bạn đang ở đâu vậy
+bạn khỏe không
+bạn ăn cơm chưa
+bạn đã ăn tối chưa
+bạn có rảnh không
+bạn có khỏe không
+bạn đang làm gì thế
+anh có khỏe không
+anh nhớ em nhiều
+em yêu anh nhiều lắm
+yêu em mãi mãi
+yêu nhau trọn đời
+yêu nhau lắm cắn nhau đau
+tình sâu nghĩa nặng
+tình anh em
+tình bạn bền lâu
+bạn thân nhất
+bạn tốt nhất
+bạn cùng lớp
+bạn cùng phòng
+bạn cùng bàn
+bạn đồng hành
+gia đình hạnh phúc
+gia đình là nhất
+gia đình nhỏ
+gia đình nhỏ hạnh phúc
+nhà cửa gọn gàng
+nhà tôi ở gần đây
+nhà xuất bản
+nhà hát lớn
+công việc thuận lợi
+công việc bận rộn
+công việc ổn định
+công việc hằng ngày
+công ty cổ phần
+công ty trách nhiệm hữu hạn
+công an thành phố
+công an xã
+công nghệ thông tin
+công nghệ cao
+công nghiệp hóa hiện đại hóa
+học sinh giỏi
+học sinh tiểu học
+học sinh trung học
+học sinh giỏi quốc gia
+học hỏi kinh nghiệm
+học tập và làm theo
+học tập tốt lao động tốt
+thầy cô giáo
+thầy cô kính yêu
+ăn mày đòi xôi gấc
+ăn cơm nhà vác tù và hàng tổng
+ăn không nên đọi nói không nên lời
+ăn trông nồi ngồi trông hướng
+ăn xổi ở thì
+ăn bớt ăn xén
+ăn nói có duyên
+ăn nói hồ đồ
+ăn nói lung tung
+ăn nói cẩn thận
+uống nước ngọt
+uống thuốc đúng giờ
+uống nhiều nước
+đi xa về gần
+đi làm về muộn
+đi học về
+đi chợ
+đi du lịch
+đi dạo phố
+đi ngủ sớm
+đi ngủ đi
+đi đâu đấy
+đi đâu thế
+đi chơi vui vẻ
+về nhà an toàn
+về quê ăn tết
+về nhà thôi
+về sớm nhé
+mưa to quá
+mưa lớn bất chợt
+mưa rào mùa hạ
+mưa phùn gió bấc
+mưa dầm thấm đất
+mưa thuận gió hòa quốc thái dân an
+nắng nóng gay gắt
+nắng mưa thất thường
+trời lạnh
+trời nóng
+trời đẹp quá
+trời đất ơi
+trời cao đất rộng
+trời long đất lở
+thời tiết hôm nay
+thời tiết hôm nay thế nào
+thời gian trôi qua
+thời gian là vàng
+thời gian không chờ đợi ai
+thời gian là tiền bạc
+thời gian rảnh
+thời gian làm việc
+thời gian biểu
+thời điểm hiện tại
+thời điểm thích hợp
+chúc buổi sáng tốt lành
+chào buổi chiều
+chào buổi tối
+chào mọi người
+chào các bạn
+chào mừng bạn đến với
+chào mừng quý khách
+chào mừng ngày quốc tế phụ nữ
+chào mừng năm học mới
+một ngày tốt lành
+một ngày mới vui vẻ
+một ngày mới tràn đầy năng lượng
+một nụ cười bằng mười thang thuốc bổ
+một chút nữa thôi
+một lúc nữa
+một mình em
+một mình anh
+một lời khó nói hết
+một đời một kiếp
+trăm năm trong cõi người ta
+trăm sự nhờ cả vào
+nghìn lần cảm ơn
+nghìn năm văn hiến
+tất cả đều ổn
+tất cả vì học sinh thân yêu
+tất cả vì nhân dân
+cả nhà thương nhau
+cả nhà yêu nhau
+cả nhà bình an
+cả nhà ăn cơm
+cả đời này
+cả ngày hôm nay
+cả tuần nay
+cả năm nay
+cả đời bên nhau
+đẹp quá
+đẹp lắm
+đẹp như tranh
+đẹp như hoa
+đẹp trời
+xinh như mộng
+dễ thương quá
+dễ thương lắm
+dễ thương ghê
+dễ như ăn bánh
+dễ như trở bàn tay
+khó khăn vất vả
+khó khăn trước mắt
+khó như lên trời
+khó mà quên
+khó có thể tin được
+khó nói quá
+khó quá đi
+cố lên
+cố lên nhé
+cố gắng nhé
+cố gắng lên nào
+cố gắng hết mình
+cố gắng học tập
+cố gắng làm việc
+nhanh lên
+nhanh lên nào
+nhanh lên nhé
+nhanh chóng
+nhanh như gió
+chậm lại
+chậm một chút
+chậm trễ
+chậm hiểu
+chờ một chút
+chờ một lát
+chờ mình với
+chờ mình nhé
+chờ đợi
+chờ ai
+chờ đợi là hạnh phúc
+có phúc có phần
+có tiền mua tiên cũng được
+có làm thì mới có ăn
+có duyên có nợ
+có thể làm
+có thể giúp
+có vẻ như
+có vẻ như vậy
+có vẻ ổn
+có nhớ không
+có nhớ anh không
+có nhớ em không
+có yêu anh không
+có yêu em không
+không bao giờ quên
+không bao giờ bỏ cuộc
+không bao giờ từ bỏ
+không bao giờ muộn
+không có gì là không thể
+không có gì quý hơn độc lập tự do
+không có thì giờ
+không có việc làm
+không có chuyện gì
+không có ai biết
+không thể nào
+không thể tin được
+không thể quên
+không thể nói
+không thể làm
+không thể chịu nổi
+không biết ở đâu
+không biết bao nhiêu
+không biết bao giờ
+không cần thiết
+không cần phải
+không cần lo
+không cần đâu
+không cần cảm ơn
+không sao đâu mà
+không sao nhé
+không sao nữa
+không nên bỏ cuộc
+không nên quên
+không nên vội
+không nên thức khuya
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
