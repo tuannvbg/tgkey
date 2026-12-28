@@ -287,7 +287,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.statusMode}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -1014,6 +1014,7 @@ class VietnameseImeService : InputMethodService() {
         view.text = statusText()
         view.visibility = View.VISIBLE
         ui.removeCallbacks(hideStatus)
+        if (settings.statusMode == 0) return
         ui.postDelayed(hideStatus, 2500)
     }
 

@@ -485,6 +485,20 @@ class SettingsActivity : Activity() {
                 settings.typingStatus = it
             },
             row(
+                "Cách hiện dòng báo kiểu gõ",
+                "Default: luôn hiện để biết đang dùng kiểu gõ nào. TGKey: chỉ hiện ít giây khi mở bàn phím hoặc đổi kiểu gõ.",
+                linkText(if (settings.statusMode == 0) "Default" else "TGKey")
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle("Cách hiện dòng báo kiểu gõ")
+                    .setSingleChoiceItems(arrayOf("Default (luôn hiển thị)", "TGKey (hiện ít giây)"), settings.statusMode) { d, which ->
+                        settings.statusMode = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(
                 getString(R.string.style_lang_title),
                 null,
                 linkText(getString(if (settings.pickSwitchesToVi) R.string.style_lang_vi else R.string.style_lang_keep))

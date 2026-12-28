@@ -167,6 +167,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getInt("suggest_style", 0).coerceIn(0, 2)
         set(value) = prefs.edit().putInt("suggest_style", value.coerceIn(0, 2)).apply()
 
+    /** Dong bao kieu go: 0 Default (luon hien), 1 TGKey (hien it giay). */
+    var statusMode: Int
+        get() = prefs.getInt("status_mode", 0).coerceIn(0, 1)
+        set(value) = prefs.edit().putInt("status_mode", value.coerceIn(0, 1)).apply()
+
     companion object {
         const val FILE = "tkey_settings"
         const val KEY_METHOD = "method"
