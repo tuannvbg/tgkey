@@ -27288,6 +27288,187 @@ xét nghiệm lậu
 xét nghiệm đột biến gen
 xét nghiệm thai nhi
 xét nghiệm máu gót chân
+# cum du lich khach san am thuc
+xin visa
+gia hạn visa
+miễn visa
+visa điện tử
+bảo hiểm du lịch quốc tế
+thẻ sim du lịch
+wifi du lịch
+thuê villa nguyên căn
+thuê căn hộ ngắn ngày
+đặt vé máy bay giá rẻ
+săn vé máy bay giá rẻ
+vé máy bay khứ hồi
+vé máy bay một chiều
+hạng phổ thông
+hạng thương gia
+phòng chờ sân bay
+mất hành lý
+thất lạc hành lý
+trễ chuyến bay
+hủy chuyến bay
+đổi chuyến bay
+hoàn vé máy bay
+nối chuyến
+quá cảnh sân bay
+lịch trình du lịch
+lịch trình ba ngày hai đêm
+lịch trình bốn ngày ba đêm
+lịch trình năm ngày bốn đêm
+kinh nghiệm du lịch
+cẩm nang du lịch
+bản đồ ẩm thực
+điểm check in
+điểm tham quan
+điểm đến nổi tiếng
+điểm đến mới nổi
+điểm đến an toàn
+điểm đến hấp dẫn
+địa điểm ăn uống
+địa điểm vui chơi
+địa điểm chụp ảnh
+mùa du lịch
+mùa cao điểm
+mùa thấp điểm
+trái mùa du lịch
+giá phòng cao điểm
+giá phòng thấp điểm
+giá phòng cuối tuần
+giá phòng ngày thường
+giá phòng ngày lễ
+ưu đãi đặt sớm
+ưu đãi đặt phòng
+ưu đãi tour
+voucher khách sạn
+voucher nhà hàng
+voucher du lịch
+combo nghỉ dưỡng
+combo vé và khách sạn
+khách sạn capsule
+khách sạn con nhộng
+khách sạn gần ga tàu
+khách sạn gần chợ đêm
+khách sạn có hồ bơi
+khách sạn có bếp
+khách sạn có bồn tắm
+khách sạn có ban công
+khách sạn có view đẹp
+khách sạn cho gia đình
+khách sạn cho cặp đôi
+khách sạn cho nhóm
+khách sạn thân thiện thú cưng
+khách sạn chấp nhận thú cưng
+khách sạn không hút thuốc
+phòng superior
+phòng president
+phòng liên thông
+phòng giường đôi
+phòng hai giường đơn
+phòng bốn người
+phòng tập thể
+giường phụ
+nôi trẻ em
+ăn sáng miễn phí
+ăn sáng buffet
+bữa sáng tại phòng
+dịch vụ dọn phòng
+dịch vụ giặt ủi
+dịch vụ đưa đón
+dịch vụ đánh thức
+dịch vụ trông trẻ
+dịch vụ spa
+dịch vụ massage
+quầy lễ tân
+nhân viên buồng phòng
+quản lý khách sạn
+giám đốc khách sạn
+thẻ phòng
+chìa khóa phòng
+két sắt phòng
+điều hòa phòng
+máy sấy tóc
+bàn ủi
+dép đi trong phòng
+đồ dùng cá nhân
+khăn tắm
+nhà vệ sinh riêng
+phòng tắm riêng
+bồn tắm nằm
+vòi sen
+nhận phòng sau mười bốn giờ
+trả phòng trước mười hai giờ
+gia hạn trả phòng
+giữ hành lý
+đánh giá khách sạn
+xếp hạng khách sạn
+bình luận khách sạn
+ảnh thực tế khách sạn
+chính sách hủy phòng
+chính sách hoàn tiền
+phí hủy phòng
+đặt cọc phòng
+thanh toán tại khách sạn
+nhà hàng ấn độ
+nhà hàng nổi
+nhà hàng ven sông
+nhà hàng ven biển
+nhà hàng tiệc cưới
+nhà hàng hội nghị
+phòng vip nhà hàng
+đặt bàn online
+bàn ngoài trời
+bàn trong nhà
+bàn gần cửa sổ
+bàn cho nhóm
+thực đơn theo mùa
+món đặc biệt trong ngày
+món signature
+món nổi tiếng
+món bán chạy
+món mới
+món ngon phải thử
+gọi món theo thực đơn
+chọn món
+đổi món
+hủy món
+lên món
+ra món chậm
+ra món nhanh
+phục vụ nhanh
+phục vụ chậm
+phục vụ tận tình
+phục vụ chu đáo
+đầu bếp trưởng
+bếp trưởng
+phụ bếp
+bếp mở
+tính tiền
+xuất hóa đơn
+tiền tip
+phí phục vụ
+phụ thu
+giảm giá thành viên
+đánh giá nhà hàng
+xếp hạng nhà hàng
+sao michelin
+bib gourmand
+review ẩm thực
+blogger ẩm thực
+food tour
+food blogger
+ẩm thực đường phố sài gòn
+ẩm thực đường phố hà nội
+ẩm thực đường phố hội an
+ẩm thực huế
+ẩm thực đà nẵng
+ẩm thực nha trang
+ẩm thực đà lạt
+ẩm thực phú quốc
+ẩm thực cần thơ
+ẩm thực tây bắc
+ẩm thực tây nguyên
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
