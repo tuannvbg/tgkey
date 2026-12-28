@@ -13497,6 +13497,1307 @@ tờ rơi cửa hàng
 tờ rơi sự kiện
 tờ rơi giá rẻ
 tờ rơi phát tờ rơi
+# cum doi song va nhan tin
+hẹn gặp
+hẹn lại
+hẹn gặp nhau
+hẹn gặp mặt
+hẹn hò nhau
+hẹn lúc nào
+hẹn ở đâu
+hẹn ở nhà
+hẹn tối nay
+hẹn sáng mai
+hẹn chiều mai
+hẹn cuối tuần
+hẹn thứ bảy
+hẹn chủ nhật
+hẹn hôm khác
+hẹn dịp khác
+hẹn ngày mai
+hẹn bữa sau
+hẹn đi ăn
+hẹn đi chơi
+hẹn đi dạo
+hẹn uống cà phê
+hẹn đi xem phim
+hẹn ở quán cà phê
+gặp bạn bè
+gặp người quen
+gặp ở đâu
+gặp lúc nào
+gặp bạn cũ
+gặp lại sau
+gặp sau nhé
+gặp trực tiếp
+gặp nhau ở đâu
+gặp nhau tối nay
+gặp nhau sáng mai
+gặp nhau cuối tuần
+gặp ngay bây giờ
+gặp nhau nói chuyện
+đi ăn
+đi dạo
+đi biển
+đi núi
+đi thôi
+đi nhé
+đi chung
+đi trước
+đi sau
+đi nhanh
+đi tắm
+đi ra ngoài
+đi xem phim
+đi ăn cơm
+đi ăn sáng
+đi ăn trưa
+đi ăn tối
+đi siêu thị
+đi công viên
+đi đâu đó
+đi cùng nhau
+đi từ từ
+đi cẩn thận
+đi làm về
+đi ngủ muộn
+đi đánh răng
+đi rửa mặt
+đi mua sắm
+đi mua đồ
+đi mua rau
+đi lấy hàng
+đi giao hàng
+đi công tác
+đi về quê
+đi thăm bà
+đi uống cà phê
+đi uống trà sữa
+về nhà
+về quê
+về rồi
+về sớm
+về muộn
+về trễ
+về nhanh
+về chưa
+về đi
+về đâu
+về trường
+về tới nơi
+về đến nơi
+về đến chưa
+về nhà chưa
+về nhà nhé
+về đến rồi
+về đến nhà
+về tới nhà
+về đi làm
+về công ty
+về thăm nhà
+về đến nơi nhớ nhắn
+đến rồi
+đến chưa
+đến trễ
+đến đâu
+đến trường
+đến quán
+đến cổng
+đến cửa
+đến ngay
+đến nhanh
+đến chậm
+đến đâu rồi
+đến nơi chưa
+đến nơi rồi
+đến công ty
+đến chỗ hẹn
+đến đúng giờ
+đến kịp giờ
+đến lúc nào
+đến nhà bạn
+đến bây giờ
+đến nhà bạn chơi
+chào bạn
+chào anh
+chào chị
+chào em
+chào cô
+chào chú
+chào bác
+chào ông
+chào bà
+chào đón
+chào nhau
+chào buổi trưa
+chào thân ái
+chào trân trọng
+chúc hạnh phúc
+chúc bình an
+chúc vui vẻ
+chúc tốt lành
+chúc bạn khỏe
+chúc nhanh khỏe
+chúc mau khỏe
+chúc học giỏi
+chúc thi tốt
+chúc mừng đám cưới
+chúc mừng thành công
+chúc mừng tân gia
+chúc mừng sức khỏe
+chúc đỗ đại học
+chúc buổi tối vui vẻ
+chúc cuối tuần vui vẻ
+chúc thượng lộ bình an
+chúc mọi sự như ý
+chúc vạn sự như ý
+chúc an khang thịnh vượng
+chúc phát tài phát lộc
+chúc làm ăn phát đạt
+chúc công việc thuận lợi
+cảm ơn em
+cảm ơn bác
+cảm ơn nhé
+cảm ơn ạ
+cảm ơn trước
+cảm ơn đã nhắc
+cảm ơn mọi người
+cảm ơn cả nhà
+cảm ơn thật nhiều
+cảm ơn chân thành
+cảm ơn sâu sắc
+cảm ơn bạn nhiều lắm
+cảm ơn rất nhiều ạ
+cảm ơn đã giúp đỡ
+cảm ơn đã quan tâm
+cảm ơn đã chia sẻ
+cảm ơn đã góp ý
+cảm ơn đã hỗ trợ
+cảm ơn từ đáy lòng
+xin thêm
+xin đừng
+xin lỗi nhé
+xin lỗi nhiều
+xin phép nghỉ
+xin phép về
+xin phép đi
+xin phép vào
+xin phép nói
+xin phép hỏi
+xin phép mượn
+xin phép dùng
+xin phép ngồi
+xin phép đứng
+xin việc làm
+xin thêm chút
+xin đừng giận
+xin đừng buồn
+xin đừng khóc
+xin đừng cười
+xin đừng quên
+xin đừng bỏ
+xin đừng nản
+xin đừng sợ
+xin đừng ngại
+xin lỗi rất nhiều
+xin lỗi tại mình
+xin lỗi đã quên
+xin lỗi đã nhầm
+xin phép ra ngoài
+xin phép đi trước
+xin phép về trước
+xin phép nghỉ ốm
+xin phép nghỉ bệnh
+xin phép nghỉ lễ
+xin phép nghỉ tết
+xin phép nghỉ hè
+xin cảm ơn nhé
+xin cảm ơn bạn
+xin cảm ơn anh
+xin cảm ơn chị
+xin cảm ơn cô
+xin cảm ơn chú
+xin cảm ơn bác
+xin việc làm thêm
+xin việc làm online
+xin thêm chút nhé
+xin thêm một chút
+xin đừng bỏ cuộc
+xin đừng khách sáo
+xin đừng khách khí
+xin đừng hiểu lầm
+xin đừng nghĩ nhiều
+xin lỗi vì đã trễ
+xin lỗi vì làm phiền
+xin lỗi vì sơ suất
+xin lỗi vì nhầm lẫn
+xin lỗi vì hiểu lầm
+xin lỗi lỗi của mình
+xin lỗi mình sai rồi
+xin lỗi mình biết lỗi
+xin lỗi đã làm phiền
+xin phép nghỉ một lát
+xin phép nghỉ một chút
+xin phép nghỉ một ngày
+xin phép nghỉ hai ngày
+xin phép nghỉ ba ngày
+xin phép nghỉ nửa ngày
+xin phép nghỉ sáng nay
+xin phép nghỉ chiều nay
+xin phép nghỉ ngày mai
+xin phép nghỉ thứ hai
+xin phép nghỉ thứ sáu
+xin phép nghỉ đột xuất
+xin phép nghỉ việc nhà
+xin phép nghỉ có việc
+xin phép nghỉ việc riêng
+xin phép nghỉ phép năm
+xin việc làm tại nhà
+xin ý kiến chỉ đạo
+xin ý kiến đóng góp
+xin ý kiến của bạn
+xin ý kiến của anh
+xin ý kiến của chị
+xin thêm một chút nhé
+xin lỗi vì sự bất tiện
+xin lỗi vì chưa trả lời
+xin lỗi vì trả lời trễ
+xin lỗi đã để bạn chờ
+xin lỗi đã khiến bạn buồn
+xin lỗi đã làm bạn buồn
+xin việc làm bán thời gian
+xin việc làm toàn thời gian
+xin lỗi vì lời nói hôm qua
+không sao rồi
+không sao nhỉ
+không sao mà
+không sao đâu bạn
+không sao rồi nhé
+không sao chút nào
+không sao đừng lo
+không sao bạn ơi
+không sao đâu bạn ơi
+đừng lo
+đừng buồn
+đừng khóc
+đừng giận
+đừng cười
+đừng đi
+đừng về
+đừng quên
+đừng nản
+đừng sợ
+đừng ngại
+đừng trách
+đừng vội
+đừng gấp
+đừng nói nữa
+đừng ngại ngùng
+đừng khách sáo
+đừng khách khí
+đừng hiểu lầm
+đừng nghĩ nhiều
+đừng làm vậy
+đừng làm thế
+đừng như vậy
+đừng giận mình
+đừng giận nữa
+đừng vội vàng
+đừng quên mang
+đừng bỏ bê
+đừng thức khuya
+đừng bỏ bữa
+đừng uống nhiều
+đừng hút thuốc
+đừng suy nghĩ nhiều
+đừng quên khóa cửa
+đừng quên tắt đèn
+nhớ nhé
+nhớ anh
+nhớ chị
+nhớ em
+nhớ mẹ
+nhớ ba
+nhớ bố
+nhớ con
+nhớ mua
+nhớ mang
+nhớ nhắn
+nhớ báo
+nhớ lắm
+nhớ quá
+nhớ nhiều
+nhớ về
+nhớ người yêu
+nhớ bạn cũ
+nhớ trường cũ
+nhớ khóa cửa
+nhớ tắt đèn
+nhớ tắt bếp
+nhớ uống thuốc
+nhớ ăn cơm
+nhớ ngủ sớm
+nhớ cẩn thận
+nhớ gọi lại
+nhớ trả lời
+nhớ gọi điện
+nhớ mang theo
+nhớ mang ô
+nhớ đóng cửa
+nhớ nhiều lắm
+nhớ rất nhiều
+nhớ da diết
+nhớ cồn cào
+nhớ mang áo mưa
+nhớ kiểm tra lại
+nhớ giữ gìn sức khỏe
+nhắn nhé
+nhắn trước
+nhắn sau
+nhắn cho mình
+nhắn cho bạn
+nhắn cho anh
+nhắn cho chị
+nhắn qua zalo
+nhắn cho mẹ
+nhắn cho ba
+nhắn cho sếp
+nhắn cho khách
+nhắn cho shop
+nhắn vào nhóm
+nhắn cho cô giáo
+gọi nhé
+gọi thoại
+gọi nhóm
+gọi taxi
+gọi hàng
+gọi 113
+gọi 114
+gọi 115
+gọi mãi
+gọi hoài
+gọi điện thoại
+gọi cho mình
+gọi cho bạn
+gọi cho anh
+gọi cho chị
+gọi cho em
+gọi đồ ăn
+gọi thêm món
+gọi cảnh sát
+gọi cứu hỏa
+gọi không được
+gọi không nghe
+gọi nhầm số
+gọi không bắt máy
+trả lời sớm
+trả lời trễ
+trả lời chậm
+trả lời giúp
+trả lời lại
+trả lời xong
+trả lời nhé
+trả lời tin
+trả lời đúng
+trả lời sai
+trả lời thật
+trả lời giúp mình
+trả lời mình với
+trả lời nhanh giúp
+trả lời cho mình
+trả lời cho bạn
+trả lời bình luận
+trả lời thật lòng
+trả lời tin nhắn giúp mình
+trả lời tin nhắn của mình
+đang họp
+đang bận
+đang ăn
+đang ngủ
+đang học
+đang đi
+đang chờ
+đang đợi
+đang đọc
+đang xem
+đang tắm
+đang tới
+đang về
+đang đến
+đang gặp
+đang mưa
+đang nắng
+đang rảnh
+đang ổn
+đang sao
+đang ở đâu
+đang làm gì
+đang làm việc
+đang lái xe
+đang ăn cơm
+đang học bài
+đang đi làm
+đang đi học
+đang đi chơi
+đang đi đường
+đang trên đường
+đang trên xe
+đang ở nhà
+đang ở trường
+đang ở quán
+đang ở ngoài
+đang xem phim
+đang nghe nhạc
+đang nấu ăn
+đang nấu cơm
+đang dọn nhà
+đang giặt đồ
+đang thay đồ
+đang chuẩn bị
+đang tới rồi
+đang chờ xe
+đang đợi xe
+đang kẹt xe
+đang tắc đường
+đang rảnh không
+đang bận không
+đang ổn không
+đang ở công ty
+bạn cũ
+bạn mới
+bạn tốt
+bạn hiền
+bạn ơi
+bạn ngủ chưa
+bạn tên gì
+bạn ở đâu
+bạn thân thiết
+bạn thân yêu
+bạn học cũ
+bạn cùng quê
+bạn gái ơi
+bạn có bận không
+bạn cùng công ty
+bạn có ở nhà không
+anh ơi
+anh hai
+anh ba
+anh cả
+anh rể
+anh khỏe không
+anh ở đâu
+anh làm gì
+anh có rảnh không
+anh có bận không
+anh đã về chưa
+anh đã đến chưa
+em út
+em khỏe không
+em ở đâu
+em làm gì
+em xin phép
+em xin nghỉ
+em có rảnh không
+em có bận không
+em đã về chưa
+em đã đến chưa
+chị ơi
+chị ba
+chị cả
+chị họ
+chị khỏe không
+chị có rảnh không
+chị có bận không
+chị đã về chưa
+cô ơi
+cô chủ
+cô chủ nhà
+cô bán hàng
+cô nhân viên
+cô tiếp viên
+cô y tá
+cô thu ngân
+cô phục vụ
+cô giúp việc
+cô giáo chủ nhiệm
+cô giáo dạy toán
+cô giáo dạy văn
+cô giáo dạy tiếng anh
+mẹ hiền
+mẹ già
+mẹ đẻ
+mẹ ruột
+mẹ vợ
+mẹ bầu
+mẹ tròn
+mẹ bảo
+mẹ dặn
+mẹ ngủ chưa
+mẹ khỏe không
+mẹ yêu con
+mẹ nhớ con
+mẹ đơn thân
+mẹ gọi con
+mẹ nhắn con
+mẹ dặn dò
+mẹ đang làm gì
+mẹ ăn cơm chưa
+mẹ con nhớ mẹ
+mẹ con yêu mẹ
+mẹ cho con tiền
+ba ơi
+ba con
+ba ngủ chưa
+ba khỏe không
+ba yêu con
+ba nhớ con
+ba anh em
+ba chị em
+ba đang ở đâu
+ba đang làm gì
+ba ăn cơm chưa
+ba con nhớ ba
+ba con yêu ba
+con ơi
+con ngoan
+con hư
+con cưng
+con út
+con cả
+con gà
+con vịt
+con heo
+con bò
+con cá
+con chim
+con bé
+con một
+con nhỏ
+con đỏ
+con ruột
+con nuôi
+con riêng
+con chung
+con rể
+con dâu
+con khỏe không
+con yêu ba
+con nhớ ba
+con đến rồi
+con đầu lòng
+con thứ hai
+con đang ở đâu
+con đang làm gì
+nhà mình
+nhà bạn
+nhà anh
+nhà chị
+nhà em
+nhà cô
+nhà chú
+nhà bác
+nhà thuê
+nhà riêng
+nhà mới
+nhà cũ
+nhà lớn
+nhà nhỏ
+nhà đẹp
+nhà rộng
+nhà hẹp
+nhà ống
+nhà phố
+nhà vườn
+nhà nghỉ
+nhà trẻ
+nhà ông bà
+nhà hàng xóm
+nhà ba tầng
+nhà cấp bốn
+ăn sáng
+ăn trưa
+ăn tối
+ăn khuya
+ăn ngon
+ăn no
+ăn nhiều
+ăn ít
+ăn mặn
+ăn cay
+ăn ngọt
+ăn chua
+ăn nhạt
+ăn lẩu
+ăn nướng
+ăn bún
+ăn phở
+ăn mì
+ăn ngoài
+ăn thử
+ăn cùng
+ăn chung
+ăn chưa
+ăn rồi
+ăn gì
+ăn tết
+ăn giỗ
+ăn cưới
+ăn cỗ
+ăn mừng
+ăn đám
+ăn hỏi
+ăn nhậu
+ăn bám
+ăn bớt
+ăn lạ
+ăn hối
+ăn thua
+ăn chịu
+ăn nằm
+ăn không
+ăn cơm chưa
+ăn ngon miệng
+ăn no chưa
+ăn mặn quá
+ăn bánh mì
+ăn cơm tấm
+ăn cơm gà
+ăn cơm rang
+ăn cơm nhà
+ăn ở nhà
+ăn ở quán
+ăn ở ngoài
+ăn tại nhà
+ăn chung nhé
+ăn rồi nhé
+ăn rồi à
+ăn gì đây
+ăn gì nhỉ
+ăn món gì
+ăn ở đâu
+ăn chỗ nào
+ăn mừng thọ
+ăn lót dạ
+ăn cơm chưa nè
+ăn cơm văn phòng
+ăn gì hôm nay
+uống sữa
+uống thêm
+uống chút
+uống nhiều
+uống cùng
+uống chung
+uống say
+uống trà sữa
+uống nước cam
+uống nước lọc
+uống nước mía
+uống sinh tố
+uống thuốc đi
+uống thuốc chưa
+uống thuốc rồi
+uống ít thôi
+uống đủ nước
+uống chút gì
+uống gì không
+uống gì nhé
+uống gì đây
+uống nhiều quá
+uống say rồi
+uống say quá
+uống thuốc sau ăn
+uống thuốc trước ăn
+uống thuốc ngày hai lần
+uống thuốc ngày ba lần
+ngủ đi
+ngủ đủ
+ngủ chưa
+ngủ rồi
+ngủ rồi à
+ngủ rồi nhé
+ngủ chưa nè
+ngủ đi nhé
+ngủ ngon nhé
+ngủ ngon nha
+ngủ ngon bạn
+ngủ ngon mẹ
+ngủ ngon ba
+ngủ ngon con
+ngủ đi thôi
+ngủ thêm chút
+ngủ được không
+ngủ không được
+ngủ không yên
+ngủ nhiều quá
+ngủ ngon cả nhà
+ngủ thêm chút nữa
+học dở
+học tốt
+học kém
+học lười
+học hỏi
+học thêm
+học toán
+học văn
+học lý
+học hóa
+học sử
+học địa
+học online
+học nhóm
+học thuộc
+học đi
+học về
+học xong
+học vui
+học bài chưa
+học chăm chỉ
+học thêm chút
+học tiếng anh
+học tại nhà
+học ở trường
+học thuộc bài
+học thuộc lòng
+học tới khuya
+học ở đâu
+học trường nào
+học lớp mấy
+học ngành gì
+học năm mấy
+học được không
+học bài xong chưa
+làm xong
+làm giúp
+làm phiền
+làm nghề
+làm thêm
+làm online
+làm bạn
+làm lại
+làm vậy
+làm thế
+làm quà
+làm bánh
+làm cơm
+làm tóc
+làm móng
+làm đẹp
+làm dáng
+làm nũng
+làm mình
+làm mặt
+làm ngơ
+làm lơ
+làm gì đây
+làm gì nhỉ
+làm việc nặng
+làm việc gì
+làm việc cùng
+làm bài tập
+làm xong chưa
+làm xong rồi
+làm ơn giúp
+làm quen với
+làm quen dần
+làm giúp mình
+làm phiền bạn
+làm phiền anh
+làm phiền chị
+làm phiền cô
+làm nghề gì
+làm thêm giờ
+làm ca đêm
+làm ca sáng
+làm ca chiều
+làm tại nhà
+làm từ xa
+làm công ty
+làm văn phòng
+làm quen biết
+làm bạn nhé
+làm lại nhé
+làm sao đây
+làm sao được
+làm sao nổi
+làm sao thế
+làm vậy được
+làm vậy sao
+làm vậy nhỉ
+làm vậy trời
+làm vậy chứ
+làm vậy hả
+làm vậy à
+làm vậy nè
+làm thế nào
+làm thế à
+làm thế hả
+làm thế nè
+làm như thế
+làm như vậy
+làm quà cho
+làm cơm nhà
+làm móng tay
+làm nũng nịu
+làm mình mẩy
+làm mặt lạnh
+làm mặt giận
+làm ngơ ngác
+làm lơ đi
+làm ngó lơ
+làm ngơ đi
+làm gì bây giờ
+làm việc ở đâu
+làm xong rồi nhé
+làm xong chưa nè
+làm ơn giúp mình
+làm giúp mình với
+làm giúp mình nhé
+làm giúp mình chút
+làm phiền bạn chút
+làm ăn thế nào
+làm ăn ra sao
+làm nghề tự do
+làm lại từ đầu
+làm sao bây giờ
+làm thế nào đây
+làm thế nào nhỉ
+làm như thế nào
+làm như thế nhé
+làm như vậy nhé
+làm quà sinh nhật
+làm bánh sinh nhật
+làm gì đó cho vui
+ơi mẹ
+ơi ba
+ơi bạn
+ơi anh
+ơi chị
+ơi em
+ơi cô
+ơi chú
+ơi bác
+ơi ông
+ơi bà
+ơi cậu
+ơi mình
+ơi trời
+ơi giời
+ơi ông bà
+ơi cả nhà
+ơi mọi người
+ơi các bạn
+ơi trời ơi
+ơi trời đất
+ơi đất trời
+ơi là trời
+ơi là làng
+ơi giời ơi
+ơi giời đất
+ơi là lá la
+trời ạ
+trời rét
+trời gió
+trời quang
+trời trong
+trời đẹp
+trời sáng
+trời tối
+trời bão
+trời lũ
+trời lụt
+trời nồm
+trời phật
+trời ban
+trời cho
+trời âm u
+trời đã tối
+trời đã sáng
+trời sắp mưa
+trời sắp tối
+trời mưa to
+trời mưa nhỏ
+trời mưa phùn
+trời mưa rào
+trời nắng gắt
+trời nắng nóng
+trời nóng bức
+trời oi bức
+trời lạnh buốt
+trời rét đậm
+trời rét hại
+trời mát mẻ
+trời se lạnh
+trời mưa dông
+trời mưa đá
+trời mưa bão
+trời hạn hán
+trời sương mù
+trời nồm ẩm
+trời trở gió
+trời trở lạnh
+trời trở mùa
+trời trở trời
+hôm trước
+hôm nọ
+hôm nào rảnh
+hôm nào đó
+hôm nào gặp
+hôm nay vui
+hôm nay buồn
+hôm nay mệt
+hôm nay bận
+hôm nay rảnh
+hôm nào đi chơi
+hôm nào đi ăn
+hôm nào mình đi
+hôm nay trời đẹp
+hôm nay trời mưa
+hôm nay trời nắng
+hôm nay mấy giờ
+hôm nay ngày mấy
+hôm nay thế nào
+hôm nay làm gì
+hôm nay ăn gì
+hôm nay đi đâu
+hôm nay có gì
+hôm nay là thứ mấy
+hôm nay có khỏe không
+ngày kia
+ngày tết
+ngày phép
+ngày đẹp
+ngày xấu
+ngày tốt
+ngày cưới
+ngày giỗ
+ngày sinh
+ngày mới
+ngày hôm qua
+ngày hôm nay
+ngày hôm kia
+ngày sinh nhật
+ngày thành lập
+ngày của mẹ
+ngày của cha
+ngày thiếu nhi
+ngày quốc khánh
+ngày độc lập
+ngày giải phóng
+ngày lao động
+ngày đầu tuần
+ngày cuối tuần
+ngày giữa tuần
+ngày mai nhé
+ngày mai gặp
+ngày mai nghỉ
+ngày mai mưa
+ngày mai nắng
+ngày mai rảnh
+ngày mai bận
+ngày mới vui vẻ
+ngày mới tốt lành
+ngày mai đi làm
+ngày mai đi học
+ngày mai ăn gì
+ngày mai đi đâu
+ngày mai mấy giờ
+ngày mai thế nào
+ngày quốc tế phụ nữ
+ngày nhà giáo việt nam
+ngày thương binh liệt sĩ
+ngày mới nhiều niềm vui
+ngày mai là thứ mấy
+tối mai
+tối kia
+tối mai gặp
+tối mai rảnh
+tối mai bận
+tối nay đi đâu
+tối nay ăn gì
+tối nay làm gì
+tối nay gặp nhé
+tối nay ngủ ngon
+tối nay vui vẻ
+tối nay tốt lành
+tối mai đi chơi
+tối mai đi ăn
+tối qua ngủ muộn
+tối qua ngủ sớm
+tối qua mưa to
+tối qua gió lớn
+tối nay ở nhà
+tối nay có mưa
+tối nay trời đẹp
+tối nay hơi lạnh
+tối nay hơi nóng
+tối nay có rảnh không
+tối nay có bận không
+tối nay nhớ ngủ sớm
+tối qua ngủ ngon không
+tối qua có vui không
+tối nay mình đi ăn
+tối nay mình đi chơi
+tối nay mình nấu cơm
+tối nay đi làm về
+tối nay sao trời đẹp
+sáng qua
+sáng kia
+sáng sớm
+sáng kiến
+sáng giá
+sáng nghiệp
+sáng rực
+sáng chói
+sáng bừng
+sáng lòa
+sáng loáng
+sáng choang
+sáng trưng
+sáng mai gặp
+sáng sớm nay
+sáng sớm mai
+sáng nay mấy giờ
+sáng nay ăn gì
+sáng nay đi đâu
+sáng mai đi làm
+sáng mai đi học
+sáng mai đi chợ
+sáng mai dậy sớm
+sáng nay dậy sớm
+sáng nay dậy muộn
+sáng nay có rảnh không
+sáng nay có bận không
+sáng mai đi tập thể dục
+buổi đêm
+buổi lễ
+buổi picnic
+buổi học sáng
+buổi học chiều
+buổi học tối
+buổi làm việc
+buổi gặp mặt
+buổi gặp gỡ
+buổi họp mặt
+buổi họp lớp
+buổi họp nhóm
+buổi lễ cưới
+buổi phỏng vấn
+buổi hòa nhạc
+buổi biểu diễn
+buổi triển lãm
+buổi hội thảo
+buổi tọa đàm
+buổi giao lưu
+buổi dã ngoại
+buổi cắm trại
+buổi đi chơi
+buổi đi ăn
+buổi đi dạo
+buổi làm việc sáng
+buổi làm việc chiều
+buổi làm việc tối
+buổi họp phụ huynh
+buổi họp công ty
+buổi tiệc cuối năm
+buổi tiệc sinh nhật
+buổi tiệc chia tay
+buổi tiệc tân gia
+buổi lễ khai giảng
+buổi lễ tốt nghiệp
+buổi lễ đính hôn
+buổi đi mua sắm
+buổi đi xem phim
+buổi đi hát karaoke
+mấy giờ
+mấy tuổi
+mấy người
+mấy cái
+mấy tầng
+mấy phòng
+mấy số
+mấy ngày
+mấy tháng
+mấy năm
+mấy lần
+mấy bữa
+mấy giờ rồi
+mấy giờ vậy
+mấy giờ thế
+mấy giờ nhỉ
+mấy giờ đi
+mấy giờ về
+mấy giờ họp
+mấy giờ học
+mấy giờ làm
+mấy giờ ăn
+mấy giờ ngủ
+mấy giờ dậy
+mấy giờ gặp
+mấy giờ hẹn
+mấy giờ nghỉ
+mấy giờ bay
+mấy tuổi rồi
+mấy tuổi vậy
+mấy tuổi thế
+mấy tuổi nhỉ
+mấy người đi
+mấy người đến
+mấy người ăn
+mấy người ngủ
+mấy người ở
+mấy người làm
+mấy người học
+mấy cái này
+mấy cái kia
+mấy cái đó
+mấy cái nào
+mấy cái bánh
+mấy cái áo
+mấy cái quần
+mấy cái giày
+mấy cái mũ
+mấy cái túi
+mấy cái ví
+mấy cái xe
+mấy cái nhà
+mấy tầng vậy
+mấy tầng thế
+mấy phòng vậy
+mấy phòng thế
+mấy số vậy
+mấy số thế
+mấy số nhà
+mấy ngày nữa
+mấy ngày rồi
+mấy ngày thế
+mấy tháng rồi
+mấy tháng nữa
+mấy tháng thế
+mấy năm rồi
+mấy năm nữa
+mấy năm thế
+mấy lần rồi
+mấy lần nữa
+mấy lần thế
+mấy bữa rồi
+mấy bữa nữa
+mấy bữa thế
+mấy giờ rồi nhỉ
+mấy giờ tan làm
+mấy giờ tan học
+mấy giờ tàu chạy
+mấy giờ xe chạy
+mấy tuổi nhỉ bạn
+mấy cái đồng hồ
+mấy cái điện thoại
+mấy cái máy tính
+mấy số điện thoại
+mấy số tài khoản
+mấy giờ rồi nhỉ bạn
+bao xa
+bao nhiêu cái
+bao nhiêu giờ
+bao nhiêu ngày
+bao nhiêu tháng
+bao nhiêu năm
+bao nhiêu lần
+bao nhiêu bữa
+bao nhiêu kg
+bao nhiêu km
+bao nhiêu phút
+bao nhiêu giây
+bao nhiêu cho
+bao nhiêu vậy
+bao nhiêu thế
+bao nhiêu nhỉ
+bao nhiêu à
+bao nhiêu hả
+bao nhiêu nè
+bao giờ về
+bao giờ đến
+bao giờ đi
+bao giờ xong
+bao giờ có
+bao giờ gặp
+bao giờ ăn
+bao giờ ngủ
+bao lâu nữa
+bao lâu rồi
+bao lâu vậy
+bao lâu thế
+bao lâu nhỉ
+bao lâu à
+bao lâu hả
+bao lâu nè
+bao xa vậy
+bao xa thế
+bao xa nhỉ
+bao xa à
+bao xa hả
+bao xa nè
+bao nhiêu nữa
+bao nhiêu thôi
+bao nhiêu đủ
+bao nhiêu cây số
+bao nhiêu đủ rồi
+bao nhiêu được rồi
+bao nhiêu cũng được
+bao nhiêu cũng không sao
+bao nhiêu cũng chẳng sao
+cho bạn
+cho anh
+cho chị
+cho em
+cho cô
+cho chú
+cho bác
+cho ông
+cho bà
+cho mình hỏi
+cho mình mượn
+cho mình xin
+cho mình nhờ
+cho mình biết
+cho mình xem
+cho mình nghe
+cho mình mua
+cho mình đi
+cho mình theo
+cho mình ở
+cho mình về
+cho mình đến
+cho bạn biết
+cho bạn xem
+cho bạn mượn
+cho bạn xin
+cho bạn nhờ
+cho cả nhà
+cho mọi người
+cho các bạn
+cho mình hỏi chút
+cho mình mượn chút
+cho mình xin chút
+cho mình nhờ chút
+cho mình biết với
+cho mình biết nhé
+cho mình xem với
+cho mình xem nhé
+cho mình nghe với
+cho mình nghe nhé
+cho mình mua với
+cho mình mua nhé
+cho mình đi với
+cho mình đi nhé
+cho mình theo với
+cho mình theo nhé
+cho mình ở lại
+cho mình về nhé
+cho mình đến nhé
+cho mình hỏi chút nhé
+cho mình mượn chút nhé
+cho mình xin chút nhé
+cho mình nhờ chút nhé
+cho mình ở lại nhé
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
