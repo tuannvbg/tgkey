@@ -16712,6 +16712,801 @@ tổng đài phòng chống bạo lực gia đình
 đường dây nóng y tế
 đường dây nóng cảnh sát
 đường dây nóng cứu hỏa
+# cum giao duc va dao tao
+giáo dục bộ
+giáo dục stem
+giáo dục số
+giáo dục mở
+giáo viên giỏi
+giáo viên hiền
+giáo viên mới
+giáo viên trẻ
+giáo dục phổ thông
+giáo dục mầm non
+giáo dục tiểu học
+giáo dục trung học
+giáo dục đại học
+giáo dục nghề nghiệp
+giáo dục thường xuyên
+giáo dục từ xa
+giáo dục trực tuyến
+giáo dục đặc biệt
+giáo dục hòa nhập
+giáo dục công dân
+giáo dục quốc phòng
+giáo dục thể chất
+giáo dục giới tính
+giáo dục tâm lý
+giáo dục truyền thống
+giáo dục gia đình
+giáo dục nhà trường
+giáo dục miễn phí
+giáo dục bắt buộc
+giáo dục quốc tế
+giáo dục khai phóng
+giáo dục toàn diện
+giáo viên chủ nhiệm
+giáo viên bộ môn
+giáo viên mầm non
+giáo viên tiểu học
+giáo viên trung học
+giáo viên dạy toán
+giáo viên dạy văn
+giáo viên dạy lý
+giáo viên dạy hóa
+giáo viên dạy sinh
+giáo viên dạy sử
+giáo viên dạy địa
+giáo viên dạy nhạc
+giáo viên thỉnh giảng
+giáo viên hợp đồng
+giáo viên biên chế
+giáo viên xuất sắc
+giáo viên tận tâm
+giáo viên tận tụy
+giáo viên nhiệt tình
+giáo viên nghiêm khắc
+giáo viên vui tính
+giáo viên lâu năm
+giáo viên về hưu
+giáo viên nghỉ hưu
+giáo viên nghỉ phép
+giáo viên nghỉ việc
+giáo viên thay thế
+giáo viên dạy thay
+giáo viên coi thi
+giáo viên chấm thi
+giáo viên chấm bài
+giáo viên soạn bài
+giáo viên giảng bài
+giáo viên ra đề
+giáo dục kỹ năng sống
+giáo dục và đào tạo
+giáo dục chất lượng cao
+giáo dục sau đại học
+giáo viên dạy tiếng anh
+giáo viên dạy thể dục
+giáo viên dạy mỹ thuật
+giáo viên dạy tin học
+giáo viên ra đề thi
+giáo viên ra bài tập
+giáo viên giao bài tập
+giáo dục đại học và cao đẳng
+trường chuyên
+trường nghề
+trường y
+trường dược
+trường luật
+trường múa
+trường xiếc
+trường lớp
+trường thi
+trường tiểu học
+trường chuyên biệt
+trường công lập
+trường dân lập
+trường tư thục
+trường quốc tế
+trường song ngữ
+trường nội trú
+trường bán trú
+trường cao đẳng
+trường trung cấp
+trường dạy nghề
+trường đào tạo
+trường quân đội
+trường công an
+trường sư phạm
+trường kinh tế
+trường kỹ thuật
+trường ngoại ngữ
+trường mỹ thuật
+trường âm nhạc
+trường thể thao
+trường điện ảnh
+trường lớp học
+trường gần nhà
+trường xa nhà
+trường của con
+trường của em
+trường của cháu
+trường cấp ba
+trường cấp hai
+trường cấp một
+trường trung học cơ sở
+trường trung học phổ thông
+lớp bốn
+lớp năm
+lớp sáu
+lớp bảy
+lớp tám
+lớp chín
+lớp chuyên
+lớp chọn
+lớp thường
+lớp tổ
+lớp bàn
+lớp nhóm
+lớp hè
+lớp tối
+lớp sáng
+lớp chiều
+lớp online
+lớp mầm non
+lớp mười một
+lớp mười hai
+lớp học thêm
+lớp học vẽ
+lớp học đàn
+lớp học hát
+lớp học múa
+lớp học bơi
+lớp học võ
+lớp học nghề
+lớp đầu năm
+lớp cuối năm
+lớp bổ túc
+lớp ôn thi
+lớp luyện thi
+lớp tăng cường
+lớp nâng cao
+lớp cơ bản
+lớp trực tuyến
+lớp chủ nhiệm
+lớp phụ huynh
+lớp học tiếng anh
+lớp học lái xe
+lớp học kỹ năng
+lớp họp phụ huynh
+lớp giáo viên chủ nhiệm
+lớp cô giáo chủ nhiệm
+lớp thầy giáo chủ nhiệm
+học bạ
+học bổng
+học năm
+học lực
+học hàm
+học vị
+học viện
+học phần
+học liệu
+học hè
+học vẽ
+học nhạc
+học đàn
+học hát
+học bơi
+học võ
+học múa
+học nghề
+học chăm
+học sinh khá
+học sinh yếu
+học sinh mới
+học sinh cũ
+học phí nợ
+học phí tăng
+học phí giảm
+học kỳ một
+học kỳ hai
+học kỳ hè
+học kỳ mới
+học kỳ này
+học kỳ trước
+học kỳ sau
+học kỳ cuối
+học kỳ đầu
+học năm cuối
+học năm đầu
+học lực giỏi
+học lực khá
+học lực yếu
+học lực kém
+học tập online
+học tập nhóm
+học thêm toán
+học thêm văn
+học hè sớm
+học hè muộn
+học lái xe
+học bài đi
+học bài nhé
+học bài ngoan
+học thuộc chưa
+học thuộc rồi
+học nhóm nhỏ
+học nhóm đông
+học nhóm online
+học bổng fulbright
+học bổng chevening
+học bổng erasmus
+học bổng mext
+học bổng daad
+học bổng aas
+học bổng kgsp
+học bổng gks
+học bổng xét
+học bổng nhận
+học bổng trao
+học sinh trung bình
+học sinh xuất sắc
+học sinh cấp ba
+học sinh cấp hai
+học sinh lớp chín
+học sinh khuyết tật
+học sinh dân tộc
+học sinh nội trú
+học sinh bán trú
+học sinh chuyển trường
+học sinh gương mẫu
+học bổng toàn phần
+học bổng bán phần
+học bổng chính phủ
+học bổng khuyến khích
+học phí hằng tháng
+học phí trường tư
+học phí miễn giảm
+học phí được miễn
+học phí đóng đủ
+học kỳ một năm
+học lực trung bình
+học lực xuất sắc
+học hàm giáo sư
+học vị tiến sĩ
+học vị thạc sĩ
+học vị cử nhân
+học viện hàn lâm
+học thuật quốc tế
+học phần bắt buộc
+học phần tự chọn
+học phần tiên quyết
+học liệu tham khảo
+học liệu giảng dạy
+học tập trực tuyến
+học tập suốt đời
+học tập tích cực
+học tập chủ động
+học tập hiệu quả
+học tập từ xa
+học tập tại nhà
+học tập ở trường
+học tập ở lớp
+học thêm tiếng anh
+học thêm buổi tối
+học thêm cuối tuần
+học bài thuộc chưa
+học nhóm ở nhà
+học nhóm cuối tuần
+học nhóm buổi tối
+học nhóm trực tuyến
+học bổng trong nước
+học bổng nước ngoài
+học bổng doanh nghiệp
+học bổng tài trợ
+học bổng tài năng
+học bổng xuất sắc
+học bổng vượt khó
+học bổng thạc sĩ
+học bổng tiến sĩ
+học bổng cao đẳng
+học bổng phổ thông
+học bổng hồ sơ
+học bổng bài luận
+học bổng điều kiện
+học bổng tiêu chí
+học bổng danh sách
+học bổng kết quả
+học bổng thông báo
+học bổng thời hạn
+học bổng gia hạn
+học bổng bị cắt
+học sinh lớp mười hai
+học sinh nghèo vượt khó
+học hàm phó giáo sư
+học nhóm tại thư viện
+học bổng sinh viên nghèo
+học bổng sinh viên giỏi
+học bổng thư giới thiệu
+học bổng thời hạn nộp hồ sơ
+thi olympic
+thi ielts
+thi toefl
+thi toeic
+thi jlpt
+thi topik
+thi hsk
+thi sat
+thi gre
+thi gmat
+thi tuyển
+thi viết
+thi nói
+thi nghe
+thi đọc
+thi điểm
+thi đậu
+thi rớt
+thi hỏng
+thi qua
+thi tốt
+thi đầu vào
+thi đầu ra
+thi học kỳ
+thi giữa kỳ
+thi cuối kỳ
+thi thử nghiệm
+thi lại môn
+thi chứng chỉ
+thi năng lực
+thi tuyển sinh
+thi nâng ngạch
+thi thăng hạng
+thi sát hạch
+thi bằng lái
+thi vấn đáp
+thi trắc nghiệm
+thi tự luận
+thi thực hành
+thi viết luận
+thi qua môn
+thi tốt không
+thi tốt nhé
+thi tốt nha
+thi thế nào
+thi xong chưa
+thi xong rồi
+thi sao rồi
+thi vào lớp mười
+thi vào đại học
+thi học sinh giỏi
+thi lại lần hai
+thi tuyển công chức
+thi tuyển viên chức
+thi bằng lái xe
+thi thế nào rồi
+thi đánh giá năng lực
+thi đánh giá tư duy
+thi sát hạch lái xe
+thi tốt nghiệp trung học phổ thông
+đại học luật
+đại học mở
+đại học quốc gia
+đại học quốc tế
+đại học bách khoa
+đại học sư phạm
+đại học y dược
+đại học ngoại thương
+đại học ngân hàng
+đại học công nghiệp
+đại học nông lâm
+đại học xây dựng
+đại học thủy lợi
+đại học công nghệ
+đại học kinh tế
+đại học tài chính
+đại học tư thục
+đại học công lập
+đại học dân lập
+đại học top đầu
+đại học danh tiếng
+đại học chính quy
+đại học tại chức
+đại học liên thông
+đại học từ xa
+đại học trực tuyến
+đại học năm nhất
+đại học năm hai
+đại học năm ba
+đại học năm tư
+đại học năm cuối
+đại học tốt nghiệp
+đại học tuyển sinh
+đại học nhập học
+đại học chọn trường
+đại học chọn ngành
+đại học thư viện
+đại học tiến sĩ
+đại học thạc sĩ
+đại học cử nhân
+đại học kỹ sư
+đại học bác sĩ
+đại học dược sĩ
+đại học luật sư
+đại học y hà nội
+đại học mỏ địa chất
+đại học văn bằng hai
+đại học nguyện vọng một
+đại học nguyện vọng hai
+đại học ký túc xá
+đại học kinh tế quốc dân
+đại học giao thông vận tải
+đại học công nghệ thông tin
+đại học khoa học tự nhiên
+đại học vừa học vừa làm
+đại học đăng ký nguyện vọng
+đại học khoa học xã hội và nhân văn
+sinh viên mới
+sinh viên cũ
+sinh viên khá
+sinh viên yếu
+sinh viên nghèo
+sinh viên luật
+sinh viên năm hai
+sinh viên năm ba
+sinh viên năm tư
+sinh viên năm cuối
+sinh viên xuất sắc
+sinh viên trung bình
+sinh viên quốc tế
+sinh viên du học
+sinh viên trao đổi
+sinh viên chính quy
+sinh viên tại chức
+sinh viên liên thông
+sinh viên cao đẳng
+sinh viên y khoa
+sinh viên kinh tế
+sinh viên kỹ thuật
+sinh viên sư phạm
+sinh viên ngoại ngữ
+sinh viên tình nguyện
+sinh viên làm thêm
+sinh viên ở trọ
+sinh viên vay vốn
+sinh viên học bổng
+sinh viên bảo lưu
+sinh viên thôi học
+sinh viên nghỉ học
+sinh viên chuyển trường
+sinh viên chuyển ngành
+sinh viên tốt nghiệp
+sinh viên ra trường
+sinh viên thất nghiệp
+sinh viên xin việc
+sinh viên đi làm
+sinh viên mới ra trường
+sinh viên nghèo vượt khó
+sinh viên mùa hè xanh
+sinh viên đi làm thêm
+sinh viên đóng học phí
+sinh viên nợ học phí
+sinh viên nghiên cứu khoa học
+sinh viên công nghệ thông tin
+sinh viên ở ký túc xá
+sinh viên vay vốn ưu đãi
+sinh viên bảo lưu kết quả
+tốt nghiệp sớm
+tốt nghiệp muộn
+tốt nghiệp chậm
+tốt nghiệp cao đẳng
+tốt nghiệp trung cấp
+tốt nghiệp tiểu học
+tốt nghiệp mầm non
+tốt nghiệp loại giỏi
+tốt nghiệp loại khá
+tốt nghiệp thạc sĩ
+tốt nghiệp tiến sĩ
+tốt nghiệp đúng hạn
+tốt nghiệp ra trường
+tốt nghiệp loại xuất sắc
+tốt nghiệp loại trung bình
+tốt nghiệp trung học phổ thông
+tốt nghiệp trung học cơ sở
+luận văn
+luận án
+luận điểm
+luận giải
+luận cứ
+luận thuyết
+luận bàn
+luận đề
+luận văn thạc sĩ
+luận văn tiến sĩ
+luận văn tốt nghiệp
+luận án tiến sĩ
+nghiên cứu khoa học
+nghiên cứu sinh viên
+nghiên cứu cơ bản
+nghiên cứu ứng dụng
+nghiên cứu tài liệu
+nghiên cứu thực nghiệm
+nghiên cứu thực địa
+nghiên cứu lâm sàng
+nghiên cứu đề tài
+nghiên cứu bài báo
+nghiên cứu trích dẫn
+nghiên cứu tài trợ
+nghiên cứu kinh phí
+nghiên cứu phòng thí nghiệm
+nghiên cứu khoa học sinh viên
+nghiên cứu đề tài khoa học
+nghiên cứu bài báo khoa học
+bài đọc
+bài chấm
+bài sửa
+bài tập toán
+bài tập văn
+bài tập lý
+bài tập hóa
+bài tập khó
+bài tập dễ
+bài tập lớn
+bài tập nhóm
+bài thi thử
+bài giảng mẫu
+bài học mới
+bài học cũ
+bài đọc hiểu
+bài đọc thêm
+bài viết tay
+bài viết luận
+bài thuyết trình
+bài tiểu luận
+bài báo cáo
+bài tự luận
+bài tự luyện
+bài luyện tập
+bài luyện nghe
+bài luyện nói
+bài luyện đọc
+bài luyện viết
+bài ôn tập
+bài chấm điểm
+bài sửa lỗi
+bài văn mẫu
+bài văn ngắn
+bài văn dài
+bài văn tả
+bài văn kể
+bài tập về nhà
+bài tập tiếng anh
+bài tập nâng cao
+bài tập cơ bản
+bài tập thực hành
+bài tập cá nhân
+bài kiểm tra miệng
+bài thi cuối kỳ
+bài thi giữa kỳ
+bài thi tốt nghiệp
+bài giảng điện tử
+bài giảng trực tuyến
+bài học tiếp theo
+bài học hôm nay
+bài học tuần này
+bài học đầu tiên
+bài học cuối cùng
+bài viết đoạn văn
+bài thuyết trình nhóm
+bài văn nghị luận
+bài văn biểu cảm
+bài văn thuyết minh
+bài kiểm tra một tiết
+bài kiểm tra học kỳ
+bài kiểm tra giữa kỳ
+bài kiểm tra cuối kỳ
+bài kiểm tra định kỳ
+bài kiểm tra đầu vào
+bài kiểm tra đầu ra
+bài kiểm tra thường xuyên
+bài báo cáo thực tập
+bài kiểm tra mười lăm phút
+môn toán
+môn văn
+môn chuyên
+môn phụ
+môn chính
+môn học
+môn thi
+môn đồ
+môn phái
+môn ngữ văn
+môn tiếng anh
+môn vật lý
+môn hóa học
+môn sinh học
+môn lịch sử
+môn địa lý
+môn tin học
+môn công nghệ
+môn thể dục
+môn âm nhạc
+môn mỹ thuật
+môn tự nhiên
+môn xã hội
+môn tự chọn
+môn bắt buộc
+môn học bắt buộc
+môn học tự chọn
+môn học tiên quyết
+môn thi tốt nghiệp
+môn thi đại học
+môn giáo dục công dân
+môn thi vào lớp mười
+dạy học
+dạy thêm
+dạy kèm
+dạy nghề
+dạy bảo
+dạy con
+dạy dỗ
+dạy toán
+dạy văn
+dạy đàn
+dạy hát
+dạy vẽ
+dạy bơi
+dạy võ
+dạy nhảy
+dạy múa
+dạy tốt
+dạy hay
+dạy giỏi
+dạy dở
+dạy nhanh
+dạy chậm
+dạy kỹ
+dạy học online
+dạy thêm toán
+dạy thêm văn
+dạy con học
+dạy con ngoan
+dạy dỗ trẻ
+dạy dỗ con
+dạy dỗ khéo
+dạy tiếng anh
+dạy tiếng việt
+dạy nấu ăn
+dạy may vá
+dạy lái xe
+dạy tin học
+dạy lập trình
+dạy kỹ năng
+dạy nhiệt tình
+dạy tận tâm
+dạy tận tình
+dạy hiệu quả
+dạy chuyên nghiệp
+dạy nghiêm khắc
+dạy nhẹ nhàng
+dạy vui vẻ
+dạy sinh động
+dạy dễ hiểu
+dạy khó hiểu
+dạy sơ sài
+dạy lý thuyết
+dạy thực hành
+dạy ca đêm
+dạy học trực tuyến
+dạy học tại nhà
+dạy thêm tiếng anh
+dạy kèm tại nhà
+dạy kèm trực tuyến
+dạy nghề miễn phí
+dạy con tập đọc
+dạy con tập viết
+dạy con làm toán
+dạy dỗ học sinh
+dạy dỗ nhẹ nhàng
+dạy dỗ kiên nhẫn
+dạy kỹ năng sống
+dạy kỹ năng mềm
+dạy kèm một kèm một
+dạy nghề cho người khuyết tật
+chương trình học
+chương trình giáo dục
+chương trình giảng dạy
+chương trình trao đổi
+chương trình du học
+chương trình thực tập
+chương trình ngoại khóa
+chương trình tình nguyện
+chương trình hướng nghiệp
+chương trình định hướng
+chương trình khởi nghiệp
+chương trình bồi dưỡng
+chương trình đào tạo chuẩn
+chương trình đào tạo mới
+chương trình đào tạo cũ
+chương trình du học sinh
+chương trình thực tập sinh
+chương trình ngoại khóa hè
+chương trình mùa hè xanh
+chương trình xuân tình nguyện
+chương trình giáo dục phổ thông
+chương trình đào tạo cử nhân
+chương trình đào tạo thạc sĩ
+chương trình đào tạo tiến sĩ
+chương trình đào tạo từ xa
+chương trình đào tạo liên kết
+chương trình đào tạo quốc tế
+chương trình đào tạo tiên tiến
+chương trình đào tạo song ngữ
+chương trình trao đổi sinh viên
+chương trình tiếp sức mùa thi
+chương trình tư vấn tuyển sinh
+chương trình định hướng nghề nghiệp
+chương trình khởi nghiệp sinh viên
+chương trình bồi dưỡng giáo viên
+chương trình bồi dưỡng nghiệp vụ
+chương trình bồi dưỡng chuyên môn
+chương trình đào tạo chất lượng cao
+chương trình bồi dưỡng học sinh giỏi
+khóa học
+khóa luận
+khóa học online
+khóa học marketing
+khóa học ngắn
+khóa học dài
+khóa huấn luyện
+khóa đào tạo
+khóa bồi dưỡng
+khóa tập huấn
+khóa học trực tuyến
+khóa học ngắn hạn
+khóa học dài hạn
+khóa học cấp tốc
+khóa học cơ bản
+khóa học nâng cao
+khóa học miễn phí
+khóa học trả phí
+khóa học tiếng anh
+khóa học lập trình
+khóa học thiết kế
+khóa học kế toán
+khóa học kỹ năng
+khóa luận tốt nghiệp
+khóa học cuối cùng
+khóa học mùa hè
+khóa học cuối tuần
+khóa học buổi tối
+khóa học buổi sáng
+khóa học buổi chiều
+khóa tập huấn giáo viên
+khóa tập huấn kỹ năng
+khóa tập huấn nghiệp vụ
+khóa tập huấn an toàn
+du học sinh
+du học hè
+du học mỹ
+du học anh
+du học úc
+du học nhật
+du học hàn
+du học đức
+du học pháp
+du học nga
+du học nước ngoài
+du học tự túc
+du học học bổng
+du học trao đổi
+du học trung quốc
+du học hà lan
+du học thụy sĩ
+du học thụy điển
+du học phần lan
+du học thái lan
+du học tư vấn
+du học sinh việt nam
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
