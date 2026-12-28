@@ -212,12 +212,10 @@ class VietnameseImeService : InputMethodService() {
         cursor = end.takeIf { it >= 0 }
         selStart = start
         selEnd = end
-        dbgSel = "sel=$start,$end cand=$candidatesStart..$candidatesEnd"
         if (engine.text.isNotEmpty() &&
             (start != end || candidatesEnd < 0 || end != candidatesEnd)
         ) {
             currentInputConnection?.finishComposingText()
-            dbgSel += " RESET"
             resetWord()
         }
             if (start != end || oldStart != oldEnd) updateSuggestions()
@@ -1237,26 +1235,9 @@ class VietnameseImeService : InputMethodService() {
         }
     }
 
-    private var dbgSel = ""
-
-    private fun debugLine() {
-        val view = statusView ?: return
-        view.visibility = View.VISIBLE
-        view.text = "dbg w=[" + engine.text + "] " + dbgSel
-        view.post {
-            val slotInfo = slots.joinToString(" ") { tv ->
-                val lw = tv.layout?.getLineWidth(0)?.toInt() ?: -1
-                "v" + tv.visibility + "x" + tv.x.toInt() + "s" + tv.scrollX + "l" + lw +
-                    "w" + tv.width + "a" + (tv.alpha * 10).toInt() + "t" + tv.text.length
-            }
-            view.text = "dbg w=[" + engine.text + "] " + slotInfo
-        }
-    }
-
     private fun updateSuggestions() {
         try {
             updateSuggestionsCore()
-            debugLine()
         } catch (e: Throwable) {
             // Chan doan: hien ten loi o o dau tien thay vi de thanh goi y trong.
             clearPending()
@@ -1340,12 +1321,16 @@ class VietnameseImeService : InputMethodService() {
         }
     }
 
-    /** Chu dai: troi tu trai sang phai, dung mot luc, roi troi nguoc lai. */
+    /**
+     * Chu ngan: can giua, khong cuon. Chu dai: bat dau tu trai, troi sang phai roi troi nguoc lai.
+     * Khong dat scrollX ve 0 khi dang can giua o che do cuon ngang, vi se day chu ra ngoai o.
+     */
     private fun startPing(tv: TextView, index: Int) {
         slotAnims[index]?.cancel()
         slotAnims[index] = null
-        tv.scrollTo(0, 0)
+        tv.setHorizontallyScrolling(false)
         tv.gravity = Gravity.CENTER
+        tv.scrollTo(0, 0)
         if (tv.visibility != View.VISIBLE) return
         val shown = tv.text.toString()
         tv.post {
@@ -1353,7 +1338,9 @@ class VietnameseImeService : InputMethodService() {
             val room = tv.width - tv.paddingLeft - tv.paddingRight
             val overflow = (tv.paint.measureText(shown) - room).toInt()
             if (room <= 0 || overflow <= dp(6)) return@post
+            tv.setHorizontallyScrolling(true)
             tv.gravity = Gravity.CENTER_VERTICAL or Gravity.START
+            tv.scrollTo(0, 0)
             val anim = ObjectAnimator.ofPropertyValuesHolder(
                 tv,
                 PropertyValuesHolder.ofKeyframe(
