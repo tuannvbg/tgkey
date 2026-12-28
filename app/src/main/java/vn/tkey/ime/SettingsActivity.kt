@@ -12,6 +12,11 @@ import android.os.Bundle
 import android.provider.Settings
 import android.util.TypedValue
 import android.view.Gravity
+import android.text.Editable
+import android.text.TextWatcher
+import android.view.ViewGroup
+import android.widget.BaseAdapter
+import android.widget.ListView
 import android.view.View
 import android.view.inputmethod.InputMethodManager
 import android.widget.EditText
@@ -37,6 +42,7 @@ class SettingsActivity : Activity() {
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
     private val excluded by lazy { ExcludedApps(this) }
+    private val appLanguages by lazy { AppLanguages(this) }
 
     private lateinit var content: LinearLayout
     private lateinit var nav: LinearLayout
@@ -783,14 +789,20 @@ class SettingsActivity : Activity() {
 
         content.addView(caption("Ứng dụng tắt TGKey"))
         addCard(
-            row("Chọn ứng dụng", "${excluded.all().size} ứng dụng", chevron()) { pickExcludedApps() }
+            row("Chọn ứng dụng", "${excluded.all().size} ứng dụng", chevron()) { showAppPicker(false) }
         )
         content.addView(footnote("Ở các ứng dụng này TGKey gõ đúng phím bấm: không Telex, không gợi ý. Hợp với Termux và game."))
+
+        content.addView(caption("Ngôn ngữ theo ứng dụng"))
+        addCard(
+            row("Chọn ứng dụng", "${appLanguages.all().size} ứng dụng", chevron()) { showAppPicker(true) }
+        )
+        content.addView(footnote("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng."))
 
         content.addView(caption("Sao lưu"))
         addCard(
             toggleRow("Xuất và nhập ghi chú", "Ghi chú và các ghi chú đã ghim.", settings.backupNotes) { setBackup(0, it) },
-            toggleRow("Xuất và nhập gõ tắt", "Gõ tắt và danh sách ứng dụng tắt TGKey. Luôn phải bật ít nhất một mục.", settings.backupShortcuts) { setBackup(1, it) },
+            toggleRow("Xuất và nhập gõ tắt", "Gõ tắt, danh sách ứng dụng tắt TGKey và ngôn ngữ theo ứng dụng. Luôn phải bật ít nhất một mục.", settings.backupShortcuts) { setBackup(1, it) },
             toggleRow(
                 "Xuất và nhập từ đã học",
                 "Các từ bạn hay gõ, cùng emoji riêng cho từ (khoá \"emoji\") và thành ngữ riêng (khoá \"idioms\"); nhập gộp vào, không nhân đôi.",
@@ -822,25 +834,145 @@ class SettingsActivity : Activity() {
         render()
     }
 
-    private fun pickExcludedApps() {
+    private class AppEntry(val label: String, val pkg: String)
+
+    private fun installedApps(extra: Collection<String>): List<AppEntry> {
         val manager = packageManager
         val launcher = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)
-        val picked = excluded.all()
         val listed = manager.queryIntentActivities(launcher, 0)
-            .map { it.loadLabel(manager).toString() to it.activityInfo.packageName }
-            .filter { it.second != packageName }
-            .distinctBy { it.second }
-        val known = listed.map { it.second }.toSet()
-        val apps = (listed + picked.filter { it !in known }.map { it to it })
-            .sortedWith(compareByDescending<Pair<String, String>> { it.second in picked }.thenBy { it.first.lowercase() })
-        val labels = apps.map { it.first }.toTypedArray()
-        val checked = BooleanArray(apps.size) { apps[it].second in picked }
-        AlertDialog.Builder(this)
-            .setTitle("Ứng dụng tắt TGKey")
-            .setMultiChoiceItems(labels, checked) { _, index, on -> excluded.set(apps[index].second, on) }
-            .setPositiveButton(android.R.string.ok, null)
+            .map { AppEntry(it.loadLabel(manager).toString(), it.activityInfo.packageName) }
+            .filter { it.pkg != packageName }
+            .distinctBy { it.pkg }
+        val known = listed.map { it.pkg }.toSet()
+        return listed + extra.filter { it !in known }.map { AppEntry(it, it) }
+    }
+
+    private fun languageName(lang: String?): String = when (lang) {
+        "vi" -> "Tiếng Việt"
+        "en" -> "Tiếng Anh"
+        else -> "Mặc định"
+    }
+
+    private fun appRow(app: AppEntry, languages: Boolean, onChanged: () -> Unit): View {
+        val box = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(4), dp(8), dp(4), dp(8))
+        }
+        val labels = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            addView(TextView(this@SettingsActivity).apply {
+                text = app.label
+                textSize = 16f
+                setTextColor(ink())
+            })
+            addView(TextView(this@SettingsActivity).apply {
+                text = app.pkg
+                textSize = 12f
+                setTextColor(muted())
+            })
+        }
+        box.addView(labels, LinearLayout.LayoutParams(0, -2, 1f))
+        if (languages) {
+            val pill = TextView(this).apply {
+                text = languageName(appLanguages.get(app.pkg))
+                textSize = 14f
+                setTextColor(accent())
+                setPadding(dp(12), dp(6), dp(12), dp(6))
+                background = rounded(segmentBg(), dp(16))
+            }
+            pill.setOnClickListener {
+                val next = when (appLanguages.get(app.pkg)) {
+                    null -> "vi"
+                    "vi" -> "en"
+                    else -> null
+                }
+                appLanguages.set(app.pkg, next)
+                pill.text = languageName(next)
+                onChanged()
+            }
+            box.addView(pill, LinearLayout.LayoutParams(-2, -2).apply { leftMargin = dp(12) })
+        } else {
+            val toggle = Switch(this).apply {
+                isChecked = app.pkg in excluded.all()
+                setOnCheckedChangeListener { _, on ->
+                    excluded.set(app.pkg, on)
+                    onChanged()
+                }
+            }
+            box.addView(toggle, LinearLayout.LayoutParams(-2, -2).apply { leftMargin = dp(12) })
+            box.setOnClickListener { toggle.isChecked = !toggle.isChecked }
+        }
+        return box
+    }
+
+    /** Hop thoai chon ung dung co o tim kiem: [languages] = ngon ngu rieng, nguoc lai = ung dung tat TGKey. */
+    private fun showAppPicker(languages: Boolean) {
+        val apps = installedApps(if (languages) appLanguages.all().keys else excluded.all())
+        val title = if (languages) "Ngôn ngữ theo ứng dụng" else "Ứng dụng tắt TGKey"
+        val hint = if (languages) {
+            "Chọn ngôn ngữ gõ riêng cho từng ứng dụng. Mỗi lần mở ứng dụng, TGKey tự chuyển sang ngôn ngữ đó. \"Mặc định\" giữ nguyên ngôn ngữ bạn đang dùng."
+        } else {
+            "Ở những ứng dụng bạn bật, bàn phím gõ thẳng đúng phím bạn nhấn: không Telex, không gợi ý, không sửa lỗi. Hợp với Termux hay game."
+        }
+        fun count(): Int = if (languages) appLanguages.all().size else excluded.all().size
+
+        val holder = arrayOfNulls<AlertDialog>(1)
+        var shown: List<AppEntry> = emptyList()
+        val appAdapter = object : BaseAdapter() {
+            override fun getCount(): Int = shown.size
+            override fun getItem(position: Int): Any = shown[position]
+            override fun getItemId(position: Int): Long = position.toLong()
+            override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View =
+                appRow(shown[position], languages) { holder[0]?.setTitle(title + " (" + count() + ")") }
+        }
+        fun applyFilter(query: String) {
+            val needle = query.trim().lowercase()
+            val on = if (languages) appLanguages.all().keys else excluded.all()
+            shown = apps
+                .filter { needle.isEmpty() || it.label.lowercase().contains(needle) || it.pkg.lowercase().contains(needle) }
+                .sortedWith(compareByDescending<AppEntry> { it.pkg in on }.thenBy { it.label.lowercase() })
+            appAdapter.notifyDataSetChanged()
+        }
+
+        val search = EditText(this).apply {
+            this.hint = "Tìm ứng dụng"
+            setSingleLine()
+            textSize = 16f
+        }
+        search.addTextChangedListener(object : TextWatcher {
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
+            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
+            override fun afterTextChanged(s: Editable?) = applyFilter(s?.toString().orEmpty())
+        })
+        val list = ListView(this).apply {
+            divider = null
+            adapter = appAdapter
+        }
+        applyFilter("")
+
+        val body = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(20), dp(4), dp(20), 0)
+            addView(TextView(this@SettingsActivity).apply {
+                text = hint
+                textSize = 13f
+                setTextColor(muted())
+                setPadding(0, 0, 0, dp(8))
+            })
+            addView(search)
+            addView(list, LinearLayout.LayoutParams(-1, dp(340)))
+        }
+        val style = if (dark()) android.R.style.Theme_DeviceDefault_Dialog_Alert
+            else android.R.style.Theme_DeviceDefault_Light_Dialog_Alert
+        val dialog = AlertDialog.Builder(this, style)
+            .setTitle(title + " (" + count() + ")")
+            .setView(body)
+            .setPositiveButton("Xong", null)
             .setOnDismissListener { render() }
-            .show()
+            .create()
+        holder[0] = dialog
+        dialog.show()
     }
 
     private fun startExport() {

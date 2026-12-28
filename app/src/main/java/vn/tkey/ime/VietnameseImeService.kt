@@ -98,6 +98,9 @@ class VietnameseImeService : InputMethodService() {
     private var incognito = false
     private var noSuggest = false
     private var excludedNow = false
+    private val appLanguages by lazy { AppLanguages(this) }
+    private var lastPackage: String? = null
+    private var baseEnglish: Boolean? = null
     private var upper = false
     private var capsLock = false
     private var lastShiftTap = 0L
@@ -164,6 +167,30 @@ class VietnameseImeService : InputMethodService() {
         val type = info?.inputType ?: 0
         val variation = type and InputType.TYPE_MASK_VARIATION
         val isText = (type and InputType.TYPE_MASK_CLASS) == InputType.TYPE_CLASS_TEXT
+        // Per-app typing language: apply the app's rule when the app changes, restore the user's choice after.
+        val appPkg = info?.packageName
+        if (appPkg != lastPackage) {
+            lastPackage = appPkg
+            val rule = if (appPkg == null || appPkg == packageName || excludedApps.has(appPkg)) null else appLanguages.get(appPkg)
+            var languageChanged = false
+            if (rule != null) {
+                if (baseEnglish == null) baseEnglish = settings.englishMode
+                val wantEnglish = rule == "en"
+                if (settings.englishMode != wantEnglish) {
+                    settings.englishMode = wantEnglish
+                    languageChanged = true
+                }
+            } else {
+                baseEnglish?.let { base ->
+                    if (settings.englishMode != base) {
+                        settings.englishMode = base
+                        languageChanged = true
+                    }
+                    baseEnglish = null
+                }
+            }
+            if (languageChanged) setInputView(onCreateInputView())
+        }
         val wasWebField = webField
         webField = isText && variation in setOf(
             InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS,

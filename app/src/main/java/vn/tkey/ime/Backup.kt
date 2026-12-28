@@ -31,6 +31,12 @@ object Backup {
 
             val off = ExcludedApps(context).all()
             if (off.isNotEmpty()) result.put("excludedApps", JSONArray(off.sorted()))
+            val langs = AppLanguages(context).all()
+            if (langs.isNotEmpty()) {
+                val map = JSONObject()
+                for ((pkg, lang) in langs) map.put(pkg, lang)
+                result.put("appLanguages", map)
+            }
         }
 
         if (withLearned) {
@@ -55,10 +61,11 @@ object Backup {
             val noteArray = if (!withNotes) null else if (obj == null) JSONArray(source) else obj.optJSONArray("notes")
             val shortcutArray = if (withShortcuts) obj?.optJSONArray("shortcuts") else null
             val appArray = if (withShortcuts) obj?.optJSONArray("excludedApps") else null
+            val langObject = if (withShortcuts) obj?.optJSONObject("appLanguages") else null
             val wordArray = if (withLearned) obj?.optJSONArray("words") else null
             val emojiArray = if (withLearned) obj?.optJSONArray("emoji") else null
             val idiomArray = if (withLearned) obj?.optJSONArray("idioms") else null
-            if (noteArray == null && shortcutArray == null && appArray == null &&
+            if (noteArray == null && shortcutArray == null && appArray == null && langObject == null &&
                 wordArray == null && emojiArray == null && idiomArray == null
             ) return null
 
@@ -79,7 +86,12 @@ object Backup {
                 shortcuts.merge(map, strings(obj?.optJSONArray("shortcutsPinned")))
             } else 0
 
-            val addedApps = if (appArray != null) ExcludedApps(context).merge(strings(appArray)) else 0
+            var addedApps = if (appArray != null) ExcludedApps(context).merge(strings(appArray)) else 0
+            if (langObject != null) {
+                val incoming = LinkedHashMap<String, String>()
+                for (key in langObject.keys()) incoming[key] = langObject.optString(key, "")
+                addedApps += AppLanguages(context).merge(incoming)
+            }
 
             val addedWords = if (wordArray != null) {
                 val items = ArrayList<Pair<String, Int>>()
