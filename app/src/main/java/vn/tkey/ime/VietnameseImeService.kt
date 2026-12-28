@@ -1672,6 +1672,10 @@ class VietnameseImeService : InputMethodService() {
         ic.commitText(c.toString(), 1)
     }
 
+    /** True in the typing-lesson practice field, where the keyboard must not change what was typed. */
+    private fun isLessonField(): Boolean =
+        currentInputEditorInfo?.privateImeOptions == "vn.tkey.lesson"
+
     private fun put(c0: Char) {
         var c = c0
         val icForRules = currentInputConnection
@@ -1685,7 +1689,7 @@ class VietnameseImeService : InputMethodService() {
                 recent.clear()
                 return
             }
-            if (TypingRules.capitalize(settings.autoCapital, true, c, before)) {
+            if (!isLessonField() && TypingRules.capitalize(settings.autoCapital, true, c, before)) {
                 c = c.uppercaseChar()
             }
         }

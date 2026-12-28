@@ -188,6 +188,7 @@ class TypingLessonActivity : Activity() {
             setTextColor(ink())
             setHintTextColor(muted())
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
+            privateImeOptions = "vn.tkey.lesson"
             isSingleLine = true
             addTextChangedListener(object : TextWatcher {
                 override fun beforeTextChanged(s: CharSequence?, st: Int, c: Int, a: Int) {}
