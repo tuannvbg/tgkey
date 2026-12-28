@@ -26611,6 +26611,150 @@ ngư dân
 khu neo đậu tránh trú bão
 nuôi cá basa
 tàu cá vỏ composite
+# cum giao duc dao tao viec lam
+việc làm mới
+việc làm ổn định
+việc làm bán thời gian
+việc làm toàn thời gian
+việc làm thêm
+việc làm tại nhà
+việc làm online
+việc làm từ xa
+việc làm thời vụ
+việc làm hợp đồng
+việc làm chính thức
+việc làm không chính thức
+việc làm phi chính thức
+việc làm xanh
+việc làm bền vững
+việc làm chất lượng
+việc làm phù hợp
+việc làm ưu tiên
+việc làm cho người khuyết tật
+việc làm cho sinh viên
+việc làm cho người cao tuổi
+tạo việc làm
+giải quyết việc làm
+giới thiệu việc làm
+tư vấn việc làm
+trung tâm giới thiệu việc làm
+sàn giao dịch việc làm
+ngày hội việc làm
+cung cầu lao động
+nhu cầu tuyển dụng
+nguồn nhân lực
+nhân lực chất lượng cao
+nhân lực số
+kỹ năng cứng
+đào tạo nghề
+đào tạo lại
+chuyển đổi nghề
+bậc thợ
+thợ bậc cao
+lao động giản đơn
+lao động trẻ
+lao động dôi dư
+dư thừa lao động
+thiếu hụt lao động
+khủng hoảng lao động
+dịch chuyển lao động
+xuất khẩu lao động
+lao động xuất khẩu
+hết thử việc
+ký hợp đồng
+sa thải
+tinh giản biên chế
+chuyển việc
+nhảy việc
+ứng tuyển
+nộp đơn ứng tuyển
+sơ yếu lý lịch
+mức lương
+tỷ lệ thất nghiệp
+bán thất nghiệp
+tuyển dụng nhân tài
+tuyển dụng online
+tuyển dụng nội bộ
+tuyển dụng bên ngoài
+quy trình tuyển dụng
+vị trí tuyển dụng
+thông báo tuyển dụng
+tin tuyển dụng
+mô tả công việc
+yêu cầu công việc
+tiêu chí tuyển dụng
+hồ sơ ứng viên
+phỏng vấn kỹ thuật
+bài kiểm tra năng lực
+bài test
+kiểm tra tay nghề
+đánh giá thử việc
+nhận việc
+ngày nhận việc
+hội nhập nhân viên
+huấn luyện nhân viên
+kèm cặp nhân viên
+chuyển giao công việc
+bàn giao công việc
+thang bảng lương
+nghỉ việc tự nguyện
+biến động nhân sự
+tỷ lệ nghỉ việc
+thu hút nhân tài
+phát triển nhân tài
+quy hoạch nhân sự
+cơ cấu nhân sự
+biên chế nhân sự
+văn hóa công ty
+gắn kết nhân viên
+trải nghiệm nhân viên
+phúc lợi nhân viên
+thưởng lễ tết
+thưởng hiệu suất
+cổ phần nhân viên
+làm việc hybrid
+ca đêm
+ca ngày
+ca gãy
+giờ làm việc
+giờ hành chính
+quy định công ty
+thỏa ước lao động tập thể
+công đoàn
+đình công
+tai nạn lao động
+bảo hộ lao động
+đào tạo kết hợp
+đào tạo chuyển đổi
+đào tạo theo yêu cầu
+đào tạo theo công việc
+đào tạo tại chỗ
+đào tạo tập trung
+đào tạo ngắn hạn
+đào tạo dài hạn
+lớp đào tạo
+trung tâm đào tạo
+cơ sở đào tạo
+trung tâm dạy nghề
+giáo trình đào tạo
+tài liệu đào tạo
+nội dung đào tạo
+giảng viên đào tạo
+huấn luyện viên
+học viên
+đánh giá sau đào tạo
+chứng chỉ đào tạo
+bằng cấp
+văn bằng
+chứng chỉ ngoại ngữ
+chứng chỉ tin học
+kỹ năng nghề nghiệp
+tiêu chuẩn nghề
+khung năng lực
+phát triển nghề nghiệp
+lộ trình nghề nghiệp
+bổ nhiệm
+quy hoạch cán bộ
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
