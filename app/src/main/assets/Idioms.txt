@@ -27102,6 +27102,94 @@ trung tâm bảo hành
 quản trị website
 sóng năm g
 pin laptop
+# cum nang luong moi truong bien doi khi hau
+tiêu chí esg
+báo cáo esg
+đầu tư esg
+quỹ esg
+chứng khoán xanh
+tín dụng xanh
+ngân hàng xanh
+quỹ khí hậu xanh
+sàn giao dịch carbon
+giá tín chỉ carbon
+tín chỉ carbon rừng
+dự án tín chỉ carbon
+cơ chế phát triển sạch
+cơ chế điều chỉnh biên giới carbon
+kiểm kê khí nhà kính
+báo cáo phát thải
+lộ trình phát thải ròng bằng không
+mục tiêu net zero
+cam kết net zero
+kế hoạch thích ứng khí hậu
+dự án thích ứng khí hậu
+công trình chống ngập
+đê điều thích ứng
+hạ tầng chống chịu khí hậu
+thành phố chống chịu khí hậu
+cộng đồng dễ bị tổn thương
+nhóm dễ bị tổn thương
+di dân khí hậu
+mất sinh kế
+an ninh lương thực
+an ninh nước
+căng thẳng tài nguyên
+xung đột tài nguyên
+hợp tác quốc tế về khí hậu
+quỹ thích ứng
+quỹ tổn thất và thiệt hại
+hội nghị các bên
+cop hai mươi sáu
+cop hai mươi bảy
+cop hai mươi tám
+thỏa thuận glasgow
+thỏa thuận sharm el sheikh
+tuyên bố dubai
+chuyển đổi năng lượng công bằng
+kỹ năng xanh
+tăng trưởng xanh bao trùm
+kinh tế carbon thấp
+phát triển carbon thấp
+lộ trình carbon thấp
+kịch bản phát thải
+mô hình phát thải
+dự báo phát thải
+kiểm toán carbon
+dấu chân nước
+dấu chân sinh thái
+kinh tế sinh thái
+dịch vụ sinh thái
+ngân hàng gen
+bảo tồn ex situ
+bảo tồn in situ
+phục hồi rừng ngập mặn
+trồng rừng ngập mặn
+bảo vệ san hô
+phục hồi san hô
+rạn san hô nhân tạo
+khu bảo tồn biển
+khu bảo vệ nguồn lợi thủy sản
+mùa sinh sản
+cấm khai thác
+đóng cửa biển
+bảo vệ loài di cư
+đường bay chim di cư
+hành lang đa dạng sinh học
+vùng sinh thái nông nghiệp
+nông nghiệp thích ứng khí hậu
+giống chống chịu hạn mặn
+lúa chịu mặn
+cây trồng chịu hạn
+mô hình canh tác thông minh
+tưới tiết kiệm nước
+thu hoạch nước mưa
+hồ điều hòa
+vành đai xanh
+hành lang xanh đô thị
+mái nhà xanh
+tường xanh
+vườn trên mái
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
