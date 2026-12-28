@@ -23253,6 +23253,325 @@ inbox tư vấn
 inbox hỏi giá
 inbox khiếu nại
 tư vấn qua inbox
+# cum khoa hoc cong nghe va ai
+bán dẫn
+chuyển đổi số doanh nghiệp
+viễn thông
+hạ tầng số
+chuỗi khối
+quyền riêng tư
+công nghệ số
+công nghệ lõi
+công nghệ nền tảng
+công nghệ tiên tiến
+công nghệ mới nổi
+công nghệ chiến lược
+công nghệ bán dẫn
+công nghệ vật liệu
+công nghệ năng lượng
+công nghệ tự động hóa
+công nghệ robot
+công nghệ lượng tử
+công nghệ vũ trụ
+chuyển giao công nghệ
+làm chủ công nghệ
+nghiên cứu và phát triển
+công nghiệp bốn chấm không
+cách mạng công nghiệp lần thứ tư
+dữ liệu số
+kỹ năng số
+công dân số
+doanh nghiệp số
+thanh toán số
+y tế số
+nền tảng số
+dịch vụ số
+định danh số
+chữ ký số
+dữ liệu mở
+cổng dịch vụ công
+kết nối liên thông
+trung tâm dữ liệu quốc gia
+mô hình đa phương thức
+thị giác máy tính
+xử lý ngôn ngữ tự nhiên
+nhận dạng giọng nói
+tổng hợp giọng nói
+nhận dạng hình ảnh
+phát hiện khuôn mặt
+dịch máy
+trợ lý ảo
+tác nhân ai
+ai tạo video
+ai viết nội dung
+ai lập trình
+mô hình nền tảng
+siêu máy tính
+đạo đức ai
+quản trị ai
+rủi ro ai
+ảo giác ai
+thiên lệch ai
+bản quyền ai
+quy định ai
+luật ai
+trung tâm dữ liệu
+kho dữ liệu
+hồ dữ liệu
+chất lượng dữ liệu
+làm sạch dữ liệu
+phân tích dữ liệu
+khai phá dữ liệu
+trực quan hóa dữ liệu
+bảo vệ dữ liệu
+rò rỉ dữ liệu
+xâm phạm dữ liệu
+chia sẻ dữ liệu
+chủ quyền dữ liệu
+luồng dữ liệu xuyên biên giới
+điểm yếu bảo mật
+xâm nhập hệ thống
+đánh cắp dữ liệu
+đánh cắp tài khoản
+phần mềm gián điệp
+phần mềm quảng cáo
+lừa đảo qua email
+giả mạo ngân hàng
+đánh cắp otp
+chiếm đoạt tài khoản
+diệt virus
+ứng cứu sự cố
+trung tâm ứng cứu
+giám sát an ninh
+chứng chỉ bảo mật
+quản lý mật khẩu
+khóa bảo mật
+chứng thư số
+đa đám mây
+hạ tầng đám mây
+nền tảng đám mây
+mở rộng đám mây
+chi phí đám mây
+chủ quyền đám mây
+nhà cung cấp đám mây
+chuyển lên đám mây
+di chuyển đám mây
+tối ưu đám mây
+quản lý đám mây
+mạng cảm biến
+thiết bị thông minh
+giao thông thông minh
+đồng hồ thông minh
+camera thông minh
+thiết bị đeo
+nền tảng iot
+quản lý thiết bị
+dữ liệu cảm biến
+bảo mật iot
+tiền kỹ thuật số
+ví lạnh
+ví nóng
+mã thông báo
+hợp đồng thông minh
+tài chính phi tập trung
+sổ cái
+khai thác tiền mã hóa
+xác thực giao dịch
+phí giao dịch
+bảo mật chuỗi khối
+lừa đảo tiền mã hóa
+quản lý tài sản số
+tài sản mã hóa
+quy định tiền mã hóa
+thuế tiền mã hóa
+vi mạch
+vi xử lý
+thiết kế chip
+nhà máy chip
+dây chuyền sản xuất chip
+công nghệ chip
+chip ai
+chip di động
+chip máy tính
+chip ô tô
+chip iot
+chip tiên tiến
+thiếu chip
+khủng hoảng chip
+chuỗi cung ứng chip
+xuất khẩu chip
+nhập khẩu chip
+đầu tư nhà máy chip
+trung tâm thiết kế chip
+nhân lực bán dẫn
+robot công nghiệp
+robot tự hành
+robot hình người
+robot y tế
+robot phẫu thuật
+robot nông nghiệp
+robot dịch vụ
+robot gia đình
+robot giáo dục
+robot quân sự
+robot cứu hộ
+robot hàn
+robot lắp ráp
+robot kho hàng
+robot giao hàng
+robot vệ sinh
+robot pha chế
+robot bán hàng
+robot tự động
+robot thông minh
+robot cộng tác
+cánh tay robot
+robot di động
+robot bay
+drone giao hàng
+drone nông nghiệp
+drone chụp ảnh
+drone quay phim
+điều khiển robot
+lập trình robot
+bảo trì robot
+thay thế lao động
+dây chuyền tự động
+tự động hóa sản xuất
+tự động hóa kho bãi
+tự động hóa logistics
+tự động hóa nông nghiệp
+tự động hóa gia đình
+thiết bị tự động
+phần mềm tự động
+giám sát tự động
+vận hành tự động
+bảo trì dự báo
+tối ưu năng suất
+giảm chi phí vận hành
+tự động hóa toàn phần
+tự động hóa một phần
+sóng di động
+trạm phát sóng
+trạm bts
+cáp biển
+internet vệ tinh
+vệ tinh viễn thông
+vệ tinh leo
+băng thông rộng
+tốc độ mạng
+phủ sóng
+vùng lõm sóng
+sóng yếu
+mất sóng
+nhà mạng
+gói cước
+cước phí
+hóa đơn cước
+chuyển mạng giữ số
+sim số đẹp
+sim rác
+tin nhắn rác
+cuộc gọi rác
+chặn cuộc gọi rác
+nền tảng mạng xã hội
+thuật toán đề xuất
+gợi ý nội dung
+xu hướng mạng
+lan truyền thông tin
+tương tác người dùng
+tài khoản mạng xã hội
+hội nhóm
+bình luận trực tuyến
+chia sẻ bài viết
+nội dung độc hại
+tin giả
+tin sai sự thật
+kiểm duyệt nội dung
+kiểm duyệt tự động
+bóp tương tác
+khóa trang
+báo cáo vi phạm
+vi phạm tiêu chuẩn cộng đồng
+bảo vệ dữ liệu cá nhân
+bảo vệ thông tin cá nhân
+sự riêng tư
+xâm phạm quyền riêng tư
+theo dõi trực tuyến
+trình theo dõi
+quảng cáo cá nhân hóa
+thu thập dữ liệu
+sử dụng dữ liệu
+đồng ý xử lý dữ liệu
+rút lại đồng ý
+xóa dữ liệu cá nhân
+quyền được lãng quên
+quyền truy cập dữ liệu
+quyền chỉnh sửa dữ liệu
+quyền phản đối
+cài đặt riêng tư
+chế độ ẩn danh
+phần mềm trả phí
+phần mềm độc quyền
+phần mềm đám mây
+gỡ cài đặt
+nâng cấp phần mềm
+vá lỗi phần mềm
+giấy phép phần mềm
+phần mềm bán hàng
+phần mềm nhân sự
+phần mềm giáo dục
+phần mềm y tế
+phần mềm chỉnh ảnh
+phần mềm dựng video
+phát triển phần mềm
+xung đột phần mềm
+lập trình trí tuệ nhân tạo
+kho mã nguồn
+quản lý phiên bản
+gỡ lỗi
+triển khai ứng dụng
+phát triển phần mềm linh hoạt
+phát triển tinh gọn
+quản lý dự án phần mềm
+tài liệu yêu cầu
+đặc tả chức năng
+thiết kế hệ thống
+kiến trúc phần mềm
+triển khai tự động
+tích hợp liên tục
+chuyển giao liên tục
+quản lý lỗi
+theo dõi tiến độ
+bàn giao sản phẩm
+hệ sinh thái khởi nghiệp
+vườn ươm
+ươm tạo
+tăng tốc khởi nghiệp
+vòng gọi vốn
+định giá khởi nghiệp
+sản phẩm khả thi tối thiểu
+thử nghiệm thị trường
+mở rộng quy mô
+sáng chế
+bằng sáng chế
+giải pháp sáng tạo
+cuộc thi khởi nghiệp
+không gian làm việc chung
+thương mại hóa sản phẩm
+nghiên cứu công nghệ
+phát triển công nghệ
+ứng dụng công nghệ
+chuyển giao kết quả nghiên cứu
+hợp tác nghiên cứu
+trung tâm nghiên cứu
+viện nghiên cứu
+đề tài nghiên cứu
+dự án nghiên cứu
+kinh phí nghiên cứu
+công bố khoa học
+quy chuẩn kỹ thuật
+chứng nhận hợp quy
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
