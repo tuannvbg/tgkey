@@ -20498,6 +20498,390 @@ xe điện lệ phí trước bạ
 xe điện chi phí vận hành
 xe điện miễn lệ phí trước bạ
 xe điện thân thiện với môi trường
+# cum khoa hoc tu nhien
+khoa học biển
+khoa học viện
+khoa học tự nhiên
+khoa học xã hội
+khoa học nhân văn
+khoa học cơ bản
+khoa học ứng dụng
+khoa học kỹ thuật
+khoa học công nghệ
+khoa học vật liệu
+khoa học sự sống
+khoa học trái đất
+khoa học môi trường
+khoa học vũ trụ
+khoa học thiên văn
+khoa học máy tính
+khoa học dữ liệu
+khoa học thông tin
+khoa học y học
+khoa học giáo dục
+khoa học thể thao
+khoa học nghiên cứu
+khoa học thực nghiệm
+khoa học lý thuyết
+khoa học hiện đại
+khoa học cổ điển
+khoa học liên ngành
+khoa học đa ngành
+khoa học mũi nhọn
+khoa học tiên tiến
+khoa học việt nam
+khoa học quốc tế
+khoa học thế giới
+khoa học giải thưởng
+khoa học hội nghị
+khoa học tạp chí
+khoa học bài báo
+khoa học công trình
+khoa học đề tài
+khoa học dự án
+khoa học viện hàn lâm
+khoa học trường đại học
+khoa học trung tâm nghiên cứu
+vật lý học
+vật lý plasma
+vật lý sóng
+vật lý quang
+vật lý âm
+vật lý nhiệt
+vật lý cơ
+vật lý điện
+vật lý từ
+vật lý trường
+vật lý toán
+vật lý lượng tử
+vật lý cổ điển
+vật lý hiện đại
+vật lý thiên văn
+vật lý hạt nhân
+vật lý nguyên tử
+vật lý phân tử
+vật lý chất rắn
+vật lý chất lỏng
+vật lý chất khí
+vật lý quang học
+vật lý cơ học
+vật lý điện từ
+vật lý hấp dẫn
+vật lý tương đối
+vật lý thống kê
+vật lý ứng dụng
+vật lý thực nghiệm
+vật lý lý thuyết
+vật lý định luật
+vật lý gia tốc
+vật lý nhiệt động lực
+vật lý tương đối hẹp
+vật lý tương đối rộng
+vật lý thuyết lượng tử
+hóa học học
+hóa học sinh
+hóa học polymer
+hóa học dược
+hóa học xanh
+hóa học hữu cơ
+hóa học vô cơ
+hóa học lý thuyết
+hóa học vật lý
+hóa học hạt nhân
+hóa học phóng xạ
+hóa học thực phẩm
+hóa học môi trường
+hóa học nông nghiệp
+hóa học công nghiệp
+hóa học bền vững
+hóa học ứng dụng
+hóa học thực nghiệm
+hóa học cao phân tử
+sinh học học
+sinh học y
+sinh học phân tử
+sinh học di truyền
+sinh học tiến hóa
+sinh học thực vật
+sinh học động vật
+sinh học con người
+sinh học ứng dụng
+sinh học tổng hợp
+toán học
+toán logic
+toán chuỗi
+toán olympic
+toán cao cấp
+toán sơ cấp
+toán ứng dụng
+toán rời rạc
+toán liên tục
+toán giải tích
+toán đại số
+toán hình học
+toán lượng giác
+toán xác suất
+toán thống kê
+toán tổ hợp
+toán số học
+toán đa thức
+toán phương trình
+toán hàm số
+toán đạo hàm
+toán tích phân
+toán giới hạn
+toán ma trận
+toán tọa độ
+toán đồ thị
+toán số phức
+toán dãy số
+toán cấp số
+toán tối ưu
+toán mô hình
+toán chứng minh
+toán định lý
+toán tiên đề
+toán giả thuyết
+toán lời giải
+toán đáp án
+toán đề thi
+toán bất phương trình
+toán hệ phương trình
+toán hình học phẳng
+toán học sinh giỏi
+toán hình học không gian
+thiên văn học
+thiên văn sao
+thiên văn vũ trụ
+địa chất học
+địa chất khoáng vật
+địa chất cổ sinh
+khí tượng học
+khí tượng thủy văn
+hải dương học
+nghiên cứu mẫu
+nghiên cứu triển khai
+nghiên cứu lý thuyết
+nghiên cứu khảo sát
+nghiên cứu điều tra
+nghiên cứu thí nghiệm
+nghiên cứu phân tích
+nghiên cứu tổng hợp
+nghiên cứu đánh giá
+nghiên cứu so sánh
+nghiên cứu dữ liệu
+nghiên cứu thống kê
+nghiên cứu kết quả
+nghiên cứu báo cáo
+nghiên cứu tạp chí
+nghiên cứu hội thảo
+nghiên cứu dự án
+nghiên cứu học bổng
+nghiên cứu đạo đức
+nghiên cứu liêm chính
+nghiên cứu mô hình hóa
+nghiên cứu nhà khoa học
+thí nghiệm mẫu
+thí nghiệm hóa học
+thí nghiệm vật lý
+thí nghiệm sinh học
+thí nghiệm sinh vật
+thí nghiệm vật liệu
+thí nghiệm kiểm tra
+thí nghiệm kiểm nghiệm
+thí nghiệm phân tích
+thí nghiệm đo đạc
+thí nghiệm quan sát
+thí nghiệm ghi chép
+thí nghiệm lặp lại
+thí nghiệm đối chứng
+thí nghiệm mẫu thử
+thí nghiệm mẫu trắng
+thí nghiệm dụng cụ
+thí nghiệm thiết bị
+thí nghiệm an toàn
+thí nghiệm kết quả
+thí nghiệm sai số
+thí nghiệm thành công
+thí nghiệm thất bại
+thí nghiệm thực hiện
+thí nghiệm tiến hành
+thí nghiệm thực nghiệm
+thí nghiệm an toàn sinh học
+nguyên tử số
+nguyên tử khối
+nguyên tử lượng
+nguyên tử proton
+nguyên tử neutron
+nguyên tử ion
+nguyên tử cation
+nguyên tử hạt nhân
+nguyên tử đồng vị
+nguyên tử phóng xạ
+nguyên tử bán rã
+nguyên tử liên kết
+nguyên tử quỹ đạo
+nguyên tử lớp vỏ
+nguyên tử năng lượng
+nguyên tử kích thước
+nguyên tử mức năng lượng
+nguyên tử bảng tuần hoàn
+nguyên tử chu kỳ bán rã
+nguyên tử liên kết hóa học
+phân tử tan
+phân tử polymer
+phân tử protein
+phân tử adn
+phân tử dna
+phân tử rna
+phân tử khối lượng
+phân tử cấu trúc
+phân tử hình học
+phân tử liên kết
+phân tử dung môi
+phân tử hòa tan
+phân tử khuếch tán
+phân tử thẩm thấu
+phân tử phản ứng
+phân tử tổng hợp
+phân tử liên kết ion
+phân tử liên kết cộng hóa trị
+dna rna
+dna virus
+dna crispr
+dna hệ gen
+dna xét nghiệm
+dna di truyền
+dna biến dị
+dna đột biến
+dna sao chép
+dna phiên mã
+dna dịch mã
+dna tế bào
+dna ty thể
+dna vi khuẩn
+dna giải trình tự
+dna xét nghiệm gen
+dna nhiễm sắc thể
+dna nhân tế bào
+dna công nghệ gen
+dna chỉnh sửa gen
+dna sinh học phân tử
+dna sinh học tổng hợp
+gen trội
+gen lặn
+gen di truyền
+gen đột biến
+gen biểu hiện
+gen quy định
+gen mã hóa
+gen kiểu hình
+tế bào gốc
+tế bào nhân
+tế bào chất
+tế bào màng
+tế bào vách
+tế bào chết
+tế bào mô
+tế bào người
+tế bào ty thể
+tế bào lục lạp
+tế bào phân chia
+tế bào phân bào
+tế bào nguyên phân
+tế bào giảm phân
+tế bào sinh sản
+tế bào ung thư
+tế bào miễn dịch
+tế bào nuôi cấy
+tế bào cơ quan
+tế bào cơ thể
+tế bào vi khuẩn
+tế bào động vật
+tế bào thực vật
+tế bào vi sinh vật
+tế bào chết theo chương trình
+năng lượng quang
+năng lượng công
+năng lượng bảo toàn
+năng lượng chuyển hóa
+năng lượng tiêu hao
+năng lượng cung cấp
+năng lượng hiệu suất
+năng lượng công suất
+năng lượng nhiệt lượng
+năng lượng nhiệt dung
+năng lượng định luật bảo toàn
+năng lượng định luật nhiệt động
+sóng âm
+sóng cơ
+sóng nước
+sóng biển
+sóng xung
+sóng gamma
+sóng pha
+sóng truyền
+sóng ánh sáng
+sóng điện từ
+sóng địa chấn
+sóng vô tuyến
+sóng vi ba
+sóng hồng ngoại
+sóng tử ngoại
+sóng tia x
+sóng tần số
+sóng biên độ
+sóng giao thoa
+sóng nhiễu xạ
+sóng khúc xạ
+sóng phản xạ
+sóng hấp thụ
+sóng lan truyền
+sóng cộng hưởng
+ánh sáng trắng
+ánh sáng màu
+ánh sáng tia
+ánh sáng laser
+ánh sáng quang
+ánh sáng gương
+ánh sáng mặt trời
+ánh sáng đơn sắc
+ánh sáng quang học
+ánh sáng khúc xạ
+ánh sáng phản xạ
+ánh sáng tán sắc
+ánh sáng giao thoa
+ánh sáng nhiễu xạ
+ánh sáng phân cực
+ánh sáng tốc độ
+ánh sáng bước sóng
+ánh sáng tần số
+ánh sáng cường độ
+ánh sáng nguồn sáng
+ánh sáng thấu kính
+ánh sáng lăng kính
+ánh sáng quang phổ
+ánh sáng tia tử ngoại
+ánh sáng tia hồng ngoại
+ánh sáng quang phổ học
+nhiệt độ c
+nhiệt đối lưu
+nhiệt bức xạ
+nhiệt giãn nở
+nhiệt co lại
+nhiệt nóng chảy
+nhiệt đông đặc
+nhiệt bay hơi
+nhiệt ngưng tụ
+nhiệt thăng hoa
+đo lường si
+đo lường đơn vị
+đo lường thiết bị
+đo lường sai số
+đo lường hiệu chuẩn
+đo lường độ chính xác
+đo lường độ phân giải
+đo lường đồng hồ vạn năng
 mưa dầm thấm lâu
 mưa thuận gió hòa
 mưa to gió lớn
