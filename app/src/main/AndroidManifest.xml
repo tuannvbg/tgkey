@@ -50,5 +50,17 @@
             android:exported="false"
             android:label="Phòng gõ thử"
             android:windowSoftInputMode="adjustResize" />
+            <activity
+            android:name="vn.tkey.ime.ShortcutEditActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.DeviceDefault.Light.Dialog"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+        <activity
+            android:name="vn.tkey.ime.NoteEditActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.DeviceDefault.Light.Dialog"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
     </application>
 </manifest>

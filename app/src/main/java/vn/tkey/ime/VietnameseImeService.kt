@@ -582,10 +582,9 @@ class VietnameseImeService : InputMethodService() {
         if (toolsTab != 1) {
             row.addView(toolsTextButton("+", textColor(), 24f) {
                 if (toolsTab == 0) {
-                    startToolsInput(ToolsInput.NOTE, null, "")
+                    launchToolEdit(false, null)
                 } else {
-                    toolsAbbr = ""
-                    startToolsInput(ToolsInput.SHORTCUT_ABBR, null, "")
+                    launchToolEdit(true, null)
                 }
             }, LinearLayout.LayoutParams(-2, dp(40)))
         }
@@ -659,10 +658,9 @@ class VietnameseImeService : InputMethodService() {
         } else {
             addKey(row, makeKey("S\u1EEDa", special = true, size = 14f) {
                 if (toolsTab == 0) {
-                    startToolsInput(ToolsInput.NOTE, item.key, item.key)
+                    launchToolEdit(false, item.key)
                 } else {
-                    toolsAbbr = item.key
-                    startToolsInput(ToolsInput.SHORTCUT_ABBR, item.key, item.key)
+                    launchToolEdit(true, item.key)
                 }
             }, 1f, 40)
         }
@@ -678,6 +676,15 @@ class VietnameseImeService : InputMethodService() {
     }
 
     // Nhap noi dung ghi chu, go tat, tim kiem bang chinh ban phim chu (giong tim emoji).
+
+    /** Opens the TKey-style dialog to add or edit a note or a shortcut. */
+    private fun launchToolEdit(shortcut: Boolean, edit: String?) {
+        toolsSelected = null
+        val target = if (shortcut) ShortcutEditActivity::class.java else NoteEditActivity::class.java
+        val intent = Intent(this, target).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS)
+        if (edit != null) intent.putExtra("edit", edit)
+        startActivity(intent)
+    }
 
     private fun startToolsInput(kind: ToolsInput, edit: String?, initial: String) {
         engine.reset()
