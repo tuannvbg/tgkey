@@ -174,6 +174,9 @@ class VietnameseEngine(
     var undoUsed = false
         private set
 
+    /** Set while one key press cancels a tone mark, so the extra key is dropped from [rawKeys]. */
+    private var toneUndone = false
+
     val text: String get() = render()
 
     /** The keys pressed for the current word, exactly as typed. */
@@ -205,7 +208,10 @@ class VietnameseEngine(
             return render()
         }
 
+        toneUndone = false
         val result = applyKey(key)
+        // Double press (rr, ss...) cancels the mark: the cancelled key is not part of the intended word.
+        if (toneUndone) rawKeys.setLength(rawKeys.length - 1)
 
         val keepRaw = englishDetection && EnglishDetector.shouldKeepRaw(
             raw = rawKeys.toString(),
@@ -420,7 +426,7 @@ class VietnameseEngine(
             tone = null; toneIndex = null
             append(low, isUpper)
             // Telex: bam phim dau lan hai de huy dau (carr -> car), du chu khong hop le
-            if (low.isLetter()) { forceAccept = true; undoUsed = true }; undoUsed = true
+            if (low.isLetter()) { forceAccept = true; undoUsed = true; toneUndone = true }; undoUsed = true
             return
         }
         val idx = TonePlacer.place(bases, mods, modernTone)

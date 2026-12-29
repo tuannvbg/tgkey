@@ -75,4 +75,10 @@ class EnglishDetectionTest {
         for (k in "test") plain.feed(k)
         assertEquals(false, plain.undoUsed)
     }
+
+    @Test fun undoneToneKeyIsNotRebuiltFromRawKeys() {
+        assertEquals("Perplexity", type(Method.TELEX, "Perrplexity"))
+        assertEquals("perplexity", type(Method.TELEX, "perrplexity"))
+        assertEquals("test", type(Method.TELEX, "tesst"))
+    }
 }
