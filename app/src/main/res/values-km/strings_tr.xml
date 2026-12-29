@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">រូបរាង</string>
+    <string name="tr_33f0741f9e26" formatted="false">អំពី</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  ថយក្រោយ</string>
+    <string name="tr_68df5c34fdfa" formatted="false">ផ្លូវកាត់ និងកំណត់ចំណាំ</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey ជាក្តារចុចលំនាំដើមរបស់អ្នក</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">សាកវាយក្នុងប្រអប់អត្ថបទណាមួយ។</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey ត្រូវបានបើក</string>
+    <string name="tr_807fdf73099c" formatted="false">ជ្រើស TGKey ជាក្តារចុចលំនាំដើម ដើម្បីប្រើវា។</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey មិនទាន់បានបើកទេ</string>
+    <string name="tr_67772c75ed08" formatted="false">បើក TGKey ក្នុងការកំណត់ប្រព័ន្ធ ដើម្បីចាប់ផ្តើមវាយ។</string>
+    <string name="tr_981e6c9c225b" formatted="false">បើក TGKey ក្នុងការកំណត់ប្រព័ន្ធ</string>
+    <string name="tr_bcd05df5396d" formatted="false">បើកបញ្ជីក្តារចុចរបស់ទូរសព្ទ</string>
+    <string name="tr_ca01a38deabe" formatted="false">ជ្រើស TGKey ជាក្តារចុចលំនាំដើម</string>
+    <string name="tr_ed878664e999" formatted="false">បើកកម្មវិធីជ្រើសក្តារចុច</string>
+    <string name="tr_1854205f6078" formatted="false">សាកល្បងក្តារចុច</string>
+    <string name="tr_84fc29f507e0" formatted="false">ចុចត្រង់នេះ ជ្រើស TGKey ដោយប៊ូតុងប្តូរក្តារចុច រួចវាយ</string>
+    <string name="tr_3285c728559f" formatted="false">Telex ស្តង់ដារ៖ សញ្ញាសំឡេងដាក់ក្រោយអក្សរ ដូចនៅក្នុង UniKey។</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart៖ អាចវាយសញ្ញាសំឡេងមុន ឬក្រោយសញ្ញាអក្សរ។ toisw និង toiws សុទ្ធតែចេញ tới។</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI៖ វាយសញ្ញាដោយប្រើគ្រាប់ចុចលេខ។ 1–5 ជាសញ្ញាសំឡេង ហើយ 6–8 ជាសញ្ញាអក្សរ។</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft៖ ប្លង់វៀតណាមរបស់ Windows។ 1 ă, 2 â, 3 ê, 4 ô ហើយ 5–9 ជាសញ្ញាសំឡេង។</string>
+    <string name="tr_7c674527e605" formatted="false">អនុវត្ត Telex ឬ VNI ជាមួយបន្ទាត់ខ្លី ១៩</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">រក្សាពាក្យអង់គ្លេសទូទៅតាមដែលបានវាយ</string>
+    <string name="tr_addbb025003d" formatted="false">ទីតាំងសញ្ញាសំឡេង</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">កន្លែងដាក់សញ្ញាសំឡេងលើ oa, oe, uy៖ ស្ទីលថ្មី (hoà, thuý) ឬស្ទីលចាស់ (hòa, thúy)។</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (ស្ទីលថ្មី)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (ស្ទីលចាស់)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">ពិនិត្យអក្ខរាវិរុទ្ធ</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">បន្ថែមសញ្ញា លុះត្រាតែពាក្យតាមច្បាប់អក្ខរាវិរុទ្ធវៀតណាម។</string>
+    <string name="tr_5faa5f547e8f" formatted="false">ស្តារគ្រាប់ចុចពេលខុស</string>
+    <string name="tr_f805099c600e" formatted="false">ពេលពាក្យដែលបានបញ្ចប់មិនមែនជាភាសាវៀតណាមត្រឹមត្រូវ ស្តារគ្រាប់ចុចដែលអ្នកបានចុចឡើងវិញយ៉ាងពិតប្រាកដ។ ត្រូវការការពិនិត្យអក្ខរាវិរុទ្ធ។</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">រំញ័រស្រាលៗរាល់ពេលចុចគ្រាប់ចុច</string>
+    <string name="tr_6e3de4c1d068" formatted="false">ការបង្ហាញបន្ទាត់រចនាប័ទ្មវាយ</string>
+    <string name="tr_3bcd14e713c9" formatted="false">លំនាំដើម៖ បង្ហាញជានិច្ច ដើម្បីដឹងថារចនាប័ទ្មវាយណាកំពុងប្រើ។ TGKey៖ បង្ហាញប៉ុន្មានវិនាទី ពេលបើកក្តារចុច ឬពេលប្តូររចនាប័ទ្ម។</string>
+    <string name="tr_3e324d949b05" formatted="false">លំនាំដើម (បង្ហាញជានិច្ច)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (បង្ហាញប៉ុន្មានវិនាទី)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">ការណែនាំអ៊ីម៉ូជី</string>
+    <string name="tr_37a6623e71cf" formatted="false">បង្ហាញអ៊ីម៉ូជីក្នុងរបារណែនាំ ពេលអ្នកវាយពាក្យដូចជា mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">ការណែនាំឃ្លា</string>
+    <string name="tr_69763f95e368" formatted="false">ណែនាំផ្នែកដែលនៅសល់នៃពាក្យសុភាសិត ពាក្យបណ្តាំ និងឃ្លាទូទៅ</string>
+    <string name="tr_e99ce704b2ba" formatted="false">ទំហំក្រឡាចត្រង្គអ៊ីម៉ូជី</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey៖ អ៊ីម៉ូជីធំ ដែលធំតាមកម្ពស់ក្តារចុច។ Vikey៖ ស្ទីលដើម ៣ ជួរដេក និង ៧ ជួរឈរ។</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (ធំ ជ្រើស ៣–៦ ជួរដេក)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (៣ ជួរដេក ៧ ជួរឈរ)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">រចនាប័ទ្មការណែនាំឃ្លា</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey៖ ពាក្យសុភាសិត និងពាក្យបណ្តាំ (វាយ chó៖ chó cắn áo rách)។ TKey៖ ពាក្យផ្សំពីរពាក្យ (chó con, chó mèo)។ Laban Key៖ បំពេញពាក្យដែលកំពុងវាយ (chóng, chóng mặt)។</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (លំនាំដើម)៖ ពាក្យសុភាសិត និងពាក្យបណ្តាំ</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey៖ ពាក្យផ្សំពីរពាក្យ</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key៖ បំពេញពាក្យដែលកំពុងវាយ</string>
+    <string name="tr_a90bd425436f" formatted="false">ប្លង់របារណែនាំ</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey៖ កំណត់ចំណាំនៅខាងឆ្វេង ការកំណត់នៅខាងស្តាំ។ TKey៖ បន្ថែមខ្សែបន្ទាត់ខណ្ឌចែករវាងក្រឡា។ Laban Key៖ ប៊ូតុងម៉ឺនុយនៅខាងឆ្វេង ប៊ូតុងអ៊ីម៉ូជីនៅខាងស្តាំ (ចុចជាប់ដើម្បីបើកការកំណត់)។</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (លំនាំដើម)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey៖ មានខ្សែបន្ទាត់ខណ្ឌចែក</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key៖ ម៉ឺនុយ និងអ៊ីម៉ូជី</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">បរិបទការណែនាំ</string>
+    <string name="tr_ad5e362bf825" formatted="false">ស្តង់ដារ៖ រក្សាពាក្យដែលបានវាយមុន ដើម្បីឱ្យឃ្លាត្រូវបានណែនាំត្រឹមត្រូវ សូម្បីក្នុងប្រអប់ជជែក។ កម្រិតខ្ពស់៖ ណែនាំពាក្យបន្ទាប់ពីគូពាក្យផងដែរ។</string>
+    <string name="tr_c7166341c30e" formatted="false">កម្រិតខ្ពស់</string>
+    <string name="tr_befebe121d2d" formatted="false">ស្តង់ដារ</string>
+    <string name="tr_492f861d828c" formatted="false">ស្តង់ដារ (រក្សាបរិបទ)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">កម្រិតខ្ពស់ (ណែនាំពាក្យបន្ទាប់ពីគូពាក្យ)</string>
+    <string name="tr_8e197babbdcb" formatted="false">រៀនពាក្យដែលវាយញឹកញាប់</string>
+    <string name="tr_b31576f63113" formatted="false">ការណែនាំផ្តល់អាទិភាពដល់ពាក្យ និងឃ្លាដែលអ្នកប្រើច្រើនបំផុត។ រក្សាទុកតែពាក្យប៉ុណ្ណោះ នៅលើឧបករណ៍នេះ។ ប្រអប់ពាក្យសម្ងាត់ គេហទំព័រ និងអ៊ីមែលត្រូវបានរំលង។</string>
+    <string name="tr_0d9cd7febf05" formatted="false">គោរពរបៀបអនាមិក</string>
+    <string name="tr_d97e071558d9" formatted="false">ពេលកម្មវិធីស្នើឱ្យក្តារចុចកុំរៀន (ឧទាហរណ៍ ផ្ទាំងអនាមិករបស់កម្មវិធីរុករក) TGKey នឹងឈប់រៀនពាក្យដែលអ្នកវាយនៅទីនោះ។ បិទតាមលំនាំដើម៖ TGKey រៀននៅគ្រប់ទីកន្លែង លើកលែងតែប្រអប់ពាក្យសម្ងាត់។</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">ការណែនាំក្នុងប្រអប់គេហទំព័រ និងកម្មវិធីរុករក</string>
+    <string name="tr_aa5a7637911a" formatted="false">បើក៖ ណែនាំ កែ និងរៀនពាក្យ សូម្បីក្នុងប្រអប់ដែលទំព័របណ្តាញស្នើកុំឱ្យមានការណែនាំ (ដូចជា Gemini ឬប្រអប់ស្វែងរក)។ ប្រអប់ពាក្យសម្ងាត់ អាសយដ្ឋានគេហទំព័រ និងអ៊ីមែល នៅតែត្រូវបានរំលង។</string>
+    <string name="tr_ac8c400791d7" formatted="false">លុបពាក្យដែលបានរៀន</string>
+    <string name="tr_4ed187a8456c" formatted="false">លុប</string>
+    <string name="tr_994d8afca2c6" formatted="false">មើល និងលុបពាក្យម្តងមួយៗ</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">បើក</string>
+    <string name="tr_52cfa6251d08" formatted="false">អ៊ីម៉ូជីផ្ទាល់ខ្លួនសម្រាប់ពាក្យ</string>
+    <string name="tr_67d473bffc9b" formatted="false">ជ្រើសអ៊ីម៉ូជីផ្ទាល់ខ្លួនសម្រាប់ពាក្យ ឬឃ្លាពីរពាក្យ</string>
+    <string name="tr_e8b811cfd006" formatted="false">ពាក្យសុភាសិត និងឃ្លាផ្ទាល់ខ្លួន</string>
+    <string name="tr_af8d96d6d26e" formatted="false">បន្ថែម កែ ឬលុបឃ្លា ដើម្បីឱ្យរបារណែនាំទាយផ្នែកដែលនៅសល់</string>
+    <string name="tr_87ec4546e2b7" formatted="false">ជួរលេខ</string>
+    <string name="tr_96f0453dfb1d" formatted="false">បង្ហាញជួរ 1–0 ពីលើអក្សរ</string>
+    <string name="tr_287e5bd92cd7" formatted="false">ជួរគ្រាប់ចុចអ្នកអភិវឌ្ឍន៍</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, ព្រួញ, / - | (មានប្រយោជន៍ក្នុង Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">ប្លង់</string>
+    <string name="tr_cce7dada4351" formatted="false">ទំហំគ្រាប់ចុច៖ {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">របៀបប្រើដៃមួយ</string>
+    <string name="tr_258f00b252b2" formatted="false">បិទ</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">ឆ្វេង</string>
+    <string name="tr_5fe4c314f84e" formatted="false">ស្តាំ</string>
+    <string name="tr_d5f71ca601fd" formatted="false">ទំហំគ្រាប់ចុច និងរបៀបប្រើដៃមួយ មានប្រសិទ្ធភាពពេលបើកក្តារចុចលើកក្រោយ។ ក្នុងរបៀបប្រើដៃមួយ ប៊ូតុង ↔ ក្បែរក្តារចុចនាំទទឹងពេញវិញ។ បើកវាម្តងទៀតនៅទីនេះ។</string>
+    <string name="tr_6b071d3aa53f" formatted="false">មានប្រសិទ្ធភាពពេលបើកក្តារចុចលើកក្រោយ។ ផាលែតពណ៌ខ្លះកែសម្រួលពី VietTelex (MIT)។</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">បញ្ជីផ្លូវកាត់</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} ធាតុ</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">បញ្ជីកំណត់ចំណាំ</string>
+    <string name="tr_ee77551e0668" formatted="false">កំណត់ចំណាំ {0}</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">ចុចប៊ូតុងកំណត់ចំណាំនៅខាងឆ្វេងរបារណែនាំ ដើម្បីបើកកំណត់ចំណាំ និងក្ដារតម្បៀតខ្ទាស់ពេលវាយ។</string>
+    <string name="tr_f788ec39ea57" formatted="false">កម្មវិធីដែលបិទ TGKey</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">ជ្រើសកម្មវិធី</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">កម្មវិធី {0}</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">ក្នុងកម្មវិធីទាំងនេះ TGKey វាយគ្រាប់ចុចដែលអ្នកចុចយ៉ាងពិតប្រាកដ៖ គ្មាន Telex គ្មានការណែនាំ។ ល្អសម្រាប់ Termux និងហ្គេម។</string>
+    <string name="tr_318152bd60a3" formatted="false">ភាសាតាមកម្មវិធី</string>
+    <string name="tr_2c75606b435c" formatted="false">កម្មវិធីនីមួយៗអាចបើកជាភាសាវៀតណាម ឬអង់គ្លេសដោយឡែក។ ពេលអ្នកចាកចេញពីកម្មវិធី TGKey ត្រឡប់ទៅភាសាដែលអ្នកកំពុងប្រើវិញ។</string>
+    <string name="tr_ff61af5dd157" formatted="false">ការបម្រុងទុក</string>
+    <string name="tr_4da20206ca71" formatted="false">នាំចេញ និងនាំចូលកំណត់ចំណាំ</string>
+    <string name="tr_1d1ab7b38274" formatted="false">កំណត់ចំណាំ និងកំណត់ចំណាំដែលបានខ្ទាស់។</string>
+    <string name="tr_fd5dbb53d432" formatted="false">នាំចេញ និងនាំចូលផ្លូវកាត់</string>
+    <string name="tr_41dca917cf90" formatted="false">ផ្លូវកាត់ បញ្ជីកម្មវិធីដែលបិទ TGKey និងភាសាតាមកម្មវិធី។ ត្រូវរក្សាបើយ៉ាងហោចណាស់មួយធាតុ។</string>
+    <string name="tr_2e5f3e96d181" formatted="false">នាំចេញ និងនាំចូលពាក្យដែលបានរៀន</string>
+    <string name="tr_cdd08ece2df3" formatted="false">ពាក្យដែលវាយញឹកញាប់ ព្រមទាំងអ៊ីម៉ូជីផ្ទាល់ខ្លួនសម្រាប់ពាក្យ (កូនសោ “emoji”) និងពាក្យសុភាសិតផ្ទាល់ខ្លួន (កូនសោ “idioms”)។ ការនាំចូលត្រូវបានបញ្ចូលគ្នាដោយគ្មានស្ទួន។</string>
+    <string name="tr_6344f903b4fa" formatted="false">បញ្ចូលគ្នាជាមួយទិន្នន័យដែលមាន។ ធាតុស្ទួនត្រូវបានរំលង</string>
+    <string name="tr_161b29a06cba" formatted="false">នាំចេញ ដើម្បីរក្សាទិន្នន័យពេលអ្នកលុប ឬដំឡើង TGKey ឡើងវិញ។ ការនាំចូលយកតែធាតុដែលបានបើក បញ្ចូលគ្នា ហើយរំលងធាតុស្ទួន។</string>
+    <string name="tr_3a9fe3fab317" formatted="false">កំណត់ចំណាំ</string>
+    <string name="tr_baeaf6615944" formatted="false">ផ្លូវកាត់</string>
+    <string name="tr_feb29a8d8ded" formatted="false">ពាក្យដែលបានរៀន</string>
+    <string name="tr_ef5bd9069cea" formatted="false">ត្រូវរក្សាបើយ៉ាងហោចណាស់មួយធាតុ។</string>
+    <string name="tr_ad35b2da797e" formatted="false">វៀតណាម</string>
+    <string name="tr_8f1ead032c35" formatted="false">អង់គ្លេស</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">លំនាំដើម</string>
+    <string name="tr_69892ca30a58" formatted="false">ជ្រើសភាសាវាយសម្រាប់កម្មវិធីនីមួយៗ។ រាល់ពេលបើកកម្មវិធី TGKey ប្តូរទៅភាសានោះ។ “លំនាំដើម” រក្សាភាសាដែលអ្នកកំពុងប្រើ។</string>
+    <string name="tr_31072f10aee3" formatted="false">ក្នុងកម្មវិធីដែលអ្នកបើក ក្តារចុចវាយគ្រាប់ចុចដែលអ្នកចុចយ៉ាងពិតប្រាកដ៖ គ្មាន Telex គ្មានការណែនាំ គ្មានការកែតម្រូវ។ ល្អសម្រាប់ Termux ឬហ្គេម។</string>
+    <string name="tr_15e6c87a83de" formatted="false">ស្វែងរកកម្មវិធី</string>
+    <string name="tr_1d29929b6afc" formatted="false">បាននាំចេញឯកសារបម្រុងទុក។</string>
+    <string name="tr_be9354b76a07" formatted="false">មិនអាចសរសេរឯកសារបានទេ។</string>
+    <string name="tr_69716ad7aab4" formatted="false">ឯកសារមិនមានទម្រង់ត្រឹមត្រូវទេ។</string>
+    <string name="tr_4114392728f7" formatted="false">បាននាំចូលកំណត់ចំណាំ {0} ផ្លូវកាត់ {1} កម្មវិធី {2} ពាក្យ {3} អ៊ីម៉ូជី {4} និងឃ្លាថ្មី {5}។</string>
+    <string name="tr_6289f98c21d6" formatted="false">លំនាំដើមប្រព័ន្ធ</string>
+    <string name="tr_9026a724b04f" formatted="false">កែ</string>
+    <string name="tr_48fef36040e0" formatted="false">ពាក្យ ឬឃ្លាពីរពាក្យ</string>
+    <string name="tr_b1e63c6c8054" formatted="false">ស្វែងរកអ៊ីម៉ូជីតាមឈ្មោះ (ឧ. bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">មិនទាន់បានជ្រើសអ៊ីម៉ូជី</string>
+    <string name="tr_d4e25da365e7" formatted="false">ស្វែងរកក្នុងបញ្ជី</string>
+    <string name="tr_976e5d2f671b" formatted="false">រកមិនឃើញ</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">បានលុប</string>
+    <string name="tr_655374ef1c3e" formatted="false">បានរក្សាទុក</string>
+    <string name="tr_5ece87433bb7" formatted="false">ឃ្លាថ្មី ពី ២ ដល់ ១២ ពាក្យ</string>
+    <string name="tr_529bc966e3f0" formatted="false">វាយឃ្លាទាំងមូល ឧទាហរណ៍៖ mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">បន្ថែម</string>
+    <string name="tr_66037bda2668" formatted="false">ផ្ទាល់ខ្លួន</string>
+    <string name="tr_402d5edffcce" formatted="false">ឃ្លាត្រូវមាន ២ ដល់ ១២ ពាក្យ</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">ឃ្លានេះមានរួចហើយ</string>
+    <string name="tr_dd85c7d4968b" formatted="false">លុបពាក្យ និងគូពាក្យទាំងអស់ដែលបានរៀននៅលើឧបករណ៍នេះឬ?</string>
+    <string name="tr_fe0b19f631af" formatted="false">វាយកំណត់ចំណាំ…</string>
+    <string name="tr_94db65304f39" formatted="false">កំណត់ចំណាំមិនទាន់បានរក្សាទុកទេ។ ចាកចេញដោយមិនរក្សាទុកឬ?</string>
+    <string name="tr_8df314f50401" formatted="false">ចាកចេញ</string>
+    <string name="tr_55a74504201e" formatted="false">នៅសិន</string>
+    <string name="tr_56391bf7d5bc" formatted="false">បិទភ្ជាប់</string>
+    <string name="tr_25bf8c8d219c" formatted="false">លុប</string>
+    <string name="tr_56c94d5574c4" formatted="false">បានលុបកំណត់ចំណាំ។</string>
+    <string name="tr_16cb10f34fc1" formatted="false">បោះបង់</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">រក្សាទុក</string>
+    <string name="tr_96d759d32919" formatted="false">បានរក្សាទុកកំណត់ចំណាំ។</string>
+    <string name="tr_8c6365d0b2de" formatted="false">អក្សរកាត់ (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">អត្ថបទជំនួស</string>
+    <string name="tr_69aabd1da71e" formatted="false">ផ្លូវកាត់មិនទាន់បានរក្សាទុកទេ។ ចាកចេញដោយមិនរក្សាទុកឬ?</string>
+    <string name="tr_a10840abe5ea" formatted="false">បានលុបផ្លូវកាត់។</string>
+    <string name="tr_c8cc9637515b" formatted="false">បញ្ចូលទាំងអក្សរកាត់ និងអត្ថបទ។</string>
+    <string name="tr_a6788f2db5af" formatted="false">បានរក្សាទុកផ្លូវកាត់។</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">បានលុបធាតុ។</string>
+    <string name="tr_acf62e8103a1" formatted="false">បានលុប {0} ធាតុ (ធាតុដែលបានខ្ទាស់នៅដដែល)។</string>
+    <string name="tr_6faf43e97376" formatted="false">កំណត់ចំណាំ</string>
+    <string name="tr_b462743ad6db" formatted="false">ក្ដារតម្បៀតខ្ទាស់</string>
+    <string name="tr_948e1ca14905" formatted="false">ផ្លូវកាត់</string>
+    <string name="tr_983f35179be3" formatted="false">រកមិនឃើញអ្វីទេ។</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">មិនទាន់មានអ្វីនៅទីនេះទេ។</string>
+    <string name="tr_3cd11b1054a3" formatted="false">ស្វែងរក៖ {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ ដើម្បីខ្ទាស់ · ចុចជាប់ដើម្បីលុប</string>
+    <string name="tr_2524bba6b77f" formatted="false">ថ្មីបំផុត</string>
+    <string name="tr_e710d3a7ebde" formatted="false">ចុចម្តងទៀតដើម្បីលុប</string>
+    <string name="tr_4d386b94a01d" formatted="false">លុបទាំងអស់</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">លុបធាតុនេះឬ?</string>
+    <string name="tr_9daba04f6694" formatted="false">បោះបង់</string>
+    <string name="tr_7aa12994f2e4" formatted="false">លុបឥឡូវនេះ</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">រក្សាទុកជាកំណត់ចំណាំ</string>
+    <string name="tr_cd56d21c571f" formatted="false">បានរក្សាទុកក្នុងកំណត់ចំណាំ។</string>
+    <string name="tr_73e699130fe3" formatted="false">លុប</string>
+    <string name="tr_837e2b872a0f" formatted="false">អក្សរកាត់ (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">អត្ថបទជំនួសសម្រាប់ “{0}”…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">ស្វែងរក…</string>
+    <string name="tr_d96780d9c474" formatted="false">បានធ្វើបច្ចុប្បន្នភាពកំណត់ចំណាំ។</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">បានរក្សាទុកកំណត់ចំណាំ។ បន្តវាយ ឬចុច ✕ ដើម្បីត្រឡប់ក្រោយ។</string>
+    <string name="tr_4210a46a157f" formatted="false">សូមបញ្ចូលអក្សរកាត់សិន។</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">សូមបញ្ចូលអត្ថបទជំនួស។</string>
+    <string name="tr_59780e045877" formatted="false">បានធ្វើបច្ចុប្បន្នភាពផ្លូវកាត់។</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">បានរក្សាទុកផ្លូវកាត់ “{0}”។ បន្តវាយ ឬចុច ✕ ដើម្បីត្រឡប់ក្រោយ។</string>
+    <string name="tr_572107083c42" formatted="false">កម្មវិធីដែលបិទ TGKey</string>
+    <string name="tr_96227508b2ae" formatted="false">ប្រអប់ពាក្យសម្ងាត់ គេហទំព័រ ឬអ៊ីមែល</string>
+    <string name="tr_3db493740cd4" formatted="false">ប្រអប់ដែលស្នើកុំឱ្យមានការណែនាំ</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · គ្មានការណែនាំ៖ {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">អង់គ្លេស ចុចដើម្បីប្តូរទៅវៀតណាម</string>
+    <string name="tr_05db6aef9d4a" formatted="false">វៀតណាម ចុចដើម្បីប្តូរទៅអង់គ្លេស</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">ស្វែងរកអ៊ីម៉ូជី (អង់គ្លេស/វៀតណាម)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">មិនទាន់មានទិន្នន័យអ៊ីម៉ូជី</string>
+    <string name="tr_11234691c95b" formatted="false">ជួរអ៊ីម៉ូជី</string>
+    <string name="tr_e7506036874f" formatted="false">ជួរអ៊ីម៉ូជី {0}</string>
+    <string name="tr_54aacd6acd49" formatted="false">មិនទាន់មានអ៊ីម៉ូជីថ្មីៗ</string>
+    <string name="tr_54370fa58313" formatted="false">កំពុងផ្ទុកអ៊ីម៉ូជី…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">OLED ងងឹត</string>
+    <string name="tr_ea8827efb5dc" formatted="false">កម្រិតពណ៌ផ្ទុយខ្ពស់</string>
+    <string name="tr_1d62563822a1" formatted="false">ស្ទីល iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">ប្រផេះអព្យាក្រឹត</string>
+    <string name="tr_eb6e7edcee90" formatted="false">ខៀវមេឃ</string>
+    <string name="tr_f7c66923af09" formatted="false">បៃតងស្រាល</string>
+    <string name="tr_51c424f0b950" formatted="false">ឡាវេនឌើរ</string>
+    <string name="tr_5ed48951e8ca" formatted="false">បៃតង</string>
+    <string name="tr_0de304c99209" formatted="false">ពណ៌ផ្លែប៉េស</string>
+    <string name="tr_f605c2710718" formatted="false">ផ្កាឈូក</string>
+    <string name="tr_c08c6434556d" formatted="false">សមុទ្រ</string>
+    <string name="tr_a116607ea892" formatted="false">ផ្កាមៃលឿងឆ្នាំថ្មី Tet</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">បុណ្យណូអែលមានព្រិល</string>
+    <string name="tr_d6e4228cbc13" formatted="false">បុណ្យណូអែល</string>
+    <string name="tr_aeb318dd9095" formatted="false">តែត</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">លំហអវកាស</string>
+    <string name="tr_328cec4fa30a" formatted="false">អ៊ីម៉ូជីផ្ទាល់ខ្លួន ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">បានជ្រើស៖ {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">ពាក្យសុភាសិត និងឃ្លា ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">ពាក្យដែលបានរៀន ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">នាំចេញ{0}ទៅឯកសារ</string>
+    <string name="tr_c07743feb928" formatted="false">នាំចូល{0}ពីឯកសារ</string>
+    <string name="tr_07363a215dba" formatted="false">រួចរាល់</string>
+    <string name="tr_1a691070b36b" formatted="false">ការកំណត់</string>
+    <string name="tr_65aa88c071f6" formatted="false">ឧបករណ៍</string>
+    <string name="tr_c4be013ba379" formatted="false">មុខងារ</string>
+    <string name="tr_2eaf13f9c939" formatted="false">ការផ្លាស់ប្តូរថ្មីៗ</string>
+    <string name="tr_1327514c96be" formatted="false">ការផ្លាស់ប្តូរទាំងអស់</string>
+</resources>

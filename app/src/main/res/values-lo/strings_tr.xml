@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">ຮູບລັກສະນະ</string>
+    <string name="tr_33f0741f9e26" formatted="false">ກ່ຽວກັບ</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  ກັບຄືນ</string>
+    <string name="tr_68df5c34fdfa" formatted="false">ທາງລັດ ແລະ ບັນທຶກ</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey ເປັນແປ້ນພິມເລີ່ມຕົ້ນຂອງທ່ານ</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">ລອງພິມໃນຊ່ອງຂໍ້ຄວາມໃດກໍໄດ້.</string>
+    <string name="tr_38fb823aa848" formatted="false">ເປີດໃຊ້ TGKey ແລ້ວ</string>
+    <string name="tr_807fdf73099c" formatted="false">ເລືອກ TGKey ເປັນແປ້ນພິມເລີ່ມຕົ້ນເພື່ອນຳໃຊ້.</string>
+    <string name="tr_ac0cec04b586" formatted="false">ຍັງບໍ່ໄດ້ເປີດໃຊ້ TGKey</string>
+    <string name="tr_67772c75ed08" formatted="false">ເປີດໃຊ້ TGKey ໃນການຕັ້ງຄ່າລະບົບເພື່ອເລີ່ມພິມ.</string>
+    <string name="tr_981e6c9c225b" formatted="false">ເປີດໃຊ້ TGKey ໃນການຕັ້ງຄ່າລະບົບ</string>
+    <string name="tr_bcd05df5396d" formatted="false">ເປີດລາຍການແປ້ນພິມຂອງໂທລະສັບ</string>
+    <string name="tr_ca01a38deabe" formatted="false">ເລືອກ TGKey ເປັນແປ້ນພິມເລີ່ມຕົ້ນ</string>
+    <string name="tr_ed878664e999" formatted="false">ເປີດຕົວເລືອກແປ້ນພິມ</string>
+    <string name="tr_1854205f6078" formatted="false">ລອງແປ້ນພິມ</string>
+    <string name="tr_84fc29f507e0" formatted="false">ແຕະບ່ອນນີ້, ເລືອກ TGKey ດ້ວຍປຸ່ມປ່ຽນແປ້ນພິມ, ແລ້ວພິມ</string>
+    <string name="tr_3285c728559f" formatted="false">Telex ມາດຕະຖານ: ເຄື່ອງໝາຍວັນນະຍຸດວາງຫຼັງຕົວອັກສອນ, ຄືກັບໃນ UniKey.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: ພິມເຄື່ອງໝາຍວັນນະຍຸດກ່ອນ ຫຼື ຫຼັງເຄື່ອງໝາຍຕົວອັກສອນກໍໄດ້; toisw ແລະ toiws ໄດ້ tới ທັງສອງ.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: ພິມເຄື່ອງໝາຍດ້ວຍປຸ່ມຕົວເລກ; 1–5 ເປັນເຄື່ອງໝາຍວັນນະຍຸດ, 6–8 ເປັນເຄື່ອງໝາຍຕົວອັກສອນ.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: ຮູບແບບແປ້ນພິມຫວຽດນາມຂອງ Windows; 1 ă, 2 â, 3 ê, 4 ô, ແລະ 5–9 ເປັນເຄື່ອງໝາຍວັນນະຍຸດ.</string>
+    <string name="tr_7c674527e605" formatted="false">ຝຶກ Telex ຫຼື VNI ດ້ວຍແຖວສັ້ນໆ 19 ແຖວ</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">ຮັກສາຄຳອັງກິດທົ່ວໄປໄວ້ຕາມທີ່ພິມ</string>
+    <string name="tr_addbb025003d" formatted="false">ຕຳແໜ່ງເຄື່ອງໝາຍວັນນະຍຸດ</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">ບ່ອນວາງເຄື່ອງໝາຍວັນນະຍຸດໃນ oa, oe, uy: ແບບໃໝ່ (hoà, thuý) ຫຼື ແບບເກົ່າ (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (ແບບໃໝ່)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (ແບບເກົ່າ)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">ກວດການສະກົດ</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">ເພີ່ມເຄື່ອງໝາຍສະເພາະເມື່ອຄຳຖືກຕາມກົດການສະກົດຫວຽດນາມ.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">ຄືນປຸ່ມເມື່ອຜິດ</string>
+    <string name="tr_f805099c600e" formatted="false">ເມື່ອຄຳທີ່ພິມແລ້ວບໍ່ແມ່ນພາສາຫວຽດນາມທີ່ຖືກຕ້ອງ, ຈະຄືນປຸ່ມທີ່ທ່ານກົດໄວ້ຕາມເດີມ. ຕ້ອງເປີດການກວດການສະກົດ.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">ສັ່ນເບົາໆທຸກຄັ້ງທີ່ກົດປຸ່ມ</string>
+    <string name="tr_6e3de4c1d068" formatted="false">ການສະແດງແຖວຮູບແບບການພິມ</string>
+    <string name="tr_3bcd14e713c9" formatted="false">ຄ່າເລີ່ມຕົ້ນ: ສະແດງຕະຫຼອດເພື່ອໃຫ້ຮູ້ວ່າໃຊ້ຮູບແບບການພິມໃດຢູ່. TGKey: ສະແດງສອງສາມວິນາທີເມື່ອເປີດແປ້ນພິມ ຫຼື ປ່ຽນຮູບແບບ.</string>
+    <string name="tr_3e324d949b05" formatted="false">ຄ່າເລີ່ມຕົ້ນ (ສະແດງຕະຫຼອດ)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (ສະແດງສອງສາມວິນາທີ)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">ຄຳແນະນຳອີໂມຈິ</string>
+    <string name="tr_37a6623e71cf" formatted="false">ສະແດງອີໂມຈິໃນແຖບຄຳແນະນຳເມື່ອທ່ານພິມຄຳເຊັ່ນ mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">ຄຳແນະນຳວະລີ</string>
+    <string name="tr_69763f95e368" formatted="false">ແນະນຳສ່ວນທີ່ເຫຼືອຂອງສຳນວນ, ສຸພາສິດ ແລະ ວະລີທົ່ວໄປ</string>
+    <string name="tr_e99ce704b2ba" formatted="false">ຂະໜາດຕາຕະລາງອີໂມຈິ</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: ອີໂມຈິໃຫຍ່ທີ່ໃຫຍ່ຂຶ້ນຕາມຄວາມສູງແປ້ນພິມ. Vikey: ແບບດັ້ງເດີມ, 3 ແຖວ ແລະ 7 ຖັນ.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (ໃຫຍ່, ເລືອກ 3–6 ແຖວ)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 ແຖວ, 7 ຖັນ)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">ແບບຄຳແນະນຳວະລີ</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: ສຳນວນ ແລະ ສຸພາສິດ (ພິມ chó: chó cắn áo rách). TKey: ຄຳປະສົມສອງຄຳ (chó con, chó mèo). Laban Key: ເຕີມຄຳທີ່ກຳລັງພິມໃຫ້ຄົບ (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (ຄ່າເລີ່ມຕົ້ນ): ສຳນວນ ແລະ ສຸພາສິດ</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: ຄຳປະສົມສອງຄຳ</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: ເຕີມຄຳທີ່ກຳລັງພິມໃຫ້ຄົບ</string>
+    <string name="tr_a90bd425436f" formatted="false">ໂຄງຮ່າງແຖບຄຳແນະນຳ</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: ບັນທຶກຢູ່ຊ້າຍ, ການຕັ້ງຄ່າຢູ່ຂວາ. TKey: ເພີ່ມເສັ້ນແບ່ງລະຫວ່າງຊ່ອງ. Laban Key: ປຸ່ມເມນູຢູ່ຊ້າຍ, ປຸ່ມອີໂມຈິຢູ່ຂວາ (ກົດຄ້າງເພື່ອເປີດການຕັ້ງຄ່າ).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (ຄ່າເລີ່ມຕົ້ນ)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: ມີເສັ້ນແບ່ງ</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: ເມນູ ແລະ ອີໂມຈິ</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">ບໍລິບົດຄຳແນະນຳ</string>
+    <string name="tr_ad5e362bf825" formatted="false">ມາດຕະຖານ: ເກັບຄຳທີ່ພິມກ່ອນໜ້າ ເພື່ອໃຫ້ແນະນຳວະລີໄດ້ຖືກຕ້ອງ ແມ່ນແຕ່ໃນຊ່ອງສົນທະນາ. ຂັ້ນສູງ: ແນະນຳຄຳຖັດໄປຈາກຄູ່ຄຳນຳ.</string>
+    <string name="tr_c7166341c30e" formatted="false">ຂັ້ນສູງ</string>
+    <string name="tr_befebe121d2d" formatted="false">ມາດຕະຖານ</string>
+    <string name="tr_492f861d828c" formatted="false">ມາດຕະຖານ (ເກັບບໍລິບົດ)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">ຂັ້ນສູງ (ແນະນຳຄຳຖັດໄປຈາກຄູ່ຄຳ)</string>
+    <string name="tr_8e197babbdcb" formatted="false">ຮຽນຮູ້ຄຳທີ່ພິມເລື້ອຍໆ</string>
+    <string name="tr_b31576f63113" formatted="false">ຄຳແນະນຳຈະໃຫ້ຄວາມສຳຄັນກັບຄຳ ແລະ ວະລີທີ່ທ່ານໃຊ້ຫຼາຍທີ່ສຸດ. ເກັບສະເພາະຄຳເທົ່ານັ້ນ ໃນອຸປະກອນນີ້; ຊ່ອງລະຫັດຜ່ານ, ເວັບ ແລະ ອີເມວຈະຖືກຂ້າມ.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">ເຄົາລົບໂໝດບໍ່ເປີດເຜີຍຕົວຕົນ</string>
+    <string name="tr_d97e071558d9" formatted="false">ເມື່ອແອັບຂໍໃຫ້ແປ້ນພິມບໍ່ຕ້ອງຮຽນຮູ້ (ເຊັ່ນ ແຖບບໍ່ເປີດເຜີຍຕົວຕົນຂອງໂປຣແກຣມທ່ອງເວັບ), TGKey ຈະຢຸດຮຽນຮູ້ຄຳທີ່ທ່ານພິມຢູ່ບ່ອນນັ້ນ. ປິດເປັນຄ່າເລີ່ມຕົ້ນ: TGKey ຮຽນຮູ້ທຸກບ່ອນຍົກເວັ້ນຊ່ອງລະຫັດຜ່ານ.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">ຄຳແນະນຳໃນຊ່ອງເວັບ ແລະ ໂປຣແກຣມທ່ອງເວັບ</string>
+    <string name="tr_aa5a7637911a" formatted="false">ເປີດ: ແນະນຳ, ແກ້ໄຂ ແລະ ຮຽນຮູ້ຄຳ ແມ່ນແຕ່ໃນຊ່ອງທີ່ໜ້າເວັບຂໍບໍ່ໃຫ້ມີຄຳແນະນຳ (ເຊັ່ນ Gemini ຫຼື ຊ່ອງຄົ້ນຫາ). ຊ່ອງລະຫັດຜ່ານ, ທີ່ຢູ່ເວັບ ແລະ ອີເມວຍັງຖືກຂ້າມຢູ່.</string>
+    <string name="tr_ac8c400791d7" formatted="false">ລຶບຄຳທີ່ຮຽນຮູ້ແລ້ວ</string>
+    <string name="tr_4ed187a8456c" formatted="false">ລຶບ</string>
+    <string name="tr_994d8afca2c6" formatted="false">ເບິ່ງ ແລະ ລຶບຄຳເທື່ອລະຄຳ</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">ເປີດ</string>
+    <string name="tr_52cfa6251d08" formatted="false">ອີໂມຈິສ່ວນຕົວສຳລັບຄຳ</string>
+    <string name="tr_67d473bffc9b" formatted="false">ເລືອກອີໂມຈິຂອງທ່ານເອງສຳລັບຄຳ ຫຼື ວະລີສອງຄຳ</string>
+    <string name="tr_e8b811cfd006" formatted="false">ສຳນວນ ແລະ ວະລີສ່ວນຕົວ</string>
+    <string name="tr_af8d96d6d26e" formatted="false">ເພີ່ມ, ແກ້ໄຂ ຫຼື ລຶບວະລີ ເພື່ອໃຫ້ແຖບຄຳແນະນຳເດົາສ່ວນທີ່ເຫຼືອໄດ້</string>
+    <string name="tr_87ec4546e2b7" formatted="false">ແຖວຕົວເລກ</string>
+    <string name="tr_96f0453dfb1d" formatted="false">ສະແດງແຖວ 1–0 ຢູ່ເໜືອຕົວອັກສອນ</string>
+    <string name="tr_287e5bd92cd7" formatted="false">ແຖວປຸ່ມນັກພັດທະນາ</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, ລູກສອນ, / - | (ມີປະໂຫຍດໃນ Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">ໂຄງຮ່າງ</string>
+    <string name="tr_cce7dada4351" formatted="false">ຂະໜາດປຸ່ມ: {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">ໂໝດມືດຽວ</string>
+    <string name="tr_258f00b252b2" formatted="false">ປິດ</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">ຊ້າຍ</string>
+    <string name="tr_5fe4c314f84e" formatted="false">ຂວາ</string>
+    <string name="tr_d5f71ca601fd" formatted="false">ຂະໜາດປຸ່ມ ແລະ ໂໝດມືດຽວມີຜົນຕອນເປີດແປ້ນພິມຄັ້ງຕໍ່ໄປ. ໃນໂໝດມືດຽວ, ປຸ່ມ ↔ ຂ້າງແປ້ນພິມຈະຄືນຄວາມກວ້າງເຕັມ; ເປີດຄືນໄດ້ທີ່ນີ້.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">ມີຜົນຕອນເປີດແປ້ນພິມຄັ້ງຕໍ່ໄປ. ຊຸດສີບາງຊຸດດັດແປງຈາກ VietTelex (MIT).</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">ລາຍການທາງລັດ</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} ລາຍການ</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">ລາຍການບັນທຶກ</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} ບັນທຶກ</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">ແຕະປຸ່ມບັນທຶກທາງຊ້າຍຂອງແຖບຄຳແນະນຳ ເພື່ອເປີດບັນທຶກ ແລະ ຄລິບບອດຂະນະພິມ.</string>
+    <string name="tr_f788ec39ea57" formatted="false">ແອັບທີ່ປິດ TGKey</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">ເລືອກແອັບ</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} ແອັບ</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">ໃນແອັບເຫຼົ່ານີ້ TGKey ພິມຕາມປຸ່ມທີ່ທ່ານກົດແທ້ໆ: ບໍ່ມີ Telex, ບໍ່ມີຄຳແນະນຳ. ເໝາະກັບ Termux ແລະ ເກມ.</string>
+    <string name="tr_318152bd60a3" formatted="false">ພາສາຕາມແອັບ</string>
+    <string name="tr_2c75606b435c" formatted="false">ແຕ່ລະແອັບສາມາດເປີດເປັນພາສາຫວຽດນາມ ຫຼື ອັງກິດແຍກກັນ. ເມື່ອອອກຈາກແອັບ TGKey ຈະກັບໄປໃຊ້ພາສາທີ່ທ່ານໃຊ້ຢູ່.</string>
+    <string name="tr_ff61af5dd157" formatted="false">ສຳຮອງຂໍ້ມູນ</string>
+    <string name="tr_4da20206ca71" formatted="false">ສົ່ງອອກ ແລະ ນຳເຂົ້າບັນທຶກ</string>
+    <string name="tr_1d1ab7b38274" formatted="false">ບັນທຶກ ແລະ ບັນທຶກທີ່ປັກໝຸດ.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">ສົ່ງອອກ ແລະ ນຳເຂົ້າທາງລັດ</string>
+    <string name="tr_41dca917cf90" formatted="false">ທາງລັດ, ລາຍການແອັບທີ່ປິດ TGKey ແລະ ພາສາຕາມແອັບ. ຕ້ອງເປີດໄວ້ຢ່າງໜ້ອຍໜຶ່ງລາຍການ.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">ສົ່ງອອກ ແລະ ນຳເຂົ້າຄຳທີ່ຮຽນຮູ້</string>
+    <string name="tr_cdd08ece2df3" formatted="false">ຄຳທີ່ພິມເລື້ອຍໆ, ພ້ອມອີໂມຈິສ່ວນຕົວສຳລັບຄຳ (ກະແຈ “emoji”) ແລະ ສຳນວນສ່ວນຕົວ (ກະແຈ “idioms”); ການນຳເຂົ້າຈະລວມກັນໂດຍບໍ່ຊ້ຳ.</string>
+    <string name="tr_6344f903b4fa" formatted="false">ລວມເຂົ້າກັບຂໍ້ມູນທີ່ມີ; ລາຍການຊ້ຳຈະຖືກຂ້າມ</string>
+    <string name="tr_161b29a06cba" formatted="false">ສົ່ງອອກເພື່ອເກັບຂໍ້ມູນໄວ້ເມື່ອຖອນການຕິດຕັ້ງ ຫຼື ຕິດຕັ້ງ TGKey ໃໝ່. ການນຳເຂົ້າຈະເອົາສະເພາະລາຍການທີ່ເປີດ, ລວມກັນ ແລະ ຂ້າມລາຍການຊ້ຳ.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">ບັນທຶກ</string>
+    <string name="tr_baeaf6615944" formatted="false">ທາງລັດ</string>
+    <string name="tr_feb29a8d8ded" formatted="false">ຄຳທີ່ຮຽນຮູ້</string>
+    <string name="tr_ef5bd9069cea" formatted="false">ຕ້ອງເປີດໄວ້ຢ່າງໜ້ອຍໜຶ່ງລາຍການ.</string>
+    <string name="tr_ad35b2da797e" formatted="false">ຫວຽດນາມ</string>
+    <string name="tr_8f1ead032c35" formatted="false">ອັງກິດ</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">ຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="tr_69892ca30a58" formatted="false">ເລືອກພາສາການພິມສຳລັບແຕ່ລະແອັບ. ທຸກຄັ້ງທີ່ເປີດແອັບ TGKey ຈະປ່ຽນເປັນພາສານັ້ນ. “ຄ່າເລີ່ມຕົ້ນ” ຮັກສາພາສາທີ່ທ່ານໃຊ້ຢູ່.</string>
+    <string name="tr_31072f10aee3" formatted="false">ໃນແອັບທີ່ທ່ານເປີດ, ແປ້ນພິມພິມຕາມປຸ່ມທີ່ທ່ານກົດແທ້ໆ: ບໍ່ມີ Telex, ບໍ່ມີຄຳແນະນຳ, ບໍ່ມີການແກ້ໄຂ. ເໝາະກັບ Termux ຫຼື ເກມ.</string>
+    <string name="tr_15e6c87a83de" formatted="false">ຄົ້ນຫາແອັບ</string>
+    <string name="tr_1d29929b6afc" formatted="false">ສົ່ງອອກໄຟລ໌ສຳຮອງແລ້ວ.</string>
+    <string name="tr_be9354b76a07" formatted="false">ບໍ່ສາມາດຂຽນໄຟລ໌ໄດ້.</string>
+    <string name="tr_69716ad7aab4" formatted="false">ໄຟລ໌ບໍ່ຢູ່ໃນຮູບແບບທີ່ຖືກຕ້ອງ.</string>
+    <string name="tr_4114392728f7" formatted="false">ນຳເຂົ້າບັນທຶກ {0}, ທາງລັດ {1}, ແອັບ {2}, ຄຳ {3}, ອີໂມຈິ {4} ແລະ ວະລີໃໝ່ {5} ແລ້ວ.</string>
+    <string name="tr_6289f98c21d6" formatted="false">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
+    <string name="tr_9026a724b04f" formatted="false">ແກ້ໄຂ</string>
+    <string name="tr_48fef36040e0" formatted="false">ຄຳ ຫຼື ວະລີສອງຄຳ</string>
+    <string name="tr_b1e63c6c8054" formatted="false">ຄົ້ນຫາອີໂມຈິຕາມຊື່ (ເຊັ່ນ bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">ຍັງບໍ່ໄດ້ເລືອກອີໂມຈິ</string>
+    <string name="tr_d4e25da365e7" formatted="false">ຄົ້ນຫາໃນລາຍການ</string>
+    <string name="tr_976e5d2f671b" formatted="false">ບໍ່ພົບ</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">ລຶບແລ້ວ</string>
+    <string name="tr_655374ef1c3e" formatted="false">ບັນທຶກແລ້ວ</string>
+    <string name="tr_5ece87433bb7" formatted="false">ວະລີໃໝ່, 2 ເຖິງ 12 ຄຳ</string>
+    <string name="tr_529bc966e3f0" formatted="false">ພິມວະລີທັງໝົດ, ຕົວຢ່າງ: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">ເພີ່ມ</string>
+    <string name="tr_66037bda2668" formatted="false">ຂອງຂ້ອຍ</string>
+    <string name="tr_402d5edffcce" formatted="false">ວະລີຕ້ອງມີ 2 ເຖິງ 12 ຄຳ</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">ມີວະລີນີ້ແລ້ວ</string>
+    <string name="tr_dd85c7d4968b" formatted="false">ລຶບຄຳ ແລະ ຄູ່ຄຳທີ່ຮຽນຮູ້ທັງໝົດໃນອຸປະກອນນີ້ບໍ?</string>
+    <string name="tr_fe0b19f631af" formatted="false">ພິມບັນທຶກ…</string>
+    <string name="tr_94db65304f39" formatted="false">ຍັງບໍ່ໄດ້ບັນທຶກ. ອອກໂດຍບໍ່ບັນທຶກບໍ?</string>
+    <string name="tr_8df314f50401" formatted="false">ອອກ</string>
+    <string name="tr_55a74504201e" formatted="false">ຢູ່ຕໍ່</string>
+    <string name="tr_56391bf7d5bc" formatted="false">ວາງ</string>
+    <string name="tr_25bf8c8d219c" formatted="false">ລຶບ</string>
+    <string name="tr_56c94d5574c4" formatted="false">ລຶບບັນທຶກແລ້ວ.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">ຍົກເລີກ</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">ບັນທຶກ</string>
+    <string name="tr_96d759d32919" formatted="false">ບັນທຶກແລ້ວ.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">ຕົວຫຍໍ້ (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">ຂໍ້ຄວາມແທນທີ່</string>
+    <string name="tr_69aabd1da71e" formatted="false">ຍັງບໍ່ໄດ້ບັນທຶກທາງລັດ. ອອກໂດຍບໍ່ບັນທຶກບໍ?</string>
+    <string name="tr_a10840abe5ea" formatted="false">ລຶບທາງລັດແລ້ວ.</string>
+    <string name="tr_c8cc9637515b" formatted="false">ໃສ່ທັງຕົວຫຍໍ້ ແລະ ຂໍ້ຄວາມ.</string>
+    <string name="tr_a6788f2db5af" formatted="false">ບັນທຶກທາງລັດແລ້ວ.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">ລຶບລາຍການແລ້ວ.</string>
+    <string name="tr_acf62e8103a1" formatted="false">ລຶບ {0} ລາຍການແລ້ວ (ລາຍການທີ່ປັກໝຸດຍັງຢູ່).</string>
+    <string name="tr_6faf43e97376" formatted="false">ບັນທຶກ</string>
+    <string name="tr_b462743ad6db" formatted="false">ຄລິບບອດ</string>
+    <string name="tr_948e1ca14905" formatted="false">ທາງລັດ</string>
+    <string name="tr_983f35179be3" formatted="false">ບໍ່ພົບຫຍັງ.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">ຍັງບໍ່ມີຫຍັງຢູ່ນີ້.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">ຄົ້ນຫາ: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ ປັກໝຸດ · ກົດຄ້າງເພື່ອລຶບ</string>
+    <string name="tr_2524bba6b77f" formatted="false">ໃໝ່ສຸດ</string>
+    <string name="tr_e710d3a7ebde" formatted="false">ແຕະອີກຄັ້ງເພື່ອລຶບ</string>
+    <string name="tr_4d386b94a01d" formatted="false">ລຶບທັງໝົດ</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">ລຶບລາຍການນີ້ບໍ?</string>
+    <string name="tr_9daba04f6694" formatted="false">ຍົກເລີກ</string>
+    <string name="tr_7aa12994f2e4" formatted="false">ລຶບດຽວນີ້</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">ບັນທຶກເປັນບັນທຶກ</string>
+    <string name="tr_cd56d21c571f" formatted="false">ບັນທຶກໃສ່ບັນທຶກແລ້ວ.</string>
+    <string name="tr_73e699130fe3" formatted="false">ລຶບ</string>
+    <string name="tr_837e2b872a0f" formatted="false">ຕົວຫຍໍ້ (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">ຂໍ້ຄວາມແທນທີ່ສຳລັບ “{0}”…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">ຄົ້ນຫາ…</string>
+    <string name="tr_d96780d9c474" formatted="false">ອັບເດດບັນທຶກແລ້ວ.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">ບັນທຶກແລ້ວ. ພິມຕໍ່ ຫຼື ແຕະ ✕ ເພື່ອກັບຄືນ.</string>
+    <string name="tr_4210a46a157f" formatted="false">ໃສ່ຕົວຫຍໍ້ກ່ອນ.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">ໃສ່ຂໍ້ຄວາມແທນທີ່.</string>
+    <string name="tr_59780e045877" formatted="false">ອັບເດດທາງລັດແລ້ວ.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">ບັນທຶກທາງລັດ “{0}” ແລ້ວ. ພິມຕໍ່ ຫຼື ແຕະ ✕ ເພື່ອກັບຄືນ.</string>
+    <string name="tr_572107083c42" formatted="false">ແອັບທີ່ປິດ TGKey</string>
+    <string name="tr_96227508b2ae" formatted="false">ຊ່ອງລະຫັດຜ່ານ, ເວັບ ຫຼື ອີເມວ</string>
+    <string name="tr_3db493740cd4" formatted="false">ຊ່ອງທີ່ຂໍບໍ່ໃຫ້ມີຄຳແນະນຳ</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · ບໍ່ມີຄຳແນະນຳ: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">ອັງກິດ, ແຕະເພື່ອປ່ຽນເປັນຫວຽດນາມ</string>
+    <string name="tr_05db6aef9d4a" formatted="false">ຫວຽດນາມ, ແຕະເພື່ອປ່ຽນເປັນອັງກິດ</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">ຄົ້ນຫາອີໂມຈິ (ອັງກິດ/ຫວຽດນາມ)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">ຍັງບໍ່ມີຂໍ້ມູນອີໂມຈິ</string>
+    <string name="tr_11234691c95b" formatted="false">ແຖວອີໂມຈິ</string>
+    <string name="tr_e7506036874f" formatted="false">{0} ແຖວອີໂມຈິ</string>
+    <string name="tr_54aacd6acd49" formatted="false">ຍັງບໍ່ມີອີໂມຈິທີ່ໃຊ້ຫຼ້າສຸດ</string>
+    <string name="tr_54370fa58313" formatted="false">ກຳລັງໂຫຼດອີໂມຈິ…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">OLED ມືດ</string>
+    <string name="tr_ea8827efb5dc" formatted="false">ຄວາມຄົມຊັດສູງ</string>
+    <string name="tr_1d62563822a1" formatted="false">ແບບ iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">ສີເທົາກາງ</string>
+    <string name="tr_eb6e7edcee90" formatted="false">ຟ້າທ້ອງຟ້າ</string>
+    <string name="tr_f7c66923af09" formatted="false">ສີມິນ</string>
+    <string name="tr_51c424f0b950" formatted="false">ລາເວັນເດີ</string>
+    <string name="tr_5ed48951e8ca" formatted="false">ຂຽວ</string>
+    <string name="tr_0de304c99209" formatted="false">ສີພີ້ຊ</string>
+    <string name="tr_f605c2710718" formatted="false">ບົວ</string>
+    <string name="tr_c08c6434556d" formatted="false">ທະເລ</string>
+    <string name="tr_a116607ea892" formatted="false">ດອກແອັບຣິຄອດສີທອງຂອງເທດສະການເຕັດ</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">ຄຣິສມາດມີຫິມະ</string>
+    <string name="tr_d6e4228cbc13" formatted="false">ຄຣິສມາດ</string>
+    <string name="tr_aeb318dd9095" formatted="false">ເຕັດ</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">ອາວະກາດ</string>
+    <string name="tr_328cec4fa30a" formatted="false">ອີໂມຈິສ່ວນຕົວ ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">ເລືອກແລ້ວ: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">ສຳນວນ ແລະ ວະລີ ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">ຄຳທີ່ຮຽນຮູ້ ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">ສົ່ງອອກ{0}ເປັນໄຟລ໌</string>
+    <string name="tr_c07743feb928" formatted="false">ນຳເຂົ້າ{0}ຈາກໄຟລ໌</string>
+    <string name="tr_07363a215dba" formatted="false">ສຳເລັດ</string>
+    <string name="tr_1a691070b36b" formatted="false">ການຕັ້ງຄ່າ</string>
+    <string name="tr_65aa88c071f6" formatted="false">ເຄື່ອງມື</string>
+    <string name="tr_c4be013ba379" formatted="false">ຄຸນສົມບັດ</string>
+    <string name="tr_2eaf13f9c939" formatted="false">ການປ່ຽນແປງຫຼ້າສຸດ</string>
+    <string name="tr_1327514c96be" formatted="false">ການປ່ຽນແປງທັງໝົດ</string>
+</resources>

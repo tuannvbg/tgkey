@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">தோற்றம்</string>
+    <string name="tr_33f0741f9e26" formatted="false">பற்றி</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  பின்செல்</string>
+    <string name="tr_68df5c34fdfa" formatted="false">குறுக்குவழிகள் மற்றும் குறிப்புகள்</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey உங்கள் இயல்புநிலை விசைப்பலகை</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">ஏதேனும் ஒரு உரைப் புலத்தில் தட்டச்சு செய்து பாருங்கள்.</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey இயக்கப்பட்டுள்ளது</string>
+    <string name="tr_807fdf73099c" formatted="false">TGKey-ஐப் பயன்படுத்த அதை இயல்புநிலை விசைப்பலகையாகத் தேர்ந்தெடுங்கள்.</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey இயக்கப்படவில்லை</string>
+    <string name="tr_67772c75ed08" formatted="false">தட்டச்சு செய்யத் தொடங்க கணினி அமைப்புகளில் TGKey-ஐ இயக்குங்கள்.</string>
+    <string name="tr_981e6c9c225b" formatted="false">கணினி அமைப்புகளில் TGKey-ஐ இயக்கு</string>
+    <string name="tr_bcd05df5396d" formatted="false">தொலைபேசியின் விசைப்பலகைப் பட்டியலைத் திற</string>
+    <string name="tr_ca01a38deabe" formatted="false">TGKey-ஐ இயல்புநிலை விசைப்பலகையாகத் தேர்ந்தெடு</string>
+    <string name="tr_ed878664e999" formatted="false">விசைப்பலகைத் தேர்வியைத் திற</string>
+    <string name="tr_1854205f6078" formatted="false">விசைப்பலகையை முயன்று பார்</string>
+    <string name="tr_84fc29f507e0" formatted="false">இங்கே தட்டி, விசைப்பலகை மாற்றும் பொத்தானால் TGKey-ஐத் தேர்ந்தெடுத்து, பின்னர் தட்டச்சு செய்யுங்கள்</string>
+    <string name="tr_3285c728559f" formatted="false">நிலையான Telex: தொனிக் குறிகள் எழுத்துகளுக்குப் பின் வரும்; UniKey-இல் உள்ளது போலவே.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: தொனிக் குறியை எழுத்துக் குறிக்கு முன்போ பின்போ தட்டச்சு செய்யலாம்; toisw, toiws இரண்டும் tới தரும்.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: குறிகள் எண் விசைகளால் தட்டச்சு செய்யப்படும்; 1–5 தொனிக் குறிகள், 6–8 எழுத்துக் குறிகள்.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: Windows-இன் வியட்நாமிய அமைப்பு; 1 ă, 2 â, 3 ê, 4 ô, 5–9 தொனிக் குறிகள்.</string>
+    <string name="tr_7c674527e605" formatted="false">19 சிறு வரிகளால் Telex அல்லது VNI பயிற்சி செய்யுங்கள்</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">பொதுவான ஆங்கிலச் சொற்களைத் தட்டச்சு செய்தபடியே வைத்திரு</string>
+    <string name="tr_addbb025003d" formatted="false">தொனிக் குறியின் இடம்</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">oa, oe, uy மீது தொனிக் குறி எங்கே வரும்: புதிய முறை (hoà, thuý) அல்லது பழைய முறை (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (புதிய முறை)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (பழைய முறை)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">எழுத்துப்பிழை சரிபார்ப்பு</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">சொல் வியட்நாமிய எழுத்துவிதிகளுக்கு ஏற்றிருந்தால் மட்டுமே குறிகளைச் சேர்.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">தவறாக இருந்தால் விசைகளை மீட்டமை</string>
+    <string name="tr_f805099c600e" formatted="false">முடிந்த சொல் செல்லுபடியாகும் வியட்நாமியம் அல்லாவிட்டால், நீங்கள் அழுத்திய விசைகளையே மீண்டும் இடும். எழுத்துப்பிழை சரிபார்ப்பு தேவை.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">ஒவ்வொரு விசை அழுத்தத்திலும் மெல்லிய அதிர்வு</string>
+    <string name="tr_6e3de4c1d068" formatted="false">தட்டச்சு முறை வரிக் காட்சி</string>
+    <string name="tr_3bcd14e713c9" formatted="false">இயல்புநிலை: எந்தத் தட்டச்சு முறை செயலில் உள்ளது எனத் தெரிய எப்போதும் தெரியும். TGKey: விசைப்பலகை திறக்கும்போது அல்லது முறை மாறும்போது சில விநாடிகள் தெரியும்.</string>
+    <string name="tr_3e324d949b05" formatted="false">இயல்புநிலை (எப்போதும் காட்டு)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (சில விநாடிகள் காட்டு)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">எமோஜி பரிந்துரைகள்</string>
+    <string name="tr_37a6623e71cf" formatted="false">mưa, ok, cảm ơn போன்ற சொற்களைத் தட்டச்சு செய்யும்போது பரிந்துரைப் பட்டையில் எமோஜிகளைக் காட்டு</string>
+    <string name="tr_43a66ee960ea" formatted="false">சொற்றொடர் பரிந்துரைகள்</string>
+    <string name="tr_69763f95e368" formatted="false">மரபுத்தொடர்கள், பழமொழிகள், பொதுவான சொற்றொடர்களின் மீதியைப் பரிந்துரை</string>
+    <string name="tr_e99ce704b2ba" formatted="false">எமோஜி கட்டத்தின் அளவு</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: விசைப்பலகை உயரத்துடன் வளரும் பெரிய எமோஜிகள். Vikey: அசல் பாணி, 3 வரிசை, 7 நெடுவரிசை.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (பெரியது, 3–6 வரிசை தேர்வு)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 வரிசை, 7 நெடுவரிசை)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">சொற்றொடர் பரிந்துரை பாணி</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: மரபுத்தொடர்கள், பழமொழிகள் (chó எனத் தட்டச்சு செய்யுங்கள்: chó cắn áo rách). TKey: இரு சொல் கூட்டுச்சொற்கள் (chó con, chó mèo). Laban Key: தட்டச்சு செய்யும் சொல்லை நிறைவு செய்யும் (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (இயல்புநிலை): மரபுத்தொடர்கள், பழமொழிகள்</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: இரு சொல் கூட்டுச்சொற்கள்</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: தட்டச்சு செய்யும் சொல்லை நிறைவு செய்யும்</string>
+    <string name="tr_a90bd425436f" formatted="false">பரிந்துரைப் பட்டை அமைப்பு</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: இடப்பக்கம் குறிப்புகள், வலப்பக்கம் அமைப்புகள். TKey: கலங்களுக்கு இடையே பிரிப்புக் கோடுகளைச் சேர்க்கும். Laban Key: இடப்பக்கம் பட்டிப் பொத்தான், வலப்பக்கம் எமோஜி பொத்தான் (அமைப்புகளுக்கு நீண்ட அழுத்தம்).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (இயல்புநிலை)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: பிரிப்புக் கோடுகளுடன்</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: பட்டியும் எமோஜியும்</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">பரிந்துரைச் சூழல்</string>
+    <string name="tr_ad5e362bf825" formatted="false">நிலையானது: முன்பு தட்டச்சு செய்த சொற்களை வைத்திருக்கும்; அரட்டைப் புலங்களிலும் சொற்றொடர்கள் சரியாகப் பரிந்துரைக்கப்படும். மேம்பட்டது: சொல் இணைகளிலிருந்து அடுத்த சொல்லையும் பரிந்துரைக்கும்.</string>
+    <string name="tr_c7166341c30e" formatted="false">மேம்பட்டது</string>
+    <string name="tr_befebe121d2d" formatted="false">நிலையானது</string>
+    <string name="tr_492f861d828c" formatted="false">நிலையானது (சூழலை வைத்திரு)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">மேம்பட்டது (சொல் இணைகளிலிருந்து அடுத்த சொல்லைப் பரிந்துரை)</string>
+    <string name="tr_8e197babbdcb" formatted="false">அடிக்கடி தட்டச்சு செய்யும் சொற்களைக் கற்றுக்கொள்</string>
+    <string name="tr_b31576f63113" formatted="false">நீங்கள் அதிகம் பயன்படுத்தும் சொற்கள், சொற்றொடர்களுக்குப் பரிந்துரைகள் முன்னுரிமை தரும். சொற்கள் மட்டுமே இந்தச் சாதனத்தில் சேமிக்கப்படும்; கடவுச்சொல், இணையம், மின்னஞ்சல் புலங்கள் தவிர்க்கப்படும்.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">மறைநிலைப் பயன்முறையை மதி</string>
+    <string name="tr_d97e071558d9" formatted="false">ஒரு பயன்பாடு விசைப்பலகைகளைக் கற்க வேண்டாம் என்று கேட்டால் (எ.கா. உலாவியின் மறைநிலைத் தாவல்), அங்கு தட்டச்சு செய்த சொற்களைக் TGKey கற்பதை நிறுத்தும். இயல்பாக அணைந்தது: கடவுச்சொல் புலங்கள் தவிர எல்லா இடத்திலும் TGKey கற்கும்.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">இணையப் புலங்கள், உலாவிகளில் பரிந்துரைகள்</string>
+    <string name="tr_aa5a7637911a" formatted="false">இயக்கம்: இணையப் பக்கம் பரிந்துரை வேண்டாம் என்று கேட்கும் புலங்களிலும் (Gemini, தேடல் பெட்டிகள் போன்றவை) சொற்களைப் பரிந்துரைத்து, திருத்தி, கற்கும். கடவுச்சொல், இணைய முகவரி, மின்னஞ்சல் புலங்கள் இன்னும் தவிர்க்கப்படும்.</string>
+    <string name="tr_ac8c400791d7" formatted="false">கற்ற சொற்களை நீக்கு</string>
+    <string name="tr_4ed187a8456c" formatted="false">நீக்கு</string>
+    <string name="tr_994d8afca2c6" formatted="false">சொற்களைப் பார்த்து ஒவ்வொன்றாக நீக்கு</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">திற</string>
+    <string name="tr_52cfa6251d08" formatted="false">சொற்களுக்கான தனிப்பயன் எமோஜிகள்</string>
+    <string name="tr_67d473bffc9b" formatted="false">ஒரு சொல் அல்லது இரு சொல் சொற்றொடருக்கு உங்கள் சொந்த எமோஜியைத் தேர்ந்தெடுங்கள்</string>
+    <string name="tr_e8b811cfd006" formatted="false">தனிப்பயன் மரபுத்தொடர்கள், சொற்றொடர்கள்</string>
+    <string name="tr_af8d96d6d26e" formatted="false">பரிந்துரைப் பட்டை மீதியை ஊகிக்க சொற்றொடர்களைச் சேர், திருத்து, நீக்கு</string>
+    <string name="tr_87ec4546e2b7" formatted="false">எண் வரிசை</string>
+    <string name="tr_96f0453dfb1d" formatted="false">எழுத்துகளுக்கு மேலே 1–0 வரிசையைக் காட்டு</string>
+    <string name="tr_287e5bd92cd7" formatted="false">உருவாக்குநர் விசை வரிசை</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, அம்புகள், / - | (Termux-இல் பயனுள்ளது)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">அமைப்பு</string>
+    <string name="tr_cce7dada4351" formatted="false">விசை அளவு: {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">ஒற்றைக் கைப் பயன்முறை</string>
+    <string name="tr_258f00b252b2" formatted="false">அணை</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">இடது</string>
+    <string name="tr_5fe4c314f84e" formatted="false">வலது</string>
+    <string name="tr_d5f71ca601fd" formatted="false">விசை அளவும் ஒற்றைக் கைப் பயன்முறையும் விசைப்பலகை அடுத்து திறக்கும்போது பொருந்தும். ஒற்றைக் கைப் பயன்முறையில் விசைப்பலகையின் அருகிலுள்ள ↔ பொத்தான் முழு அகலத்தைத் திருப்பும்; மீண்டும் இயக்க இங்கே வாருங்கள்.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">விசைப்பலகை அடுத்து திறக்கும்போது பொருந்தும். சில வண்ணத் தட்டுகள் VietTelex-இலிருந்து (MIT) தழுவப்பட்டவை.</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">குறுக்குவழிப் பட்டியல்</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} உருப்படிகள்</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">குறிப்புப் பட்டியல்</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} குறிப்புகள்</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">தட்டச்சு செய்யும்போது குறிப்புகளையும் கிளிப்போர்டையும் திறக்க, பரிந்துரைப் பட்டையின் இடப்பக்கமுள்ள குறிப்புப் பொத்தானைத் தட்டுங்கள்.</string>
+    <string name="tr_f788ec39ea57" formatted="false">TGKey அணைந்திருக்கும் பயன்பாடுகள்</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">பயன்பாடுகளைத் தேர்ந்தெடு</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} பயன்பாடுகள்</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">இந்தப் பயன்பாடுகளில் நீங்கள் அழுத்தும் விசைகளையே TGKey தட்டச்சு செய்யும்: Telex இல்லை, பரிந்துரைகள் இல்லை. Termux, விளையாட்டுகளுக்கு ஏற்றது.</string>
+    <string name="tr_318152bd60a3" formatted="false">பயன்பாட்டுக்கு ஒரு மொழி</string>
+    <string name="tr_2c75606b435c" formatted="false">ஒவ்வொரு பயன்பாடும் தனியாக வியட்நாமியத்திலோ ஆங்கிலத்திலோ திறக்கலாம். பயன்பாட்டை விட்டு வெளியேறும்போது, முன்பு பயன்படுத்திய மொழிக்கே TGKey திரும்பும்.</string>
+    <string name="tr_ff61af5dd157" formatted="false">காப்புப்பிரதி</string>
+    <string name="tr_4da20206ca71" formatted="false">குறிப்புகளை ஏற்றுமதி, இறக்குமதி செய்</string>
+    <string name="tr_1d1ab7b38274" formatted="false">குறிப்புகள் மற்றும் பின் செய்த குறிப்புகள்.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">குறுக்குவழிகளை ஏற்றுமதி, இறக்குமதி செய்</string>
+    <string name="tr_41dca917cf90" formatted="false">குறுக்குவழிகள், TGKey அணைந்த பயன்பாடுகளின் பட்டியல், பயன்பாட்டுக்கான மொழிகள். குறைந்தது ஒரு உருப்படி இயக்கத்தில் இருக்க வேண்டும்.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">கற்ற சொற்களை ஏற்றுமதி, இறக்குமதி செய்</string>
+    <string name="tr_cdd08ece2df3" formatted="false">அடிக்கடி தட்டச்சு செய்யும் சொற்கள், மேலும் சொற்களுக்கான தனிப்பயன் எமோஜிகள் (விசை “emoji”), தனிப்பயன் மரபுத்தொடர்கள் (விசை “idioms”); இறக்குமதி நகல் இன்றி இணைக்கப்படும்.</string>
+    <string name="tr_6344f903b4fa" formatted="false">இருக்கும் தரவுடன் இணைக்கப்படும்; நகல்கள் தவிர்க்கப்படும்</string>
+    <string name="tr_161b29a06cba" formatted="false">TGKey-ஐ நிறுவல் நீக்கினாலும் மறுநிறுவினாலும் தரவைப் பாதுகாக்க ஏற்றுமதி செய்யுங்கள். இறக்குமதி இயக்கத்தில் உள்ள உருப்படிகளை மட்டும் எடுத்து, இணைத்து, நகல்களைத் தவிர்க்கும்.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">குறிப்புகள்</string>
+    <string name="tr_baeaf6615944" formatted="false">குறுக்குவழிகள்</string>
+    <string name="tr_feb29a8d8ded" formatted="false">கற்ற சொற்கள்</string>
+    <string name="tr_ef5bd9069cea" formatted="false">குறைந்தது ஒரு உருப்படி இயக்கத்தில் இருக்க வேண்டும்.</string>
+    <string name="tr_ad35b2da797e" formatted="false">வியட்நாமியம்</string>
+    <string name="tr_8f1ead032c35" formatted="false">ஆங்கிலம்</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">இயல்புநிலை</string>
+    <string name="tr_69892ca30a58" formatted="false">ஒவ்வொரு பயன்பாட்டுக்கும் ஒரு தட்டச்சு மொழியைத் தேர்ந்தெடுங்கள். பயன்பாட்டைத் திறக்கும் ஒவ்வொரு முறையும் TGKey அந்த மொழிக்கு மாறும். “இயல்புநிலை” தற்போது பயன்படுத்தும் மொழியையே வைத்திருக்கும்.</string>
+    <string name="tr_31072f10aee3" formatted="false">நீங்கள் இயக்கிய பயன்பாடுகளில், விசைப்பலகை நீங்கள் அழுத்தும் விசைகளையே தட்டச்சு செய்யும்: Telex இல்லை, பரிந்துரைகள் இல்லை, திருத்தங்கள் இல்லை. Termux அல்லது விளையாட்டுகளுக்கு ஏற்றது.</string>
+    <string name="tr_15e6c87a83de" formatted="false">பயன்பாடுகளைத் தேடு</string>
+    <string name="tr_1d29929b6afc" formatted="false">காப்புப் பிரதிக் கோப்பு ஏற்றுமதி செய்யப்பட்டது.</string>
+    <string name="tr_be9354b76a07" formatted="false">கோப்பை எழுத முடியவில்லை.</string>
+    <string name="tr_69716ad7aab4" formatted="false">கோப்பு சரியான வடிவத்தில் இல்லை.</string>
+    <string name="tr_4114392728f7" formatted="false">{0} குறிப்புகள், {1} குறுக்குவழிகள், {2} பயன்பாடுகள், {3} சொற்கள், {4} எமோஜிகள், {5} புதிய சொற்றொடர்கள் இறக்குமதி செய்யப்பட்டன.</string>
+    <string name="tr_6289f98c21d6" formatted="false">கணினி இயல்புநிலை</string>
+    <string name="tr_9026a724b04f" formatted="false">திருத்து</string>
+    <string name="tr_48fef36040e0" formatted="false">சொல் அல்லது இரு சொல் சொற்றொடர்</string>
+    <string name="tr_b1e63c6c8054" formatted="false">பெயரால் எமோஜியைத் தேடு (எ.கா. bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">எமோஜி தேர்ந்தெடுக்கப்படவில்லை</string>
+    <string name="tr_d4e25da365e7" formatted="false">பட்டியலில் தேடு</string>
+    <string name="tr_976e5d2f671b" formatted="false">கிடைக்கவில்லை</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">நீக்கப்பட்டது</string>
+    <string name="tr_655374ef1c3e" formatted="false">சேமிக்கப்பட்டது</string>
+    <string name="tr_5ece87433bb7" formatted="false">புதிய சொற்றொடர், 2 முதல் 12 சொற்கள்</string>
+    <string name="tr_529bc966e3f0" formatted="false">முழுச் சொற்றொடரையும் தட்டச்சு செய்யுங்கள், எ.கா.: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">சேர்</string>
+    <string name="tr_66037bda2668" formatted="false">சொந்தம்</string>
+    <string name="tr_402d5edffcce" formatted="false">சொற்றொடருக்கு 2 முதல் 12 சொற்கள் தேவை</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">சொற்றொடர் ஏற்கெனவே உள்ளது</string>
+    <string name="tr_dd85c7d4968b" formatted="false">இந்தச் சாதனத்தில் கற்ற எல்லாச் சொற்களையும் சொல் இணைகளையும் நீக்கவா?</string>
+    <string name="tr_fe0b19f631af" formatted="false">குறிப்பை உள்ளிடுங்கள்…</string>
+    <string name="tr_94db65304f39" formatted="false">குறிப்பு சேமிக்கப்படவில்லை. சேமிக்காமல் வெளியேறவா?</string>
+    <string name="tr_8df314f50401" formatted="false">வெளியேறு</string>
+    <string name="tr_55a74504201e" formatted="false">இரு</string>
+    <string name="tr_56391bf7d5bc" formatted="false">ஒட்டு</string>
+    <string name="tr_25bf8c8d219c" formatted="false">நீக்கு</string>
+    <string name="tr_56c94d5574c4" formatted="false">குறிப்பு நீக்கப்பட்டது.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">ரத்து செய்</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">சேமி</string>
+    <string name="tr_96d759d32919" formatted="false">குறிப்பு சேமிக்கப்பட்டது.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">சுருக்கம் (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">மாற்று உரை</string>
+    <string name="tr_69aabd1da71e" formatted="false">குறுக்குவழி சேமிக்கப்படவில்லை. சேமிக்காமல் வெளியேறவா?</string>
+    <string name="tr_a10840abe5ea" formatted="false">குறுக்குவழி நீக்கப்பட்டது.</string>
+    <string name="tr_c8cc9637515b" formatted="false">சுருக்கம், உரை இரண்டையும் உள்ளிடுங்கள்.</string>
+    <string name="tr_a6788f2db5af" formatted="false">குறுக்குவழி சேமிக்கப்பட்டது.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">உருப்படி நீக்கப்பட்டது.</string>
+    <string name="tr_acf62e8103a1" formatted="false">{0} உருப்படிகள் நீக்கப்பட்டன (பின் செய்தவை வைக்கப்பட்டன).</string>
+    <string name="tr_6faf43e97376" formatted="false">குறிப்புகள்</string>
+    <string name="tr_b462743ad6db" formatted="false">கிளிப்போர்டு</string>
+    <string name="tr_948e1ca14905" formatted="false">குறுக்குவழிகள்</string>
+    <string name="tr_983f35179be3" formatted="false">எதுவும் கிடைக்கவில்லை.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">இங்கே இன்னும் எதுவும் இல்லை.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">தேடல்: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ பின் செய்ய · நீக்க நீண்ட அழுத்தம்</string>
+    <string name="tr_2524bba6b77f" formatted="false">புதியவை</string>
+    <string name="tr_e710d3a7ebde" formatted="false">நீக்க மீண்டும் தட்டுங்கள்</string>
+    <string name="tr_4d386b94a01d" formatted="false">அனைத்தையும் நீக்கு</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">இந்த உருப்படியை நீக்கவா?</string>
+    <string name="tr_9daba04f6694" formatted="false">ரத்து செய்</string>
+    <string name="tr_7aa12994f2e4" formatted="false">இப்போதே நீக்கு</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">குறிப்பாகச் சேமி</string>
+    <string name="tr_cd56d21c571f" formatted="false">குறிப்புகளில் சேமிக்கப்பட்டது.</string>
+    <string name="tr_73e699130fe3" formatted="false">நீக்கு</string>
+    <string name="tr_837e2b872a0f" formatted="false">சுருக்கம் (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">“{0}”க்கான மாற்று உரை…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">தேடு…</string>
+    <string name="tr_d96780d9c474" formatted="false">குறிப்பு புதுப்பிக்கப்பட்டது.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">குறிப்பு சேமிக்கப்பட்டது. தட்டச்சைத் தொடருங்கள் அல்லது திரும்ப ✕ தட்டுங்கள்.</string>
+    <string name="tr_4210a46a157f" formatted="false">முதலில் சுருக்கத்தை உள்ளிடுங்கள்.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">மாற்று உரையை உள்ளிடுங்கள்.</string>
+    <string name="tr_59780e045877" formatted="false">குறுக்குவழி புதுப்பிக்கப்பட்டது.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">குறுக்குவழி “{0}” சேமிக்கப்பட்டது. தட்டச்சைத் தொடருங்கள் அல்லது திரும்ப ✕ தட்டுங்கள்.</string>
+    <string name="tr_572107083c42" formatted="false">TGKey அணைந்த பயன்பாடு</string>
+    <string name="tr_96227508b2ae" formatted="false">கடவுச்சொல், இணையம் அல்லது மின்னஞ்சல் புலம்</string>
+    <string name="tr_3db493740cd4" formatted="false">பரிந்துரை வேண்டாம் எனக் கேட்கும் புலம்</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · பரிந்துரை இல்லை: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">ஆங்கிலம், வியட்நாமியத்துக்கு மாற தட்டுங்கள்</string>
+    <string name="tr_05db6aef9d4a" formatted="false">வியட்நாமியம், ஆங்கிலத்துக்கு மாற தட்டுங்கள்</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">எமோஜியைத் தேடு (ஆங்கிலம்/வியட்நாமியம்)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">எமோஜி தரவு இன்னும் இல்லை</string>
+    <string name="tr_11234691c95b" formatted="false">எமோஜி வரிசைகள்</string>
+    <string name="tr_e7506036874f" formatted="false">{0} எமோஜி வரிசைகள்</string>
+    <string name="tr_54aacd6acd49" formatted="false">சமீபத்திய எமோஜி இன்னும் இல்லை</string>
+    <string name="tr_54370fa58313" formatted="false">எமோஜிகள் ஏற்றப்படுகின்றன…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">OLED இருண்டது</string>
+    <string name="tr_ea8827efb5dc" formatted="false">அதிக மாறுபாடு</string>
+    <string name="tr_1d62563822a1" formatted="false">iPhone பாணி</string>
+    <string name="tr_0e61c29eacf0" formatted="false">நடுநிலைச் சாம்பல்</string>
+    <string name="tr_eb6e7edcee90" formatted="false">வானநீலம்</string>
+    <string name="tr_f7c66923af09" formatted="false">புதினா</string>
+    <string name="tr_51c424f0b950" formatted="false">லாவெண்டர்</string>
+    <string name="tr_5ed48951e8ca" formatted="false">பச்சை</string>
+    <string name="tr_0de304c99209" formatted="false">பீச்</string>
+    <string name="tr_f605c2710718" formatted="false">இளஞ்சிவப்பு</string>
+    <string name="tr_c08c6434556d" formatted="false">கடல்</string>
+    <string name="tr_a116607ea892" formatted="false">டெட் பொன்னிற ஆப்ரிகாட்</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">பனி படர்ந்த கிறிஸ்துமஸ்</string>
+    <string name="tr_d6e4228cbc13" formatted="false">கிறிஸ்துமஸ்</string>
+    <string name="tr_aeb318dd9095" formatted="false">டெட்</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">விண்வெளி</string>
+    <string name="tr_328cec4fa30a" formatted="false">தனிப்பயன் எமோஜிகள் ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">தேர்ந்தெடுத்தது: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">மரபுத்தொடர்கள், சொற்றொடர்கள் ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">கற்ற சொற்கள் ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">{0}-ஐக் கோப்பிற்கு ஏற்றுமதி செய்</string>
+    <string name="tr_c07743feb928" formatted="false">கோப்பிலிருந்து {0}-ஐ இறக்குமதி செய்</string>
+    <string name="tr_07363a215dba" formatted="false">முடிந்தது</string>
+    <string name="tr_1a691070b36b" formatted="false">அமைப்புகள்</string>
+    <string name="tr_65aa88c071f6" formatted="false">கருவிகள்</string>
+    <string name="tr_c4be013ba379" formatted="false">அம்சங்கள்</string>
+    <string name="tr_2eaf13f9c939" formatted="false">சமீபத்திய மாற்றங்கள்</string>
+    <string name="tr_1327514c96be" formatted="false">அனைத்து மாற்றங்கள்</string>
+</resources>

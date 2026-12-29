@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">Афармленне</string>
+    <string name="tr_33f0741f9e26" formatted="false">Пра праграму</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  Назад</string>
+    <string name="tr_68df5c34fdfa" formatted="false">Скароты і нататкі</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey — ваша клавіятура па змаўчанні</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">Паспрабуйце набраць тэкст у любым тэкставым полі.</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey уключаны</string>
+    <string name="tr_807fdf73099c" formatted="false">Каб карыстацца TGKey, абярыце яго клавіятурай па змаўчанні.</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey не ўключаны</string>
+    <string name="tr_67772c75ed08" formatted="false">Уключыце TGKey у наладах сістэмы, каб пачаць друкаваць.</string>
+    <string name="tr_981e6c9c225b" formatted="false">Уключыць TGKey у наладах сістэмы</string>
+    <string name="tr_bcd05df5396d" formatted="false">Адкрыць спіс клавіятур тэлефона</string>
+    <string name="tr_ca01a38deabe" formatted="false">Абраць TGKey клавіятурай па змаўчанні</string>
+    <string name="tr_ed878664e999" formatted="false">Адкрыць выбар клавіятуры</string>
+    <string name="tr_1854205f6078" formatted="false">Паспрабаваць клавіятуру</string>
+    <string name="tr_84fc29f507e0" formatted="false">Націсніце тут, абярыце TGKey кнопкай пераключэння клавіятуры і друкуйце</string>
+    <string name="tr_3285c728559f" formatted="false">Стандартны Telex: танальныя знакі ставяцца пасля літар, як у UniKey.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: танальны знак можна набіраць перад літарным знакам або пасля яго; toisw і toiws даюць tới.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: знакі набіраюцца лічбамі; 1–5 — танальныя знакі, 6–8 — літарныя.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: в’етнамская раскладка Windows; 1 ă, 2 â, 3 ê, 4 ô, а 5–9 — танальныя знакі.</string>
+    <string name="tr_7c674527e605" formatted="false">Трэніруйце Telex або VNI на 19 кароткіх радках</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">Пакідаць распаўсюджаныя англійскія словы як набрана</string>
+    <string name="tr_addbb025003d" formatted="false">Месца танальнага знака</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">Куды ставіць танальны знак у oa, oe, uy: новы стыль (hoà, thuý) або стары (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (новы стыль)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (стары стыль)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">Праверка правапісу</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">Ставіць знакі, толькі калі слова адпавядае правілам в’етнамскага правапісу.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">Вяртаць клавішы пры памылцы</string>
+    <string name="tr_f805099c600e" formatted="false">Калі скончанае слова не з’яўляецца правільным в’етнамскім, вяртае роўна тыя клавішы, якія вы націснулі. Патрэбна праверка правапісу.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">Лёгкая вібрацыя пры кожным націсканні клавішы</string>
+    <string name="tr_6e3de4c1d068" formatted="false">Паказ радка спосабу ўводу</string>
+    <string name="tr_3bcd14e713c9" formatted="false">Па змаўчанні: заўсёды бачны, каб вы ведалі, які спосаб уводу актыўны. TGKey: паказваецца на некалькі секунд пры адкрыцці клавіятуры або змене спосабу.</string>
+    <string name="tr_3e324d949b05" formatted="false">Па змаўчанні (заўсёды паказваць)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (на некалькі секунд)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">Падказкі эмодзі</string>
+    <string name="tr_37a6623e71cf" formatted="false">Паказваць эмодзі на панэлі падказак, калі вы набіраеце словы кшталту mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">Падказкі фраз</string>
+    <string name="tr_69763f95e368" formatted="false">Прапаноўваць працяг ідыём, прыказак і распаўсюджаных выразаў</string>
+    <string name="tr_e99ce704b2ba" formatted="false">Памер сеткі эмодзі</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: буйныя эмодзі, якія растуць разам з вышынёй клавіятуры. Vikey: першапачатковы стыль, 3 радкі і 7 слупкоў.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (буйныя, 3–6 радкоў на выбар)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 радкі, 7 слупкоў)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">Стыль падказак фраз</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: ідыёмы і прыказкі (набярыце chó: chó cắn áo rách). TKey: складаныя словы з двух слоў (chó con, chó mèo). Laban Key: дапаўняе слова, якое вы набіраеце (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (па змаўчанні): ідыёмы і прыказкі</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: складаныя словы з двух слоў</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: дапаўняе слова, якое вы набіраеце</string>
+    <string name="tr_a90bd425436f" formatted="false">Раскладка панэлі падказак</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: нататкі злева, налады справа. TKey: дадае раздзяляльнікі паміж ячэйкамі. Laban Key: кнопка меню злева, кнопка эмодзі справа (утрымлівайце для налад).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (па змаўчанні)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: з раздзяляльнікамі</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: меню і эмодзі</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">Кантэкст падказак</string>
+    <string name="tr_ad5e362bf825" formatted="false">Стандартны: захоўвае раней набраныя словы, каб фразы падказваліся правільна нават у чатах. Пашыраны: дадаткова прапануе наступнае слова па парах слоў.</string>
+    <string name="tr_c7166341c30e" formatted="false">Пашыраны</string>
+    <string name="tr_befebe121d2d" formatted="false">Стандартны</string>
+    <string name="tr_492f861d828c" formatted="false">Стандартны (захоўваць кантэкст)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">Пашыраны (прапаноўваць наступнае слова па парах слоў)</string>
+    <string name="tr_8e197babbdcb" formatted="false">Запамінаць словы, якія вы часта набіраеце</string>
+    <string name="tr_b31576f63113" formatted="false">Падказкі аддаюць перавагу словам і фразам, якія вы выкарыстоўваеце часцей за ўсё. Захоўваюцца толькі словы, на гэтай прыладзе; палі пароля, вэб-адраса і пошты прапускаюцца.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">Улічваць рэжым інкогніта</string>
+    <string name="tr_d97e071558d9" formatted="false">Калі праграма просіць клавіятуры не запамінаць (напрыклад, укладка інкогніта ў браўзеры), TGKey перастае запамінаць словы, набраныя там. Па змаўчанні выключана: TGKey запамінае ўсюды, акрамя палёў пароля.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">Падказкі ў вэб-палях і браўзерах</string>
+    <string name="tr_aa5a7637911a" formatted="false">Укл.: прапаноўваць, выпраўляць і запамінаць словы нават у палях, дзе вэб-старонка просіць не паказваць падказкі (напрыклад, Gemini або радкі пошуку). Палі пароля, вэб-адраса і пошты па-ранейшаму прапускаюцца.</string>
+    <string name="tr_ac8c400791d7" formatted="false">Выдаліць запомненыя словы</string>
+    <string name="tr_4ed187a8456c" formatted="false">Выдаліць</string>
+    <string name="tr_994d8afca2c6" formatted="false">Прагляд і выдаленне слоў па адным</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">Адкрыць</string>
+    <string name="tr_52cfa6251d08" formatted="false">Свае эмодзі для слоў</string>
+    <string name="tr_67d473bffc9b" formatted="false">Абярыце сваё эмодзі для слова або фразы з двух слоў</string>
+    <string name="tr_e8b811cfd006" formatted="false">Свае ідыёмы і фразы</string>
+    <string name="tr_af8d96d6d26e" formatted="false">Дадавайце, змяняйце або выдаляйце фразы, каб панэль падказак здагадвалася пра працяг</string>
+    <string name="tr_87ec4546e2b7" formatted="false">Радок лічбаў</string>
+    <string name="tr_96f0453dfb1d" formatted="false">Паказваць радок 1–0 над літарамі</string>
+    <string name="tr_287e5bd92cd7" formatted="false">Радок клавіш распрацоўшчыка</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, стрэлкі, / - | (зручна ў Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">Раскладка</string>
+    <string name="tr_cce7dada4351" formatted="false">Памер клавіш: {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">Рэжым адной рукі</string>
+    <string name="tr_258f00b252b2" formatted="false">Выкл.</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">Злева</string>
+    <string name="tr_5fe4c314f84e" formatted="false">Справа</string>
+    <string name="tr_d5f71ca601fd" formatted="false">Памер клавіш і рэжым адной рукі ўжываюцца пры наступным адкрыцці клавіятуры. У рэжыме адной рукі кнопка ↔ побач з клавіятурай вяртае поўную шырыню; уключыць рэжым зноў можна тут.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">Ужываецца пры наступным адкрыцці клавіятуры. Некаторыя каляровыя палітры адаптаваны з VietTelex (MIT).</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">Спіс скаротаў</string>
+    <string name="tr_3ad46538a4ee" formatted="false">Элементаў: {0}</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">Спіс нататак</string>
+    <string name="tr_ee77551e0668" formatted="false">Нататак: {0}</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">Націсніце кнопку нататак злева на панэлі падказак, каб падчас набору адкрыць нататкі і буфер абмену.</string>
+    <string name="tr_f788ec39ea57" formatted="false">Праграмы, дзе TGKey выключаны</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">Абраць праграмы</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">Праграм: {0}</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">У гэтых праграмах TGKey друкуе роўна тыя клавішы, якія вы націскаеце: без Telex і без падказак. Падыходзіць для Termux і гульняў.</string>
+    <string name="tr_318152bd60a3" formatted="false">Мова для праграмы</string>
+    <string name="tr_2c75606b435c" formatted="false">Кожная праграма можа адкрывацца па-в’етнамску або па-англійску. Калі вы выходзіце з праграмы, TGKey вяртаецца да ранейшай мовы.</string>
+    <string name="tr_ff61af5dd157" formatted="false">Рэзервовая копія</string>
+    <string name="tr_4da20206ca71" formatted="false">Экспарт і імпарт нататак</string>
+    <string name="tr_1d1ab7b38274" formatted="false">Нататкі і замацаваныя нататкі.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">Экспарт і імпарт скаротаў</string>
+    <string name="tr_41dca917cf90" formatted="false">Скароты, спіс праграм з выключаным TGKey і мовы для праграм. Хаця б адзін пункт павінен застацца ўключаным.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">Экспарт і імпарт запомненых слоў</string>
+    <string name="tr_cdd08ece2df3" formatted="false">Словы, якія вы часта набіраеце, а таксама свае эмодзі для слоў (ключ «emoji») і свае ідыёмы (ключ «idioms»); пры імпарце даныя аб’ядноўваюцца без дублікатаў.</string>
+    <string name="tr_6344f903b4fa" formatted="false">Аб’ядноўваецца з наяўнымі данымі; дублікаты прапускаюцца</string>
+    <string name="tr_161b29a06cba" formatted="false">Экспартуйце, каб захаваць даныя пры выдаленні або пераўсталёўцы TGKey. Імпарт бярэ толькі ўключаныя пункты, аб’ядноўвае іх і прапускае дублікаты.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">нататкі</string>
+    <string name="tr_baeaf6615944" formatted="false">скароты</string>
+    <string name="tr_feb29a8d8ded" formatted="false">запомненыя словы</string>
+    <string name="tr_ef5bd9069cea" formatted="false">Хаця б адзін пункт павінен застацца ўключаным.</string>
+    <string name="tr_ad35b2da797e" formatted="false">В’етнамская</string>
+    <string name="tr_8f1ead032c35" formatted="false">Англійская</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">Па змаўчанні</string>
+    <string name="tr_69892ca30a58" formatted="false">Абярыце мову ўводу для кожнай праграмы. Кожны раз, калі вы адкрываеце праграму, TGKey пераключаецца на гэту мову. «Па змаўчанні» пакідае мову, якой вы карыстаецеся зараз.</string>
+    <string name="tr_31072f10aee3" formatted="false">У праграмах, якія вы ўключыце, клавіятура друкуе роўна тыя клавішы, якія вы націскаеце: без Telex, без падказак, без выпраўленняў. Падыходзіць для Termux або гульняў.</string>
+    <string name="tr_15e6c87a83de" formatted="false">Пошук праграм</string>
+    <string name="tr_1d29929b6afc" formatted="false">Файл рэзервовай копіі экспартаваны.</string>
+    <string name="tr_be9354b76a07" formatted="false">Не атрымалася запісаць файл.</string>
+    <string name="tr_69716ad7aab4" formatted="false">Файл мае няправільны фармат.</string>
+    <string name="tr_4114392728f7" formatted="false">Імпартавана: нататак — {0}, скаротаў — {1}, праграм — {2}, слоў — {3}, эмодзі — {4}, новых фраз — {5}.</string>
+    <string name="tr_6289f98c21d6" formatted="false">Як у сістэме</string>
+    <string name="tr_9026a724b04f" formatted="false">Змяніць</string>
+    <string name="tr_48fef36040e0" formatted="false">Слова або фраза з двух слоў</string>
+    <string name="tr_b1e63c6c8054" formatted="false">Пошук эмодзі па назве (напрыклад, bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">Эмодзі не абрана</string>
+    <string name="tr_d4e25da365e7" formatted="false">Пошук па спісе</string>
+    <string name="tr_976e5d2f671b" formatted="false">Не знойдзена</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">Выдалена</string>
+    <string name="tr_655374ef1c3e" formatted="false">Захавана</string>
+    <string name="tr_5ece87433bb7" formatted="false">Новая фраза, ад 2 да 12 слоў</string>
+    <string name="tr_529bc966e3f0" formatted="false">Увядзіце фразу цалкам, напрыклад: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">Дадаць</string>
+    <string name="tr_66037bda2668" formatted="false">сваё</string>
+    <string name="tr_402d5edffcce" formatted="false">У фразе павінна быць ад 2 да 12 слоў</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">Такая фраза ўжо ёсць</string>
+    <string name="tr_dd85c7d4968b" formatted="false">Выдаліць усе запомненыя словы і пары слоў на гэтай прыладзе?</string>
+    <string name="tr_fe0b19f631af" formatted="false">Увядзіце нататку…</string>
+    <string name="tr_94db65304f39" formatted="false">Нататка не захавана. Выйсці без захавання?</string>
+    <string name="tr_8df314f50401" formatted="false">Выйсці</string>
+    <string name="tr_55a74504201e" formatted="false">Застацца</string>
+    <string name="tr_56391bf7d5bc" formatted="false">Уставіць</string>
+    <string name="tr_25bf8c8d219c" formatted="false">ВЫДАЛІЦЬ</string>
+    <string name="tr_56c94d5574c4" formatted="false">Нататка выдалена.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">СКАСАВАЦЬ</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">ЗАХАВАЦЬ</string>
+    <string name="tr_96d759d32919" formatted="false">Нататка захавана.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">Скарот (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">Тэкст замены</string>
+    <string name="tr_69aabd1da71e" formatted="false">Скарот не захаваны. Выйсці без захавання?</string>
+    <string name="tr_a10840abe5ea" formatted="false">Скарот выдалены.</string>
+    <string name="tr_c8cc9637515b" formatted="false">Увядзіце і скарот, і тэкст.</string>
+    <string name="tr_a6788f2db5af" formatted="false">Скарот захаваны.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">Элемент выдалены.</string>
+    <string name="tr_acf62e8103a1" formatted="false">Выдалена элементаў: {0} (замацаваныя захаваны).</string>
+    <string name="tr_6faf43e97376" formatted="false">НАТАТКІ</string>
+    <string name="tr_b462743ad6db" formatted="false">БУФЕР АБМЕНУ</string>
+    <string name="tr_948e1ca14905" formatted="false">СКАРОТЫ</string>
+    <string name="tr_983f35179be3" formatted="false">Нічога не знойдзена.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">Пакуль нічога няма.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">Пошук: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ — замацаваць · доўгае націсканне — выдаліць</string>
+    <string name="tr_2524bba6b77f" formatted="false">Новыя</string>
+    <string name="tr_e710d3a7ebde" formatted="false">НАЦІСНІЦЕ ЯШЧЭ РАЗ, КАБ ВЫДАЛІЦЬ</string>
+    <string name="tr_4d386b94a01d" formatted="false">ВЫДАЛІЦЬ УСЁ</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">Выдаліць гэты элемент?</string>
+    <string name="tr_9daba04f6694" formatted="false">Скасаваць</string>
+    <string name="tr_7aa12994f2e4" formatted="false">Выдаліць зараз</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">Захаваць як нататку</string>
+    <string name="tr_cd56d21c571f" formatted="false">Захавана ў нататкі.</string>
+    <string name="tr_73e699130fe3" formatted="false">Выдаліць</string>
+    <string name="tr_837e2b872a0f" formatted="false">Скарот (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">Тэкст замены для «{0}»…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">Пошук…</string>
+    <string name="tr_d96780d9c474" formatted="false">Нататка абноўлена.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">Нататка захавана. Працягвайце друкаваць або націсніце ✕, каб вярнуцца.</string>
+    <string name="tr_4210a46a157f" formatted="false">Спачатку ўвядзіце скарот.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">Увядзіце тэкст замены.</string>
+    <string name="tr_59780e045877" formatted="false">Скарот абноўлены.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">Скарот «{0}» захаваны. Працягвайце друкаваць або націсніце ✕, каб вярнуцца.</string>
+    <string name="tr_572107083c42" formatted="false">праграма, дзе TGKey выключаны</string>
+    <string name="tr_96227508b2ae" formatted="false">поле пароля, вэб-адраса або пошты</string>
+    <string name="tr_3db493740cd4" formatted="false">поле, дзе падказкі забароненыя</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · без падказак: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">Англійская, націсніце для пераключэння на в’етнамскую</string>
+    <string name="tr_05db6aef9d4a" formatted="false">В’етнамская, націсніце для пераключэння на англійскую</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">Пошук эмодзі (па-англійску/па-в’етнамску)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">Даных пра эмодзі пакуль няма</string>
+    <string name="tr_11234691c95b" formatted="false">Радкі эмодзі</string>
+    <string name="tr_e7506036874f" formatted="false">Радкоў эмодзі: {0}</string>
+    <string name="tr_54aacd6acd49" formatted="false">Нядаўніх эмодзі пакуль няма</string>
+    <string name="tr_54370fa58313" formatted="false">Загрузка эмодзі…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">Цёмная OLED</string>
+    <string name="tr_ea8827efb5dc" formatted="false">Высокі кантраст</string>
+    <string name="tr_1d62563822a1" formatted="false">Стыль iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">Нейтральны шэры</string>
+    <string name="tr_eb6e7edcee90" formatted="false">Нябесна-блакітны</string>
+    <string name="tr_f7c66923af09" formatted="false">Мятная</string>
+    <string name="tr_51c424f0b950" formatted="false">Лавандавая</string>
+    <string name="tr_5ed48951e8ca" formatted="false">Зялёная</string>
+    <string name="tr_0de304c99209" formatted="false">Персікавая</string>
+    <string name="tr_f605c2710718" formatted="false">Ружовая</string>
+    <string name="tr_c08c6434556d" formatted="false">Марская</string>
+    <string name="tr_a116607ea892" formatted="false">Залатая абрыкосавая галіна Тэт</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">Каляды са снегам</string>
+    <string name="tr_d6e4228cbc13" formatted="false">Каляды</string>
+    <string name="tr_aeb318dd9095" formatted="false">Тэт</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">Космас</string>
+    <string name="tr_328cec4fa30a" formatted="false">Свае эмодзі ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">Абрана: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">Ідыёмы і фразы ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">Запомненыя словы ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">Экспартаваць у файл: {0}</string>
+    <string name="tr_c07743feb928" formatted="false">Імпартаваць з файла: {0}</string>
+    <string name="tr_07363a215dba" formatted="false">Гатова</string>
+    <string name="tr_1a691070b36b" formatted="false">Налады</string>
+    <string name="tr_65aa88c071f6" formatted="false">Інструменты</string>
+    <string name="tr_c4be013ba379" formatted="false">Магчымасці</string>
+    <string name="tr_2eaf13f9c939" formatted="false">Апошнія змены</string>
+    <string name="tr_1327514c96be" formatted="false">Усе змены</string>
+</resources>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">Vzhled</string>
+    <string name="tr_33f0741f9e26" formatted="false">O aplikaci</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  Zpět</string>
+    <string name="tr_68df5c34fdfa" formatted="false">Zkratky a poznámky</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey je vaše výchozí klávesnice</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">Zkuste psát do libovolného textového pole.</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey je zapnutý</string>
+    <string name="tr_807fdf73099c" formatted="false">Chcete-li TGKey používat, vyberte jej jako výchozí klávesnici.</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey není zapnutý</string>
+    <string name="tr_67772c75ed08" formatted="false">Zapněte TGKey v nastavení systému a můžete psát.</string>
+    <string name="tr_981e6c9c225b" formatted="false">Zapnout TGKey v nastavení systému</string>
+    <string name="tr_bcd05df5396d" formatted="false">Otevřít seznam klávesnic telefonu</string>
+    <string name="tr_ca01a38deabe" formatted="false">Vybrat TGKey jako výchozí klávesnici</string>
+    <string name="tr_ed878664e999" formatted="false">Otevřít přepínač klávesnic</string>
+    <string name="tr_1854205f6078" formatted="false">Vyzkoušet klávesnici</string>
+    <string name="tr_84fc29f507e0" formatted="false">Klepněte sem, tlačítkem pro přepnutí klávesnice vyberte TGKey a pište</string>
+    <string name="tr_3285c728559f" formatted="false">Standardní Telex: tónové znaky se píší za písmena, jak znáte z UniKey.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: tónový znak lze napsat před písmenným znakem i za ním; toisw i toiws dají tới.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: znaky se píší číslicemi; 1–5 jsou tónové znaky, 6–8 písmenné znaky.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: vietnamské rozložení z Windows; 1 ă, 2 â, 3 ê, 4 ô a 5–9 jsou tónové znaky.</string>
+    <string name="tr_7c674527e605" formatted="false">Procvičte Telex nebo VNI na 19 krátkých řádcích</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">Ponechat běžná anglická slova tak, jak jsou napsána</string>
+    <string name="tr_addbb025003d" formatted="false">Umístění tónového znaku</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">Kam patří tónový znak u oa, oe, uy: nový styl (hoà, thuý) nebo starý styl (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (nový styl)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (starý styl)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">Kontrola pravopisu</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">Přidávat znaky jen tehdy, když slovo odpovídá vietnamskému pravopisu.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">Vrátit klávesy při chybě</string>
+    <string name="tr_f805099c600e" formatted="false">Když hotové slovo není platná vietnamština, vrátí přesně klávesy, které jste stiskli. Vyžaduje kontrolu pravopisu.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">Lehká vibrace při každém stisku klávesy</string>
+    <string name="tr_6e3de4c1d068" formatted="false">Zobrazení řádku se stylem psaní</string>
+    <string name="tr_3bcd14e713c9" formatted="false">Výchozí: vždy viditelný, abyste věděli, který styl psaní je aktivní. TGKey: zobrazí se na několik sekund po otevření klávesnice nebo změně stylu.</string>
+    <string name="tr_3e324d949b05" formatted="false">Výchozí (vždy zobrazeno)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (zobrazeno na několik sekund)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">Návrhy emoji</string>
+    <string name="tr_37a6623e71cf" formatted="false">Zobrazovat emoji v panelu návrhů, když píšete slova jako mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">Návrhy frází</string>
+    <string name="tr_69763f95e368" formatted="false">Navrhovat pokračování rčení, přísloví a běžných frází</string>
+    <string name="tr_e99ce704b2ba" formatted="false">Velikost mřížky emoji</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: velká emoji, která rostou s výškou klávesnice. Vikey: původní styl, 3 řádky a 7 sloupců.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (velká, na výběr 3–6 řádků)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 řádky, 7 sloupců)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">Styl návrhů frází</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: rčení a přísloví (napište chó: chó cắn áo rách). TKey: dvouslovná spojení (chó con, chó mèo). Laban Key: dokončí slovo, které píšete (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (výchozí): rčení a přísloví</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: dvouslovná spojení</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: dokončí slovo, které píšete</string>
+    <string name="tr_a90bd425436f" formatted="false">Rozvržení panelu návrhů</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: poznámky vlevo, nastavení vpravo. TKey: přidá dělicí čáry mezi buňky. Laban Key: tlačítko nabídky vlevo, tlačítko emoji vpravo (podržením otevřete nastavení).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (výchozí)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: s dělicími čarami</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: nabídka a emoji</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">Kontext návrhů</string>
+    <string name="tr_ad5e362bf825" formatted="false">Standardní: uchová dříve napsaná slova, aby se fráze navrhovaly správně i v chatovacích polích. Rozšířený: navíc navrhuje další slovo podle dvojic slov.</string>
+    <string name="tr_c7166341c30e" formatted="false">Rozšířený</string>
+    <string name="tr_befebe121d2d" formatted="false">Standardní</string>
+    <string name="tr_492f861d828c" formatted="false">Standardní (zachovat kontext)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">Rozšířený (navrhovat další slovo podle dvojic slov)</string>
+    <string name="tr_8e197babbdcb" formatted="false">Učit se často psaná slova</string>
+    <string name="tr_b31576f63113" formatted="false">Návrhy upřednostňují slova a fráze, které používáte nejčastěji. Ukládají se jen slova, a to v tomto zařízení; pole pro heslo, web a e-mail se přeskakují.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">Respektovat anonymní režim</string>
+    <string name="tr_d97e071558d9" formatted="false">Když aplikace požádá klávesnice, aby se neučily (například anonymní karta prohlížeče), TGKey se přestane učit slova, která tam napíšete. Ve výchozím stavu vypnuto: TGKey se učí všude kromě polí pro heslo.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">Návrhy ve webových polích a prohlížečích</string>
+    <string name="tr_aa5a7637911a" formatted="false">Zapnuto: navrhovat, opravovat a učit se slova i v polích, kde webová stránka žádá o vypnutí návrhů (například Gemini nebo vyhledávací pole). Pole pro heslo, webovou adresu a e-mail se stále přeskakují.</string>
+    <string name="tr_ac8c400791d7" formatted="false">Smazat naučená slova</string>
+    <string name="tr_4ed187a8456c" formatted="false">Smazat</string>
+    <string name="tr_994d8afca2c6" formatted="false">Zobrazit a mazat slova po jednom</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">Otevřít</string>
+    <string name="tr_52cfa6251d08" formatted="false">Vlastní emoji pro slova</string>
+    <string name="tr_67d473bffc9b" formatted="false">Vyberte si vlastní emoji pro slovo nebo dvouslovnou frázi</string>
+    <string name="tr_e8b811cfd006" formatted="false">Vlastní rčení a fráze</string>
+    <string name="tr_af8d96d6d26e" formatted="false">Přidávejte, upravujte nebo mažte fráze, aby panel návrhů uhodl pokračování</string>
+    <string name="tr_87ec4546e2b7" formatted="false">Číselná řada</string>
+    <string name="tr_96f0453dfb1d" formatted="false">Zobrazit řadu 1–0 nad písmeny</string>
+    <string name="tr_287e5bd92cd7" formatted="false">Řada vývojářských kláves</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, šipky, / - | (užitečné v Termuxu)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">Rozvržení</string>
+    <string name="tr_cce7dada4351" formatted="false">Velikost kláves: {0} %</string>
+    <string name="tr_0e94b862f826" formatted="false">Režim jedné ruky</string>
+    <string name="tr_258f00b252b2" formatted="false">Vypnuto</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">Vlevo</string>
+    <string name="tr_5fe4c314f84e" formatted="false">Vpravo</string>
+    <string name="tr_d5f71ca601fd" formatted="false">Velikost kláves a režim jedné ruky se projeví při dalším otevření klávesnice. V režimu jedné ruky tlačítko ↔ vedle klávesnice vrátí plnou šířku; zde jej znovu zapnete.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">Projeví se při dalším otevření klávesnice. Některé barevné palety jsou převzaty z VietTelex (MIT).</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">Seznam zkratek</string>
+    <string name="tr_3ad46538a4ee" formatted="false">Položek: {0}</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">Seznam poznámek</string>
+    <string name="tr_ee77551e0668" formatted="false">Poznámek: {0}</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">Klepnutím na tlačítko poznámek vlevo v panelu návrhů otevřete během psaní poznámky a schránku.</string>
+    <string name="tr_f788ec39ea57" formatted="false">Aplikace, kde je TGKey vypnutý</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">Vybrat aplikace</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">Aplikací: {0}</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">V těchto aplikacích TGKey píše přesně stisknuté klávesy: bez Telexu a bez návrhů. Vhodné pro Termux a hry.</string>
+    <string name="tr_318152bd60a3" formatted="false">Jazyk podle aplikace</string>
+    <string name="tr_2c75606b435c" formatted="false">Každá aplikace se může otevřít ve vietnamštině nebo angličtině. Po opuštění aplikace se TGKey vrátí k jazyku, který jste používali.</string>
+    <string name="tr_ff61af5dd157" formatted="false">Záloha</string>
+    <string name="tr_4da20206ca71" formatted="false">Export a import poznámek</string>
+    <string name="tr_1d1ab7b38274" formatted="false">Poznámky a připnuté poznámky.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">Export a import zkratek</string>
+    <string name="tr_41dca917cf90" formatted="false">Zkratky, seznam aplikací s vypnutým TGKey a jazyky podle aplikací. Alespoň jedna položka musí zůstat zapnutá.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">Export a import naučených slov</string>
+    <string name="tr_cdd08ece2df3" formatted="false">Často psaná slova a vlastní emoji pro slova (klíč „emoji“) a vlastní rčení (klíč „idioms“); importy se slučují bez duplicit.</string>
+    <string name="tr_6344f903b4fa" formatted="false">Sloučeno se stávajícími daty; duplicity se přeskočí</string>
+    <string name="tr_161b29a06cba" formatted="false">Exportujte, abyste si data ponechali při odinstalaci nebo přeinstalaci TGKey. Import převezme jen zapnuté položky, sloučí je a duplicity přeskočí.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">poznámky</string>
+    <string name="tr_baeaf6615944" formatted="false">zkratky</string>
+    <string name="tr_feb29a8d8ded" formatted="false">naučená slova</string>
+    <string name="tr_ef5bd9069cea" formatted="false">Alespoň jedna položka musí zůstat zapnutá.</string>
+    <string name="tr_ad35b2da797e" formatted="false">Vietnamština</string>
+    <string name="tr_8f1ead032c35" formatted="false">Angličtina</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">Výchozí</string>
+    <string name="tr_69892ca30a58" formatted="false">Vyberte jazyk psaní pro každou aplikaci. Při každém otevření aplikace TGKey přepne na tento jazyk. „Výchozí“ ponechá jazyk, který právě používáte.</string>
+    <string name="tr_31072f10aee3" formatted="false">V aplikacích, které zapnete, klávesnice píše přesně stisknuté klávesy: bez Telexu, bez návrhů, bez oprav. Vhodné pro Termux nebo hry.</string>
+    <string name="tr_15e6c87a83de" formatted="false">Hledat aplikace</string>
+    <string name="tr_1d29929b6afc" formatted="false">Soubor zálohy byl exportován.</string>
+    <string name="tr_be9354b76a07" formatted="false">Soubor se nepodařilo zapsat.</string>
+    <string name="tr_69716ad7aab4" formatted="false">Soubor nemá správný formát.</string>
+    <string name="tr_4114392728f7" formatted="false">Importováno: poznámek {0}, zkratek {1}, aplikací {2}, slov {3}, emoji {4} a nových frází {5}.</string>
+    <string name="tr_6289f98c21d6" formatted="false">Výchozí podle systému</string>
+    <string name="tr_9026a724b04f" formatted="false">Upravit</string>
+    <string name="tr_48fef36040e0" formatted="false">Slovo nebo dvouslovná fráze</string>
+    <string name="tr_b1e63c6c8054" formatted="false">Hledat emoji podle názvu (např. bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">Není vybráno žádné emoji</string>
+    <string name="tr_d4e25da365e7" formatted="false">Hledat v seznamu</string>
+    <string name="tr_976e5d2f671b" formatted="false">Nenalezeno</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">Smazáno</string>
+    <string name="tr_655374ef1c3e" formatted="false">Uloženo</string>
+    <string name="tr_5ece87433bb7" formatted="false">Nová fráze, 2 až 12 slov</string>
+    <string name="tr_529bc966e3f0" formatted="false">Napište celou frázi, například: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">Přidat</string>
+    <string name="tr_66037bda2668" formatted="false">vlastní</string>
+    <string name="tr_402d5edffcce" formatted="false">Fráze musí mít 2 až 12 slov</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">Fráze už existuje</string>
+    <string name="tr_dd85c7d4968b" formatted="false">Smazat všechna naučená slova a dvojice slov v tomto zařízení?</string>
+    <string name="tr_fe0b19f631af" formatted="false">Napište poznámku…</string>
+    <string name="tr_94db65304f39" formatted="false">Poznámka nebyla uložena. Odejít bez uložení?</string>
+    <string name="tr_8df314f50401" formatted="false">Odejít</string>
+    <string name="tr_55a74504201e" formatted="false">Zůstat</string>
+    <string name="tr_56391bf7d5bc" formatted="false">Vložit</string>
+    <string name="tr_25bf8c8d219c" formatted="false">SMAZAT</string>
+    <string name="tr_56c94d5574c4" formatted="false">Poznámka smazána.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">ZRUŠIT</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">ULOŽIT</string>
+    <string name="tr_96d759d32919" formatted="false">Poznámka uložena.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">Zkratka (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">Náhradní text</string>
+    <string name="tr_69aabd1da71e" formatted="false">Zkratka nebyla uložena. Odejít bez uložení?</string>
+    <string name="tr_a10840abe5ea" formatted="false">Zkratka smazána.</string>
+    <string name="tr_c8cc9637515b" formatted="false">Zadejte zkratku i text.</string>
+    <string name="tr_a6788f2db5af" formatted="false">Zkratka uložena.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">Položka smazána.</string>
+    <string name="tr_acf62e8103a1" formatted="false">Smazáno položek: {0} (připnuté zůstaly).</string>
+    <string name="tr_6faf43e97376" formatted="false">POZNÁMKY</string>
+    <string name="tr_b462743ad6db" formatted="false">SCHRÁNKA</string>
+    <string name="tr_948e1ca14905" formatted="false">ZKRATKY</string>
+    <string name="tr_983f35179be3" formatted="false">Nic nenalezeno.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">Zatím tu nic není.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">Hledání: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ připnout · dlouhým stiskem smazat</string>
+    <string name="tr_2524bba6b77f" formatted="false">Nejnovější</string>
+    <string name="tr_e710d3a7ebde" formatted="false">KLEPNĚTE ZNOVU PRO SMAZÁNÍ</string>
+    <string name="tr_4d386b94a01d" formatted="false">SMAZAT VŠE</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">Smazat tuto položku?</string>
+    <string name="tr_9daba04f6694" formatted="false">Zrušit</string>
+    <string name="tr_7aa12994f2e4" formatted="false">Smazat hned</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">Uložit jako poznámku</string>
+    <string name="tr_cd56d21c571f" formatted="false">Uloženo do poznámek.</string>
+    <string name="tr_73e699130fe3" formatted="false">Smazat</string>
+    <string name="tr_837e2b872a0f" formatted="false">Zkratka (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">Náhradní text pro „{0}“…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">Hledat…</string>
+    <string name="tr_d96780d9c474" formatted="false">Poznámka aktualizována.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">Poznámka uložena. Pište dál, nebo se klepnutím na ✕ vraťte.</string>
+    <string name="tr_4210a46a157f" formatted="false">Nejprve zadejte zkratku.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">Zadejte náhradní text.</string>
+    <string name="tr_59780e045877" formatted="false">Zkratka aktualizována.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">Zkratka „{0}“ uložena. Pište dál, nebo se klepnutím na ✕ vraťte.</string>
+    <string name="tr_572107083c42" formatted="false">aplikace, kde je TGKey vypnutý</string>
+    <string name="tr_96227508b2ae" formatted="false">pole pro heslo, web nebo e-mail</string>
+    <string name="tr_3db493740cd4" formatted="false">pole, které žádá o vypnutí návrhů</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · bez návrhů: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">Angličtina, klepnutím přepnete na vietnamštinu</string>
+    <string name="tr_05db6aef9d4a" formatted="false">Vietnamština, klepnutím přepnete na angličtinu</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">Hledat emoji (anglicky/vietnamsky)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">Zatím žádná data emoji</string>
+    <string name="tr_11234691c95b" formatted="false">Řádky emoji</string>
+    <string name="tr_e7506036874f" formatted="false">Řádků emoji: {0}</string>
+    <string name="tr_54aacd6acd49" formatted="false">Zatím žádná nedávná emoji</string>
+    <string name="tr_54370fa58313" formatted="false">Načítání emoji…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">OLED tmavý</string>
+    <string name="tr_ea8827efb5dc" formatted="false">Vysoký kontrast</string>
+    <string name="tr_1d62563822a1" formatted="false">Styl iPhonu</string>
+    <string name="tr_0e61c29eacf0" formatted="false">Neutrální šedá</string>
+    <string name="tr_eb6e7edcee90" formatted="false">Nebesky modrá</string>
+    <string name="tr_f7c66923af09" formatted="false">Máta</string>
+    <string name="tr_51c424f0b950" formatted="false">Levandule</string>
+    <string name="tr_5ed48951e8ca" formatted="false">Zelená</string>
+    <string name="tr_0de304c99209" formatted="false">Broskev</string>
+    <string name="tr_f605c2710718" formatted="false">Růžová</string>
+    <string name="tr_c08c6434556d" formatted="false">Moře</string>
+    <string name="tr_a116607ea892" formatted="false">Zlatá meruňka Tet</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">Zasněžené Vánoce</string>
+    <string name="tr_d6e4228cbc13" formatted="false">Vánoce</string>
+    <string name="tr_aeb318dd9095" formatted="false">Tet</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">Vesmír</string>
+    <string name="tr_328cec4fa30a" formatted="false">Vlastní emoji ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">Vybráno: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">Rčení a fráze ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">Naučená slova ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">Exportovat {0} do souboru</string>
+    <string name="tr_c07743feb928" formatted="false">Importovat {0} ze souboru</string>
+    <string name="tr_07363a215dba" formatted="false">Hotovo</string>
+    <string name="tr_1a691070b36b" formatted="false">Nastavení</string>
+    <string name="tr_65aa88c071f6" formatted="false">Nástroje</string>
+    <string name="tr_c4be013ba379" formatted="false">Funkce</string>
+    <string name="tr_2eaf13f9c939" formatted="false">Poslední změny</string>
+    <string name="tr_1327514c96be" formatted="false">Všechny změny</string>
+</resources>

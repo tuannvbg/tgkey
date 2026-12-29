@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">Apparence</string>
+    <string name="tr_33f0741f9e26" formatted="false">À propos</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  Retour</string>
+    <string name="tr_68df5c34fdfa" formatted="false">Raccourcis et notes</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey est votre clavier par défaut</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">Essayez de saisir du texte dans n’importe quel champ.</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey est activé</string>
+    <string name="tr_807fdf73099c" formatted="false">Choisissez TGKey comme clavier par défaut pour l’utiliser.</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey n’est pas activé</string>
+    <string name="tr_67772c75ed08" formatted="false">Activez TGKey dans les réglages système pour commencer à saisir.</string>
+    <string name="tr_981e6c9c225b" formatted="false">Activer TGKey dans les réglages système</string>
+    <string name="tr_bcd05df5396d" formatted="false">Ouvrir la liste des claviers du téléphone</string>
+    <string name="tr_ca01a38deabe" formatted="false">Choisir TGKey comme clavier par défaut</string>
+    <string name="tr_ed878664e999" formatted="false">Ouvrir le sélecteur de clavier</string>
+    <string name="tr_1854205f6078" formatted="false">Essayer le clavier</string>
+    <string name="tr_84fc29f507e0" formatted="false">Touchez ici, choisissez TGKey avec le bouton de changement de clavier, puis tapez</string>
+    <string name="tr_3285c728559f" formatted="false">Telex standard : les signes de ton se placent après les lettres, comme dans UniKey.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart : tapez le signe de ton avant ou après le signe de lettre ; toisw et toiws donnent tous deux tới.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI : les signes se tapent avec les chiffres ; 1–5 sont des signes de ton, 6–8 des signes de lettre.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft : la disposition vietnamienne de Windows ; 1 ă, 2 â, 3 ê, 4 ô, et 5–9 sont des signes de ton.</string>
+    <string name="tr_7c674527e605" formatted="false">S’exercer au Telex ou au VNI avec 19 lignes courtes</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">Garder les mots anglais courants tels que saisis</string>
+    <string name="tr_addbb025003d" formatted="false">Placement du ton</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">Où placer le signe de ton sur oa, oe, uy : nouveau style (hoà, thuý) ou ancien style (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (nouveau style)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (ancien style)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">Vérification orthographique</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">N’ajouter les signes que si le mot respecte les règles d’orthographe vietnamiennes.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">Rétablir les touches en cas d’erreur</string>
+    <string name="tr_f805099c600e" formatted="false">Quand un mot terminé n’est pas du vietnamien valide, remet exactement les touches que vous avez pressées. Nécessite la vérification orthographique.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">Une légère vibration à chaque pression de touche</string>
+    <string name="tr_6e3de4c1d068" formatted="false">Affichage de la ligne du style de saisie</string>
+    <string name="tr_3bcd14e713c9" formatted="false">Par défaut : toujours visible pour savoir quel style de saisie est actif. TGKey : affichée quelques secondes à l’ouverture du clavier ou au changement de style.</string>
+    <string name="tr_3e324d949b05" formatted="false">Par défaut (toujours affichée)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (affichée quelques secondes)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">Suggestions d’emoji</string>
+    <string name="tr_37a6623e71cf" formatted="false">Afficher des emoji dans la barre de suggestions quand vous tapez des mots comme mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">Suggestions d’expressions</string>
+    <string name="tr_69763f95e368" formatted="false">Proposer la suite des expressions, proverbes et phrases courantes</string>
+    <string name="tr_e99ce704b2ba" formatted="false">Taille de la grille d’emoji</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey : grands emoji qui grandissent avec la hauteur du clavier. Vikey : le style d’origine, 3 lignes et 7 colonnes.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (grande, 3 à 6 lignes au choix)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 lignes, 7 colonnes)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">Style des suggestions d’expressions</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey : expressions et proverbes (tapez chó : chó cắn áo rách). TKey : mots composés de deux mots (chó con, chó mèo). Laban Key : complète le mot en cours de saisie (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (par défaut) : expressions et proverbes</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey : mots composés de deux mots</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key : complète le mot en cours de saisie</string>
+    <string name="tr_a90bd425436f" formatted="false">Disposition de la barre de suggestions</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey : notes à gauche, réglages à droite. TKey : ajoute des séparateurs entre les cases. Laban Key : bouton de menu à gauche, bouton emoji à droite (appui long pour les réglages).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (par défaut)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey : avec séparateurs</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key : menu et emoji</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">Contexte des suggestions</string>
+    <string name="tr_ad5e362bf825" formatted="false">Standard : garde les mots saisis plus tôt pour que les expressions soient bien suggérées, même dans les champs de discussion. Avancé : suggère aussi le mot suivant à partir de paires de mots.</string>
+    <string name="tr_c7166341c30e" formatted="false">Avancé</string>
+    <string name="tr_befebe121d2d" formatted="false">Standard</string>
+    <string name="tr_492f861d828c" formatted="false">Standard (garder le contexte)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">Avancé (suggérer le mot suivant à partir de paires de mots)</string>
+    <string name="tr_8e197babbdcb" formatted="false">Apprendre les mots souvent saisis</string>
+    <string name="tr_b31576f63113" formatted="false">Les suggestions favorisent les mots et expressions que vous utilisez le plus. Seuls les mots sont enregistrés, sur cet appareil ; les champs de mot de passe, web et e-mail sont ignorés.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">Respecter le mode navigation privée</string>
+    <string name="tr_d97e071558d9" formatted="false">Quand une appli demande aux claviers de ne pas apprendre (par exemple un onglet privé du navigateur), TGKey cesse d’apprendre les mots saisis à cet endroit. Désactivé par défaut : TGKey apprend partout sauf dans les champs de mot de passe.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">Suggestions dans les champs web et les navigateurs</string>
+    <string name="tr_aa5a7637911a" formatted="false">Activé : suggère, corrige et apprend les mots même dans les champs où la page web refuse les suggestions (comme Gemini ou les barres de recherche). Les champs de mot de passe, d’adresse web et d’e-mail restent ignorés.</string>
+    <string name="tr_ac8c400791d7" formatted="false">Supprimer les mots appris</string>
+    <string name="tr_4ed187a8456c" formatted="false">Supprimer</string>
+    <string name="tr_994d8afca2c6" formatted="false">Voir et supprimer les mots un par un</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">Ouvrir</string>
+    <string name="tr_52cfa6251d08" formatted="false">Emoji personnalisés pour les mots</string>
+    <string name="tr_67d473bffc9b" formatted="false">Choisissez votre propre emoji pour un mot ou une expression de deux mots</string>
+    <string name="tr_e8b811cfd006" formatted="false">Expressions personnalisées</string>
+    <string name="tr_af8d96d6d26e" formatted="false">Ajoutez, modifiez ou supprimez des expressions pour que la barre de suggestions devine la suite</string>
+    <string name="tr_87ec4546e2b7" formatted="false">Rangée de chiffres</string>
+    <string name="tr_96f0453dfb1d" formatted="false">Afficher une rangée 1–0 au-dessus des lettres</string>
+    <string name="tr_287e5bd92cd7" formatted="false">Rangée de touches développeur</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, flèches, / - | (pratique dans Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">Disposition</string>
+    <string name="tr_cce7dada4351" formatted="false">Taille des touches : {0} %</string>
+    <string name="tr_0e94b862f826" formatted="false">Mode une main</string>
+    <string name="tr_258f00b252b2" formatted="false">Désactivé</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">Gauche</string>
+    <string name="tr_5fe4c314f84e" formatted="false">Droite</string>
+    <string name="tr_d5f71ca601fd" formatted="false">La taille des touches et le mode une main s’appliquent à la prochaine ouverture du clavier. En mode une main, le bouton ↔ à côté du clavier rétablit la pleine largeur ; réactivez-le ici.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">S’applique à la prochaine ouverture du clavier. Certaines palettes de couleurs sont adaptées de VietTelex (MIT).</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">Liste des raccourcis</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} éléments</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">Liste des notes</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} notes</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">Touchez le bouton de notes à gauche de la barre de suggestions pour ouvrir les notes et le presse-papiers pendant la saisie.</string>
+    <string name="tr_f788ec39ea57" formatted="false">Applis où TGKey est désactivé</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">Choisir des applis</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} applis</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">Dans ces applis, TGKey saisit exactement les touches pressées : pas de Telex, pas de suggestions. Pratique pour Termux et les jeux.</string>
+    <string name="tr_318152bd60a3" formatted="false">Langue par appli</string>
+    <string name="tr_2c75606b435c" formatted="false">Chaque appli peut s’ouvrir en vietnamien ou en anglais. En quittant l’appli, TGKey revient à la langue que vous utilisiez.</string>
+    <string name="tr_ff61af5dd157" formatted="false">Sauvegarde</string>
+    <string name="tr_4da20206ca71" formatted="false">Exporter et importer les notes</string>
+    <string name="tr_1d1ab7b38274" formatted="false">Notes et notes épinglées.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">Exporter et importer les raccourcis</string>
+    <string name="tr_41dca917cf90" formatted="false">Raccourcis, liste des applis où TGKey est désactivé et langues par appli. Au moins un élément doit rester activé.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">Exporter et importer les mots appris</string>
+    <string name="tr_cdd08ece2df3" formatted="false">Mots souvent saisis, plus les emoji personnalisés (clé « emoji ») et les expressions personnalisées (clé « idioms ») ; les imports sont fusionnés sans doublons.</string>
+    <string name="tr_6344f903b4fa" formatted="false">Fusionné avec les données existantes ; les doublons sont ignorés</string>
+    <string name="tr_161b29a06cba" formatted="false">Exportez pour conserver vos données si vous désinstallez ou réinstallez TGKey. L’import ne prend que les éléments activés, les fusionne et ignore les doublons.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">notes</string>
+    <string name="tr_baeaf6615944" formatted="false">raccourcis</string>
+    <string name="tr_feb29a8d8ded" formatted="false">mots appris</string>
+    <string name="tr_ef5bd9069cea" formatted="false">Au moins un élément doit rester activé.</string>
+    <string name="tr_ad35b2da797e" formatted="false">Vietnamien</string>
+    <string name="tr_8f1ead032c35" formatted="false">Anglais</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">Par défaut</string>
+    <string name="tr_69892ca30a58" formatted="false">Choisissez une langue de saisie pour chaque appli. À chaque ouverture de l’appli, TGKey passe à cette langue. « Par défaut » garde la langue que vous utilisez actuellement.</string>
+    <string name="tr_31072f10aee3" formatted="false">Dans les applis activées, le clavier saisit exactement les touches pressées : pas de Telex, pas de suggestions, pas de corrections. Pratique pour Termux ou les jeux.</string>
+    <string name="tr_15e6c87a83de" formatted="false">Rechercher des applis</string>
+    <string name="tr_1d29929b6afc" formatted="false">Fichier de sauvegarde exporté.</string>
+    <string name="tr_be9354b76a07" formatted="false">Impossible d’écrire le fichier.</string>
+    <string name="tr_69716ad7aab4" formatted="false">Le fichier n’a pas le bon format.</string>
+    <string name="tr_4114392728f7" formatted="false">{0} notes, {1} raccourcis, {2} applis, {3} mots, {4} emoji et {5} nouvelles expressions importés.</string>
+    <string name="tr_6289f98c21d6" formatted="false">Par défaut du système</string>
+    <string name="tr_9026a724b04f" formatted="false">Modifier</string>
+    <string name="tr_48fef36040e0" formatted="false">Mot ou expression de deux mots</string>
+    <string name="tr_b1e63c6c8054" formatted="false">Rechercher un emoji par nom (p. ex. bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">Aucun emoji choisi</string>
+    <string name="tr_d4e25da365e7" formatted="false">Rechercher dans la liste</string>
+    <string name="tr_976e5d2f671b" formatted="false">Introuvable</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">Supprimé</string>
+    <string name="tr_655374ef1c3e" formatted="false">Enregistré</string>
+    <string name="tr_5ece87433bb7" formatted="false">Nouvelle expression, 2 à 12 mots</string>
+    <string name="tr_529bc966e3f0" formatted="false">Tapez l’expression entière, par exemple : mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">Ajouter</string>
+    <string name="tr_66037bda2668" formatted="false">perso</string>
+    <string name="tr_402d5edffcce" formatted="false">Une expression doit compter de 2 à 12 mots</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">L’expression existe déjà</string>
+    <string name="tr_dd85c7d4968b" formatted="false">Supprimer tous les mots et paires de mots appris sur cet appareil ?</string>
+    <string name="tr_fe0b19f631af" formatted="false">Saisissez une note…</string>
+    <string name="tr_94db65304f39" formatted="false">La note n’a pas été enregistrée. Quitter sans enregistrer ?</string>
+    <string name="tr_8df314f50401" formatted="false">Quitter</string>
+    <string name="tr_55a74504201e" formatted="false">Rester</string>
+    <string name="tr_56391bf7d5bc" formatted="false">Coller</string>
+    <string name="tr_25bf8c8d219c" formatted="false">SUPPRIMER</string>
+    <string name="tr_56c94d5574c4" formatted="false">Note supprimée.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">ANNULER</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">ENREGISTRER</string>
+    <string name="tr_96d759d32919" formatted="false">Note enregistrée.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">Abréviation (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">Texte de remplacement</string>
+    <string name="tr_69aabd1da71e" formatted="false">Le raccourci n’a pas été enregistré. Quitter sans enregistrer ?</string>
+    <string name="tr_a10840abe5ea" formatted="false">Raccourci supprimé.</string>
+    <string name="tr_c8cc9637515b" formatted="false">Saisissez l’abréviation et le texte.</string>
+    <string name="tr_a6788f2db5af" formatted="false">Raccourci enregistré.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">Élément supprimé.</string>
+    <string name="tr_acf62e8103a1" formatted="false">{0} éléments supprimés (les éléments épinglés sont conservés).</string>
+    <string name="tr_6faf43e97376" formatted="false">NOTES</string>
+    <string name="tr_b462743ad6db" formatted="false">PRESSE-PAPIERS</string>
+    <string name="tr_948e1ca14905" formatted="false">RACCOURCIS</string>
+    <string name="tr_983f35179be3" formatted="false">Rien trouvé.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">Rien ici pour l’instant.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">Recherche : {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ pour épingler · appui long pour supprimer</string>
+    <string name="tr_2524bba6b77f" formatted="false">Récents</string>
+    <string name="tr_e710d3a7ebde" formatted="false">TOUCHEZ ENCORE POUR SUPPRIMER</string>
+    <string name="tr_4d386b94a01d" formatted="false">TOUT SUPPRIMER</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">Supprimer cet élément ?</string>
+    <string name="tr_9daba04f6694" formatted="false">Annuler</string>
+    <string name="tr_7aa12994f2e4" formatted="false">Supprimer maintenant</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">Enregistrer comme note</string>
+    <string name="tr_cd56d21c571f" formatted="false">Enregistré dans les notes.</string>
+    <string name="tr_73e699130fe3" formatted="false">Supprimer</string>
+    <string name="tr_837e2b872a0f" formatted="false">Abréviation (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">Texte de remplacement pour « {0} »…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">Rechercher…</string>
+    <string name="tr_d96780d9c474" formatted="false">Note mise à jour.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">Note enregistrée. Continuez à saisir ou touchez ✕ pour revenir.</string>
+    <string name="tr_4210a46a157f" formatted="false">Saisissez d’abord l’abréviation.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">Saisissez le texte de remplacement.</string>
+    <string name="tr_59780e045877" formatted="false">Raccourci mis à jour.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">Raccourci « {0} » enregistré. Continuez à saisir ou touchez ✕ pour revenir.</string>
+    <string name="tr_572107083c42" formatted="false">appli où TGKey est désactivé</string>
+    <string name="tr_96227508b2ae" formatted="false">champ de mot de passe, web ou e-mail</string>
+    <string name="tr_3db493740cd4" formatted="false">champ qui refuse les suggestions</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · pas de suggestions : {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">Anglais, touchez pour passer au vietnamien</string>
+    <string name="tr_05db6aef9d4a" formatted="false">Vietnamien, touchez pour passer à l’anglais</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">Rechercher un emoji (anglais/vietnamien)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">Pas encore de données d’emoji</string>
+    <string name="tr_11234691c95b" formatted="false">Lignes d’emoji</string>
+    <string name="tr_e7506036874f" formatted="false">{0} lignes d’emoji</string>
+    <string name="tr_54aacd6acd49" formatted="false">Pas encore d’emoji récent</string>
+    <string name="tr_54370fa58313" formatted="false">Chargement des emoji…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">Sombre OLED</string>
+    <string name="tr_ea8827efb5dc" formatted="false">Contraste élevé</string>
+    <string name="tr_1d62563822a1" formatted="false">Style iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">Gris neutre</string>
+    <string name="tr_eb6e7edcee90" formatted="false">Bleu ciel</string>
+    <string name="tr_f7c66923af09" formatted="false">Menthe</string>
+    <string name="tr_51c424f0b950" formatted="false">Lavande</string>
+    <string name="tr_5ed48951e8ca" formatted="false">Vert</string>
+    <string name="tr_0de304c99209" formatted="false">Pêche</string>
+    <string name="tr_f605c2710718" formatted="false">Rose</string>
+    <string name="tr_c08c6434556d" formatted="false">Mer</string>
+    <string name="tr_a116607ea892" formatted="false">Mai doré du Têt</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">Noël enneigé</string>
+    <string name="tr_d6e4228cbc13" formatted="false">Noël</string>
+    <string name="tr_aeb318dd9095" formatted="false">Têt</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">Espace</string>
+    <string name="tr_328cec4fa30a" formatted="false">Emoji personnalisés ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">Choisi : {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">Expressions ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">Mots appris ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">Exporter {0} dans un fichier</string>
+    <string name="tr_c07743feb928" formatted="false">Importer {0} depuis un fichier</string>
+    <string name="tr_07363a215dba" formatted="false">Terminé</string>
+    <string name="tr_1a691070b36b" formatted="false">Réglages</string>
+    <string name="tr_65aa88c071f6" formatted="false">Outils</string>
+    <string name="tr_c4be013ba379" formatted="false">Fonctions</string>
+    <string name="tr_2eaf13f9c939" formatted="false">Changements récents</string>
+    <string name="tr_1327514c96be" formatted="false">Tous les changements</string>
+</resources>

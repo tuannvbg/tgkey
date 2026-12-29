@@ -88,6 +88,19 @@ if 'values' in merged:
                 fail(os.path.join(res, folder, fn), '"%s" uses %s but English uses %s'
                      % (n, spec(v) or 'no specifiers', spec(base[n][1]) or 'no specifiers'))
 
+# PLACEHOLDER_CHECK: {0}, {1}... must match English; no stray control characters.
+PH = re.compile(r'\{\d+\}')
+if 'values' in merged:
+    for folder, m in sorted(merged.items()):
+        if folder == 'values':
+            continue
+        for n, (fn, v) in m.items():
+            if n in base and sorted(PH.findall(v)) != sorted(PH.findall(base[n][1])):
+                fail(os.path.join(res, folder, fn), '"%s" has placeholders %s but English has %s'
+                     % (n, PH.findall(v), PH.findall(base[n][1])))
+            if re.search('[\\x00-\\x08\\x0b\\x0c\\x0e-\\x1f\\u202a-\\u202e]', v):
+                fail(os.path.join(res, folder, fn), '"%s" contains a control character' % n)
+
 if warns:
     print('WARN: %d untranslated string(s); first: %s' % (len(warns), warns[0]))
 if problems:

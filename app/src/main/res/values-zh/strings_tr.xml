@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">外观</string>
+    <string name="tr_33f0741f9e26" formatted="false">关于</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  返回</string>
+    <string name="tr_68df5c34fdfa" formatted="false">快捷输入与便签</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey 是您的默认键盘</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">请在任意文本框中试着输入。</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey 已启用</string>
+    <string name="tr_807fdf73099c" formatted="false">请将 TGKey 选为默认键盘后使用。</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey 尚未启用</string>
+    <string name="tr_67772c75ed08" formatted="false">请在系统设置中启用 TGKey 后开始输入。</string>
+    <string name="tr_981e6c9c225b" formatted="false">在系统设置中启用 TGKey</string>
+    <string name="tr_bcd05df5396d" formatted="false">打开手机的键盘列表</string>
+    <string name="tr_ca01a38deabe" formatted="false">将 TGKey 选为默认键盘</string>
+    <string name="tr_ed878664e999" formatted="false">打开键盘选择器</string>
+    <string name="tr_1854205f6078" formatted="false">试用键盘</string>
+    <string name="tr_84fc29f507e0" formatted="false">点按此处，用键盘切换按钮选择 TGKey，然后输入</string>
+    <string name="tr_3285c728559f" formatted="false">标准 Telex：声调符号写在字母之后，与 UniKey 相同。</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart：声调符号可以写在字母符号之前或之后；toisw 和 toiws 都得到 tới。</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI：用数字键输入符号；1–5 是声调符号，6–8 是字母符号。</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft：Windows 的越南语键盘布局；1 ă、2 â、3 ê、4 ô，5–9 是声调符号。</string>
+    <string name="tr_7c674527e605" formatted="false">用 19 行短句练习 Telex 或 VNI</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">保留常见英语单词的原样</string>
+    <string name="tr_addbb025003d" formatted="false">声调符号位置</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">oa、oe、uy 上声调符号的位置：新式（hoà、thuý）或旧式（hòa、thúy）。</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý（新式）</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy（旧式）</string>
+    <string name="tr_952d2a7b78d0" formatted="false">拼写检查</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">仅当单词符合越南语拼写规则时才添加符号。</string>
+    <string name="tr_5faa5f547e8f" formatted="false">出错时还原按键</string>
+    <string name="tr_f805099c600e" formatted="false">当完成的单词不是有效的越南语时，还原您实际按下的按键。需要开启拼写检查。</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">每次按键轻微振动</string>
+    <string name="tr_6e3de4c1d068" formatted="false">输入方式行显示</string>
+    <string name="tr_3bcd14e713c9" formatted="false">默认：始终显示，让您知道当前的输入方式。TGKey：在键盘打开或输入方式改变时显示几秒钟。</string>
+    <string name="tr_3e324d949b05" formatted="false">默认（始终显示）</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey（显示几秒钟）</string>
+    <string name="tr_90c1c46dba1c" formatted="false">表情建议</string>
+    <string name="tr_37a6623e71cf" formatted="false">输入 mưa、ok、cảm ơn 等词时，在建议栏中显示表情</string>
+    <string name="tr_43a66ee960ea" formatted="false">短语建议</string>
+    <string name="tr_69763f95e368" formatted="false">建议成语、谚语和常用短语的后半部分</string>
+    <string name="tr_e99ce704b2ba" formatted="false">表情网格大小</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey：随键盘高度增大的大表情。Vikey：原始样式，3 行 7 列。</string>
+    <string name="tr_82553307d675" formatted="false">TGKey（大，可选 3–6 行）</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey（3 行，7 列）</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">短语建议样式</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey：成语和谚语（输入 chó：chó cắn áo rách）。TKey：双词复合词（chó con、chó mèo）。Laban Key：补全您正在输入的单词（chóng、chóng mặt）。</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey（默认）：成语和谚语</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey：双词复合词</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key：补全正在输入的单词</string>
+    <string name="tr_a90bd425436f" formatted="false">建议栏布局</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey：左侧便签，右侧设置。TKey：在各格之间添加分隔线。Laban Key：左侧菜单按钮，右侧表情按钮（长按进入设置）。</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey（默认）</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey：带分隔线</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key：菜单和表情</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">建议上下文</string>
+    <string name="tr_ad5e362bf825" formatted="false">标准：保留之前输入的单词，使短语即使在聊天框中也能被正确建议。高级：还会根据词对建议下一个单词。</string>
+    <string name="tr_c7166341c30e" formatted="false">高级</string>
+    <string name="tr_befebe121d2d" formatted="false">标准</string>
+    <string name="tr_492f861d828c" formatted="false">标准（保留上下文）</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">高级（根据词对建议下一个单词）</string>
+    <string name="tr_8e197babbdcb" formatted="false">学习常输入的单词</string>
+    <string name="tr_b31576f63113" formatted="false">建议会优先使用您最常用的单词和短语。仅保存单词，且保存在本设备上；密码、网址和电子邮件输入框会被跳过。</string>
+    <string name="tr_0d9cd7febf05" formatted="false">遵循无痕模式</string>
+    <string name="tr_d97e071558d9" formatted="false">当应用要求键盘不要学习时（例如浏览器的无痕标签页），TGKey 会停止学习您在那里输入的单词。默认关闭：除密码框外，TGKey 在任何地方都会学习。</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">网页输入框和浏览器中的建议</string>
+    <string name="tr_aa5a7637911a" formatted="false">开启：即使在网页要求不提供建议的输入框（如 Gemini 或搜索框）中，也建议、纠正并学习单词。密码、网址和电子邮件输入框仍会被跳过。</string>
+    <string name="tr_ac8c400791d7" formatted="false">删除已学习的单词</string>
+    <string name="tr_4ed187a8456c" formatted="false">删除</string>
+    <string name="tr_994d8afca2c6" formatted="false">逐个查看并删除单词</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">打开</string>
+    <string name="tr_52cfa6251d08" formatted="false">单词的自定义表情</string>
+    <string name="tr_67d473bffc9b" formatted="false">为单词或双词短语选择您自己的表情</string>
+    <string name="tr_e8b811cfd006" formatted="false">自定义成语和短语</string>
+    <string name="tr_af8d96d6d26e" formatted="false">添加、编辑或删除短语，让建议栏能猜出后半部分</string>
+    <string name="tr_87ec4546e2b7" formatted="false">数字行</string>
+    <string name="tr_96f0453dfb1d" formatted="false">在字母上方显示 1–0 行</string>
+    <string name="tr_287e5bd92cd7" formatted="false">开发者按键行</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc、Tab、Ctrl、方向键、/ - |（在 Termux 中很方便）</string>
+    <string name="tr_bb9e25085aa0" formatted="false">布局</string>
+    <string name="tr_cce7dada4351" formatted="false">按键大小：{0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">单手模式</string>
+    <string name="tr_258f00b252b2" formatted="false">关闭</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">左</string>
+    <string name="tr_5fe4c314f84e" formatted="false">右</string>
+    <string name="tr_d5f71ca601fd" formatted="false">按键大小和单手模式将在下次打开键盘时生效。在单手模式下，键盘旁的 ↔ 按钮可恢复全宽；可在此重新开启。</string>
+    <string name="tr_6b071d3aa53f" formatted="false">下次打开键盘时生效。部分配色方案改编自 VietTelex（MIT）。</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">快捷输入列表</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} 项</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">便签列表</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} 条便签</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">输入时点按建议栏左侧的便签按钮，即可打开便签和剪贴板。</string>
+    <string name="tr_f788ec39ea57" formatted="false">关闭 TGKey 的应用</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">选择应用</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} 个应用</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">在这些应用中，TGKey 会原样输入您按下的按键：没有 Telex，没有建议。适合 Termux 和游戏。</string>
+    <string name="tr_318152bd60a3" formatted="false">按应用设置语言</string>
+    <string name="tr_2c75606b435c" formatted="false">每个应用都可以单独以越南语或英语打开。离开该应用后，TGKey 会回到您之前使用的语言。</string>
+    <string name="tr_ff61af5dd157" formatted="false">备份</string>
+    <string name="tr_4da20206ca71" formatted="false">导出和导入便签</string>
+    <string name="tr_1d1ab7b38274" formatted="false">便签和置顶便签。</string>
+    <string name="tr_fd5dbb53d432" formatted="false">导出和导入快捷输入</string>
+    <string name="tr_41dca917cf90" formatted="false">快捷输入、关闭 TGKey 的应用列表以及按应用设置的语言。至少要保持开启一项。</string>
+    <string name="tr_2e5f3e96d181" formatted="false">导出和导入已学习的单词</string>
+    <string name="tr_cdd08ece2df3" formatted="false">常输入的单词，以及单词的自定义表情（键“emoji”）和自定义成语（键“idioms”）；导入时会合并且不产生重复。</string>
+    <string name="tr_6344f903b4fa" formatted="false">合并到现有数据中；重复项会被跳过</string>
+    <string name="tr_161b29a06cba" formatted="false">导出可在卸载或重新安装 TGKey 时保留您的数据。导入只会取已开启的项目，合并后跳过重复项。</string>
+    <string name="tr_3a9fe3fab317" formatted="false">便签</string>
+    <string name="tr_baeaf6615944" formatted="false">快捷输入</string>
+    <string name="tr_feb29a8d8ded" formatted="false">已学习的单词</string>
+    <string name="tr_ef5bd9069cea" formatted="false">至少要保持开启一项。</string>
+    <string name="tr_ad35b2da797e" formatted="false">越南语</string>
+    <string name="tr_8f1ead032c35" formatted="false">英语</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">默认</string>
+    <string name="tr_69892ca30a58" formatted="false">为每个应用选择输入语言。每次打开该应用，TGKey 都会切换到该语言。“默认”会保持您当前使用的语言。</string>
+    <string name="tr_31072f10aee3" formatted="false">在您开启的应用中，键盘会原样输入您按下的按键：没有 Telex，没有建议，没有纠正。适合 Termux 或游戏。</string>
+    <string name="tr_15e6c87a83de" formatted="false">搜索应用</string>
+    <string name="tr_1d29929b6afc" formatted="false">备份文件已导出。</string>
+    <string name="tr_be9354b76a07" formatted="false">无法写入文件。</string>
+    <string name="tr_69716ad7aab4" formatted="false">文件格式不正确。</string>
+    <string name="tr_4114392728f7" formatted="false">已导入 {0} 条便签、{1} 个快捷输入、{2} 个应用、{3} 个单词、{4} 个表情和 {5} 条新短语。</string>
+    <string name="tr_6289f98c21d6" formatted="false">系统默认</string>
+    <string name="tr_9026a724b04f" formatted="false">编辑</string>
+    <string name="tr_48fef36040e0" formatted="false">单词或双词短语</string>
+    <string name="tr_b1e63c6c8054" formatted="false">按名称搜索表情（例如 bão、mèo）</string>
+    <string name="tr_1777621abffb" formatted="false">未选择表情</string>
+    <string name="tr_d4e25da365e7" formatted="false">在列表中搜索</string>
+    <string name="tr_976e5d2f671b" formatted="false">未找到</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">已删除</string>
+    <string name="tr_655374ef1c3e" formatted="false">已保存</string>
+    <string name="tr_5ece87433bb7" formatted="false">新短语，2 至 12 个词</string>
+    <string name="tr_529bc966e3f0" formatted="false">请输入完整短语，例如：mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">添加</string>
+    <string name="tr_66037bda2668" formatted="false">自定义</string>
+    <string name="tr_402d5edffcce" formatted="false">短语需要 2 至 12 个词</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">短语已存在</string>
+    <string name="tr_dd85c7d4968b" formatted="false">删除本设备上所有已学习的单词和词对？</string>
+    <string name="tr_fe0b19f631af" formatted="false">输入便签…</string>
+    <string name="tr_94db65304f39" formatted="false">便签尚未保存。不保存就离开吗？</string>
+    <string name="tr_8df314f50401" formatted="false">离开</string>
+    <string name="tr_55a74504201e" formatted="false">留下</string>
+    <string name="tr_56391bf7d5bc" formatted="false">粘贴</string>
+    <string name="tr_25bf8c8d219c" formatted="false">删除</string>
+    <string name="tr_56c94d5574c4" formatted="false">便签已删除。</string>
+    <string name="tr_16cb10f34fc1" formatted="false">取消</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">保存</string>
+    <string name="tr_96d759d32919" formatted="false">便签已保存。</string>
+    <string name="tr_8c6365d0b2de" formatted="false">缩写（a–z、0–9）</string>
+    <string name="tr_6e9d92997142" formatted="false">替换文本</string>
+    <string name="tr_69aabd1da71e" formatted="false">快捷输入尚未保存。不保存就离开吗？</string>
+    <string name="tr_a10840abe5ea" formatted="false">快捷输入已删除。</string>
+    <string name="tr_c8cc9637515b" formatted="false">请同时输入缩写和文本。</string>
+    <string name="tr_a6788f2db5af" formatted="false">快捷输入已保存。</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">项目已删除。</string>
+    <string name="tr_acf62e8103a1" formatted="false">已删除 {0} 项（置顶项目已保留）。</string>
+    <string name="tr_6faf43e97376" formatted="false">便签</string>
+    <string name="tr_b462743ad6db" formatted="false">剪贴板</string>
+    <string name="tr_948e1ca14905" formatted="false">快捷输入</string>
+    <string name="tr_983f35179be3" formatted="false">未找到任何内容。</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">这里还没有内容。</string>
+    <string name="tr_3cd11b1054a3" formatted="false">搜索：{0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ 置顶 · 长按删除</string>
+    <string name="tr_2524bba6b77f" formatted="false">最新</string>
+    <string name="tr_e710d3a7ebde" formatted="false">再次点按以删除</string>
+    <string name="tr_4d386b94a01d" formatted="false">全部删除</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">删除此项？</string>
+    <string name="tr_9daba04f6694" formatted="false">取消</string>
+    <string name="tr_7aa12994f2e4" formatted="false">立即删除</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">存为便签</string>
+    <string name="tr_cd56d21c571f" formatted="false">已保存到便签。</string>
+    <string name="tr_73e699130fe3" formatted="false">删除</string>
+    <string name="tr_837e2b872a0f" formatted="false">缩写（a–z、0–9）…</string>
+    <string name="tr_03279a74f2f4" formatted="false">“{0}”的替换文本…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">搜索…</string>
+    <string name="tr_d96780d9c474" formatted="false">便签已更新。</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">便签已保存。继续输入，或点按 ✕ 返回。</string>
+    <string name="tr_4210a46a157f" formatted="false">请先输入缩写。</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">请输入替换文本。</string>
+    <string name="tr_59780e045877" formatted="false">快捷输入已更新。</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">快捷输入“{0}”已保存。继续输入，或点按 ✕ 返回。</string>
+    <string name="tr_572107083c42" formatted="false">关闭了 TGKey 的应用</string>
+    <string name="tr_96227508b2ae" formatted="false">密码、网址或电子邮件输入框</string>
+    <string name="tr_3db493740cd4" formatted="false">要求不提供建议的输入框</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · 无建议：{1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">英语，点按切换为越南语</string>
+    <string name="tr_05db6aef9d4a" formatted="false">越南语，点按切换为英语</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">搜索表情（英语/越南语）…</string>
+    <string name="tr_e6c842d98f94" formatted="false">暂无表情数据</string>
+    <string name="tr_11234691c95b" formatted="false">表情行数</string>
+    <string name="tr_e7506036874f" formatted="false">{0} 行表情</string>
+    <string name="tr_54aacd6acd49" formatted="false">暂无最近使用的表情</string>
+    <string name="tr_54370fa58313" formatted="false">正在加载表情…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">OLED 深色</string>
+    <string name="tr_ea8827efb5dc" formatted="false">高对比度</string>
+    <string name="tr_1d62563822a1" formatted="false">iPhone 风格</string>
+    <string name="tr_0e61c29eacf0" formatted="false">中性灰</string>
+    <string name="tr_eb6e7edcee90" formatted="false">天蓝</string>
+    <string name="tr_f7c66923af09" formatted="false">薄荷</string>
+    <string name="tr_51c424f0b950" formatted="false">薰衣草</string>
+    <string name="tr_5ed48951e8ca" formatted="false">绿色</string>
+    <string name="tr_0de304c99209" formatted="false">桃色</string>
+    <string name="tr_f605c2710718" formatted="false">粉色</string>
+    <string name="tr_c08c6434556d" formatted="false">海洋</string>
+    <string name="tr_a116607ea892" formatted="false">春节金黄杏花</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">雪中圣诞</string>
+    <string name="tr_d6e4228cbc13" formatted="false">圣诞</string>
+    <string name="tr_aeb318dd9095" formatted="false">春节</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">太空</string>
+    <string name="tr_328cec4fa30a" formatted="false">自定义表情（{0}）</string>
+    <string name="tr_2805944c4f63" formatted="false">已选择：{0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">成语和短语（{0}）</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">已学习的单词（{0}）</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">将{0}导出到文件</string>
+    <string name="tr_c07743feb928" formatted="false">从文件导入{0}</string>
+    <string name="tr_07363a215dba" formatted="false">完成</string>
+    <string name="tr_1a691070b36b" formatted="false">设置</string>
+    <string name="tr_65aa88c071f6" formatted="false">工具</string>
+    <string name="tr_c4be013ba379" formatted="false">功能</string>
+    <string name="tr_2eaf13f9c939" formatted="false">最近更新</string>
+    <string name="tr_1327514c96be" formatted="false">全部更新</string>
+</resources>
