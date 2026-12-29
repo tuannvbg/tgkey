@@ -228,6 +228,13 @@ class VietnameseEngine(
         }
 
         toneUndone = false
+        // A tone key kept after a bare initial (thr) is applied only by the vowels a, e, i (thra, thre, thri); thro, thfo stay as typed.
+        if (pendingTone != null && key.lowercaseChar() !in "aei" &&
+            bases.take(pendingIndex.coerceAtLeast(0)).none { it in "aeiouy\u01B0" }
+        ) {
+            pendingTone = null
+            pendingIndex = -1
+        }
         val waiting = pendingTone
         if (waiting != null) removePendingLetter()
         val result = applyKey(key)
@@ -267,8 +274,8 @@ class VietnameseEngine(
             pendingIndex = before.pendingIndex
             append(key.lowercaseChar(), key.isUpperCase())
             val waitingTone = spec.toneKeys[key.lowercaseChar()]
-            // A tone key typed before any vowel (fo, for, form) is a plain letter, not a mark to keep for later.
-            if (freeMarks && waitingTone != null && bases.dropLast(1).any { it in "aeiouy\u01B0" }) {
+            // A tone key is kept only after a vowel or a Vietnamese initial; fo, for, form stay plain letters.
+            if (freeMarks && waitingTone != null && canWaitForVowel()) {
                 pendingTone = waitingTone
                 pendingChar = key.lowercaseChar()
                 pendingUpper = key.isUpperCase()
@@ -543,6 +550,16 @@ class VietnameseEngine(
         prev.bases.getOrNull(pendingIndex)?.let { pendingChar = it }
         pendingUpper = prev.upper.getOrNull(pendingIndex) ?: false
         return render()
+    }
+
+    /** True when the letters before a tone key are a Vietnamese initial or already hold a vowel, so the key can wait for the rest of the word. */
+    private fun canWaitForVowel(): Boolean {
+        val before = bases.dropLast(1).joinToString("")
+        if (before.any { it in "aeiouy\u01B0" }) return true
+        return before in setOf(
+            "b", "c", "d", "g", "h", "k", "l", "m", "n", "p", "q", "r", "s", "t", "v", "x", "\u0111",
+            "ch", "gh", "gi", "kh", "ng", "nh", "ph", "qu", "th", "tr", "ngh"
+        )
     }
 
     /** Drops the letter kept for a too-early tone key before retrying it. */

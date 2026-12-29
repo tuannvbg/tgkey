@@ -22,6 +22,10 @@ object TypingRules {
     fun capitalize(enabled: Boolean, wordEmpty: Boolean, letter: Char, before: String?): Boolean =
         enabled && wordEmpty && letter.isLetter() && startsSentence(before)
 
+    /** True when a finished word that is not a Vietnamese syllable goes back to the keys as typed. A word with a stroke of d (dc typed as dd then c) was typed on purpose and stays. */
+    fun restoreRawKeys(word: String, raw: String, acceptable: Boolean): Boolean =
+        raw.isNotEmpty() && raw != word && !acceptable && word.none { it == '\u0111' || it == '\u0110' }
+
     /** True when a space press should replace the previous space with ". ". */
     fun doubleSpacePeriod(enabled: Boolean, wordEmpty: Boolean, key: Char, before: String?): Boolean =
         enabled && wordEmpty && key == ' ' && before == " "

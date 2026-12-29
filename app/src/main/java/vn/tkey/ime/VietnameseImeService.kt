@@ -1771,7 +1771,7 @@ class VietnameseImeService : InputMethodService() {
             }
             if (!literal && settings.validation && settings.restoreInvalid && word.isNotEmpty() && !engine.undoUsed) {
                 val raw = engine.rawText
-                if (raw.isNotEmpty() && raw != word && !vn.tkey.engine.SyllableValidator.isAcceptable(word)) {
+                if (TypingRules.restoreRawKeys(word, raw, vn.tkey.engine.SyllableValidator.isAcceptable(word))) {
                     if (ic.setComposingText(raw, 1)) word = raw
                 }
             }

@@ -3,7 +3,7 @@ package vn.tkey.engine
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
-class FreeMarksNeedVowelTest {
+class FreeMarksOnsetTest {
 
     private fun typed(keys: String): String {
         val e = VietnameseEngine(Method.TELEX, englishDetection = false, freeMarks = true)
@@ -13,10 +13,22 @@ class FreeMarksNeedVowelTest {
     }
 
     @Test
-    fun aToneKeyBeforeAnyVowelStaysALetter() {
+    fun aToneKeyAfterAnInitialWaitsForTheVowelAEOrI() {
+        assertEquals("th\u1ea3", typed("thra"))
+        assertEquals("th\u1ebb", typed("thre"))
+        assertEquals("th\u1ec9", typed("thri"))
+    }
+
+    @Test
+    fun otherVowelsLeaveTheKeysAsTyped() {
+        assertEquals("thro", typed("thro"))
+        assertEquals("thfo", typed("thfo"))
+    }
+
+    @Test
+    fun aToneKeyWithNoInitialStaysALetter() {
         assertEquals("fo", typed("fo"))
         assertEquals("for", typed("for"))
-        assertEquals("tfo", typed("tfo"))
     }
 
     @Test
