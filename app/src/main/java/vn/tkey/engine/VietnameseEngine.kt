@@ -145,7 +145,9 @@ class VietnameseEngine(
     /** Tu dong dong mu (thu nghiem): ie, ye thanh iê, yê va uou thanh ươu. */
     private val autoMarks: Boolean = false,
     /** New tone placement (as in Vikey/TKey): the mark goes on the second vowel of oa, oe, uy (hoa+f gives hoà, thuý). */
-    private val modernTone: Boolean = false
+    private val modernTone: Boolean = false,
+    /** Free marks: a tone key pressed too early is kept and applied once the word becomes valid. */
+    private val freeMarks: Boolean = false
 ) {
 
     private val spec: MethodSpec = RuleTables.of(method)
@@ -173,6 +175,12 @@ class VietnameseEngine(
     /** True once a double press (ss, rr, ww...) cancelled a mark in this word, so the raw keys are not the intended text. */
     var undoUsed = false
         private set
+
+    /** Tone key kept because the word was not valid yet; applied once the word becomes valid. */
+    private var pendingTone: Tone? = null
+    private var pendingChar: Char = ' '
+    private var pendingUpper = false
+    private var pendingIndex = -1
 
     /** Set while one key press cancels a tone mark, so the extra key is dropped from [rawKeys]. */
     private var toneUndone = false
@@ -209,7 +217,22 @@ class VietnameseEngine(
         }
 
         toneUndone = false
+        val waiting = pendingTone
+        if (waiting != null) removePendingLetter()
         val result = applyKey(key)
+        if (waiting != null && (forceAccept || !validate || SyllableValidator.isAcceptable(result))) {
+            // The mark pressed earlier now fits: put it on the finished word.
+            val index = TonePlacer.place(bases, mods, modernTone)
+            if (index != null) {
+                tone = waiting
+                toneIndex = index
+                pendingTone = null
+                pendingIndex = -1
+                return render()
+            }
+            append(pendingChar, pendingUpper)
+            pendingIndex = bases.lastIndex
+        }
         // Double press (rr, ss...) cancels the mark: the cancelled key is not part of the intended word.
         if (toneUndone) rawKeys.setLength(rawKeys.length - 1)
 
@@ -227,6 +250,13 @@ class VietnameseEngine(
         } else if (!valid) {
             restore(before)
             append(key.lowercaseChar(), key.isUpperCase())
+            val waitingTone = spec.toneKeys[key.lowercaseChar()]
+            if (freeMarks && waitingTone != null) {
+                pendingTone = waitingTone
+                pendingChar = key.lowercaseChar()
+                pendingUpper = key.isUpperCase()
+                pendingIndex = bases.lastIndex
+            }
         }
         return render()
     }
@@ -411,7 +441,17 @@ class VietnameseEngine(
         return render()
     }
 
+    /** Drops the letter kept for a too-early tone key before retrying it. */
+    private fun removePendingLetter() {
+        val index = pendingIndex
+        pendingIndex = -1
+        if (index in bases.indices) bases.removeAt(index)
+        if (index in upper.indices) upper.removeAt(index)
+    }
+
     fun reset() {
+        pendingTone = null
+        pendingIndex = -1
         bases.clear(); upper.clear(); mods.clear()
         tone = null; toneIndex = null
         history.clear()

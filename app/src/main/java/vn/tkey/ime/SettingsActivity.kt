@@ -479,6 +479,9 @@ class SettingsActivity : Activity() {
             toggleRow(tr("Xóa trọn chữ cái"), tr("Bật: tô → t. Tắt: tô → to khi đang gõ Telex."), settings.deleteWholeLetter) {
                 settings.deleteWholeLetter = it
             },
+            toggleRow(tr("Thêm dấu tự do"), tr("Giữ phím dấu gõ sớm và đặt dấu khi từ đã đủ: truongf rồi w thành trường."), settings.freeMarks) {
+                settings.freeMarks = it
+            },
             toggleRow(tr("Rung khi bấm phím"), tr("Rung nhẹ mỗi lần chạm phím"), settings.vibrate) {
                 settings.vibrate = it
             },

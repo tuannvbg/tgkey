@@ -110,6 +110,10 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("delete_whole_letter", false)
         set(value) = prefs.edit().putBoolean("delete_whole_letter", value).apply()
 
+    var freeMarks: Boolean
+        get() = prefs.getBoolean("free_marks", false)
+        set(value) = prefs.edit().putBoolean("free_marks", value).apply()
+
     var restoreInvalid: Boolean
         get() = prefs.getBoolean("restore_invalid", false)
         set(value) = prefs.edit().putBoolean("restore_invalid", value).apply()

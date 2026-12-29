@@ -117,6 +117,7 @@ class VietnameseImeService : InputMethodService() {
     private var ctrlOn = false
     private var engineAuto = false
     private var engineModern = false
+    private var engineFree = false
     private var statusView: TextView? = null
     private val hideStatus = Runnable { statusView?.visibility = View.INVISIBLE }
     private var ctrlKey: TextView? = null
@@ -240,7 +241,9 @@ class VietnameseImeService : InputMethodService() {
         super.onWindowShown()
         captureClip()
         flashStatus()
-        if (settings.method != method || engineAuto != settings.autoMarks || engineModern != settings.modernTone) {
+        if (settings.method != method || engineAuto != settings.autoMarks || engineModern != settings.modernTone ||
+            engineFree != settings.freeMarks
+        ) {
             method = settings.method
             currentInputConnection?.finishComposingText()
             rebuildEngine()
@@ -1637,12 +1640,14 @@ class VietnameseImeService : InputMethodService() {
         val word = if (keepWord) engine.text else ""
         engineAuto = settings.autoMarks
         engineModern = settings.modernTone
+        engineFree = settings.freeMarks
         engine = VietnameseEngine(
             method,
             validate = settings.validation,
             englishDetection = settings.englishDetection,
             autoMarks = engineAuto,
-            modernTone = engineModern
+            modernTone = engineModern,
+            freeMarks = engineFree
         )
         if (word.isNotEmpty()) {
             for (c in word) engine.feed(c)
