@@ -26,10 +26,11 @@
 - **💾 Ekspor dan impor** — Cadangkan catatan, pintasan, kata yang dipelajari, emoji, dan idiom milikmu ke file JSON; impor menggabungkan dan melewati duplikat.
 - **🌐 22 bahasa antarmuka** — Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey.
 
-- **✍️ Tanda bebas** — Ketik tanda setelah huruf: `thong` lalu `o` menjadi “thông”, `dang` lalu `d` menjadi “đang”, dan satu huruf penuh bisa dihapus agar mengetik lebih cepat.
+- **✍️ Tanda bebas** — Ketik tanda setelah huruf: `thong` lalu `o` menjadi “thông”, `dang` lalu `d` menjadi “đang”, dan satu huruf penuh bisa dihapus agar mengetik lebih cepat. `duoc` + `d` → `đuoc`.
 
 ## 🆕 Yang baru di 1.0.1
 - Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).
+- Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.
 
 - Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.
 - Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.

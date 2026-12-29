@@ -26,10 +26,11 @@
 - **💾 Export et import** — Sauvegardez notes, raccourcis, mots appris, vos emoji et vos expressions dans un fichier JSON ; l’import fusionne et ignore les doublons.
 - **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
 
-- **✍️ Tons libres** — Tapez les tons après les lettres : `thong` puis `o` donne « thông », `dang` puis `d` donne « đang », et une lettre entière peut être effacée pour taper plus vite.
+- **✍️ Tons libres** — Tapez les tons après les lettres : `thong` puis `o` donne « thông », `dang` puis `d` donne « đang », et une lettre entière peut être effacée pour taper plus vite. `duoc` + `d` → `đuoc`.
 
 ## 🆕 Nouveautés de la version 1.0.1
 - Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).
+- Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.
 
 - 7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.
 - Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.

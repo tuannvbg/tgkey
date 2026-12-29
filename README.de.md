@@ -26,10 +26,11 @@
 - **💾 Export und Import** — Sichere Notizen, Kürzel, gelernte Wörter, deine Emoji und Redewendungen in einer JSON-Datei; der Import führt zusammen und überspringt Duplikate.
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 
-- **✍️ Freie Zeichen** — Tonzeichen kommen nach den Buchstaben: `thong` dann `o` ergibt „thông“, `dang` dann `d` ergibt „đang“, und ein ganzer Buchstabe lässt sich löschen, um schneller zu tippen.
+- **✍️ Freie Zeichen** — Tonzeichen kommen nach den Buchstaben: `thong` dann `o` ergibt „thông“, `dang` dann `d` ergibt „đang“, und ein ganzer Buchstabe lässt sich löschen, um schneller zu tippen. `duoc` + `d` → `đuoc`.
 
 ## 🆕 Was ist neu in 1.0.1
 - Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
+- Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
 
 - 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
 - Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.

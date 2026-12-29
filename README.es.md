@@ -26,10 +26,11 @@
 - **💾 Exportar e importar** — Copia de seguridad de notas, atajos, palabras aprendidas, tus emoji y tus modismos en un archivo JSON; al importar se combinan y se omiten los duplicados.
 - **🌐 22 idiomas de interfaz** — Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey.
 
-- **✍️ Tildes libres** — Escribe las tildes después de las letras: `thong` y luego `o` da “thông”, `dang` y luego `d` da “đang”, y puedes borrar una letra entera para escribir más rápido.
+- **✍️ Tildes libres** — Escribe las tildes después de las letras: `thong` y luego `o` da “thông”, `dang` y luego `d` da “đang”, y puedes borrar una letra entera para escribir más rápido. `duoc` + `d` → `đuoc`.
 
 ## 🆕 Novedades de la 1.0.1
 - Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).
+- Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.
 
 - Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.
 - El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.

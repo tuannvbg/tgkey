@@ -26,10 +26,11 @@
 - **💾 Export and import** — Back up notes, shortcuts, learned words, your emoji and your idioms to a JSON file; import merges and skips duplicates.
 - **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
 
-- **✍️ Free marks** — Type marks after the letters: `thong` then `o` gives “thông”, `dang` then `d` gives “đang”, and a whole letter can be deleted to type faster.
+- **✍️ Free marks** — Type marks after the letters: `thong` then `o` gives “thông”, `dang` then `d` gives “đang”, and a whole letter can be deleted to type faster. `duoc` + `d` → `đuoc`.
 
 ## 🆕 What’s new in 1.0.1
 - Fix: a tone now lands on the ư made by a lone w (twj → tự).
+- Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
 
 - Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
 - Suggestion context now defaults to Advanced: next words are suggested after a space.

@@ -26,10 +26,11 @@
 - **💾 Exportar e importar** — Faça backup de notas, atalhos, palavras aprendidas, seus emoji e suas expressões em um arquivo JSON; a importação mescla e ignora duplicatas.
 - **🌐 22 idiomas de interface** — As configurações, os painéis do teclado e o registro de alterações seguem o idioma que você escolher para o TGKey.
 
-- **✍️ Acentos livres** — Digite os acentos depois das letras: `thong` e depois `o` dá “thông”, `dang` e depois `d` dá “đang”, e é possível apagar uma letra inteira para digitar mais rápido.
+- **✍️ Acentos livres** — Digite os acentos depois das letras: `thong` e depois `o` dá “thông”, `dang` e depois `d` dá “đang”, e é possível apagar uma letra inteira para digitar mais rápido. `duoc` + `d` → `đuoc`.
 
 ## 🆕 Novidades da 1.0.1
 - Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).
+- Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.
 
 - Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.
 - O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.
