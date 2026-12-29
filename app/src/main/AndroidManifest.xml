@@ -46,6 +46,10 @@
             android:label="@string/learn_title"
             android:windowSoftInputMode="adjustResize" />
         <activity
+            android:name="vn.tkey.ime.ChangelogActivity"
+            android:exported="false"
+            android:label="@string/settings_title" />
+        <activity
             android:name="vn.tkey.ime.SmartRoomActivity"
             android:exported="false"
             android:label="@string/room_title"

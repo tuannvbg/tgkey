@@ -1105,14 +1105,42 @@ class SettingsActivity : Activity() {
                     textSize = 14f
                     setTextColor(ink())
                 })
-                addView(TextView(this@SettingsActivity).apply {
-                    text = getString(R.string.changelog)
-                    textSize = 13f
-                    setTextColor(muted())
-                    setPadding(0, dp(12), 0, 0)
-                })
             }
         )
+        pageChangelogFooter()
+    }
+
+    /** Chan trang Gioi thieu: 5 thay doi moi nhat va loi vao man hinh day du. */
+    private fun pageChangelogFooter() {
+        val entries = runCatching { Changelog.load(this) }.getOrDefault(emptyList())
+        if (entries.isEmpty()) return
+        content.addView(caption(tr("Thay đổi gần đây")))
+        val recent = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(10), dp(16), dp(12))
+            var lastVersion = ""
+            for (entry in Changelog.recent(entries, 5)) {
+                if (entry.version != lastVersion) {
+                    lastVersion = entry.version
+                    addView(TextView(this@SettingsActivity).apply {
+                        text = if (entry.date.isEmpty()) entry.version else entry.version + "  \u00B7  " + entry.date
+                        textSize = 13f
+                        setTypeface(typeface, Typeface.BOLD)
+                        setTextColor(accent())
+                        setPadding(0, dp(6), 0, dp(2))
+                    })
+                }
+                addView(TextView(this@SettingsActivity).apply {
+                    text = "\u2022  " + entry.text
+                    textSize = 14f
+                    setTextColor(ink())
+                    setPadding(0, dp(4), 0, dp(4))
+                })
+            }
+        }
+        addCard(recent, row(tr("Tất cả thay đổi"), null, chevron()) {
+            startActivity(Intent(this, ChangelogActivity::class.java))
+        })
     }
 
     private fun pickLanguage() {

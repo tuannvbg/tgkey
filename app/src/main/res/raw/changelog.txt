@@ -1,0 +1,69 @@
+1.0.1 · 28/12/2026 · Suggestion context now defaults to Advanced: next words are suggested after a space.
+1.0.1 · 28/12/2026 · Typing lessons no longer capitalize the first letter in the practice field.
+1.0.1 · 28/12/2026 · Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).
+1.0.1 · 28/12/2026 · Added dividers and side padding between suggestion cells in every theme.
+1.0.1 · 28/12/2026 · Added Suggestion context: Standard keeps the typed words in chat fields. Advanced adds next-word suggestions.
+1.0.1 · 28/12/2026 · Notes and shortcut dialogs now follow the TKey style.
+1.0.1 · 28/12/2026 · The plxt shortcut now replaces the word with Perplexity instead of appending it.
+1.0.1 · 28/12/2026 · Added 180 travel, hotel and dining phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 97 healthcare, pharmacy and health service phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 87 energy, environment and climate change phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 187 IT, telecom and digitalization phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 158 finance, banking and investment phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 143 education, training and employment phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 159 agriculture, rural development and fisheries phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 269 medical, healthcare and health phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 149 transport, freight and logistics phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 156 energy, electricity and fuel phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 196 environment, climate and ecology phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 211 science, technology and engineering phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 158 law, administration and procedure phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 211 economy, finance and stock market phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 324 education, school and study phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 351 health, medical and disease phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 448 food, travel and shopping phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 395 sports, entertainment and games phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 318 science, technology and AI phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 1,146 Vietnamese-English mixed phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 472 family, parenting and beauty phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 336 culture, history, religion, economy and society phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 413 administration, politics, diplomacy and military phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 383 natural science phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 827 agriculture, fisheries, environment and energy phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 589 sports phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 739 construction, architecture and interior phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 832 travel, hotel, restaurant and cuisine phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 794 education and training phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 876 administration and public service phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 1,036 office and HR phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 1,300 everyday life and messaging phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 916 marketing and communications phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 1,106 information technology phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 1,904 law and legal phrases for suggestions.
+1.0.1 · 28/12/2026 · Emoji hint now finds exact emoji names (for example "gấu"), plus 1,708 finance and economics phrases.
+1.0.1 · 28/12/2026 · Added 1,502 medical and health phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 2,028 technical engineering and IT phrases for suggestions.
+1.0.1 · 28/12/2026 · Added 2,296 more common built-in phrases for suggestions.
+1.0.1 · 28/12/2026 · Phrase suggestions now prefer your own phrases, then built-in idioms, then dictionary words; long suggestions use the emoji slot when empty.
+1.0.1 · 28/12/2026 · Prioritize curated phrase suggestions, allow Vietnamese in web address fields, and highlight pressed keys.
+1.0.1 · 28/12/2026 · Suggestions respect the marks you typed: "chân" no longer suggests "chăng".
+1.0.1 · 28/12/2026 · Auto-capitalization, double-space period, English for web and email fields, key click sound.
+1.0.1 · 28/12/2026 · New Tone placement option: new style (hoà, thuý) or old style (hòa, thúy), as in Vikey
+1.0.1 · 28/12/2026 · New Restore keys when wrong option; Spell check renamed
+1.0.1 · Suggestions now complete the word you type first (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Fixed suggestion cells that did not show short words
+1.0.1 · Dictionary grown to about 8,700 syllables and over 54,000 common compound words for suggestions (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Faster suggestions: dictionary loads in the background and hand-picked phrases rank first
+1.0.1 · The typing style line tells you why suggestions are off in a field
+1.0.1 · Microsoft typing style now has ă â ê ô đ ư ơ: keys 1–4, 0, [ and ]; digits at the start of a word stay digits
+1.0.1 · Learn Vietnamese typing has a Microsoft tab
+1.0.1 · Try-out room for Auto-close marks: 10 lines, a score out of 100, typing speed
+1.0.1 · Auto-close marks (beta): ie, ye and uou close to iê, yê and ươu on their own
+1.0.1 · Idiom and phrase library grown to over 600 entries
+1.0.1 · Add, edit and delete your own emoji and idioms, and view or delete learned words
+1.0.1 · Backup and restore now include learned words, own emoji and own idioms
+1.0.1 · Respect incognito mode, suggestions in web fields and emoji grid size
+1.0.1 · Typing style line on the keyboard and a choice for what happens when you pick a style
+1.0.1 · Idiom suggestions while still typing a word, like có chí → chí thì nên
+1.0.1 · Keyboard test box and Telex and VNI lessons
+1.0.1 · Interface in 15 languages
