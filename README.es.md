@@ -13,6 +13,8 @@
 ## ✨ Funciones añadidas
 
 - **⌨️ Estilos de escritura** — Telex, Telex inteligente, VNI y Microsoft. Cámbialo en los ajustes; la línea sobre el teclado muestra qué estilo está activo. Una comprobación de sílabas rechaza combinaciones de letras que no pueden ser vietnamitas, para que corrijas menos.
+- **✍️ Tildes libres** — Escribe las tildes después de las letras: `thong` y luego `o` da “thông”, `dang` y luego `d` da “đang”, y puedes borrar una letra entera para escribir más rápido. `duoc` + `d` → `đuoc`.
+- **🔤 Teclas rápidas** — Telex mejorado: Teclas dobles al inicio de la palabra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consonantes iniciales rápidas: Al inicio de la palabra: f = ph, j = gi, w = qu. Ejemplo: was = quá. Solo con Telex. Consonantes finales rápidas: Después de una vocal: h = nh, k = ch, g = ng. Ejemplo: arh = ảnh.
 - **😀 Emoji** — Emoji sugeridos en la barra al escribir una palabra ("mưa" da 🌧, "xe hơi" da 🚗), un panel de emoji completo con búsqueda y categorías, y "Mis emoji" para tus propias parejas palabra-emoji. Elige la cuadrícula original de Vikey o emoji grandes.
 - **💬 Sugerencias de frases** — Justo después de una palabra, la barra la ofrece con la palabra que suele seguirla ("bão" da "bão táp"); toca para añadir ambas. TGKey aprende las palabras que más usas, solo en tu teléfono, y omite los campos de contraseña, web y correo. Puedes añadir tus propios modismos y frases.
 - **🔄 Cambio automático inglés/vietnamita** — Escribe una palabra en inglés y el teclado te sigue y luego vuelve al vietnamita. Los campos de dirección web, correo y búsqueda web empiezan en inglés y vuelven a tu idioma al salir del campo.
@@ -26,12 +28,11 @@
 - **💾 Exportar e importar** — Copia de seguridad de notas, atajos, palabras aprendidas, tus emoji y tus modismos en un archivo JSON; al importar se combinan y se omiten los duplicados.
 - **🌐 22 idiomas de interfaz** — Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey.
 
-- **✍️ Tildes libres** — Escribe las tildes después de las letras: `thong` y luego `o` da “thông”, `dang` y luego `d` da “đang”, y puedes borrar una letra entera para escribir más rápido. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Novedades de la 1.0.1
+
+- Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).
 - Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).
 - Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.
-
 - Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.
 - El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.
 - Las lecciones de escritura ya no ponen en mayúscula la primera letra en el campo de práctica.

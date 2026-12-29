@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.
 1.0.1 · 29/12/2026 · Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
 1.0.1 · 29/12/2026 · Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.

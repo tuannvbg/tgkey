@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.
 1.0.1 · 29/12/2026 · Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).
 1.0.1 · 29/12/2026 · Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.

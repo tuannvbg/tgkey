@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
 1.0.1 · 29/12/2026 · Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
 1.0.1 · 29/12/2026 · 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.

@@ -13,6 +13,8 @@
 ## ✨ Fitur tambahan
 
 - **⌨️ Gaya ketik** — Telex, Telex Cerdas, VNI, dan Microsoft. Ganti di pengaturan; baris di atas papan ketik menunjukkan gaya yang aktif. Pemeriksa suku kata menolak kombinasi huruf yang tidak mungkin berupa bahasa Vietnam, sehingga kamu lebih sedikit mengoreksi.
+- **✍️ Tanda bebas** — Ketik tanda setelah huruf: `thong` lalu `o` menjadi “thông”, `dang` lalu `d` menjadi “đang”, dan satu huruf penuh bisa dihapus agar mengetik lebih cepat. `duoc` + `d` → `đuoc`.
+- **🔤 Tombol cepat** — Telex yang ditingkatkan: Tombol ganda di awal kata: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Konsonan awal cepat: Di awal kata: f = ph, j = gi, w = qu. Contoh: was = quá. Hanya untuk Telex. Konsonan akhir cepat: Setelah vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh.
 - **😀 Emoji** — Emoji disarankan di bilah saat kamu mengetik kata ("mưa" menjadi 🌧, "xe hơi" menjadi 🚗), panel emoji lengkap dengan pencarian dan kategori, serta "Emoji saya" untuk pasangan kata-emoji milikmu. Pilih kisi asli Vikey atau emoji besar.
 - **💬 Saran frasa** — Tepat setelah sebuah kata, bilah menawarkannya bersama kata yang sering mengikutinya ("bão" menjadi "bão táp"); ketuk untuk menambahkan keduanya. TGKey mempelajari kata yang paling sering kamu pakai, hanya di ponselmu, dan melewati kolom kata sandi, web, dan email. Kamu bisa menambah idiom dan frasa sendiri.
 - **🔄 Peralihan otomatis Inggris/Vietnam** — Ketik kata bahasa Inggris dan papan ketik mengikutimu, lalu kembali ke bahasa Vietnam. Kolom alamat web, email, dan pencarian web dimulai dalam bahasa Inggris dan kembali ke bahasamu saat kamu keluar dari kolom.
@@ -26,12 +28,11 @@
 - **💾 Ekspor dan impor** — Cadangkan catatan, pintasan, kata yang dipelajari, emoji, dan idiom milikmu ke file JSON; impor menggabungkan dan melewati duplikat.
 - **🌐 22 bahasa antarmuka** — Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey.
 
-- **✍️ Tanda bebas** — Ketik tanda setelah huruf: `thong` lalu `o` menjadi “thông”, `dang` lalu `d` menjadi “đang”, dan satu huruf penuh bisa dihapus agar mengetik lebih cepat. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Yang baru di 1.0.1
+
+- Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).
 - Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).
 - Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.
-
 - Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.
 - Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.
 - Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.

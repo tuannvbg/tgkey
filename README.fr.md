@@ -13,6 +13,8 @@
 ## ✨ Fonctions ajoutées
 
 - **⌨️ Styles de saisie** — Telex, Telex intelligent, VNI et Microsoft. Changez dans les réglages ; la ligne au-dessus du clavier indique le style actif. Une vérification des syllabes rejette les combinaisons de lettres impossibles en vietnamien, pour moins de corrections.
+- **✍️ Tons libres** — Tapez les tons après les lettres : `thong` puis `o` donne « thông », `dang` puis `d` donne « đang », et une lettre entière peut être effacée pour taper plus vite. `duoc` + `d` → `đuoc`.
+- **🔤 Touches rapides** — Telex amélioré: Touches doublées en début de mot : cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consonnes initiales rapides: En début de mot : f = ph, j = gi, w = qu. Exemple : was = quá. Telex uniquement. Consonnes finales rapides: Après une voyelle : h = nh, k = ch, g = ng. Exemple : arh = ảnh.
 - **😀 Emoji** — Emoji suggérés dans la barre en tapant un mot ("mưa" donne 🌧, "xe hơi" donne 🚗), un panneau d’emoji complet avec recherche et catégories, et « Mes emoji » pour vos propres associations mot-emoji. Au choix : la grille d’origine de Vikey ou de grands emoji.
 - **💬 Suggestions d’expressions** — Juste après un mot, la barre le propose avec le mot qui le suit souvent ("bão" donne "bão táp") ; touchez pour ajouter les deux. TGKey apprend les mots que vous utilisez le plus, uniquement sur votre téléphone, et ignore les champs de mot de passe, web et e-mail. Vous pouvez ajouter vos propres expressions.
 - **🔄 Changement automatique anglais/vietnamien** — Tapez un mot anglais : le clavier vous suit, puis revient au vietnamien. Les champs d’adresse web, d’e-mail et de recherche web démarrent en anglais et reprennent votre langue quand vous les quittez.
@@ -26,12 +28,11 @@
 - **💾 Export et import** — Sauvegardez notes, raccourcis, mots appris, vos emoji et vos expressions dans un fichier JSON ; l’import fusionne et ignore les doublons.
 - **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
 
-- **✍️ Tons libres** — Tapez les tons après les lettres : `thong` puis `o` donne « thông », `dang` puis `d` donne « đang », et une lettre entière peut être effacée pour taper plus vite. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Nouveautés de la version 1.0.1
+
+- Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).
 - Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).
 - Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.
-
 - 7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.
 - Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.
 - Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.

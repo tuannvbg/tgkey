@@ -221,4 +221,12 @@
     <string name="tr_c4be013ba379" formatted="false">功能</string>
     <string name="tr_2eaf13f9c939" formatted="false">最近更新</string>
     <string name="tr_1327514c96be" formatted="false">全部更新</string>
+    <string name="tr_a344ea9609d2" formatted="false">改进的 Telex</string>
+    <string name="tr_78806fe23da5" formatted="false">快速声母</string>
+    <string name="tr_f7fa8ebb649e" formatted="false">快速韵尾辅音</string>
+    <string name="tr_ebaef0455624" formatted="false">词首连按两次： cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước).</string>
+    <string name="tr_280a1c4a0635" formatted="false">词首： f = ph, j = gi, w = qu. 例如： was = quá. 仅限 Telex。</string>
+    <string name="tr_26089648c5b2" formatted="false">元音之后： h = nh, k = ch, g = ng. 例如： arh = ảnh.</string>
+    <string name="tr_424513268c20" formatted="false">自由声调</string>
+    <string name="tr_e2ba1e2611ff" formatted="false">过早按下的声调键会先记住，等单词完整后再加上：truongf 再按 w 得到 trường。</string>
 </resources>

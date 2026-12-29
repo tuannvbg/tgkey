@@ -13,6 +13,8 @@
 ## ✨ Neue Funktionen
 
 - **⌨️ Eingabestile** — Telex, Smart Telex, VNI und Microsoft. Wechsle in den Einstellungen; die Zeile über der Tastatur zeigt den aktiven Stil. Eine Silbenprüfung lehnt Buchstabenfolgen ab, die kein Vietnamesisch sein können, damit du weniger korrigierst.
+- **✍️ Freie Zeichen** — Tonzeichen kommen nach den Buchstaben: `thong` dann `o` ergibt „thông“, `dang` dann `d` ergibt „đang“, und ein ganzer Buchstabe lässt sich löschen, um schneller zu tippen. `duoc` + `d` → `đuoc`.
+- **🔤 Schnelltasten** — Verbessertes Telex: Doppelte Tasten am Wortanfang: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Schnelle Anfangskonsonanten: Am Wortanfang: f = ph, j = gi, w = qu. Beispiel: was = quá. Nur mit Telex. Schnelle Endkonsonanten: Nach einem Vokal: h = nh, k = ch, g = ng. Beispiel: arh = ảnh.
 - **😀 Emoji** — Emoji-Vorschläge in der Leiste beim Tippen eines Wortes ("mưa" ergibt 🌧, "xe hơi" ergibt 🚗), ein vollständiges Emoji-Panel mit Suche und Kategorien und „Meine Emoji“ für eigene Wort-Emoji-Paare. Wahlweise Vikeys Original-Raster oder große Emoji.
 - **💬 Phrasenvorschläge** — Direkt nach einem Wort bietet die Leiste es mit dem häufig folgenden Wort an ("bão" ergibt "bão táp"); tippe, um beide zu übernehmen. TGKey lernt deine häufigsten Wörter nur auf deinem Telefon und überspringt Passwort-, Web- und E-Mail-Felder. Eigene Redewendungen und Phrasen sind möglich.
 - **🔄 Automatischer Wechsel Englisch/Vietnamesisch** — Tippe ein englisches Wort, und die Tastatur folgt dir und kehrt danach zum Vietnamesischen zurück. Felder für Webadressen, E-Mail und Websuche starten auf Englisch und gehen beim Verlassen zu deiner Sprache zurück.
@@ -26,12 +28,11 @@
 - **💾 Export und Import** — Sichere Notizen, Kürzel, gelernte Wörter, deine Emoji und Redewendungen in einer JSON-Datei; der Import führt zusammen und überspringt Duplikate.
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 
-- **✍️ Freie Zeichen** — Tonzeichen kommen nach den Buchstaben: `thong` dann `o` ergibt „thông“, `dang` dann `d` ergibt „đang“, und ein ganzer Buchstabe lässt sich löschen, um schneller zu tippen. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Was ist neu in 1.0.1
+
+- Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
 - Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
 - Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
-
 - 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
 - Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
 - Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.

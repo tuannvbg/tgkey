@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.
 1.0.1 · 29/12/2026 · Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).
 1.0.1 · 29/12/2026 · Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.

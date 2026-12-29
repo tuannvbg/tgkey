@@ -221,4 +221,12 @@
     <string name="tr_c4be013ba379" formatted="false">Recursos</string>
     <string name="tr_2eaf13f9c939" formatted="false">Alterações recentes</string>
     <string name="tr_1327514c96be" formatted="false">Todas as alterações</string>
+    <string name="tr_a344ea9609d2" formatted="false">Telex melhorado</string>
+    <string name="tr_78806fe23da5" formatted="false">Consoantes iniciais rápidas</string>
+    <string name="tr_f7fa8ebb649e" formatted="false">Consoantes finais rápidas</string>
+    <string name="tr_ebaef0455624" formatted="false">Teclas duplas no início da palavra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước).</string>
+    <string name="tr_280a1c4a0635" formatted="false">No início da palavra: f = ph, j = gi, w = qu. Exemplo: was = quá. Só com Telex.</string>
+    <string name="tr_26089648c5b2" formatted="false">Depois de uma vogal: h = nh, k = ch, g = ng. Exemplo: arh = ảnh.</string>
+    <string name="tr_424513268c20" formatted="false">Marcas livres</string>
+    <string name="tr_e2ba1e2611ff" formatted="false">Guarde a tecla de tom digitada cedo demais e aplique-a quando a palavra estiver completa: truongf e depois w dá trường.</string>
 </resources>

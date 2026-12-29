@@ -13,6 +13,8 @@
 ## ✨ Tính năng thêm vào
 
 - **⌨️ Kiểu gõ** — Telex, Telex thông minh, VNI và Microsoft. Đổi trong cài đặt, dòng trên bàn phím cho biết kiểu đang dùng. Bộ kiểm tra âm tiết loại những tổ hợp chữ không thể là tiếng Việt nên bạn ít phải sửa hơn.
+- **✍️ Dấu tự do** — Gõ dấu sau khi đã gõ chữ: `thong` rồi `o` ra “thông”, `dang` rồi `d` ra “đang”, và xoá trọn chữ cái để gõ nhanh hơn. `duoc` + `d` → `đuoc`.
+- **🔤 Phím gõ nhanh** — Telex cải tiến: Gõ đôi ở đầu từ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th. Gõ uu ra ươ (nuucs ra nước). Gõ nhanh phụ âm đầu: Ở đầu từ: f = ph, j = gi, w = qu. Ví dụ: was ra quá. Chỉ dùng với Telex. Gõ nhanh phụ âm cuối: Sau nguyên âm: h = nh, k = ch, g = ng. Ví dụ: arh ra ảnh.
 - **😀 Emoji** — Gợi ý emoji ngay trên dải gợi ý khi gõ từ ("mưa" ra 🌧, "xe hơi" ra 🚗), bảng emoji đầy đủ có tìm kiếm và nhóm, và "Emoji của tôi" để tự ghép từ với emoji. Chọn lưới gốc của Vikey hoặc emoji cỡ lớn.
 - **💬 Gợi ý cụm từ** — Ngay sau một từ, dải gợi ý đưa kèm từ hay đi theo ("bão" ra "bão táp"); chạm để thêm cả hai. TGKey học những từ bạn hay gõ, chỉ trên máy bạn, và bỏ qua ô mật khẩu, web, email. Bạn có thể tự thêm thành ngữ và cụm từ.
 - **🔄 Tự chuyển Anh/Việt** — Gõ một từ tiếng Anh, bàn phím theo bạn rồi quay lại tiếng Việt. Ô địa chỉ web, email và tìm kiếm web bắt đầu bằng tiếng Anh và trở lại ngôn ngữ của bạn khi bạn rời ô.
@@ -26,12 +28,11 @@
 - **💾 Xuất và nhập** — Sao lưu ghi chú, gõ tắt, từ đã học, emoji và thành ngữ của bạn ra file JSON; nhập sẽ gộp và bỏ mục trùng.
 - **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 
-- **✍️ Dấu tự do** — Gõ dấu sau khi đã gõ chữ: `thong` rồi `o` ra “thông”, `dang` rồi `d` ra “đang”, và xoá trọn chữ cái để gõ nhanh hơn. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Có gì mới ở 1.0.1
+
+- Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).
 - Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).
 - Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.
-
 - Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.
 - Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.
 - Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.

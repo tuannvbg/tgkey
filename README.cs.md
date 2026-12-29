@@ -13,6 +13,8 @@
 ## ✨ Přidané funkce
 
 - **⌨️ Styly psaní** — Telex, chytrý Telex, VNI a Microsoft. Přepínáte v nastavení; řádek nad klávesnicí ukazuje aktivní styl. Kontrola slabik odmítne kombinace písmen, které nemohou být vietnamsky, takže opravujete méně.
+- **✍️ Volné znaky** — Pište znaménka po písmenech: `thong` a pak `o` dá „thông“, `dang` a pak `d` dá „đang“, a celé písmeno lze smazat, abyste psali rychleji. `duoc` + `d` → `đuoc`.
+- **🔤 Rychlé klávesy** — Vylepšený Telex: Zdvojené klávesy na začátku slova: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Rychlé počáteční souhlásky: Na začátku slova: f = ph, j = gi, w = qu. Příklad: was = quá. Jen pro Telex. Rychlé koncové souhlásky: Po samohlásce: h = nh, k = ch, g = ng. Příklad: arh = ảnh.
 - **😀 Emoji** — Emoji navržená v liště při psaní slova ("mưa" dá 🌧, "xe hơi" dá 🚗), úplný panel emoji s vyhledáváním a kategoriemi a „Moje emoji“ pro vlastní dvojice slovo-emoji. Na výběr je původní mřížka Vikey nebo velká emoji.
 - **💬 Návrhy frází** — Hned po slově lišta nabídne slovo spolu s tím, které často následuje ("bão" dá "bão táp"); klepnutím přidáte obě. TGKey se učí nejčastější slova jen ve vašem telefonu a přeskakuje pole hesel, webu a e-mailu. Můžete přidat vlastní rčení a fráze.
 - **🔄 Automatické přepínání angličtina/vietnamština** — Napíšete anglické slovo a klávesnice vás následuje a pak se vrátí k vietnamštině. Pole pro webové adresy, e-maily a webové vyhledávání začínají angličtinou a po opuštění pole se vrátí k vašemu jazyku.
@@ -26,12 +28,11 @@
 - **💾 Export a import** — Zálohujte poznámky, zkratky, naučená slova, svá emoji a rčení do souboru JSON; import data sloučí a přeskočí duplicity.
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 
-- **✍️ Volné znaky** — Pište znaménka po písmenech: `thong` a pak `o` dá „thông“, `dang` a pak `d` dá „đang“, a celé písmeno lze smazat, abyste psali rychleji. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Co je nového v 1.0.1
+
+- Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).
 - Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).
 - Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.
-
 - Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
 - Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.
 - Lekce psaní už v cvičném poli nezačínají velkým písmenem.

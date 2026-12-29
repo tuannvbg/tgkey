@@ -13,6 +13,8 @@
 ## ✨ Ciri tambahan
 
 - **⌨️ Gaya menaip** — Telex, Telex Smart, VNI dan Microsoft. Tukar dalam tetapan; baris di atas papan kekunci menunjukkan gaya yang aktif. Semakan suku kata menolak gabungan huruf yang mustahil menjadi bahasa Vietnam, jadi anda kurang membetulkan.
+- **✍️ Tanda bebas** — Taip tanda selepas huruf: `thong` kemudian `o` menjadi “thông”, `dang` kemudian `d` menjadi “đang”, dan satu huruf penuh boleh dipadam untuk menaip lebih pantas. `duoc` + `d` → `đuoc`.
+- **🔤 Kekunci pantas** — Telex dipertingkat: Kekunci berganda di awal perkataan: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Konsonan awal pantas: Di awal perkataan: f = ph, j = gi, w = qu. Contoh: was = quá. Hanya untuk Telex. Konsonan akhir pantas: Selepas vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh.
 - **😀 Emoji** — Emoji dicadangkan pada bar semasa anda menaip perkataan ("mưa" menjadi 🌧, "xe hơi" menjadi 🚗), panel emoji penuh dengan carian dan kategori, serta "Emoji saya" untuk pasangan perkataan-emoji anda sendiri. Pilih grid asal Vikey atau emoji besar.
 - **💬 Cadangan frasa** — Sejurus selepas sesuatu perkataan, bar menawarkannya bersama perkataan yang sering mengikutinya ("bão" menjadi "bão táp"); ketik untuk menambah kedua-duanya. TGKey mempelajari perkataan yang paling kerap anda gunakan, hanya pada telefon anda, dan melangkau medan kata laluan, web dan e-mel. Anda boleh menambah simpulan bahasa dan frasa sendiri.
 - **🔄 Penukaran automatik Inggeris/Vietnam** — Taip perkataan Inggeris dan papan kekunci mengikut anda, kemudian kembali ke bahasa Vietnam. Medan alamat web, e-mel dan carian web bermula dalam bahasa Inggeris dan kembali ke bahasa anda apabila anda keluar daripada medan.
@@ -26,12 +28,11 @@
 - **💾 Eksport dan import** — Sandarkan nota, pintasan, perkataan yang dipelajari, emoji dan simpulan bahasa anda ke fail JSON; import menggabungkan dan melangkau pendua.
 - **🌐 22 bahasa antara muka** — Tetapan, panel papan kekunci dan log perubahan mengikut bahasa yang anda pilih untuk TGKey.
 
-- **✍️ Tanda bebas** — Taip tanda selepas huruf: `thong` kemudian `o` menjadi “thông”, `dang` kemudian `d` menjadi “đang”, dan satu huruf penuh boleh dipadam untuk menaip lebih pantas. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Yang baharu dalam 1.0.1
+
+- Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).
 - Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).
 - Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.
-
 - Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.
 - Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.
 - Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.

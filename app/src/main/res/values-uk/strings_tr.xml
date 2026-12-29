@@ -221,4 +221,12 @@
     <string name="tr_c4be013ba379" formatted="false">Можливості</string>
     <string name="tr_2eaf13f9c939" formatted="false">Останні зміни</string>
     <string name="tr_1327514c96be" formatted="false">Усі зміни</string>
+    <string name="tr_a344ea9609d2" formatted="false">Покращений Telex</string>
+    <string name="tr_78806fe23da5" formatted="false">Швидкі початкові приголосні</string>
+    <string name="tr_f7fa8ebb649e" formatted="false">Швидкі кінцеві приголосні</string>
+    <string name="tr_ebaef0455624" formatted="false">Подвійні клавіші на початку слова: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước).</string>
+    <string name="tr_280a1c4a0635" formatted="false">На початку слова: f = ph, j = gi, w = qu. Приклад: was = quá. Лише для Telex.</string>
+    <string name="tr_26089648c5b2" formatted="false">Після голосної: h = nh, k = ch, g = ng. Приклад: arh = ảnh.</string>
+    <string name="tr_424513268c20" formatted="false">Вільні знаки</string>
+    <string name="tr_e2ba1e2611ff" formatted="false">Клавіша тону, натиснута надто рано, запам’ятовується й ставиться, коли слово готове: truongf, потім w дає trường.</string>
 </resources>

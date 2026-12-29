@@ -13,6 +13,8 @@
 ## ✨ Dodane funkcje
 
 - **⌨️ Style pisania** — Telex, Telex Smart, VNI i Microsoft. Zmieniaj w ustawieniach; linia nad klawiaturą pokazuje włączony styl. Sprawdzanie sylab odrzuca kombinacje liter, które nie mogą być wietnamskie, więc poprawiasz mniej.
+- **✍️ Wolne znaki** — Wpisuj znaki po literach: `thong`, potem `o` daje „thông“, `dang`, potem `d` daje „đang“, a całą literę można usunąć, aby pisać szybciej. `duoc` + `d` → `đuoc`.
+- **🔤 Szybkie klawisze** — Ulepszony Telex: Podwójne klawisze na początku słowa: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Szybkie spółgłoski początkowe: Na początku słowa: f = ph, j = gi, w = qu. Przykład: was = quá. Tylko dla Telex. Szybkie spółgłoski końcowe: Po samogłosce: h = nh, k = ch, g = ng. Przykład: arh = ảnh.
 - **😀 Emoji** — Emoji podpowiadane na pasku podczas pisania słowa („mưa” daje 🌧, „xe hơi” daje 🚗), pełny panel emoji z wyszukiwaniem i kategoriami oraz „Moje emoji” na własne pary słowo-emoji. Wybierz oryginalną siatkę Vikey lub duże emoji.
 - **💬 Podpowiedzi fraz** — Zaraz po słowie pasek proponuje je razem ze słowem, które zwykle po nim występuje („bão” daje „bão táp”); dotknij, aby dodać oba. TGKey uczy się słów, których używasz najczęściej, tylko na twoim telefonie, i pomija pola haseł, adresów internetowych i e-maili. Możesz dodawać własne idiomy i frazy.
 - **🔄 Automatyczne przełączanie angielski/wietnamski** — Wpisz angielskie słowo, a klawiatura pójdzie za tobą, po czym wróci do wietnamskiego. Pola adresu internetowego, e-maila i wyszukiwania w sieci zaczynają po angielsku i wracają do twojego języka po opuszczeniu pola.
@@ -26,12 +28,11 @@
 - **💾 Eksport i import** — Kopia zapasowa notatek, skrótów, zapamiętanych słów, twoich emoji i idiomów w pliku JSON; import łączy dane i pomija duplikaty.
 - **🌐 22 języki interfejsu** — Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey.
 
-- **✍️ Wolne znaki** — Wpisuj znaki po literach: `thong`, potem `o` daje „thông“, `dang`, potem `d` daje „đang“, a całą literę można usunąć, aby pisać szybciej. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Nowości w 1.0.1
+
+- Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
 - Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
 - Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.
-
 - Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.
 - Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.
 - Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.

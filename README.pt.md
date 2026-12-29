@@ -13,6 +13,8 @@
 ## ✨ Recursos adicionados
 
 - **⌨️ Estilos de digitação** — Telex, Telex Smart, VNI e Microsoft. Troque nas configurações; a linha acima do teclado mostra qual estilo está ativo. Uma verificação de sílabas rejeita combinações de letras que não podem ser vietnamitas, para você corrigir menos.
+- **✍️ Acentos livres** — Digite os acentos depois das letras: `thong` e depois `o` dá “thông”, `dang` e depois `d` dá “đang”, e é possível apagar uma letra inteira para digitar mais rápido. `duoc` + `d` → `đuoc`.
+- **🔤 Teclas rápidas** — Telex melhorado: Teclas duplas no início da palavra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consoantes iniciais rápidas: No início da palavra: f = ph, j = gi, w = qu. Exemplo: was = quá. Só com Telex. Consoantes finais rápidas: Depois de uma vogal: h = nh, k = ch, g = ng. Exemplo: arh = ảnh.
 - **😀 Emoji** — Emoji sugeridos na barra enquanto você digita uma palavra ("mưa" dá 🌧, "xe hơi" dá 🚗), um painel de emoji completo com pesquisa e categorias, e "Meus emoji" para seus próprios pares palavra-emoji. Escolha a grade original do Vikey ou emoji grandes.
 - **💬 Sugestões de frases** — Logo após uma palavra, a barra a oferece com a palavra que costuma vir depois ("bão" dá "bão táp"); toque para adicionar as duas. O TGKey aprende as palavras que você mais usa, só no seu telefone, e ignora campos de senha, web e e-mail. Você pode adicionar suas próprias expressões e frases.
 - **🔄 Troca automática inglês/vietnamita** — Digite uma palavra em inglês e o teclado acompanha você, depois volta ao vietnamita. Campos de endereço web, e-mail e pesquisa na web começam em inglês e voltam ao seu idioma quando você sai do campo.
@@ -26,12 +28,11 @@
 - **💾 Exportar e importar** — Faça backup de notas, atalhos, palavras aprendidas, seus emoji e suas expressões em um arquivo JSON; a importação mescla e ignora duplicatas.
 - **🌐 22 idiomas de interface** — As configurações, os painéis do teclado e o registro de alterações seguem o idioma que você escolher para o TGKey.
 
-- **✍️ Acentos livres** — Digite os acentos depois das letras: `thong` e depois `o` dá “thông”, `dang` e depois `d` dá “đang”, e é possível apagar uma letra inteira para digitar mais rápido. `duoc` + `d` → `đuoc`.
-
 ## 🆕 Novidades da 1.0.1
+
+- Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).
 - Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).
 - Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.
-
 - Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.
 - O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.
 - As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.

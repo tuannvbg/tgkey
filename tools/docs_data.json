@@ -69,6 +69,9 @@
    "desc": "TGKey là bộ gõ tiếng Việt nhỏ gọn, dễ đọc, có ghi chú, bộ nhớ tạm, gõ tắt, gợi ý emoji và cụm từ, giao diện màu và 22 ngôn ngữ, được làm cùng Perplexity AI.",
    "h_new": "🆕 Có gì mới ở 1.0.1",
    "new": [
+    "Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).",
+    "Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).",
+    "Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.",
     "Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.",
     "Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.",
     "Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.",
@@ -79,6 +82,14 @@
     [
      "⌨️ Kiểu gõ",
      "Telex, Telex thông minh, VNI và Microsoft. Đổi trong cài đặt, dòng trên bàn phím cho biết kiểu đang dùng. Bộ kiểm tra âm tiết loại những tổ hợp chữ không thể là tiếng Việt nên bạn ít phải sửa hơn."
+    ],
+    [
+     "✍️ Dấu tự do",
+     "Gõ dấu sau khi đã gõ chữ: <code>thong</code> rồi <code>o</code> ra “thông”, <code>dang</code> rồi <code>d</code> ra “đang”, và xoá trọn chữ cái để gõ nhanh hơn. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Phím gõ nhanh",
+     "Telex cải tiến: Gõ đôi ở đầu từ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th. Gõ uu ra ươ (nuucs ra nước). Gõ nhanh phụ âm đầu: Ở đầu từ: f = ph, j = gi, w = qu. Ví dụ: was ra quá. Chỉ dùng với Telex. Gõ nhanh phụ âm cuối: Sau nguyên âm: h = nh, k = ch, g = ng. Ví dụ: arh ra ảnh."
     ],
     [
      "😀 Emoji",
@@ -192,6 +203,9 @@
    "desc": "TGKey is a small, readable Vietnamese keyboard with notes, clipboard history, shortcuts, emoji and phrase suggestions, themes and 22 interface languages, built with Perplexity AI.",
    "h_new": "🆕 What’s new in 1.0.1",
    "new": [
+    "New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).",
+    "Fix: a tone now lands on the ư made by a lone w (twj → tự).",
+    "Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.",
     "Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.",
     "Suggestion context now defaults to Advanced: next words are suggested after a space.",
     "Typing lessons no longer capitalize the first letter in the practice field.",
@@ -202,6 +216,14 @@
     [
      "⌨️ Typing styles",
      "Telex, Smart Telex, VNI and Microsoft. Switch in settings; the line above the keyboard shows which style is on. A syllable check rejects letter combinations that cannot be Vietnamese, so you correct less."
+    ],
+    [
+     "✍️ Free marks",
+     "Type marks after the letters: <code>thong</code> then <code>o</code> gives “thông”, <code>dang</code> then <code>d</code> gives “đang”, and a whole letter can be deleted to type faster. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Quick keys",
+     "Improved Telex: Doubled keys at the start of a word: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Quick initial consonants: At the start of a word: f = ph, j = gi, w = qu. Example: was = quá. Telex only. Quick final consonants: After a vowel: h = nh, k = ch, g = ng. Example: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -315,6 +337,9 @@
    "desc": "TGKey 是一款小巧易读的越南语输入法,带有笔记、剪贴板历史、快捷输入、表情与短语建议、主题和 22 种界面语言,与 Perplexity AI 共同打造。",
    "h_new": "🆕 1.0.1 版本更新",
    "new": [
+    "新增可选开关：改进的 Telex（cc = ch、nn = ng、uu = ươ …）、快速声母（f = ph、j = gi、w = qu）和快速韵尾辅音（h = nh、k = ch、g = ng）。",
+    "修复：单独输入 w 生成的 ư 现在能正确添加声调符号（twj → tự）。",
+    "修复：词首的 d 能加上横杠，所以 duoc 再按 d、w、j 得到 được。",
     "新增 7 种界面语言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 种。",
     "建议上下文现在默认为“高级”：输入空格后会建议下一个单词。",
     "打字课程不再把练习框中的第一个字母自动大写。",
@@ -325,6 +350,14 @@
     [
      "⌨️ 输入方式",
      "Telex、智能 Telex、VNI 和 Microsoft。在设置中切换;键盘上方的一行显示当前方式。音节检查会拒绝不可能是越南语的字母组合,让你少改错。"
+    ],
+    [
+     "✍️ 自由声调",
+     "打完字母后再加声调：<code>thong</code> 再按 <code>o</code> 得到 “thông”，<code>dang</code> 再按 <code>d</code> 得到 “đang”，也可以整字删除来加快输入。 <code>duoc</code> + <code>d</code> → <code>đuoc</code>。"
+    ],
+    [
+     "🔤 快捷键",
+     "改进的 Telex: 词首连按两次： cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). 快速声母: 词首： f = ph, j = gi, w = qu. 例如： was = quá. 仅限 Telex。 快速韵尾辅音: 元音之后： h = nh, k = ch, g = ng. 例如： arh = ảnh."
     ],
     [
      "😀 表情符号",
@@ -446,6 +479,14 @@
      "Telex、Telex Smart、VNI 和 Microsoft。可在設定中切換；鍵盤上方的一行會顯示目前的方式。音節檢查會拒絕不可能是越南語的字母組合，讓你少改錯。"
     ],
     [
+     "✍️ 自由聲調",
+     "打完字母後再加聲調：<code>thong</code> 再按 <code>o</code> 得到 “thông”，<code>dang</code> 再按 <code>d</code> 得到 “đang”，也可以整字刪除來加快輸入。 <code>duoc</code> + <code>d</code> → <code>đuoc</code>。"
+    ],
+    [
+     "🔤 快速鍵",
+     "改良的 Telex: 詞首連按兩次： cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). 快速聲母: 詞首： f = ph, j = gi, w = qu. 例如： was = quá. 僅限 Telex。 快速韻尾子音: 母音之後： h = nh, k = ch, g = ng. 例如： arh = ảnh."
+    ],
+    [
      "😀 表情符號",
      "輸入字詞時，建議列會顯示表情符號（「mưa」得到 🌧，「xe hơi」得到 🚗），並有可搜尋、分類的完整表情符號面板，以及讓你自訂字詞與表情符號配對的「我的表情符號」。可選擇 Vikey 的原始格線或大型表情符號。"
     ],
@@ -526,6 +567,9 @@
     "關於與最近的變更"
    ],
    "new": [
+    "新增可選開關：改良的 Telex（cc = ch、nn = ng、uu = ươ …）、快速聲母（f = ph、j = gi、w = qu）和快速韻尾子音（h = nh、k = ch、g = ng）。",
+    "修正：單獨輸入 w 產生的 ư 現在能正確加上聲調符號（twj → tự）。",
+    "修正：詞首的 d 能加上橫槓，所以 duoc 再按 d、w、j 得到 được。",
     "新增 7 種介面語言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 種。",
     "建議的上下文現在預設為進階：輸入空白後會建議下一個字。",
     "輸入課程不再讓練習欄位的第一個字母自動大寫。",
@@ -561,6 +605,9 @@
    "desc": "TGKey — небольшая и понятная вьетнамская клавиатура с заметками, историей буфера обмена, сокращениями, подсказками эмодзи и фраз, темами и 22 языками интерфейса, созданная вместе с Perplexity AI.",
    "h_new": "🆕 Что нового в 1.0.1",
    "new": [
+    "Новые переключатели: улучшенный Telex (cc = ch, nn = ng, uu = ươ …), быстрые начальные согласные (f = ph, j = gi, w = qu) и конечные (h = nh, k = ch, g = ng).",
+    "Исправлено: диакритические знаки теперь ставятся на ư, созданную одиночной w (twj → tự).",
+    "Исправлено: штрих у d принимается в начале слова, поэтому duoc, затем d, w, j даёт được.",
     "Добавлено 7 языков интерфейса (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): всего 22.",
     "Контекст подсказок теперь по умолчанию «Расширенный»: следующие слова предлагаются после пробела.",
     "Уроки ввода больше не ставят заглавную первую букву в поле для практики.",
@@ -571,6 +618,14 @@
     [
      "⌨️ Способы ввода",
      "Telex, умный Telex, VNI и Microsoft. Переключайте в настройках; строка над клавиатурой показывает включённый способ. Проверка слогов отклоняет сочетания букв, которых не бывает во вьетнамском, поэтому исправлять приходится меньше."
+    ],
+    [
+     "✍️ Свободные знаки",
+     "Ставьте знаки после букв: <code>thong</code>, затем <code>o</code> даёт «thông», <code>dang</code>, затем <code>d</code> даёт «đang», а целую букву можно удалить, чтобы печатать быстрее. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Быстрые клавиши",
+     "Улучшенный Telex: Двойные клавиши в начале слова: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Быстрые начальные согласные: В начале слова: f = ph, j = gi, w = qu. Пример: was = quá. Только для Telex. Быстрые конечные согласные: После гласной: h = nh, k = ch, g = ng. Пример: arh = ảnh."
     ],
     [
      "😀 Эмодзи",
@@ -684,6 +739,9 @@
    "desc": "TGKey est un petit clavier vietnamien lisible, avec notes, historique du presse-papiers, raccourcis, suggestions d’emoji et d’expressions, thèmes et 22 langues d’interface, conçu avec Perplexity AI.",
    "h_new": "🆕 Nouveautés de la version 1.0.1",
    "new": [
+    "Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).",
+    "Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).",
+    "Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.",
     "7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.",
     "Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.",
     "Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.",
@@ -694,6 +752,14 @@
     [
      "⌨️ Styles de saisie",
      "Telex, Telex intelligent, VNI et Microsoft. Changez dans les réglages ; la ligne au-dessus du clavier indique le style actif. Une vérification des syllabes rejette les combinaisons de lettres impossibles en vietnamien, pour moins de corrections."
+    ],
+    [
+     "✍️ Tons libres",
+     "Tapez les tons après les lettres : <code>thong</code> puis <code>o</code> donne « thông », <code>dang</code> puis <code>d</code> donne « đang », et une lettre entière peut être effacée pour taper plus vite. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Touches rapides",
+     "Telex amélioré: Touches doublées en début de mot : cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consonnes initiales rapides: En début de mot : f = ph, j = gi, w = qu. Exemple : was = quá. Telex uniquement. Consonnes finales rapides: Après une voyelle : h = nh, k = ch, g = ng. Exemple : arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -807,6 +873,9 @@
    "desc": "TGKey ist eine kleine, gut lesbare vietnamesische Tastatur mit Notizen, Zwischenablage-Verlauf, Kürzeln, Emoji- und Phrasenvorschlägen, Designs und 22 Oberflächensprachen, gebaut mit Perplexity AI.",
    "h_new": "🆕 Was ist neu in 1.0.1",
    "new": [
+    "Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).",
+    "Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).",
+    "Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.",
     "7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.",
     "Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.",
     "Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.",
@@ -817,6 +886,14 @@
     [
      "⌨️ Eingabestile",
      "Telex, Smart Telex, VNI und Microsoft. Wechsle in den Einstellungen; die Zeile über der Tastatur zeigt den aktiven Stil. Eine Silbenprüfung lehnt Buchstabenfolgen ab, die kein Vietnamesisch sein können, damit du weniger korrigierst."
+    ],
+    [
+     "✍️ Freie Zeichen",
+     "Tonzeichen kommen nach den Buchstaben: <code>thong</code> dann <code>o</code> ergibt „thông“, <code>dang</code> dann <code>d</code> ergibt „đang“, und ein ganzer Buchstabe lässt sich löschen, um schneller zu tippen. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Schnelltasten",
+     "Verbessertes Telex: Doppelte Tasten am Wortanfang: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Schnelle Anfangskonsonanten: Am Wortanfang: f = ph, j = gi, w = qu. Beispiel: was = quá. Nur mit Telex. Schnelle Endkonsonanten: Nach einem Vokal: h = nh, k = ch, g = ng. Beispiel: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -930,6 +1007,9 @@
    "desc": "TGKey — невелика й зрозуміла в’єтнамська клавіатура з нотатками, історією буфера обміну, скороченнями, підказками емодзі та фраз, темами і 22 мовами інтерфейсу, створена разом із Perplexity AI.",
    "h_new": "🆕 Що нового в 1.0.1",
    "new": [
+    "Нові перемикачі: покращений Telex (cc = ch, nn = ng, uu = ươ …), швидкі початкові приголосні (f = ph, j = gi, w = qu) і кінцеві (h = nh, k = ch, g = ng).",
+    "Виправлено: діакритичні знаки тепер ставляться на ư, створену поодиноким w (twj → tự).",
+    "Виправлено: риска в d приймається на початку слова, тож duoc, потім d, w, j дає được.",
     "Додано 7 мов інтерфейсу (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): разом 22.",
     "Контекст підказок тепер за промовчанням «Розширений»: наступні слова пропонуються після пробілу.",
     "Уроки введення більше не ставлять велику першу літеру в полі для практики.",
@@ -940,6 +1020,14 @@
     [
      "⌨️ Способи введення",
      "Telex, розумний Telex, VNI та Microsoft. Перемикайте в налаштуваннях; рядок над клавіатурою показує ввімкнений спосіб. Перевірка складів відхиляє поєднання літер, яких не буває в’єтнамською, тож виправляти доводиться менше."
+    ],
+    [
+     "✍️ Вільні знаки",
+     "Ставте знаки після літер: <code>thong</code>, потім <code>o</code> дає «thông», <code>dang</code>, потім <code>d</code> дає «đang», а цілу літеру можна видалити, щоб друкувати швидше. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Швидкі клавіші",
+     "Покращений Telex: Подвійні клавіші на початку слова: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Швидкі початкові приголосні: На початку слова: f = ph, j = gi, w = qu. Приклад: was = quá. Лише для Telex. Швидкі кінцеві приголосні: Після голосної: h = nh, k = ch, g = ng. Приклад: arh = ảnh."
     ],
     [
      "😀 Емодзі",
@@ -1053,6 +1141,9 @@
    "desc": "TGKey je malá, čitelná vietnamská klávesnice s poznámkami, historií schránky, zkratkami, návrhy emoji a frází, motivy a 22 jazyky rozhraní, vytvořená s Perplexity AI.",
    "h_new": "🆕 Co je nového v 1.0.1",
    "new": [
+    "Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).",
+    "Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).",
+    "Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.",
     "Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.",
     "Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.",
     "Lekce psaní už v cvičném poli nezačínají velkým písmenem.",
@@ -1063,6 +1154,14 @@
     [
      "⌨️ Styly psaní",
      "Telex, chytrý Telex, VNI a Microsoft. Přepínáte v nastavení; řádek nad klávesnicí ukazuje aktivní styl. Kontrola slabik odmítne kombinace písmen, které nemohou být vietnamsky, takže opravujete méně."
+    ],
+    [
+     "✍️ Volné znaky",
+     "Pište znaménka po písmenech: <code>thong</code> a pak <code>o</code> dá „thông“, <code>dang</code> a pak <code>d</code> dá „đang“, a celé písmeno lze smazat, abyste psali rychleji. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Rychlé klávesy",
+     "Vylepšený Telex: Zdvojené klávesy na začátku slova: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Rychlé počáteční souhlásky: Na začátku slova: f = ph, j = gi, w = qu. Příklad: was = quá. Jen pro Telex. Rychlé koncové souhlásky: Po samohlásce: h = nh, k = ch, g = ng. Příklad: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -1176,6 +1275,9 @@
    "desc": "TGKeyは、メモ、クリップボード履歴、ショートカット、絵文字とフレーズの候補、テーマ、22言語のインターフェースを備えた、小さくて読みやすいベトナム語キーボードです。Perplexity AIと一緒に作りました。",
    "h_new": "🆕 1.0.1 の新機能",
    "new": [
+    "新しいオプション: Telex の改良（cc = ch、nn = ng、uu = ươ …）、語頭の子音（f = ph、j = gi、w = qu）、語末の子音（h = nh、k = ch、g = ng）。",
+    "修正: 単独の w で作られた ư に声調記号が付くようになりました (twj → tự)。",
+    "修正: 語頭の d のストロークが入るようになり、duoc のあと d、w、j で được になります。",
     "インターフェース言語を7つ追加しました（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：合計22言語。",
     "候補のコンテキストの初期設定が「拡張」になりました。スペースの後に次の単語を提案します。",
     "タイピングレッスンの練習欄で、先頭の文字を自動で大文字にしなくなりました。",
@@ -1186,6 +1288,14 @@
     [
      "⌨️ 入力方式",
      "Telex、スマートTelex、VNI、Microsoft。設定で切り替えられ、キーボード上の行に今の方式が表示されます。音節チェックがベトナム語にならない文字の組み合わせを退けるので、修正が減ります。"
+    ],
+    [
+     "✍️ 自由な声調",
+     "文字を打ったあとに声調記号を入力できます。<code>thong</code> のあと <code>o</code> で「thông」、<code>dang</code> のあと <code>d</code> で「đang」。文字ごと削除して速く打つこともできます。 <code>duoc</code> + <code>d</code> → <code>đuoc</code>。"
+    ],
+    [
+     "🔤 クイックキー",
+     "Telex の改良: 語頭で同じキーを2回: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). 語頭の子音を素早く入力: 語頭: f = ph, j = gi, w = qu. 例: was = quá. Telex のみ。 語末の子音を素早く入力: 母音の後: h = nh, k = ch, g = ng. 例: arh = ảnh."
     ],
     [
      "😀 絵文字",
@@ -1299,6 +1409,9 @@
    "desc": "TGKey는 메모, 클립보드 기록, 단축어, 이모지와 문구 추천, 테마, 22개 언어 인터페이스를 갖춘 작고 읽기 쉬운 베트남어 키보드로, Perplexity AI와 함께 만들었습니다.",
    "h_new": "🆕 1.0.1 새로운 기능",
    "new": [
+    "새 옵션: 개선된 Telex(cc = ch, nn = ng, uu = ươ …), 빠른 초성 자음(f = ph, j = gi, w = qu), 빠른 종성 자음(h = nh, k = ch, g = ng).",
+    "수정: 단독 w로 만들어진 ư에 성조 부호가 적용됩니다 (twj → tự).",
+    "수정: 단어 첫 d의 획이 적용되어 duoc 다음 d, w, j를 누르면 được가 됩니다.",
     "인터페이스 언어 7개를 추가했습니다(español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 총 22개.",
     "추천 문맥의 기본값이 이제 '고급'입니다. 스페이스 뒤에 다음 단어를 추천합니다.",
     "타이핑 레슨의 연습 입력란에서 첫 글자를 더 이상 자동으로 대문자로 만들지 않습니다.",
@@ -1309,6 +1422,14 @@
     [
      "⌨️ 입력 방식",
      "Telex, 스마트 Telex, VNI, Microsoft. 설정에서 바꿀 수 있고 키보드 위의 줄에 현재 방식이 표시됩니다. 음절 검사가 베트남어가 될 수 없는 글자 조합을 거부해 고칠 일이 줄어듭니다."
+    ],
+    [
+     "✍️ 자유 성조",
+     "글자를 입력한 뒤 성조를 넣을 수 있습니다. <code>thong</code> 다음 <code>o</code>는 “thông”, <code>dang</code> 다음 <code>d</code>는 “đang”이며, 글자 전체를 지워 더 빠르게 입력할 수 있습니다. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 빠른 키",
+     "개선된 Telex: 단어 첫머리에서 같은 키 두 번: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). 빠른 초성 자음: 단어 첫머리: f = ph, j = gi, w = qu. 예: was = quá. Telex 전용. 빠른 종성 자음: 모음 뒤: h = nh, k = ch, g = ng. 예: arh = ảnh."
     ],
     [
      "😀 이모지",
@@ -1422,6 +1543,9 @@
    "desc": "TGKey ជាក្តារចុចភាសាវៀតណាមតូច និងងាយអាន មានកំណត់ចំណាំ ប្រវត្តិក្ដារតម្បៀតខ្ទាស់ ផ្លូវកាត់ ការណែនាំអ៊ីម៉ូជី និងឃ្លា ស្បែកពណ៌ និងចំណុចប្រទាក់ ២២ ភាសា ដែលបង្កើតជាមួយ Perplexity AI។",
    "h_new": "🆕 អ្វីដែលថ្មីក្នុង 1.0.1",
    "new": [
+    "ជម្រើសថ្មី៖ Telex កែលម្អ (cc = ch, nn = ng, uu = ươ …), ព្យញ្ជនៈដើមលឿន (f = ph, j = gi, w = qu) និងព្យញ្ជនៈចុងលឿន (h = nh, k = ch, g = ng)។",
+    "កែតម្រូវ៖ សញ្ញាសំឡេងឥឡូវដាក់លើ ư ដែលបង្កើតដោយ w តែមួយ (twj → tự)។",
+    "កែតម្រូវ៖ ស្នាមរបស់ d ត្រូវបានយកនៅដើមពាក្យ ដូច្នេះ duoc រួច d, w, j បាន được។",
     "បានបន្ថែមភាសាចំណុចប្រទាក់ ៧ (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português)៖ សរុប ២២ ភាសា។",
     "បរិបទការណែនាំឥឡូវនេះលំនាំដើមជា “កម្រិតខ្ពស់”៖ ពាក្យបន្ទាប់ត្រូវបានណែនាំបន្ទាប់ពីដកឃ្លា។",
     "មេរៀនវាយលែងសរសេរអក្សរទីមួយជាអក្សរធំក្នុងប្រអប់អនុវត្តទៀតហើយ។",
@@ -1432,6 +1556,14 @@
     [
      "⌨️ រចនាប័ទ្មវាយ",
      "Telex, Telex ឆ្លាត, VNI និង Microsoft។ ប្តូរក្នុងការកំណត់ បន្ទាត់លើក្តារចុចបង្ហាញរចនាប័ទ្មដែលកំពុងប្រើ។ ការពិនិត្យព្យាង្គបដិសេធការផ្សំអក្សរដែលមិនអាចជាភាសាវៀតណាមបាន ដូច្នេះអ្នកកែតិចជាងមុន។"
+    ],
+    [
+     "✍️ សញ្ញាសេរី",
+     "វាយសញ្ញាបន្ទាប់ពីអក្សរ៖ <code>thong</code> រួច <code>o</code> បាន “thông”, <code>dang</code> រួច <code>d</code> បាន “đang” ហើយអាចលុបអក្សរទាំងមូលដើម្បីវាយលឿនជាង។ <code>duoc</code> + <code>d</code> → <code>đuoc</code>។"
+    ],
+    [
+     "🔤 គ្រាប់ចុចលឿន",
+     "Telex កែលម្អ: ចុចគ្រាប់ចុចពីរដងនៅដើមពាក្យ៖ cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). ព្យញ្ជនៈដើមលឿន: នៅដើមពាក្យ៖ f = ph, j = gi, w = qu. ឧទាហរណ៍៖ was = quá. សម្រាប់តែ Telex ប៉ុណ្ណោះ។ ព្យញ្ជនៈចុងលឿន: បន្ទាប់ពីស្រៈ៖ h = nh, k = ch, g = ng. ឧទាហរណ៍៖ arh = ảnh."
     ],
     [
      "😀 អេម៉ូជី",
@@ -1545,6 +1677,9 @@
    "desc": "TGKey ເປັນແປ້ນພິມພາສາຫວຽດນາມນ້ອຍໆ ທີ່ອ່ານງ່າຍ ມີບັນທຶກ ປະຫວັດຄລິບບອດ ທາງລັດ ຄຳແນະນຳອີໂມຈິ ແລະ ວະລີ ຊຸດສີ ແລະ ສ່ວນຕິດຕໍ່ 22 ພາສາ ສ້າງຂຶ້ນພ້ອມກັບ Perplexity AI.",
    "h_new": "🆕 ສິ່ງໃໝ່ໃນ 1.0.1",
    "new": [
+    "ຕົວເລືອກໃໝ່: Telex ປັບປຸງ (cc = ch, nn = ng, uu = ươ …), ພະຍັນຊະນະຕົ້ນແບບໄວ (f = ph, j = gi, w = qu) ແລະ ພະຍັນຊະນະທ້າຍແບບໄວ (h = nh, k = ch, g = ng).",
+    "ແກ້ໄຂ: ວັນນະຍຸດຕອນນີ້ວາງເທິງ ư ທີ່ເກີດຈາກ w ດຽວ (twj → tự).",
+    "ແກ້ໄຂ: ຂີດຂອງ d ຖືກຮັບເອົາຢູ່ຕົ້ນຄຳ ດັ່ງນັ້ນ duoc ແລ້ວ d, w, j ໄດ້ được.",
     "ເພີ່ມ 7 ພາສາໜ້າຈໍ (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): ລວມທັງໝົດ 22 ພາສາ.",
     "ບໍລິບົດຄຳແນະນຳດຽວນີ້ຕັ້ງເປັນ “ຂັ້ນສູງ” ໂດຍຄ່າເລີ່ມຕົ້ນ: ຄຳຖັດໄປຈະຖືກແນະນຳຫຼັງຈາກເວັ້ນວັກ.",
     "ບົດຮຽນພິມຈະບໍ່ປ່ຽນຕົວອັກສອນທຳອິດເປັນຕົວໃຫຍ່ໃນຊ່ອງຝຶກອີກຕໍ່ໄປ.",
@@ -1555,6 +1690,14 @@
     [
      "⌨️ ຮູບແບບການພິມ",
      "Telex, Telex ສະຫຼາດ, VNI ແລະ Microsoft. ປ່ຽນໃນການຕັ້ງຄ່າ; ແຖວຢູ່ເໜືອແປ້ນພິມສະແດງຮູບແບບທີ່ໃຊ້ຢູ່. ການກວດພະຍາງຈະປະຕິເສດການປະສົມຕົວອັກສອນທີ່ບໍ່ສາມາດເປັນພາສາຫວຽດນາມໄດ້ ເຮັດໃຫ້ແກ້ໄຂໜ້ອຍລົງ."
+    ],
+    [
+     "✍️ ວັນນະຍຸດອິດສະຫຼະ",
+     "ພິມວັນນະຍຸດຫຼັງຕົວອັກສອນ: <code>thong</code> ແລ້ວ <code>o</code> ໄດ້ “thông”, <code>dang</code> ແລ້ວ <code>d</code> ໄດ້ “đang” ແລະ ລຶບທັງຕົວອັກສອນໄດ້ເພື່ອພິມໄວຂຶ້ນ. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 ປຸ່ມລັດ",
+     "Telex ປັບປຸງ: ກົດປຸ່ມຊ້ຳຢູ່ຕົ້ນຄຳ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). ພະຍັນຊະນະຕົ້ນແບບໄວ: ຢູ່ຕົ້ນຄຳ: f = ph, j = gi, w = qu. ຕົວຢ່າງ: was = quá. ໃຊ້ກັບ Telex ເທົ່ານັ້ນ. ພະຍັນຊະນະທ້າຍແບບໄວ: ຫຼັງສະຫຼະ: h = nh, k = ch, g = ng. ຕົວຢ່າງ: arh = ảnh."
     ],
     [
      "😀 ອີໂມຈິ",
@@ -1668,6 +1811,9 @@
    "desc": "TGKey एक छोटा, पढ़ने में आसान वियतनामी कीबोर्ड है, जिसमें नोट्स, क्लिपबोर्ड इतिहास, शॉर्टकट, इमोजी और वाक्यांश सुझाव, थीम और 22 इंटरफ़ेस भाषाएँ हैं। इसे Perplexity AI के साथ बनाया गया है।",
    "h_new": "🆕 1.0.1 में नया क्या है",
    "new": [
+    "नए वैकल्पिक स्विच: बेहतर Telex (cc = ch, nn = ng, uu = ươ …), तेज़ शुरुआती व्यंजन (f = ph, j = gi, w = qu) और तेज़ अंतिम व्यंजन (h = nh, k = ch, g = ng)।",
+    "सुधार: अकेले w से बने ư पर अब स्वर चिह्न लगता है (twj → tự)।",
+    "सुधार: शब्द के आरंभ में d पर रेखा लगती है, इसलिए duoc फिर d, w, j से được बनता है।",
     "7 इंटरफ़ेस भाषाएँ जोड़ी गईं (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): कुल 22।",
     "सुझाव संदर्भ अब डिफ़ॉल्ट रूप से उन्नत है: स्पेस के बाद अगले शब्द सुझाए जाते हैं।",
     "टाइपिंग पाठों में अब अभ्यास वाले फ़ील्ड का पहला अक्षर अपने-आप बड़ा नहीं होता।",
@@ -1678,6 +1824,14 @@
     [
      "⌨️ टाइपिंग शैलियाँ",
      "Telex, स्मार्ट Telex, VNI और Microsoft। सेटिंग में बदलें; कीबोर्ड के ऊपर की पंक्ति बताती है कि कौन-सी शैली चालू है। अक्षर-खंड जाँच उन अक्षर-संयोजनों को रोकती है जो वियतनामी नहीं हो सकते, इसलिए सुधार कम करने पड़ते हैं।"
+    ],
+    [
+     "✍️ मुक्त चिह्न",
+     "अक्षर लिखने के बाद चिह्न लगाएँ: <code>thong</code> फिर <code>o</code> से “thông”, <code>dang</code> फिर <code>d</code> से “đang”, और तेज़ टाइपिंग के लिए पूरा अक्षर मिटाया जा सकता है। <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 त्वरित कुंजियाँ",
+     "बेहतर Telex: शब्द की शुरुआत में दोहरी कुंजियाँ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). तेज़ शुरुआती व्यंजन: शब्द की शुरुआत में: f = ph, j = gi, w = qu. उदाहरण: was = quá. केवल Telex के लिए। तेज़ अंतिम व्यंजन: स्वर के बाद: h = nh, k = ch, g = ng. उदाहरण: arh = ảnh."
     ],
     [
      "😀 इमोजी",
@@ -1791,6 +1945,9 @@
    "desc": "TGKey என்பது குறிப்புகள், நகலெடுத்தவற்றின் வரலாறு, குறுக்குவழிகள், எமோஜி மற்றும் சொற்றொடர் பரிந்துரைகள், தோற்றங்கள், 22 இடைமுக மொழிகளுடன் கூடிய சிறிய, படிக்க எளிய வியட்நாமிய விசைப்பலகை. இது Perplexity AI உடன் இணைந்து உருவாக்கப்பட்டது.",
    "h_new": "🆕 1.0.1 பதிப்பில் புதியவை",
    "new": [
+    "புதிய விருப்பங்கள்: மேம்படுத்தப்பட்ட Telex (cc = ch, nn = ng, uu = ươ …), விரைவு முதல் மெய்யெழுத்துகள் (f = ph, j = gi, w = qu), விரைவு இறுதி மெய்யெழுத்துகள் (h = nh, k = ch, g = ng).",
+    "சரிசெய்தல்: ஒற்றை w உருவாக்கும் ư மீது இப்போது சொல் அடையாளம் இடப்படுகிறது (twj → tự).",
+    "சரிசெய்தல்: சொல்லின் தொடக்கத்தில் d-இன் கோடு ஏற்கப்படுகிறது, எனவே duoc பின் d, w, j → được.",
     "7 இடைமுக மொழிகள் சேர்க்கப்பட்டன (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): மொத்தம் 22.",
     "பரிந்துரைச் சூழல் இப்போது இயல்பாக “மேம்பட்டது”: இடைவெளிக்குப் பிறகு அடுத்த சொற்கள் பரிந்துரைக்கப்படும்.",
     "தட்டச்சுப் பாடங்கள் இனி பயிற்சிப் புலத்தில் முதல் எழுத்தைப் பெரிதாக்காது.",
@@ -1801,6 +1958,14 @@
     [
      "⌨️ தட்டச்சு முறைகள்",
      "Telex, ஸ்மார்ட் Telex, VNI மற்றும் Microsoft. அமைப்புகளில் மாற்றலாம்; விசைப்பலகைக்கு மேலுள்ள வரி எந்த முறை இயங்குகிறது என்பதைக் காட்டும். வியட்நாமிய மொழியாக இருக்க முடியாத எழுத்துச் சேர்க்கைகளை அசைச் சரிபார்ப்பு நிராகரிக்கும், அதனால் திருத்தங்கள் குறையும்."
+    ],
+    [
+     "✍️ இலவசக் குறிகள்",
+     "எழுத்துகளுக்குப் பிறகு குறிகளை இடலாம்: <code>thong</code> பின் <code>o</code> → “thông”, <code>dang</code> பின் <code>d</code> → “đang”, வேகமாகத் தட்ட ஒரு எழுத்தையே நீக்கலாம். <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 விரைவு விசைகள்",
+     "மேம்படுத்தப்பட்ட Telex: சொல்லின் தொடக்கத்தில் இரட்டை விசைகள்: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). விரைவு முதல் மெய்யெழுத்துகள்: சொல்லின் தொடக்கத்தில்: f = ph, j = gi, w = qu. எடுத்துக்காட்டு: was = quá. Telex-க்கு மட்டும். விரைவு இறுதி மெய்யெழுத்துகள்: உயிரெழுத்துக்குப் பிறகு: h = nh, k = ch, g = ng. எடுத்துக்காட்டு: arh = ảnh."
     ],
     [
      "😀 ஈமோஜி",
@@ -1914,6 +2079,9 @@
    "desc": "TGKey — невялікая і зразумелая в’етнамская клавіятура з нататкамі, гісторыяй буфера абмену, скарачэннямі, падказкамі эмодзі і фраз, тэмамі і 22 мовамі інтэрфейсу, створаная разам з Perplexity AI.",
    "h_new": "🆕 Што новага ў 1.0.1",
    "new": [
+    "Новыя пераключальнікі: палепшаны Telex (cc = ch, nn = ng, uu = ươ …), хуткія пачатковыя зычныя (f = ph, j = gi, w = qu) і канцавыя (h = nh, k = ch, g = ng).",
+    "Выпраўлена: знакі тону цяпер ставяцца на ư, створаную адзіночнай w (twj → tự).",
+    "Выпраўлена: рыска ў d прымаецца ў пачатку слова, таму duoc, потым d, w, j дае được.",
     "Дададзена 7 моў інтэрфейсу (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): усяго 22.",
     "Кантэкст падказак цяпер па змаўчанні «Пашыраны»: наступныя словы прапануюцца пасля прабелу.",
     "Урокі ўводу больш не ставяць вялікай першую літару ў полі для практыкі.",
@@ -1924,6 +2092,14 @@
     [
      "⌨️ Спосабы ўводу",
      "Telex, разумны Telex, VNI і Microsoft. Пераключайце ў наладах; радок над клавіятурай паказвае ўключаны спосаб. Праверка складоў адхіляе спалучэнні літар, якіх не бывае ў в’етнамскай, таму выпраўляць даводзіцца менш."
+    ],
+    [
+     "✍️ Вольныя знакі",
+     "Стаўце знакі пасля літар: <code>thong</code>, потым <code>o</code> дае «thông», <code>dang</code>, потым <code>d</code> дае «đang», а цэлую літару можна выдаліць, каб друкаваць хутчэй. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Хуткія клавішы",
+     "Палепшаны Telex: Падвойныя клавішы ў пачатку слова: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Хуткія пачатковыя зычныя: У пачатку слова: f = ph, j = gi, w = qu. Прыклад: was = quá. Толькі для Telex. Хуткія канцавыя зычныя: Пасля галоснай: h = nh, k = ch, g = ng. Прыклад: arh = ảnh."
     ],
     [
      "😀 Эмодзі",
@@ -2045,6 +2221,14 @@
      "Telex, Telex inteligente, VNI y Microsoft. Cámbialo en los ajustes; la línea sobre el teclado muestra qué estilo está activo. Una comprobación de sílabas rechaza combinaciones de letras que no pueden ser vietnamitas, para que corrijas menos."
     ],
     [
+     "✍️ Tildes libres",
+     "Escribe las tildes después de las letras: <code>thong</code> y luego <code>o</code> da “thông”, <code>dang</code> y luego <code>d</code> da “đang”, y puedes borrar una letra entera para escribir más rápido. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Teclas rápidas",
+     "Telex mejorado: Teclas dobles al inicio de la palabra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consonantes iniciales rápidas: Al inicio de la palabra: f = ph, j = gi, w = qu. Ejemplo: was = quá. Solo con Telex. Consonantes finales rápidas: Después de una vocal: h = nh, k = ch, g = ng. Ejemplo: arh = ảnh."
+    ],
+    [
      "😀 Emoji",
      "Emoji sugeridos en la barra al escribir una palabra (\"mưa\" da 🌧, \"xe hơi\" da 🚗), un panel de emoji completo con búsqueda y categorías, y \"Mis emoji\" para tus propias parejas palabra-emoji. Elige la cuadrícula original de Vikey o emoji grandes."
     ],
@@ -2125,6 +2309,9 @@
     "Acerca de y cambios recientes"
    ],
    "new": [
+    "Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).",
+    "Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).",
+    "Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.",
     "Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.",
     "El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.",
     "Las lecciones de escritura ya no ponen en mayúscula la primera letra en el campo de práctica.",
@@ -2166,6 +2353,14 @@
     [
      "⌨️ Gaya ketik",
      "Telex, Telex Cerdas, VNI, dan Microsoft. Ganti di pengaturan; baris di atas papan ketik menunjukkan gaya yang aktif. Pemeriksa suku kata menolak kombinasi huruf yang tidak mungkin berupa bahasa Vietnam, sehingga kamu lebih sedikit mengoreksi."
+    ],
+    [
+     "✍️ Tanda bebas",
+     "Ketik tanda setelah huruf: <code>thong</code> lalu <code>o</code> menjadi “thông”, <code>dang</code> lalu <code>d</code> menjadi “đang”, dan satu huruf penuh bisa dihapus agar mengetik lebih cepat. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Tombol cepat",
+     "Telex yang ditingkatkan: Tombol ganda di awal kata: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Konsonan awal cepat: Di awal kata: f = ph, j = gi, w = qu. Contoh: was = quá. Hanya untuk Telex. Konsonan akhir cepat: Setelah vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -2248,6 +2443,9 @@
     "Tentang dan perubahan terbaru"
    ],
    "new": [
+    "Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).",
+    "Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).",
+    "Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.",
     "Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.",
     "Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.",
     "Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.",
@@ -2289,6 +2487,14 @@
     [
      "⌨️ Estilos de digitação",
      "Telex, Telex Smart, VNI e Microsoft. Troque nas configurações; a linha acima do teclado mostra qual estilo está ativo. Uma verificação de sílabas rejeita combinações de letras que não podem ser vietnamitas, para você corrigir menos."
+    ],
+    [
+     "✍️ Acentos livres",
+     "Digite os acentos depois das letras: <code>thong</code> e depois <code>o</code> dá “thông”, <code>dang</code> e depois <code>d</code> dá “đang”, e é possível apagar uma letra inteira para digitar mais rápido. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Teclas rápidas",
+     "Telex melhorado: Teclas duplas no início da palavra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consoantes iniciais rápidas: No início da palavra: f = ph, j = gi, w = qu. Exemplo: was = quá. Só com Telex. Consoantes finais rápidas: Depois de uma vogal: h = nh, k = ch, g = ng. Exemplo: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -2371,6 +2577,9 @@
     "Sobre e alterações recentes"
    ],
    "new": [
+    "Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).",
+    "Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).",
+    "Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.",
     "Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.",
     "O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.",
     "As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.",
@@ -2412,6 +2621,14 @@
     [
      "⌨️ Style pisania",
      "Telex, Telex Smart, VNI i Microsoft. Zmieniaj w ustawieniach; linia nad klawiaturą pokazuje włączony styl. Sprawdzanie sylab odrzuca kombinacje liter, które nie mogą być wietnamskie, więc poprawiasz mniej."
+    ],
+    [
+     "✍️ Wolne znaki",
+     "Wpisuj znaki po literach: <code>thong</code>, potem <code>o</code> daje „thông“, <code>dang</code>, potem <code>d</code> daje „đang“, a całą literę można usunąć, aby pisać szybciej. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Szybkie klawisze",
+     "Ulepszony Telex: Podwójne klawisze na początku słowa: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Szybkie spółgłoski początkowe: Na początku słowa: f = ph, j = gi, w = qu. Przykład: was = quá. Tylko dla Telex. Szybkie spółgłoski końcowe: Po samogłosce: h = nh, k = ch, g = ng. Przykład: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -2494,6 +2711,9 @@
     "Informacje i ostatnie zmiany"
    ],
    "new": [
+    "Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).",
+    "Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).",
+    "Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.",
     "Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.",
     "Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.",
     "Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.",
@@ -2535,6 +2755,14 @@
     [
      "⌨️ Gaya menaip",
      "Telex, Telex Smart, VNI dan Microsoft. Tukar dalam tetapan; baris di atas papan kekunci menunjukkan gaya yang aktif. Semakan suku kata menolak gabungan huruf yang mustahil menjadi bahasa Vietnam, jadi anda kurang membetulkan."
+    ],
+    [
+     "✍️ Tanda bebas",
+     "Taip tanda selepas huruf: <code>thong</code> kemudian <code>o</code> menjadi “thông”, <code>dang</code> kemudian <code>d</code> menjadi “đang”, dan satu huruf penuh boleh dipadam untuk menaip lebih pantas. <code>duoc</code> + <code>d</code> → <code>đuoc</code>."
+    ],
+    [
+     "🔤 Kekunci pantas",
+     "Telex dipertingkat: Kekunci berganda di awal perkataan: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Konsonan awal pantas: Di awal perkataan: f = ph, j = gi, w = qu. Contoh: was = quá. Hanya untuk Telex. Konsonan akhir pantas: Selepas vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh."
     ],
     [
      "😀 Emoji",
@@ -2617,6 +2845,9 @@
     "Perihal dan perubahan terkini"
    ],
    "new": [
+    "Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).",
+    "Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).",
+    "Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.",
     "Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.",
     "Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.",
     "Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.",
@@ -2658,6 +2889,14 @@
     [
      "⌨️ รูปแบบการพิมพ์",
      "Telex, Telex Smart, VNI และ Microsoft สลับได้ในการตั้งค่า บรรทัดเหนือแป้นพิมพ์แสดงรูปแบบที่เปิดอยู่ การตรวจพยางค์จะปฏิเสธชุดตัวอักษรที่เป็นภาษาเวียดนามไม่ได้ ทำให้คุณแก้ไขน้อยลง"
+    ],
+    [
+     "✍️ วรรณยุกต์อิสระ",
+     "พิมพ์วรรณยุกต์หลังตัวอักษร: <code>thong</code> แล้ว <code>o</code> ได้ “thông”, <code>dang</code> แล้ว <code>d</code> ได้ “đang”, และลบทั้งตัวอักษรได้เพื่อพิมพ์เร็วขึ้น. <code>duoc</code> + <code>d</code> → <code>đuoc</code>"
+    ],
+    [
+     "🔤 คีย์ลัด",
+     "Telex ปรับปรุง: กดคีย์ซ้ำที่ต้นคำ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). พยัญชนะต้นแบบเร็ว: ที่ต้นคำ: f = ph, j = gi, w = qu. ตัวอย่าง: was = quá. ใช้กับ Telex เท่านั้น พยัญชนะท้ายแบบเร็ว: หลังสระ: h = nh, k = ch, g = ng. ตัวอย่าง: arh = ảnh."
     ],
     [
      "😀 อีโมจิ",
@@ -2740,6 +2979,9 @@
     "เกี่ยวกับและการเปลี่ยนแปลงล่าสุด"
    ],
    "new": [
+    "สวิตช์ใหม่: Telex ปรับปรุง (cc = ch, nn = ng, uu = ươ …), พยัญชนะต้นแบบเร็ว (f = ph, j = gi, w = qu) และพยัญชนะท้ายแบบเร็ว (h = nh, k = ch, g = ng)",
+    "แก้ไข: วรรณยุกต์ใช้กับ ư ที่เกิดจาก w เดี่ยวได้แล้ว (twj → tự).",
+    "แก้ไข: ขีดของ d ถูกใช้ที่ต้นคำ ดังนั้น duoc แล้ว d, w, j ได้ được",
     "เพิ่มภาษาอินเทอร์เฟซ 7 ภาษา (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): รวมทั้งหมด 22 ภาษา",
     "บริบทคำแนะนำตอนนี้ตั้งค่าเริ่มต้นเป็นขั้นสูง: แนะนำคำถัดไปหลังเว้นวรรค",
     "บทเรียนการพิมพ์ไม่ทำให้ตัวอักษรแรกเป็นตัวพิมพ์ใหญ่ในช่องฝึกอีกต่อไป",

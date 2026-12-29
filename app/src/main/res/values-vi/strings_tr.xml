@@ -221,4 +221,12 @@
     <string name="tr_c4be013ba379" formatted="false">Tính năng</string>
     <string name="tr_2eaf13f9c939" formatted="false">Thay đổi gần đây</string>
     <string name="tr_1327514c96be" formatted="false">Tất cả thay đổi</string>
+    <string name="tr_a344ea9609d2" formatted="false">Telex cải tiến</string>
+    <string name="tr_78806fe23da5" formatted="false">Gõ nhanh phụ âm đầu</string>
+    <string name="tr_f7fa8ebb649e" formatted="false">Gõ nhanh phụ âm cuối</string>
+    <string name="tr_ebaef0455624" formatted="false">Gõ đôi ở đầu từ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th. Gõ uu ra ươ (nuucs ra nước).</string>
+    <string name="tr_280a1c4a0635" formatted="false">Ở đầu từ: f = ph, j = gi, w = qu. Ví dụ: was ra quá. Chỉ dùng với Telex.</string>
+    <string name="tr_26089648c5b2" formatted="false">Sau nguyên âm: h = nh, k = ch, g = ng. Ví dụ: arh ra ảnh.</string>
+    <string name="tr_424513268c20" formatted="false">Thêm dấu tự do</string>
+    <string name="tr_e2ba1e2611ff" formatted="false">Giữ phím dấu gõ sớm và đặt dấu khi từ đã đủ: truongf rồi w thành trường.</string>
 </resources>

@@ -221,4 +221,12 @@
     <string name="tr_c4be013ba379" formatted="false">Funkcje</string>
     <string name="tr_2eaf13f9c939" formatted="false">Ostatnie zmiany</string>
     <string name="tr_1327514c96be" formatted="false">Wszystkie zmiany</string>
+    <string name="tr_a344ea9609d2" formatted="false">Ulepszony Telex</string>
+    <string name="tr_78806fe23da5" formatted="false">Szybkie spółgłoski początkowe</string>
+    <string name="tr_f7fa8ebb649e" formatted="false">Szybkie spółgłoski końcowe</string>
+    <string name="tr_ebaef0455624" formatted="false">Podwójne klawisze na początku słowa: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước).</string>
+    <string name="tr_280a1c4a0635" formatted="false">Na początku słowa: f = ph, j = gi, w = qu. Przykład: was = quá. Tylko dla Telex.</string>
+    <string name="tr_26089648c5b2" formatted="false">Po samogłosce: h = nh, k = ch, g = ng. Przykład: arh = ảnh.</string>
+    <string name="tr_424513268c20" formatted="false">Swobodne znaki</string>
+    <string name="tr_e2ba1e2611ff" formatted="false">Klawisz tonu wciśnięty za wcześnie jest zapamiętywany i stosowany, gdy słowo jest kompletne: truongf, potem w daje trường.</string>
 </resources>

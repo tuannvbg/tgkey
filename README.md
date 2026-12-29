@@ -13,6 +13,8 @@
 ## ✨ Added features
 
 - **⌨️ Typing styles** — Telex, Smart Telex, VNI and Microsoft. Switch in settings; the line above the keyboard shows which style is on. A syllable check rejects letter combinations that cannot be Vietnamese, so you correct less.
+- **✍️ Free marks** — Type marks after the letters: `thong` then `o` gives “thông”, `dang` then `d` gives “đang”, and a whole letter can be deleted to type faster. `duoc` + `d` → `đuoc`.
+- **🔤 Quick keys** — Improved Telex: Doubled keys at the start of a word: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Quick initial consonants: At the start of a word: f = ph, j = gi, w = qu. Example: was = quá. Telex only. Quick final consonants: After a vowel: h = nh, k = ch, g = ng. Example: arh = ảnh.
 - **😀 Emoji** — Emoji suggested in the strip as you type a word ("mưa" gives 🌧, "xe hơi" gives 🚗), a full emoji panel with search and categories, and "My emoji" for your own word-to-emoji pairs. Choose Vikey’s original grid or big emoji.
 - **💬 Phrase suggestions** — Right after a word the strip offers it with the word that often follows ("bão" gives "bão táp"); tap to add both. TGKey learns the words you use most, only on your phone, and skips password, web and email fields. You can add your own idioms and phrases.
 - **🔄 Auto English/Vietnamese switching** — Type an English word and the keyboard follows you, then comes back to Vietnamese. Web address, email and web search fields start in English and return to your language when you leave the field.
@@ -26,12 +28,11 @@
 - **💾 Export and import** — Back up notes, shortcuts, learned words, your emoji and your idioms to a JSON file; import merges and skips duplicates.
 - **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
 
-- **✍️ Free marks** — Type marks after the letters: `thong` then `o` gives “thông”, `dang` then `d` gives “đang”, and a whole letter can be deleted to type faster. `duoc` + `d` → `đuoc`.
-
 ## 🆕 What’s new in 1.0.1
+
+- New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).
 - Fix: a tone now lands on the ư made by a lone w (twj → tự).
 - Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
-
 - Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
 - Suggestion context now defaults to Advanced: next words are suggested after a space.
 - Typing lessons no longer capitalize the first letter in the practice field.
