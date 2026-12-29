@@ -252,6 +252,10 @@ class SettingsActivity : Activity() {
         }
         addView(labels, LinearLayout.LayoutParams(0, -2, 1f))
         if (trailing != null) {
+            if (trailing is TextView) {
+                trailing.maxWidth = (resources.displayMetrics.widthPixels * 0.4f).toInt()
+                trailing.gravity = Gravity.END
+            }
             addView(trailing, LinearLayout.LayoutParams(-2, -2).apply { leftMargin = dp(12) })
         }
         if (onTap != null) {
@@ -1084,12 +1088,8 @@ class SettingsActivity : Activity() {
                 textSize = 16f
                 setTextColor(muted())
             }),
-            row(getString(R.string.about_styles), null, TextView(this).apply {
-                text = "Telex \u00B7 Smart \u00B7 VNI \u00B7 Microsoft"
-                textSize = 14f
-                setTextColor(muted())
-            }),
-            row(getString(R.string.language_title), getString(R.string.language_note), chevron(UiLanguage.nameOf(settings.uiLanguage))) {
+            row(getString(R.string.about_styles), "Telex \u00B7 Smart \u00B7 VNI \u00B7 Microsoft"),
+            row(getString(R.string.language_title), null, chevron(UiLanguage.nameOf(settings.uiLanguage))) {
                 pickLanguage()
             },
             row(getString(R.string.about_source), null, chevron()) {
