@@ -238,7 +238,9 @@ class VietnameseEngine(
         // Double press (rr, ss...) cancels the mark: the cancelled key is not part of the intended word.
         if (toneUndone) rawKeys.setLength(rawKeys.length - 1)
 
-        val keepRaw = englishDetection && EnglishDetector.shouldKeepRaw(
+        // A mark that was just accepted on purpose wins over English detection:
+        // duocd must stay \u0111uoc, not fall back to the keys as typed.
+        val keepRaw = englishDetection && !forceAccept && EnglishDetector.shouldKeepRaw(
             raw = rawKeys.toString(),
             vietnamese = result,
             toneKeys = spec.toneKeys.keys,
