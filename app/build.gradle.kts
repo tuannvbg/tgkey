@@ -3,7 +3,11 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
+val sourceRevision = providers.environmentVariable("GITHUB_SHA").orNull
+    ?.takeIf { it.matches(Regex("[0-9a-fA-F]{40}")) }?.take(7) ?: "local"
+
 android {
+    buildFeatures { buildConfig = true }
     namespace = "vn.tkey"
     compileSdk = 35
 
@@ -14,6 +18,7 @@ android {
         // Cach danh so nhu TKey: 1.0.N co versionCode 100000 + N * 10 (1.0.42 -> 100420).
         versionName = "1.0.1"
         versionCode = 100010
+        buildConfigField("String", "SOURCE_REVISION", "\"$sourceRevision\"")
     }
 
     signingConfigs {

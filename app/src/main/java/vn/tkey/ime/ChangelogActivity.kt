@@ -13,6 +13,7 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import vn.tkey.BuildConfig
 
 /** Man hinh "Tat ca thay doi": gom theo phien ban, ban moi nhat mo san, cac ban cu gap lai. */
 @Suppress("DEPRECATION")
@@ -134,5 +135,12 @@ class ChangelogActivity : Activity() {
             }
             content.addView(box, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(12) })
         }
+        content.addView(TextView(this).apply {
+            text = "${getString(vn.tkey.R.string.about_version)} ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) · ${BuildConfig.SOURCE_REVISION}"
+            textSize = 13f
+            setTextColor(muted())
+            gravity = Gravity.CENTER
+            setPadding(0, dp(18), 0, dp(4))
+        }, LinearLayout.LayoutParams(-1, -2))
     }
 }
