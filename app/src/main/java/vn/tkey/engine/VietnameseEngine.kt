@@ -650,7 +650,8 @@ class VietnameseEngine(
 /** Dat dau thanh dung vi tri trong am tiet. */
 object TonePlacer {
 
-    private val VOWELS = "aeiouy".toSet()
+    // u moC (U+01B0) is a vowel too: the standalone w writes it as one character, not as u + horn.
+    private val VOWELS = "aeiouy\u01B0".toSet()
 
     private fun isOpenGlide(a: Char, b: Char): Boolean =
         (a == 'o' && (b == 'a' || b == 'e')) || (a == 'u' && b == 'y')
