@@ -334,6 +334,11 @@ class VietnameseEngine(
             return render()
         }
 
+        if (freeMarks && applyFreeD(low)) {
+            replaceTone()
+            return render()
+        }
+
         val direct = spec.directKeys[low]
         if (direct != null && (low == '[' || low == ']' || bases.lastOrNull()?.isLetter() == true)) {
             append(direct.base, isUpper)
@@ -553,6 +558,26 @@ class VietnameseEngine(
             mods[idx - 1] = Modifier.HORN
         }
         return true
+    }
+
+    /**
+     * Free d: the word's first d becomes đ when d is pressed again after the word has
+     * moved on (dang + d -> đang). Pressing d once more takes the stroke off again.
+     */
+    private fun applyFreeD(low: Char): Boolean {
+        if (low != 'd') return false
+        val idx = bases.indexOfFirst { it == 'd' || it == '\u0111' }
+        if (idx < 0) return false
+        if (bases[idx] == '\u0111') {
+            bases[idx] = 'd'
+            undoUsed = true
+            return true
+        }
+        bases[idx] = '\u0111'
+        mods.remove(idx)
+        if (SyllableValidator.isValid(render())) return true
+        bases[idx] = 'd'
+        return false
     }
 
     /**
