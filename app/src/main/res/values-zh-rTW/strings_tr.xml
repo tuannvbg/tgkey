@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">母音之後： h = nh, k = ch, g = ng. 例如： arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">自由聲調</string>
     <string name="tr_e2ba1e2611ff" formatted="false">過早按下的聲調鍵會先記住，等字詞完整後再加上：truongf 再按 w 得到 trường。</string>
+    <string name="tr_55c979d012de" formatted="false">整字刪除</string>
+    <string name="tr_aca2df50ecbf" formatted="false">開啟：tô → t。關閉：使用 Telex 輸入時 tô → to。</string>
 </resources>

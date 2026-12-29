@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">หลังสระ: h = nh, k = ch, g = ng. ตัวอย่าง: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">วรรณยุกต์อิสระ</string>
     <string name="tr_e2ba1e2611ff" formatted="false">เก็บคีย์วรรณยุกต์ที่กดเร็วเกินไป แล้วใส่เมื่อคำสมบูรณ์: truongf แล้ว w ได้ trường</string>
+    <string name="tr_55c979d012de" formatted="false">ลบทั้งตัวอักษร</string>
+    <string name="tr_aca2df50ecbf" formatted="false">เปิด: tô → t ปิด: tô → to เมื่อพิมพ์ Telex</string>
 </resources>

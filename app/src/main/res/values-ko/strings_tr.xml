@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">모음 뒤: h = nh, k = ch, g = ng. 예: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">자유 성조</string>
     <string name="tr_e2ba1e2611ff" formatted="false">너무 일찍 누른 성조 키를 기억해 두었다가 단어가 완성되면 적용합니다: truongf 다음 w 는 trường.</string>
+    <string name="tr_55c979d012de" formatted="false">글자 통째로 지우기</string>
+    <string name="tr_aca2df50ecbf" formatted="false">켜면 tô → t, 끄면 Telex 입력 중 tô → to.</string>
 </resources>

@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Después de una vocal: h = nh, k = ch, g = ng. Ejemplo: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Marcas libres</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Guarda la tecla de tono pulsada antes de tiempo y colócala cuando la palabra esté completa: truongf y luego w da trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Borrar la letra entera</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Activado: tô → t. Desactivado: tô → to al escribir en Telex.</string>
 </resources>

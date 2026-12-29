@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Po samogłosce: h = nh, k = ch, g = ng. Przykład: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Swobodne znaki</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Klawisz tonu wciśnięty za wcześnie jest zapamiętywany i stosowany, gdy słowo jest kompletne: truongf, potem w daje trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Usuwaj całą literę</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Wł.: tô → t. Wył.: tô → to podczas pisania w Telex.</string>
 </resources>

@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">स्वर के बाद: h = nh, k = ch, g = ng. उदाहरण: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">मुक्त चिह्न</string>
     <string name="tr_e2ba1e2611ff" formatted="false">बहुत जल्दी दबाई गई स्वर-चिह्न कुंजी याद रखी जाती है और शब्द पूरा होने पर लगती है: truongf फिर w से trường।</string>
+    <string name="tr_55c979d012de" formatted="false">पूरा अक्षर हटाएँ</string>
+    <string name="tr_aca2df50ecbf" formatted="false">चालू: tô → t। बंद: Telex टाइप करते समय tô → to।</string>
 </resources>

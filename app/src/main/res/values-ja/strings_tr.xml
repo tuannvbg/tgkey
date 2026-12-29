@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">母音の後: h = nh, k = ch, g = ng. 例: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">自由な声調</string>
     <string name="tr_e2ba1e2611ff" formatted="false">早く押しすぎた声調キーを覚えておき、語が完成したときに付けます: truongf のあと w で trường。</string>
+    <string name="tr_55c979d012de" formatted="false">文字ごと削除</string>
+    <string name="tr_aca2df50ecbf" formatted="false">オン: tô → t。オフ: Telex 入力中は tô → to。</string>
 </resources>

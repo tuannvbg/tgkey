@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Setelah vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Tanda bebas</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Tombol nada yang ditekan terlalu cepat disimpan dan dipasang saat kata sudah lengkap: truongf lalu w menjadi trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Hapus seluruh huruf</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Aktif: tô → t. Nonaktif: tô → to saat mengetik Telex.</string>
 </resources>

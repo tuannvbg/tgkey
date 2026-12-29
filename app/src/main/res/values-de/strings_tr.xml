@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Nach einem Vokal: h = nh, k = ch, g = ng. Beispiel: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Freie Tonzeichen</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Eine zu früh getippte Tontaste wird gemerkt und gesetzt, sobald das Wort vollständig ist: truongf, dann w ergibt trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Ganzen Buchstaben löschen</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Ein: tô → t. Aus: tô → to bei der Telex-Eingabe.</string>
 </resources>

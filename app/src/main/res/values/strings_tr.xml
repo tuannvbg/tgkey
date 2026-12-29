@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">After a vowel: h = nh, k = ch, g = ng. Example: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Free marks</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Keep a tone key pressed too early and apply it once the word is complete: truongf then w gives trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Delete whole letter</string>
+    <string name="tr_aca2df50ecbf" formatted="false">On: tô → t. Off: tô → to when typing Telex.</string>
 </resources>

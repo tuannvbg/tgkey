@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Після голосної: h = nh, k = ch, g = ng. Приклад: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Вільні знаки</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Клавіша тону, натиснута надто рано, запам’ятовується й ставиться, коли слово готове: truongf, потім w дає trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Видаляти літеру повністю</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Увімк.: tô → t. Вимк.: tô → to під час набору Telex.</string>
 </resources>

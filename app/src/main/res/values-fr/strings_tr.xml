@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Après une voyelle : h = nh, k = ch, g = ng. Exemple : arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Tons libres</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Gardez la touche de ton tapée trop tôt et appliquez-la quand le mot est complet : truongf puis w donne trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Effacer la lettre entière</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Activé : tô → t. Désactivé : tô → to en saisie Telex.</string>
 </resources>

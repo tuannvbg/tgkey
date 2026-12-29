@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Sau nguyên âm: h = nh, k = ch, g = ng. Ví dụ: arh ra ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Thêm dấu tự do</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Giữ phím dấu gõ sớm và đặt dấu khi từ đã đủ: truongf rồi w thành trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Xóa trọn chữ cái</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Bật: tô → t. Tắt: tô → to khi đang gõ Telex.</string>
 </resources>

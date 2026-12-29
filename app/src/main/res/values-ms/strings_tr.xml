@@ -229,4 +229,6 @@
     <string name="tr_26089648c5b2" formatted="false">Selepas vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh.</string>
     <string name="tr_424513268c20" formatted="false">Tanda bebas</string>
     <string name="tr_e2ba1e2611ff" formatted="false">Kekunci nada yang ditekan terlalu awal disimpan dan dikenakan apabila perkataan lengkap: truongf kemudian w menjadi trường.</string>
+    <string name="tr_55c979d012de" formatted="false">Padam seluruh huruf</string>
+    <string name="tr_aca2df50ecbf" formatted="false">Hidup: tô → t. Mati: tô → to semasa menaip Telex.</string>
 </resources>
