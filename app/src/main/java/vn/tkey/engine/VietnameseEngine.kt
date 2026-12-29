@@ -256,7 +256,9 @@ class VietnameseEngine(
 
         // A mark that was just accepted on purpose wins over English detection:
         // duocd must stay \u0111uoc, not fall back to the keys as typed.
-        val keepRaw = englishDetection && !forceAccept && !quickUsed && EnglishDetector.shouldKeepRaw(
+        // A stroke of d (dd) was typed on purpose: dc, dk, dt stay Vietnamese even when the word is not a syllable.
+        val keepRaw = englishDetection && !forceAccept && !quickUsed &&
+            result.none { it == '\u0111' || it == '\u0110' } && EnglishDetector.shouldKeepRaw(
             raw = rawKeys.toString(),
             vietnamese = result,
             toneKeys = spec.toneKeys.keys,
