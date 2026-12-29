@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · **🇨🇳 中文** · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · **🇨🇳 中文** · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > 在 Windows 上,国旗可能显示为字母(VN、GB)。用 [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro) 修复。
 
@@ -24,15 +24,15 @@
 - **🗣️ 按应用设置语言** — 每个应用都可以用越南语或英语打开。离开该应用后,TGKey 会回到你之前使用的语言。
 - **🎓 学习打字** — 用 19 行短句练习 Telex、VNI 或 Microsoft,再到试打室体验自动闭合符号:10 行、满分 100 的得分和打字速度。
 - **💾 导出和导入** — 将笔记、快捷输入、已学词语、你的表情和成语备份为 JSON 文件;导入时合并并跳过重复项。
-- **🌐 15 种界面语言** — 设置、键盘面板和版本说明都会跟随你为 TGKey 选择的语言。
+- **🌐 22 种界面语言** — 设置、键盘面板和版本说明都会跟随你为 TGKey 选择的语言。
 
 ## 🆕 1.0.1 版本更新
 
+- 新增 7 种界面语言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 种。
 - 建议上下文现在默认为“高级”：输入空格后会建议下一个单词。
 - 打字课程不再把练习框中的第一个字母自动大写。
 - 短语建议同时匹配两种声调符号写法（khoẻ 和 khỏe 是同一个词）。
 - 在所有主题中为建议格之间添加了分隔线和左右边距。
-- 新增“建议上下文”：“标准”会在聊天框中保留已输入的单词，“高级”会额外建议下一个单词。
 
 ## 📸 截图
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="单手模式: 右"><br><sub>单手模式: 右</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="关于和最近更新"><br><sub>关于和最近更新</sub></td></tr>
 </table>
 
-## 🌐 15 种界面语言
+## 🌐 22 种界面语言
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 下载和安装
 

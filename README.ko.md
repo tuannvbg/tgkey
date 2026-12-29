@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Windows에서는 국기가 글자(VN, GB)로 보일 수 있습니다. [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)로 해결하세요.
 
@@ -24,15 +24,15 @@
 - **🗣️ 앱별 언어** — 앱마다 베트남어 또는 영어로 열 수 있습니다. 앱에서 나가면 TGKey가 쓰던 언어로 돌아갑니다.
 - **🎓 타자 배우기** — 19개의 짧은 줄로 Telex, VNI, Microsoft를 연습한 뒤, 체험실에서 기호 자동 닫기를 써 보세요. 10줄, 100점 만점 점수, 입력 속도를 보여 줍니다.
 - **💾 내보내기와 가져오기** — 메모, 단축 입력, 학습한 단어, 내 이모지, 관용구를 JSON 파일로 백업합니다. 가져오기는 병합하고 중복은 건너뜁니다.
-- **🌐 15개 표시 언어** — 설정, 키보드 패널, 빌드 노트가 TGKey에서 고른 언어를 따릅니다.
+- **🌐 22개 표시 언어** — 설정, 키보드 패널, 빌드 노트가 TGKey에서 고른 언어를 따릅니다.
 
 ## 🆕 1.0.1 새로운 기능
 
+- 인터페이스 언어 7개를 추가했습니다(español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 총 22개.
 - 추천 문맥의 기본값이 이제 '고급'입니다. 스페이스 뒤에 다음 단어를 추천합니다.
 - 타이핑 레슨의 연습 입력란에서 첫 글자를 더 이상 자동으로 대문자로 만들지 않습니다.
 - 문구 추천이 두 가지 성조 기호 방식을 모두 인식합니다(khoẻ와 khỏe는 같은 단어).
 - 모든 테마에서 추천 칸 사이에 구분선과 좌우 여백을 추가했습니다.
-- 추천 문맥을 추가했습니다. 표준은 채팅 입력란에서 입력한 단어를 유지하고, 고급은 다음 단어 추천을 더합니다.
 
 ## 📸 스크린샷
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="한 손 모드: 오른쪽"><br><sub>한 손 모드: 오른쪽</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="정보 및 최근 변경 사항"><br><sub>정보 및 최근 변경 사항</sub></td></tr>
 </table>
 
-## 🌐 15개 표시 언어
+## 🌐 22개 표시 언어
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 다운로드 및 설치
 

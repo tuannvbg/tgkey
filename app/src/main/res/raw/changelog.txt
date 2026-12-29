@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
 1.0.1 · 28/12/2026 · Suggestion context now defaults to Advanced: next words are suggested after a space.
 1.0.1 · 28/12/2026 · Typing lessons no longer capitalize the first letter in the practice field.
 1.0.1 · 28/12/2026 · Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).

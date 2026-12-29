@@ -1,0 +1,70 @@
+1.0.1 · 29/12/2026 · Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.
+1.0.1 · 28/12/2026 · Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.
+1.0.1 · 28/12/2026 · Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.
+1.0.1 · 28/12/2026 · Cadangan frasa sepadan dengan kedua-dua gaya tanda nada (khoẻ dan khỏe ialah perkataan yang sama).
+1.0.1 · 28/12/2026 · Menambah pembahagi dan pelapik sisi antara sel cadangan dalam setiap tema.
+1.0.1 · 28/12/2026 · Menambah Konteks cadangan: Standard mengekalkan perkataan yang ditaip dalam medan sembang. Lanjutan menambah cadangan perkataan seterusnya.
+1.0.1 · 28/12/2026 · Dialog nota dan pintasan kini mengikut gaya TKey.
+1.0.1 · 28/12/2026 · Pintasan plxt kini menggantikan perkataan dengan Perplexity dan bukannya menambahnya.
+1.0.1 · 28/12/2026 · Menambah 180 frasa pelancongan, hotel dan makan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 97 frasa penjagaan kesihatan, farmasi dan perkhidmatan kesihatan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 87 frasa tenaga, alam sekitar dan perubahan iklim untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 187 frasa IT, telekomunikasi dan pendigitalan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 158 frasa kewangan, perbankan dan pelaburan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 143 frasa pendidikan, latihan dan pekerjaan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 159 frasa pertanian, pembangunan luar bandar dan perikanan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 269 frasa perubatan, penjagaan kesihatan dan kesihatan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 149 frasa pengangkutan, kargo dan logistik untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 156 frasa tenaga, elektrik dan bahan api untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 196 frasa alam sekitar, iklim dan ekologi untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 211 frasa sains, teknologi dan kejuruteraan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 158 frasa undang-undang, pentadbiran dan prosedur untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 211 frasa ekonomi, kewangan dan pasaran saham untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 324 frasa pendidikan, sekolah dan pengajian untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 351 frasa kesihatan, perubatan dan penyakit untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 448 frasa makanan, pelancongan dan membeli-belah untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 395 frasa sukan, hiburan dan permainan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 318 frasa sains, teknologi dan AI untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 1,146 frasa campuran Vietnam-Inggeris untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 472 frasa keluarga, keibubapaan dan kecantikan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 336 frasa budaya, sejarah, agama, ekonomi dan masyarakat untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 413 frasa pentadbiran, politik, diplomasi dan ketenteraan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 383 frasa sains tabii untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 827 frasa pertanian, perikanan, alam sekitar dan tenaga untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 589 frasa sukan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 739 frasa pembinaan, seni bina dan hiasan dalaman untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 832 frasa pelancongan, hotel, restoran dan masakan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 794 frasa pendidikan dan latihan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 876 frasa pentadbiran dan perkhidmatan awam untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 1,036 frasa pejabat dan sumber manusia untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 1,300 frasa kehidupan harian dan pemesejan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 916 frasa pemasaran dan komunikasi untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 1,106 frasa teknologi maklumat untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 1,904 frasa undang-undang dan perundangan untuk cadangan.
+1.0.1 · 28/12/2026 · Petunjuk emoji kini menemui nama emoji yang tepat (contohnya "gấu"), serta 1,708 frasa kewangan dan ekonomi.
+1.0.1 · 28/12/2026 · Menambah 1,502 frasa perubatan dan kesihatan untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 2,028 frasa kejuruteraan teknikal dan IT untuk cadangan.
+1.0.1 · 28/12/2026 · Menambah 2,296 lagi frasa terbina dalam yang biasa untuk cadangan.
+1.0.1 · 28/12/2026 · Cadangan frasa kini mengutamakan frasa anda sendiri, kemudian simpulan bahasa terbina dalam, kemudian perkataan kamus; cadangan panjang menggunakan slot emoji apabila kosong.
+1.0.1 · 28/12/2026 · Mengutamakan cadangan frasa pilihan, membenarkan bahasa Vietnam dalam medan alamat web dan menyerlahkan kekunci yang ditekan.
+1.0.1 · 28/12/2026 · Cadangan menghormati tanda yang anda taip: "chân" tidak lagi mencadangkan "chăng".
+1.0.1 · 28/12/2026 · Huruf besar automatik, noktah dengan ruang berganda, bahasa Inggeris untuk medan web dan e-mel, bunyi klik kekunci.
+1.0.1 · 28/12/2026 · Pilihan baharu Kedudukan nada: gaya baharu (hoà, thuý) atau gaya lama (hòa, thúy), seperti dalam Vikey
+1.0.1 · 28/12/2026 · Pilihan baharu Pulihkan kekunci apabila salah; Semakan ejaan dinamakan semula
+1.0.1 · Cadangan kini melengkapkan perkataan yang anda taip dahulu (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Membetulkan sel cadangan yang tidak menunjukkan perkataan pendek
+1.0.1 · Kamus membesar kepada kira-kira 8,700 suku kata dan lebih 54,000 kata majmuk biasa untuk cadangan (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Cadangan lebih pantas: kamus dimuatkan di latar belakang dan frasa pilihan tangan diutamakan
+1.0.1 · Baris gaya menaip memberitahu mengapa cadangan dimatikan dalam sesuatu medan
+1.0.1 · Gaya menaip Microsoft kini mempunyai ă â ê ô đ ư ơ: kekunci 1–4, 0, [ dan ]; digit di permulaan perkataan kekal digit
+1.0.1 · Belajar menaip bahasa Vietnam mempunyai tab Microsoft
+1.0.1 · Bilik percubaan Tutup tanda automatik: 10 baris, skor daripada 100, kelajuan menaip
+1.0.1 · Tutup tanda automatik (beta): ie, ye dan uou menutup sendiri menjadi iê, yê dan ươu
+1.0.1 · Perpustakaan simpulan bahasa dan frasa membesar kepada lebih 600 entri
+1.0.1 · Tambah, edit dan padam emoji dan simpulan bahasa anda sendiri, serta lihat atau padam perkataan yang dipelajari
+1.0.1 · Sandaran dan pemulihan kini termasuk perkataan yang dipelajari, emoji sendiri dan simpulan bahasa sendiri
+1.0.1 · Menghormati mod menyamar, cadangan dalam medan web dan saiz grid emoji
+1.0.1 · Baris gaya menaip pada papan kekunci dan pilihan tentang apa yang berlaku apabila anda memilih gaya
+1.0.1 · Cadangan simpulan bahasa semasa masih menaip perkataan, seperti có chí → chí thì nên
+1.0.1 · Kotak ujian papan kekunci dan pelajaran Telex dan VNI
+1.0.1 · Antara muka dalam 15 bahasa

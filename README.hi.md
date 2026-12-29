@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · **🇮🇳 हिन्दी** · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · **🇮🇳 हिन्दी** · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Windows पर झंडे अक्षरों (VN, GB) के रूप में दिख सकते हैं। [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro) से इसे ठीक करें।
 
@@ -24,15 +24,15 @@
 - **🗣️ हर ऐप की अपनी भाषा** — हर ऐप वियतनामी या अंग्रेज़ी में खुल सकता है। ऐप छोड़ने पर TGKey उसी भाषा में लौट आता है जो आप इस्तेमाल कर रहे थे।
 - **🎓 टाइप करना सीखें** — 19 छोटी पंक्तियों से Telex, VNI या Microsoft का अभ्यास करें, फिर अभ्यास कक्ष में स्वचालित चिह्न बंद करना आज़माएँ: 10 पंक्तियाँ, 100 में से अंक और टाइपिंग गति।
 - **💾 एक्सपोर्ट और इम्पोर्ट** — नोट्स, शॉर्टकट, सीखे शब्द, अपने इमोजी और मुहावरों का JSON फ़ाइल में बैकअप लें; इम्पोर्ट मिलाता है और डुप्लिकेट छोड़ देता है।
-- **🌐 15 इंटरफ़ेस भाषाएँ** — सेटिंग्स, कीबोर्ड पैनल और बिल्ड नोट्स उसी भाषा में दिखते हैं जो आप TGKey के लिए चुनते हैं।
+- **🌐 22 इंटरफ़ेस भाषाएँ** — सेटिंग्स, कीबोर्ड पैनल और बिल्ड नोट्स उसी भाषा में दिखते हैं जो आप TGKey के लिए चुनते हैं।
 
 ## 🆕 1.0.1 में नया क्या है
 
+- 7 इंटरफ़ेस भाषाएँ जोड़ी गईं (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): कुल 22।
 - सुझाव संदर्भ अब डिफ़ॉल्ट रूप से उन्नत है: स्पेस के बाद अगले शब्द सुझाए जाते हैं।
 - टाइपिंग पाठों में अब अभ्यास वाले फ़ील्ड का पहला अक्षर अपने-आप बड़ा नहीं होता।
 - वाक्यांश सुझाव दोनों स्वर-चिह्न शैलियों से मेल खाते हैं (khoẻ और khỏe एक ही शब्द हैं)।
 - सभी थीम में सुझाव खानों के बीच विभाजक और किनारों पर खाली जगह जोड़ी गई।
-- सुझाव संदर्भ जोड़ा गया: मानक चैट फ़ील्ड में टाइप किए शब्द रखता है, उन्नत अगले शब्द के सुझाव भी जोड़ता है।
 
 ## 📸 स्क्रीनशॉट
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="एक हाथ मोड: दाएँ"><br><sub>एक हाथ मोड: दाएँ</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="परिचय और हाल के बदलाव"><br><sub>परिचय और हाल के बदलाव</sub></td></tr>
 </table>
 
-## 🌐 15 इंटरफ़ेस भाषाएँ
+## 🌐 22 इंटरफ़ेस भाषाएँ
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 डाउनलोड और इंस्टॉल
 

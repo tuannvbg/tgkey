@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">รูปลักษณ์</string>
+    <string name="tr_33f0741f9e26" formatted="false">เกี่ยวกับ</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  กลับ</string>
+    <string name="tr_68df5c34fdfa" formatted="false">ทางลัดและบันทึก</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey เป็นแป้นพิมพ์เริ่มต้นของคุณ</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">ลองพิมพ์ในช่องข้อความใดก็ได้</string>
+    <string name="tr_38fb823aa848" formatted="false">เปิดใช้ TGKey แล้ว</string>
+    <string name="tr_807fdf73099c" formatted="false">เลือก TGKey เป็นแป้นพิมพ์เริ่มต้นเพื่อใช้งาน</string>
+    <string name="tr_ac0cec04b586" formatted="false">ยังไม่ได้เปิดใช้ TGKey</string>
+    <string name="tr_67772c75ed08" formatted="false">เปิดใช้ TGKey ในการตั้งค่าระบบเพื่อเริ่มพิมพ์</string>
+    <string name="tr_981e6c9c225b" formatted="false">เปิดใช้ TGKey ในการตั้งค่าระบบ</string>
+    <string name="tr_bcd05df5396d" formatted="false">เปิดรายการแป้นพิมพ์ของโทรศัพท์</string>
+    <string name="tr_ca01a38deabe" formatted="false">เลือก TGKey เป็นแป้นพิมพ์เริ่มต้น</string>
+    <string name="tr_ed878664e999" formatted="false">เปิดตัวเลือกแป้นพิมพ์</string>
+    <string name="tr_1854205f6078" formatted="false">ลองใช้แป้นพิมพ์</string>
+    <string name="tr_84fc29f507e0" formatted="false">แตะที่นี่ เลือก TGKey ด้วยปุ่มสลับแป้นพิมพ์ แล้วพิมพ์</string>
+    <string name="tr_3285c728559f" formatted="false">Telex มาตรฐาน: เครื่องหมายวรรณยุกต์พิมพ์หลังตัวอักษร คุ้นเคยจาก UniKey</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: พิมพ์เครื่องหมายวรรณยุกต์ก่อนหรือหลังเครื่องหมายตัวอักษรก็ได้ toisw และ toiws ต่างก็ได้ tới</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: พิมพ์เครื่องหมายด้วยปุ่มตัวเลข 1–5 เป็นเครื่องหมายวรรณยุกต์ 6–8 เป็นเครื่องหมายตัวอักษร</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: เลย์เอาต์ภาษาเวียดนามของ Windows 1 ă, 2 â, 3 ê, 4 ô และ 5–9 เป็นเครื่องหมายวรรณยุกต์</string>
+    <string name="tr_7c674527e605" formatted="false">ฝึก Telex หรือ VNI ด้วย 19 บรรทัดสั้น ๆ</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">คงคำภาษาอังกฤษทั่วไปไว้ตามที่พิมพ์</string>
+    <string name="tr_addbb025003d" formatted="false">ตำแหน่งวรรณยุกต์</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">ตำแหน่งเครื่องหมายวรรณยุกต์ใน oa, oe, uy: แบบใหม่ (hoà, thuý) หรือแบบเก่า (hòa, thúy)</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (แบบใหม่)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (แบบเก่า)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">ตรวจการสะกด</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">เพิ่มเครื่องหมายเฉพาะเมื่อคำเป็นไปตามกฎการสะกดภาษาเวียดนาม</string>
+    <string name="tr_5faa5f547e8f" formatted="false">คืนค่าปุ่มเมื่อผิด</string>
+    <string name="tr_f805099c600e" formatted="false">เมื่อคำที่พิมพ์เสร็จไม่ใช่ภาษาเวียดนามที่ถูกต้อง จะคืนปุ่มที่คุณกดตามจริง ต้องเปิดตรวจการสะกด</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">สั่นเบา ๆ ทุกครั้งที่กดปุ่ม</string>
+    <string name="tr_6e3de4c1d068" formatted="false">การแสดงบรรทัดรูปแบบการพิมพ์</string>
+    <string name="tr_3bcd14e713c9" formatted="false">ค่าเริ่มต้น: แสดงตลอดเพื่อให้รู้ว่าใช้รูปแบบใดอยู่ TGKey: แสดงไม่กี่วินาทีเมื่อเปิดแป้นพิมพ์หรือเปลี่ยนรูปแบบ</string>
+    <string name="tr_3e324d949b05" formatted="false">ค่าเริ่มต้น (แสดงตลอด)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (แสดงไม่กี่วินาที)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">คำแนะนำอีโมจิ</string>
+    <string name="tr_37a6623e71cf" formatted="false">แสดงอีโมจิในแถบคำแนะนำเมื่อพิมพ์คำอย่าง mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">คำแนะนำวลี</string>
+    <string name="tr_69763f95e368" formatted="false">แนะนำส่วนที่เหลือของสำนวน สุภาษิต และวลีที่ใช้บ่อย</string>
+    <string name="tr_e99ce704b2ba" formatted="false">ขนาดตารางอีโมจิ</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: อีโมจิขนาดใหญ่ที่โตตามความสูงของแป้นพิมพ์ Vikey: รูปแบบดั้งเดิม 3 แถว 7 คอลัมน์</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (ใหญ่ เลือก 3–6 แถว)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 แถว 7 คอลัมน์)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">รูปแบบคำแนะนำวลี</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: สำนวนและสุภาษิต (พิมพ์ chó: chó cắn áo rách) TKey: คำประสมสองคำ (chó con, chó mèo) Laban Key: เติมคำที่กำลังพิมพ์ให้สมบูรณ์ (chóng, chóng mặt)</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (ค่าเริ่มต้น): สำนวนและสุภาษิต</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: คำประสมสองคำ</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: เติมคำที่กำลังพิมพ์ให้สมบูรณ์</string>
+    <string name="tr_a90bd425436f" formatted="false">เลย์เอาต์แถบคำแนะนำ</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: บันทึกอยู่ซ้าย การตั้งค่าอยู่ขวา TKey: เพิ่มเส้นคั่นระหว่างช่อง Laban Key: ปุ่มเมนูอยู่ซ้าย ปุ่มอีโมจิอยู่ขวา (กดค้างเพื่อเปิดการตั้งค่า)</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (ค่าเริ่มต้น)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: มีเส้นคั่น</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: เมนูและอีโมจิ</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">บริบทคำแนะนำ</string>
+    <string name="tr_ad5e362bf825" formatted="false">มาตรฐาน: เก็บคำที่พิมพ์ก่อนหน้าไว้เพื่อแนะนำวลีได้ถูกต้อง แม้ในช่องแชต ขั้นสูง: แนะนำคำถัดไปจากคู่คำด้วย</string>
+    <string name="tr_c7166341c30e" formatted="false">ขั้นสูง</string>
+    <string name="tr_befebe121d2d" formatted="false">มาตรฐาน</string>
+    <string name="tr_492f861d828c" formatted="false">มาตรฐาน (เก็บบริบท)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">ขั้นสูง (แนะนำคำถัดไปจากคู่คำ)</string>
+    <string name="tr_8e197babbdcb" formatted="false">เรียนรู้คำที่พิมพ์บ่อย</string>
+    <string name="tr_b31576f63113" formatted="false">คำแนะนำจะให้ความสำคัญกับคำและวลีที่คุณใช้บ่อยที่สุด เก็บเฉพาะคำ ในอุปกรณ์เครื่องนี้ ช่องรหัสผ่าน เว็บ และอีเมลจะถูกข้าม</string>
+    <string name="tr_0d9cd7febf05" formatted="false">เคารพโหมดไม่ระบุตัวตน</string>
+    <string name="tr_d97e071558d9" formatted="false">เมื่อแอปขอให้แป้นพิมพ์ไม่เรียนรู้ (เช่นแท็บไม่ระบุตัวตนของเบราว์เซอร์) TGKey จะหยุดเรียนรู้คำที่คุณพิมพ์ที่นั่น ปิดไว้เป็นค่าเริ่มต้น: TGKey เรียนรู้ทุกที่ ยกเว้นช่องรหัสผ่าน</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">คำแนะนำในช่องเว็บและเบราว์เซอร์</string>
+    <string name="tr_aa5a7637911a" formatted="false">เปิด: แนะนำ แก้ไข และเรียนรู้คำ แม้ในช่องที่หน้าเว็บขอไม่ให้มีคำแนะนำ (เช่น Gemini หรือช่องค้นหา) ช่องรหัสผ่าน ที่อยู่เว็บ และอีเมลยังคงถูกข้าม</string>
+    <string name="tr_ac8c400791d7" formatted="false">ลบคำที่เรียนรู้</string>
+    <string name="tr_4ed187a8456c" formatted="false">ลบ</string>
+    <string name="tr_994d8afca2c6" formatted="false">ดูและลบคำทีละคำ</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">เปิด</string>
+    <string name="tr_52cfa6251d08" formatted="false">อีโมจิกำหนดเองสำหรับคำ</string>
+    <string name="tr_67d473bffc9b" formatted="false">เลือกอีโมจิของคุณเองสำหรับคำหรือวลีสองคำ</string>
+    <string name="tr_e8b811cfd006" formatted="false">สำนวนและวลีกำหนดเอง</string>
+    <string name="tr_af8d96d6d26e" formatted="false">เพิ่ม แก้ไข หรือลบวลี เพื่อให้แถบคำแนะนำเดาส่วนที่เหลือได้</string>
+    <string name="tr_87ec4546e2b7" formatted="false">แถวตัวเลข</string>
+    <string name="tr_96f0453dfb1d" formatted="false">แสดงแถว 1–0 เหนือตัวอักษร</string>
+    <string name="tr_287e5bd92cd7" formatted="false">แถวปุ่มสำหรับนักพัฒนา</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, ลูกศร, / - | (สะดวกใน Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">เลย์เอาต์</string>
+    <string name="tr_cce7dada4351" formatted="false">ขนาดปุ่ม: {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">โหมดมือเดียว</string>
+    <string name="tr_258f00b252b2" formatted="false">ปิด</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">ซ้าย</string>
+    <string name="tr_5fe4c314f84e" formatted="false">ขวา</string>
+    <string name="tr_d5f71ca601fd" formatted="false">ขนาดปุ่มและโหมดมือเดียวจะมีผลเมื่อเปิดแป้นพิมพ์ครั้งถัดไป ในโหมดมือเดียว ปุ่ม ↔ ข้างแป้นพิมพ์จะกลับเป็นความกว้างเต็ม เปิดอีกครั้งได้ที่นี่</string>
+    <string name="tr_6b071d3aa53f" formatted="false">มีผลเมื่อเปิดแป้นพิมพ์ครั้งถัดไป จานสีบางชุดดัดแปลงจาก VietTelex (MIT)</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">รายการทางลัด</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} รายการ</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">รายการบันทึก</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} บันทึก</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">แตะปุ่มบันทึกทางซ้ายของแถบคำแนะนำเพื่อเปิดบันทึกและคลิปบอร์ดขณะพิมพ์</string>
+    <string name="tr_f788ec39ea57" formatted="false">แอปที่ปิด TGKey</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">เลือกแอป</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} แอป</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">ในแอปเหล่านี้ TGKey จะพิมพ์ตามปุ่มที่คุณกดเป๊ะ ๆ: ไม่มี Telex ไม่มีคำแนะนำ เหมาะกับ Termux และเกม</string>
+    <string name="tr_318152bd60a3" formatted="false">ภาษาตามแอป</string>
+    <string name="tr_2c75606b435c" formatted="false">แต่ละแอปสามารถเปิดเป็นภาษาเวียดนามหรืออังกฤษได้เอง เมื่อออกจากแอป TGKey จะกลับไปใช้ภาษาที่คุณใช้อยู่</string>
+    <string name="tr_ff61af5dd157" formatted="false">สำรองข้อมูล</string>
+    <string name="tr_4da20206ca71" formatted="false">ส่งออกและนำเข้าบันทึก</string>
+    <string name="tr_1d1ab7b38274" formatted="false">บันทึกและบันทึกที่ปักหมุด</string>
+    <string name="tr_fd5dbb53d432" formatted="false">ส่งออกและนำเข้าทางลัด</string>
+    <string name="tr_41dca917cf90" formatted="false">ทางลัด รายการแอปที่ปิด TGKey และภาษาตามแอป ต้องเปิดไว้อย่างน้อยหนึ่งรายการ</string>
+    <string name="tr_2e5f3e96d181" formatted="false">ส่งออกและนำเข้าคำที่เรียนรู้</string>
+    <string name="tr_cdd08ece2df3" formatted="false">คำที่คุณพิมพ์บ่อย พร้อมอีโมจิกำหนดเองสำหรับคำ (คีย์ \"emoji\") และสำนวนกำหนดเอง (คีย์ \"idioms\") การนำเข้าจะรวมโดยไม่ซ้ำ</string>
+    <string name="tr_6344f903b4fa" formatted="false">รวมกับข้อมูลเดิม ข้ามรายการที่ซ้ำ</string>
+    <string name="tr_161b29a06cba" formatted="false">ส่งออกเพื่อเก็บข้อมูลไว้เมื่อถอนการติดตั้งหรือติดตั้ง TGKey ใหม่ การนำเข้าจะรับเฉพาะรายการที่เปิดไว้ รวมเข้าด้วยกัน และข้ามรายการที่ซ้ำ</string>
+    <string name="tr_3a9fe3fab317" formatted="false">บันทึก</string>
+    <string name="tr_baeaf6615944" formatted="false">ทางลัด</string>
+    <string name="tr_feb29a8d8ded" formatted="false">คำที่เรียนรู้</string>
+    <string name="tr_ef5bd9069cea" formatted="false">ต้องเปิดไว้อย่างน้อยหนึ่งรายการ</string>
+    <string name="tr_ad35b2da797e" formatted="false">ภาษาเวียดนาม</string>
+    <string name="tr_8f1ead032c35" formatted="false">ภาษาอังกฤษ</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">ค่าเริ่มต้น</string>
+    <string name="tr_69892ca30a58" formatted="false">เลือกภาษาที่ใช้พิมพ์สำหรับแต่ละแอป ทุกครั้งที่เปิดแอป TGKey จะสลับเป็นภาษานั้น \"ค่าเริ่มต้น\" จะคงภาษาที่คุณใช้อยู่ตอนนี้</string>
+    <string name="tr_31072f10aee3" formatted="false">ในแอปที่คุณเปิดไว้ แป้นพิมพ์จะพิมพ์ตามปุ่มที่กดเป๊ะ ๆ: ไม่มี Telex ไม่มีคำแนะนำ ไม่มีการแก้ไข เหมาะกับ Termux หรือเกม</string>
+    <string name="tr_15e6c87a83de" formatted="false">ค้นหาแอป</string>
+    <string name="tr_1d29929b6afc" formatted="false">ส่งออกไฟล์สำรองแล้ว</string>
+    <string name="tr_be9354b76a07" formatted="false">เขียนไฟล์ไม่ได้</string>
+    <string name="tr_69716ad7aab4" formatted="false">ไฟล์ไม่อยู่ในรูปแบบที่ถูกต้อง</string>
+    <string name="tr_4114392728f7" formatted="false">นำเข้า {0} บันทึก {1} ทางลัด {2} แอป {3} คำ {4} อีโมจิ และ {5} วลีใหม่</string>
+    <string name="tr_6289f98c21d6" formatted="false">ค่าเริ่มต้นของระบบ</string>
+    <string name="tr_9026a724b04f" formatted="false">แก้ไข</string>
+    <string name="tr_48fef36040e0" formatted="false">คำหรือวลีสองคำ</string>
+    <string name="tr_b1e63c6c8054" formatted="false">ค้นหาอีโมจิตามชื่อ (เช่น bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">ไม่ได้เลือกอีโมจิ</string>
+    <string name="tr_d4e25da365e7" formatted="false">ค้นหาในรายการ</string>
+    <string name="tr_976e5d2f671b" formatted="false">ไม่พบ</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">ลบแล้ว</string>
+    <string name="tr_655374ef1c3e" formatted="false">บันทึกแล้ว</string>
+    <string name="tr_5ece87433bb7" formatted="false">วลีใหม่ 2 ถึง 12 คำ</string>
+    <string name="tr_529bc966e3f0" formatted="false">พิมพ์วลีทั้งหมด เช่น: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">เพิ่ม</string>
+    <string name="tr_66037bda2668" formatted="false">ของคุณ</string>
+    <string name="tr_402d5edffcce" formatted="false">วลีต้องมี 2 ถึง 12 คำ</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">มีวลีนี้อยู่แล้ว</string>
+    <string name="tr_dd85c7d4968b" formatted="false">ลบคำและคู่คำที่เรียนรู้ทั้งหมดในอุปกรณ์นี้หรือไม่?</string>
+    <string name="tr_fe0b19f631af" formatted="false">พิมพ์บันทึก…</string>
+    <string name="tr_94db65304f39" formatted="false">ยังไม่ได้บันทึก ออกโดยไม่บันทึกหรือไม่?</string>
+    <string name="tr_8df314f50401" formatted="false">ออก</string>
+    <string name="tr_55a74504201e" formatted="false">อยู่ต่อ</string>
+    <string name="tr_56391bf7d5bc" formatted="false">วาง</string>
+    <string name="tr_25bf8c8d219c" formatted="false">ลบ</string>
+    <string name="tr_56c94d5574c4" formatted="false">ลบบันทึกแล้ว</string>
+    <string name="tr_16cb10f34fc1" formatted="false">ยกเลิก</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">บันทึก</string>
+    <string name="tr_96d759d32919" formatted="false">บันทึกแล้ว</string>
+    <string name="tr_8c6365d0b2de" formatted="false">คำย่อ (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">ข้อความที่แทนที่</string>
+    <string name="tr_69aabd1da71e" formatted="false">ยังไม่ได้บันทึกทางลัด ออกโดยไม่บันทึกหรือไม่?</string>
+    <string name="tr_a10840abe5ea" formatted="false">ลบทางลัดแล้ว</string>
+    <string name="tr_c8cc9637515b" formatted="false">ใส่ทั้งคำย่อและข้อความ</string>
+    <string name="tr_a6788f2db5af" formatted="false">บันทึกทางลัดแล้ว</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">ลบรายการแล้ว</string>
+    <string name="tr_acf62e8103a1" formatted="false">ลบ {0} รายการแล้ว (คงรายการที่ปักหมุดไว้)</string>
+    <string name="tr_6faf43e97376" formatted="false">บันทึก</string>
+    <string name="tr_b462743ad6db" formatted="false">คลิปบอร์ด</string>
+    <string name="tr_948e1ca14905" formatted="false">ทางลัด</string>
+    <string name="tr_983f35179be3" formatted="false">ไม่พบอะไร</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">ยังไม่มีอะไรที่นี่</string>
+    <string name="tr_3cd11b1054a3" formatted="false">ค้นหา: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ เพื่อปักหมุด · กดค้างเพื่อลบ</string>
+    <string name="tr_2524bba6b77f" formatted="false">ใหม่ล่าสุด</string>
+    <string name="tr_e710d3a7ebde" formatted="false">แตะอีกครั้งเพื่อลบ</string>
+    <string name="tr_4d386b94a01d" formatted="false">ลบทั้งหมด</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">ลบรายการนี้หรือไม่?</string>
+    <string name="tr_9daba04f6694" formatted="false">ยกเลิก</string>
+    <string name="tr_7aa12994f2e4" formatted="false">ลบเลย</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">บันทึกเป็นบันทึกย่อ</string>
+    <string name="tr_cd56d21c571f" formatted="false">บันทึกลงในบันทึกแล้ว</string>
+    <string name="tr_73e699130fe3" formatted="false">ลบ</string>
+    <string name="tr_837e2b872a0f" formatted="false">คำย่อ (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">ข้อความที่แทนที่ “{0}”…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">ค้นหา…</string>
+    <string name="tr_d96780d9c474" formatted="false">อัปเดตบันทึกแล้ว</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">บันทึกแล้ว พิมพ์ต่อหรือแตะ ✕ เพื่อย้อนกลับ</string>
+    <string name="tr_4210a46a157f" formatted="false">ใส่คำย่อก่อน</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">ใส่ข้อความที่แทนที่</string>
+    <string name="tr_59780e045877" formatted="false">อัปเดตทางลัดแล้ว</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">บันทึกทางลัด “{0}” แล้ว พิมพ์ต่อหรือแตะ ✕ เพื่อย้อนกลับ</string>
+    <string name="tr_572107083c42" formatted="false">แอปที่ปิด TGKey</string>
+    <string name="tr_96227508b2ae" formatted="false">ช่องรหัสผ่าน เว็บ หรืออีเมล</string>
+    <string name="tr_3db493740cd4" formatted="false">ช่องที่ขอไม่ให้มีคำแนะนำ</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · ไม่มีคำแนะนำ: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">อังกฤษ แตะเพื่อสลับเป็นเวียดนาม</string>
+    <string name="tr_05db6aef9d4a" formatted="false">เวียดนาม แตะเพื่อสลับเป็นอังกฤษ</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">ค้นหาอีโมจิ (อังกฤษ/เวียดนาม)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">ยังไม่มีข้อมูลอีโมจิ</string>
+    <string name="tr_11234691c95b" formatted="false">แถวอีโมจิ</string>
+    <string name="tr_e7506036874f" formatted="false">{0} แถวอีโมจิ</string>
+    <string name="tr_54aacd6acd49" formatted="false">ยังไม่มีอีโมจิล่าสุด</string>
+    <string name="tr_54370fa58313" formatted="false">กำลังโหลดอีโมจิ…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">มืด OLED</string>
+    <string name="tr_ea8827efb5dc" formatted="false">คอนทราสต์สูง</string>
+    <string name="tr_1d62563822a1" formatted="false">สไตล์ iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">เทากลาง</string>
+    <string name="tr_eb6e7edcee90" formatted="false">ฟ้าคราม</string>
+    <string name="tr_f7c66923af09" formatted="false">มิ้นต์</string>
+    <string name="tr_51c424f0b950" formatted="false">ลาเวนเดอร์</string>
+    <string name="tr_5ed48951e8ca" formatted="false">เขียว</string>
+    <string name="tr_0de304c99209" formatted="false">พีช</string>
+    <string name="tr_f605c2710718" formatted="false">ชมพู</string>
+    <string name="tr_c08c6434556d" formatted="false">ทะเล</string>
+    <string name="tr_a116607ea892" formatted="false">แอปริคอตทองเทศกาลเต๊ด</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">คริสต์มาสหิมะ</string>
+    <string name="tr_d6e4228cbc13" formatted="false">คริสต์มาส</string>
+    <string name="tr_aeb318dd9095" formatted="false">เทศกาลเต๊ด</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">อวกาศ</string>
+    <string name="tr_328cec4fa30a" formatted="false">อีโมจิกำหนดเอง ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">เลือกแล้ว: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">สำนวนและวลี ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">คำที่เรียนรู้ ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">ส่งออก {0} เป็นไฟล์</string>
+    <string name="tr_c07743feb928" formatted="false">นำเข้า {0} จากไฟล์</string>
+    <string name="tr_07363a215dba" formatted="false">เสร็จสิ้น</string>
+    <string name="tr_1a691070b36b" formatted="false">การตั้งค่า</string>
+    <string name="tr_65aa88c071f6" formatted="false">เครื่องมือ</string>
+    <string name="tr_c4be013ba379" formatted="false">ฟีเจอร์</string>
+    <string name="tr_2eaf13f9c939" formatted="false">การเปลี่ยนแปลงล่าสุด</string>
+    <string name="tr_1327514c96be" formatted="false">การเปลี่ยนแปลงทั้งหมด</string>
+</resources>

@@ -1,6 +1,6 @@
 # TGKey
 
-**🇻🇳 Tiếng Việt** · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+**🇻🇳 Tiếng Việt** · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Trên Windows, cờ có thể hiện thành chữ cái (VN, GB). Sửa bằng [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
@@ -24,15 +24,15 @@
 - **🗣️ Ngôn ngữ theo ứng dụng** — Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.
 - **🎓 Học gõ** — Luyện Telex, VNI hoặc Microsoft qua 19 dòng ngắn, rồi thử Tự đóng mũ trong phòng gõ thử: 10 dòng, điểm trên 100 và tốc độ gõ.
 - **💾 Xuất và nhập** — Sao lưu ghi chú, gõ tắt, từ đã học, emoji và thành ngữ của bạn ra file JSON; nhập sẽ gộp và bỏ mục trùng.
-- **🌐 15 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
+- **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 
 ## 🆕 Có gì mới ở 1.0.1
 
+- Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.
 - Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.
 - Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.
 - Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).
 - Thêm vạch ngăn và khoảng đệm hai bên giữa các ô gợi ý ở mọi giao diện.
-- Thêm Bối cảnh gợi ý: Tiêu chuẩn giữ các từ đã gõ trong ô trò chuyện. Nâng cao thêm gợi ý từ tiếp theo.
 
 ## 📸 Ảnh chụp màn hình
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/vi/13-one-handed-left.jpg" width="200" alt="Chế độ một tay: Trái"><br><sub>Chế độ một tay: Trái</sub></td><td align="center" width="33%"><img src="docs/images/vi/14-one-handed-right.jpg" width="200" alt="Chế độ một tay: Phải"><br><sub>Chế độ một tay: Phải</sub></td><td align="center" width="33%"><img src="docs/images/vi/15-about.jpg" width="200" alt="Giới thiệu và thay đổi gần đây"><br><sub>Giới thiệu và thay đổi gần đây</sub></td></tr>
 </table>
 
-## 🌐 15 ngôn ngữ giao diện
+## 🌐 22 ngôn ngữ giao diện
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 Tải và cài đặt
 

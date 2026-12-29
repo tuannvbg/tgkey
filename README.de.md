@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · **🇩🇪 Deutsch** · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · **🇩🇪 Deutsch** · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Unter Windows werden Flaggen evtl. als Buchstaben (VN, GB) angezeigt. Behebe das mit [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
@@ -24,15 +24,15 @@
 - **🗣️ Sprache pro App** — Jede App kann auf Vietnamesisch oder Englisch starten. Wenn du die App verlässt, kehrt TGKey zu der Sprache zurück, die du zuvor genutzt hast.
 - **🎓 Tippen lernen** — Übe Telex, VNI oder Microsoft mit 19 kurzen Zeilen und probiere dann „Zeichen automatisch schließen“ in der Probierstube aus: 10 Zeilen, eine Punktzahl von 100 und deine Tippgeschwindigkeit.
 - **💾 Export und Import** — Sichere Notizen, Kürzel, gelernte Wörter, deine Emoji und Redewendungen in einer JSON-Datei; der Import führt zusammen und überspringt Duplikate.
-- **🌐 15 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
+- **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 
 ## 🆕 Was ist neu in 1.0.1
 
+- 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
 - Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
 - Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.
 - Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).
 - Trennlinien und seitlicher Abstand zwischen den Vorschlagsfeldern in jedem Design hinzugefügt.
-- Vorschlagskontext hinzugefügt: „Standard“ behält die getippten Wörter in Chatfeldern. „Erweitert“ schlägt zusätzlich das nächste Wort vor.
 
 ## 📸 Screenshots
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Einhandmodus: Rechts"><br><sub>Einhandmodus: Rechts</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Info und letzte Änderungen"><br><sub>Info und letzte Änderungen</sub></td></tr>
 </table>
 
-## 🌐 15 Oberflächensprachen
+## 🌐 22 Oberflächensprachen
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 Download und Installation
 

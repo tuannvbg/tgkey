@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · **🇯🇵 日本語** · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · **🇯🇵 日本語** · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Windows では国旗が文字(VN、GB)で表示されることがあります。[Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro) で修正できます。
 
@@ -24,15 +24,15 @@
 - **🗣️ アプリごとの言語** — アプリごとにベトナム語か英語で開けます。アプリを離れると、TGKeyは使っていた言語に戻ります。
 - **🎓 入力を学ぶ** — 19行の短い文でTelex、VNI、Microsoftを練習し、お試しルームで記号の自動閉じを試せます。10行、100点満点のスコア、入力速度が分かります。
 - **💾 エクスポートとインポート** — メモ、ショートカット、学習した単語、マイ絵文字、慣用句を JSON ファイルにバックアップできます。インポートは統合され、重複は除かれます。
-- **🌐 15 の表示言語** — 設定、キーボードのパネル、ビルドノートは TGKey で選んだ言語に従います。
+- **🌐 22 の表示言語** — 設定、キーボードのパネル、ビルドノートは TGKey で選んだ言語に従います。
 
 ## 🆕 1.0.1 の新機能
 
+- インターフェース言語を7つ追加しました（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：合計22言語。
 - 候補のコンテキストの初期設定が「拡張」になりました。スペースの後に次の単語を提案します。
 - タイピングレッスンの練習欄で、先頭の文字を自動で大文字にしなくなりました。
 - フレーズ候補が両方の声調記号スタイルに対応しました（khoẻとkhỏeは同じ単語として扱います）。
 - すべてのテーマで、候補セルの間に区切り線と左右の余白を追加しました。
-- 候補のコンテキストを追加しました。標準はチャット欄で入力済みの単語を保持し、拡張は次の単語の候補も加えます。
 
 ## 📸 スクリーンショット
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="片手モード: 右"><br><sub>片手モード: 右</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="アプリ情報と最近の変更"><br><sub>アプリ情報と最近の変更</sub></td></tr>
 </table>
 
-## 🌐 15 の表示言語
+## 🌐 22 の表示言語
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 ダウンロードとインストール
 

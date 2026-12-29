@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · **🇬🇧 English** · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · **🇬🇧 English** · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > On Windows the flags may show as letters (VN, GB). Fix it with [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
@@ -24,15 +24,15 @@
 - **🗣️ Language per app** — Each app can open in Vietnamese or English. When you leave the app, TGKey goes back to the language you were using.
 - **🎓 Learn to type** — Practise Telex, VNI or Microsoft with 19 short lines, then try Auto-close marks in the try-out room: 10 lines, a score out of 100 and your typing speed.
 - **💾 Export and import** — Back up notes, shortcuts, learned words, your emoji and your idioms to a JSON file; import merges and skips duplicates.
-- **🌐 15 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
+- **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
 
 ## 🆕 What’s new in 1.0.1
 
+- Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
 - Suggestion context now defaults to Advanced: next words are suggested after a space.
 - Typing lessons no longer capitalize the first letter in the practice field.
 - Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).
 - Added dividers and side padding between suggestion cells in every theme.
-- Added Suggestion context: Standard keeps the typed words in chat fields. Advanced adds next-word suggestions.
 
 ## 📸 Screenshots
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="One-handed mode: Right"><br><sub>One-handed mode: Right</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="About and recent changes"><br><sub>About and recent changes</sub></td></tr>
 </table>
 
-## 🌐 15 interface languages
+## 🌐 22 interface languages
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 Download and install
 

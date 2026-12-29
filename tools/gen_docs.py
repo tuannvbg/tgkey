@@ -86,7 +86,7 @@ function pick(){
   const q=new URLSearchParams(location.search).get("lang");
   if(q&&T[q])return q;
   try{const s=localStorage.getItem("tgkey-lang");if(s&&T[s])return s}catch(e){}
-  for(const n of (navigator.languages||[navigator.language||"en"])){const p=n.toLowerCase().split("-")[0];if(T[p])return p}
+  for(const n of (navigator.languages||[navigator.language||"en"])){const t=n.toLowerCase();if(/^zh-(tw|hk|mo|hant)/.test(t)&&T["zh-TW"])return "zh-TW";const p=t.split("-")[0];if(T[p])return p}
   return "en";
 }
 let cur=pick();

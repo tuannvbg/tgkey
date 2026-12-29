@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · **🇨🇿 Čeština** · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · **🇨🇿 Čeština** · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Ve Windows se vlajky mohou zobrazit jako písmena (VN, GB). Opravte to pomocí [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
@@ -24,15 +24,15 @@
 - **🗣️ Jazyk podle aplikace** — Každá aplikace se může otevřít ve vietnamštině nebo angličtině. Po opuštění aplikace se TGKey vrátí k jazyku, který jste používali.
 - **🎓 Učení psaní** — Procvičujte Telex, VNI nebo Microsoft na 19 krátkých řádcích a pak vyzkoušejte automatické uzavírání značek ve zkušební místnosti: 10 řádků, skóre ze 100 a rychlost psaní.
 - **💾 Export a import** — Zálohujte poznámky, zkratky, naučená slova, svá emoji a rčení do souboru JSON; import data sloučí a přeskočí duplicity.
-- **🌐 15 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
+- **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 
 ## 🆕 Co je nového v 1.0.1
 
+- Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
 - Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.
 - Lekce psaní už v cvičném poli nezačínají velkým písmenem.
 - Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).
 - Přidány dělicí čáry a boční odsazení mezi buňky návrhů ve všech motivech.
-- Přidán Kontext návrhů: Standardní ponechá napsaná slova v chatovacích polích. Rozšířený přidává návrhy dalšího slova.
 
 ## 📸 Snímky obrazovky
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Režim jedné ruky: Vpravo"><br><sub>Režim jedné ruky: Vpravo</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="O aplikaci a poslední změny"><br><sub>O aplikaci a poslední změny</sub></td></tr>
 </table>
 
-## 🌐 15 jazyků rozhraní
+## 🌐 22 jazyků rozhraní
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 Stažení a instalace
 

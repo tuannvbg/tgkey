@@ -1,0 +1,70 @@
+1.0.1 · 29/12/2026 · Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.
+1.0.1 · 28/12/2026 · Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.
+1.0.1 · 28/12/2026 · Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.
+1.0.1 · 28/12/2026 · Podpowiedzi fraz rozpoznają oba style znaków tonów (khoẻ i khỏe to to samo słowo).
+1.0.1 · 28/12/2026 · Dodano separatory i odstępy boczne między komórkami podpowiedzi we wszystkich motywach.
+1.0.1 · 28/12/2026 · Dodano Kontekst podpowiedzi: Standardowy zachowuje wpisane słowa w polach czatu. Zaawansowany dodaje podpowiedzi następnego słowa.
+1.0.1 · 28/12/2026 · Okna notatek i skrótów mają teraz styl TKey.
+1.0.1 · 28/12/2026 · Skrót plxt zastępuje teraz słowo wyrazem Perplexity zamiast go dopisywać.
+1.0.1 · 28/12/2026 · Dodano 180 fraz o podróżach, hotelach i gastronomii do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 97 fraz o opiece zdrowotnej, aptekach i usługach zdrowotnych do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 87 fraz o energii, środowisku i zmianach klimatu do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 187 fraz o IT, telekomunikacji i cyfryzacji do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 158 fraz o finansach, bankowości i inwestycjach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 143 fraz o edukacji, szkoleniach i zatrudnieniu do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 159 fraz o rolnictwie, rozwoju wsi i rybołówstwie do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 269 fraz o medycynie, opiece zdrowotnej i zdrowiu do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 149 fraz o transporcie, przewozie towarów i logistyce do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 156 fraz o energii, elektryczności i paliwach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 196 fraz o środowisku, klimacie i ekologii do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 211 fraz o nauce, technologii i inżynierii do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 158 fraz o prawie, administracji i procedurach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 211 fraz o gospodarce, finansach i giełdzie do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 324 fraz o edukacji, szkole i nauce do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 351 fraz o zdrowiu, medycynie i chorobach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 448 fraz o jedzeniu, podróżach i zakupach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 395 fraz o sporcie, rozrywce i grach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 318 fraz o nauce, technologii i AI do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 1146 mieszanych fraz wietnamsko-angielskich do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 472 fraz o rodzinie, wychowaniu dzieci i urodzie do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 336 fraz o kulturze, historii, religii, gospodarce i społeczeństwie do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 413 fraz o administracji, polityce, dyplomacji i wojsku do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 383 fraz o naukach przyrodniczych do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 827 fraz o rolnictwie, rybołówstwie, środowisku i energii do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 589 fraz o sporcie do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 739 fraz o budownictwie, architekturze i wnętrzach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 832 fraz o podróżach, hotelach, restauracjach i kuchni do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 794 fraz o edukacji i szkoleniach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 876 fraz o administracji i służbie publicznej do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 1036 fraz o pracy biurowej i HR do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 1300 fraz o życiu codziennym i komunikatorach do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 916 fraz o marketingu i komunikacji do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 1106 fraz o technologiach informatycznych do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 1904 fraz o prawie i kwestiach prawnych do podpowiedzi.
+1.0.1 · 28/12/2026 · Podpowiedź emoji znajduje teraz dokładne nazwy emoji (na przykład „gấu”), a także 1708 fraz o finansach i ekonomii.
+1.0.1 · 28/12/2026 · Dodano 1502 fraz medycznych i zdrowotnych do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 2028 fraz o inżynierii technicznej i IT do podpowiedzi.
+1.0.1 · 28/12/2026 · Dodano 2296 kolejnych popularnych wbudowanych fraz do podpowiedzi.
+1.0.1 · 28/12/2026 · Podpowiedzi fraz najpierw wybierają twoje własne frazy, potem wbudowane idiomy, a na końcu słowa ze słownika; długie podpowiedzi zajmują miejsce emoji, gdy jest puste.
+1.0.1 · 28/12/2026 · Wyróżniono wyselekcjonowane podpowiedzi fraz, dopuszczono wietnamski w polach adresu internetowego i podświetlono naciśnięte klawisze.
+1.0.1 · 28/12/2026 · Podpowiedzi uwzględniają wpisane znaki: „chân” nie podpowiada już „chăng”.
+1.0.1 · 28/12/2026 · Automatyczne wielkie litery, kropka po podwójnej spacji, angielski w polach internetowych i e-mail, dźwięk klawiszy.
+1.0.1 · 28/12/2026 · Nowa opcja Położenie tonu: nowy styl (hoà, thuý) lub stary styl (hòa, thúy), jak w Vikey
+1.0.1 · 28/12/2026 · Nowa opcja Przywracaj klawisze przy błędzie; Sprawdzanie pisowni zmieniło nazwę
+1.0.1 · Podpowiedzi najpierw dokańczają wpisywane słowo (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Naprawiono komórki podpowiedzi, które nie pokazywały krótkich słów
+1.0.1 · Słownik rozrósł się do około 8700 sylab i ponad 54 000 popularnych złożeń do podpowiedzi (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Szybsze podpowiedzi: słownik wczytuje się w tle, a ręcznie wybrane frazy są na początku
+1.0.1 · Linia stylu pisania mówi, dlaczego podpowiedzi są wyłączone w danym polu
+1.0.1 · Styl pisania Microsoft ma teraz ă â ê ô đ ư ơ: klawisze 1–4, 0, [ i ]; cyfry na początku słowa pozostają cyframi
+1.0.1 · Nauka pisania po wietnamsku ma kartę Microsoft
+1.0.1 · Sala prób automatycznego zamykania znaków: 10 wierszy, wynik na 100 i szybkość pisania
+1.0.1 · Automatyczne zamykanie znaków (beta): ie, ye i uou same zamykają się w iê, yê i ươu
+1.0.1 · Biblioteka idiomów i fraz urosła do ponad 600 pozycji
+1.0.1 · Dodawaj, edytuj i usuwaj własne emoji i idiomy oraz przeglądaj lub usuwaj zapamiętane słowa
+1.0.1 · Kopia zapasowa i przywracanie obejmują teraz zapamiętane słowa, własne emoji i własne idiomy
+1.0.1 · Szanowanie trybu incognito, podpowiedzi w polach internetowych i rozmiar siatki emoji
+1.0.1 · Linia stylu pisania na klawiaturze i wybór tego, co się dzieje po wybraniu stylu
+1.0.1 · Podpowiedzi idiomów jeszcze w trakcie pisania słowa, jak có chí → chí thì nên
+1.0.1 · Pole testowe klawiatury oraz lekcje Telex i VNI
+1.0.1 · Interfejs w 15 językach

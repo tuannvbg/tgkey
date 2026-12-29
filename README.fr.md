@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · **🇫🇷 Français** · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · **🇫🇷 Français** · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > Sous Windows, les drapeaux peuvent s’afficher sous forme de lettres (VN, GB). Corrigez cela avec [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
@@ -24,15 +24,15 @@
 - **🗣️ Langue par application** — Chaque application peut s’ouvrir en vietnamien ou en anglais. Quand vous la quittez, TGKey revient à la langue que vous utilisiez.
 - **🎓 Apprendre à taper** — Entraînez-vous à Telex, VNI ou Microsoft avec 19 lignes courtes, puis essayez la fermeture auto des signes dans la salle d’essai : 10 lignes, un score sur 100 et votre vitesse de frappe.
 - **💾 Export et import** — Sauvegardez notes, raccourcis, mots appris, vos emoji et vos expressions dans un fichier JSON ; l’import fusionne et ignore les doublons.
-- **🌐 15 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
+- **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
 
 ## 🆕 Nouveautés de la version 1.0.1
 
+- 7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.
 - Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.
 - Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.
 - Les suggestions d’expressions reconnaissent les deux styles de signes de ton (khoẻ et khỏe sont le même mot).
 - Ajout de séparateurs et de marges latérales entre les cases de suggestion dans tous les thèmes.
-- Ajout du contexte des suggestions : « Standard » garde les mots saisis dans les champs de discussion. « Avancé » ajoute des suggestions de mot suivant.
 
 ## 📸 Captures d’écran
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Mode une main: Droite"><br><sub>Mode une main: Droite</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="À propos et dernières modifications"><br><sub>À propos et dernières modifications</sub></td></tr>
 </table>
 
-## 🌐 15 langues d’interface
+## 🌐 22 langues d’interface
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 Téléchargement et installation
 

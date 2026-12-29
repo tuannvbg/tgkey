@@ -1,0 +1,70 @@
+1.0.1 · 29/12/2026 · Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.
+1.0.1 · 28/12/2026 · O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.
+1.0.1 · 28/12/2026 · As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.
+1.0.1 · 28/12/2026 · As sugestões de frases reconhecem os dois estilos de tom (khoẻ e khỏe são a mesma palavra).
+1.0.1 · 28/12/2026 · Foram adicionados divisores e margem lateral entre as células de sugestões em todos os temas.
+1.0.1 · 28/12/2026 · Adicionado Contexto das sugestões: Padrão mantém as palavras digitadas em campos de chat. Avançado acrescenta sugestões da próxima palavra.
+1.0.1 · 28/12/2026 · As caixas de diálogo de notas e atalhos agora seguem o estilo do TKey.
+1.0.1 · 28/12/2026 · O atalho plxt agora substitui a palavra por Perplexity em vez de acrescentá-la.
+1.0.1 · 28/12/2026 · Adicionadas 180 frases de viagem, hotelaria e alimentação para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 97 frases de saúde, farmácia e serviços de saúde para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 87 frases de energia, meio ambiente e mudança climática para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 187 frases de TI, telecomunicações e digitalização para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 158 frases de finanças, bancos e investimentos para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 143 frases de educação, formação e emprego para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 159 frases de agricultura, desenvolvimento rural e pesca para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 269 frases de medicina, assistência médica e saúde para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 149 frases de transporte, frete e logística para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 156 frases de energia, eletricidade e combustíveis para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 196 frases de meio ambiente, clima e ecologia para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 211 frases de ciência, tecnologia e engenharia para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 158 frases de direito, administração e procedimentos para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 211 frases de economia, finanças e bolsa de valores para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 324 frases de educação, escola e estudos para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 351 frases de saúde, medicina e doenças para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 448 frases de comida, viagem e compras para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 395 frases de esportes, entretenimento e jogos para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 318 frases de ciência, tecnologia e IA para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 1.146 frases mistas vietnamita-inglês para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 472 frases de família, criação de filhos e beleza para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 336 frases de cultura, história, religião, economia e sociedade para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 413 frases de administração, política, diplomacia e militares para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 383 frases de ciências naturais para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 827 frases de agricultura, pesca, meio ambiente e energia para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 589 frases de esportes para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 739 frases de construção, arquitetura e decoração de interiores para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 832 frases de viagem, hotel, restaurante e culinária para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 794 frases de educação e formação para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 876 frases de administração e serviço público para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 1.036 frases de escritório e RH para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 1.300 frases de vida cotidiana e mensagens para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 916 frases de marketing e comunicação para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 1.106 frases de tecnologia da informação para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 1.904 frases de direito e jurídicas para as sugestões.
+1.0.1 · 28/12/2026 · A dica de emoji agora encontra nomes exatos de emoji (por exemplo "gấu"), além de 1.708 frases de finanças e economia.
+1.0.1 · 28/12/2026 · Adicionadas 1.502 frases médicas e de saúde para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas 2.028 frases de engenharia técnica e TI para as sugestões.
+1.0.1 · 28/12/2026 · Adicionadas mais 2.296 frases integradas comuns para as sugestões.
+1.0.1 · 28/12/2026 · As sugestões de frases agora preferem suas próprias frases, depois as expressões integradas e depois as palavras do dicionário; sugestões longas usam o espaço do emoji quando vazio.
+1.0.1 · 28/12/2026 · Priorizadas as sugestões de frases selecionadas, permitido vietnamita nos campos de endereço web e destacadas as teclas pressionadas.
+1.0.1 · 28/12/2026 · As sugestões respeitam as marcas que você digitou: "chân" não sugere mais "chăng".
+1.0.1 · 28/12/2026 · Maiúsculas automáticas, ponto com espaço duplo, inglês para campos web e de e-mail, som de clique das teclas.
+1.0.1 · 28/12/2026 · Nova opção Posição do tom: estilo novo (hoà, thuý) ou estilo antigo (hòa, thúy), como no Vikey
+1.0.1 · 28/12/2026 · Nova opção Restaurar as teclas se estiver errado; a verificação ortográfica foi renomeada
+1.0.1 · As sugestões agora completam primeiro a palavra que você digita (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Corrigidas as células de sugestões que não mostravam palavras curtas
+1.0.1 · Dicionário ampliado para cerca de 8.700 sílabas e mais de 54.000 palavras compostas comuns para as sugestões (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Sugestões mais rápidas: o dicionário carrega em segundo plano e as frases escolhidas a dedo vêm primeiro
+1.0.1 · A linha do estilo de digitação mostra por que as sugestões estão desativadas em um campo
+1.0.1 · O estilo de digitação Microsoft agora tem ă â ê ô đ ư ơ: teclas 1–4, 0, [ e ]; dígitos no início de uma palavra continuam dígitos
+1.0.1 · Aprenda a digitar em vietnamita ganhou uma aba Microsoft
+1.0.1 · Sala de testes do fechamento automático de marcas: 10 linhas, uma pontuação de 100 e a velocidade de digitação
+1.0.1 · Fechamento automático de marcas (beta): ie, ye e uou se fecham sozinhos em iê, yê e ươu
+1.0.1 · A biblioteca de expressões e frases passa de 600 entradas
+1.0.1 · Adicione, edite e apague seus próprios emoji e expressões, e veja ou apague palavras aprendidas
+1.0.1 · Backup e restauração agora incluem palavras aprendidas, emoji próprios e expressões próprias
+1.0.1 · Respeito ao modo anônimo, sugestões em campos web e tamanho da grade de emoji
+1.0.1 · Linha do estilo de digitação no teclado e uma opção para o que acontece ao escolher um estilo
+1.0.1 · Sugestões de expressões enquanto você ainda digita uma palavra, como có chí → chí thì nên
+1.0.1 · Caixa de teste do teclado e lições de Telex e VNI
+1.0.1 · Interface em 15 idiomas

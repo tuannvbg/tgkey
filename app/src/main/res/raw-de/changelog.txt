@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
 1.0.1 · 28/12/2026 · Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
 1.0.1 · 28/12/2026 · Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.
 1.0.1 · 28/12/2026 · Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).

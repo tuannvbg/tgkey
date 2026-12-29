@@ -1,0 +1,70 @@
+1.0.1 · 29/12/2026 · Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.
+1.0.1 · 28/12/2026 · Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.
+1.0.1 · 28/12/2026 · Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.
+1.0.1 · 28/12/2026 · Saran frasa cocok dengan kedua gaya tanda nada (khoẻ dan khỏe adalah kata yang sama).
+1.0.1 · 28/12/2026 · Menambahkan pembatas dan jarak samping antar sel saran di setiap tema.
+1.0.1 · 28/12/2026 · Menambahkan Konteks saran: Standar mempertahankan kata yang diketik di kolom obrolan. Lanjutan menambahkan saran kata berikutnya.
+1.0.1 · 28/12/2026 · Dialog catatan dan pintasan kini mengikuti gaya TKey.
+1.0.1 · 28/12/2026 · Pintasan plxt kini mengganti kata dengan Perplexity, bukan menambahkannya.
+1.0.1 · 28/12/2026 · Menambahkan 180 frasa perjalanan, hotel, dan kuliner untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 97 frasa layanan kesehatan, farmasi, dan kesehatan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 87 frasa energi, lingkungan, dan perubahan iklim untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 187 frasa TI, telekomunikasi, dan digitalisasi untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 158 frasa keuangan, perbankan, dan investasi untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 143 frasa pendidikan, pelatihan, dan ketenagakerjaan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 159 frasa pertanian, pembangunan pedesaan, dan perikanan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 269 frasa kedokteran, layanan kesehatan, dan kesehatan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 149 frasa transportasi, angkutan barang, dan logistik untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 156 frasa energi, listrik, dan bahan bakar untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 196 frasa lingkungan, iklim, dan ekologi untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 211 frasa sains, teknologi, dan rekayasa untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 158 frasa hukum, administrasi, dan prosedur untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 211 frasa ekonomi, keuangan, dan pasar saham untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 324 frasa pendidikan, sekolah, dan belajar untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 351 frasa kesehatan, medis, dan penyakit untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 448 frasa makanan, perjalanan, dan belanja untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 395 frasa olahraga, hiburan, dan permainan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 318 frasa sains, teknologi, dan AI untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 1.146 frasa campuran Vietnam-Inggris untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 472 frasa keluarga, pengasuhan anak, dan kecantikan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 336 frasa budaya, sejarah, agama, ekonomi, dan masyarakat untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 413 frasa administrasi, politik, diplomasi, dan militer untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 383 frasa ilmu alam untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 827 frasa pertanian, perikanan, lingkungan, dan energi untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 589 frasa olahraga untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 739 frasa konstruksi, arsitektur, dan interior untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 832 frasa perjalanan, hotel, restoran, dan kuliner untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 794 frasa pendidikan dan pelatihan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 876 frasa administrasi dan pelayanan publik untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 1.036 frasa perkantoran dan SDM untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 1.300 frasa kehidupan sehari-hari dan pesan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 916 frasa pemasaran dan komunikasi untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 1.106 frasa teknologi informasi untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 1.904 frasa hukum dan legal untuk saran.
+1.0.1 · 28/12/2026 · Petunjuk emoji kini menemukan nama emoji yang persis (misalnya "gấu"), ditambah 1.708 frasa keuangan dan ekonomi.
+1.0.1 · 28/12/2026 · Menambahkan 1.502 frasa medis dan kesehatan untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 2.028 frasa teknik rekayasa dan TI untuk saran.
+1.0.1 · 28/12/2026 · Menambahkan 2.296 frasa bawaan umum lagi untuk saran.
+1.0.1 · 28/12/2026 · Saran frasa kini memprioritaskan frasamu sendiri, lalu idiom bawaan, lalu kata kamus; saran panjang memakai slot emoji saat kosong.
+1.0.1 · 28/12/2026 · Memprioritaskan saran frasa pilihan, mengizinkan bahasa Vietnam di kolom alamat web, dan menyorot tombol yang ditekan.
+1.0.1 · 28/12/2026 · Saran menghormati tanda yang kamu ketik: "chân" tidak lagi menyarankan "chăng".
+1.0.1 · 28/12/2026 · Huruf kapital otomatis, titik dengan spasi ganda, bahasa Inggris untuk kolom web dan email, suara ketukan tombol.
+1.0.1 · 28/12/2026 · Opsi baru Penempatan nada: gaya baru (hoà, thuý) atau gaya lama (hòa, thúy), seperti di Vikey
+1.0.1 · 28/12/2026 · Opsi baru Pulihkan tombol jika salah; Pemeriksa ejaan diganti nama
+1.0.1 · Saran kini melengkapi kata yang kamu ketik lebih dulu (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Memperbaiki sel saran yang tidak menampilkan kata pendek
+1.0.1 · Kamus bertambah menjadi sekitar 8.700 suku kata dan lebih dari 54.000 kata majemuk umum untuk saran (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Saran lebih cepat: kamus dimuat di latar belakang dan frasa pilihan tangan diprioritaskan
+1.0.1 · Baris gaya ketik memberi tahu mengapa saran mati di sebuah kolom
+1.0.1 · Gaya ketik Microsoft kini punya ă â ê ô đ ư ơ: tombol 1–4, 0, [ dan ]; angka di awal kata tetap angka
+1.0.1 · Belajar mengetik bahasa Vietnam punya tab Microsoft
+1.0.1 · Ruang uji coba Tutup tanda otomatis: 10 baris, skor dari 100, kecepatan mengetik
+1.0.1 · Tutup tanda otomatis (beta): ie, ye, dan uou menutup sendiri menjadi iê, yê, dan ươu
+1.0.1 · Pustaka idiom dan frasa bertambah menjadi lebih dari 600 entri
+1.0.1 · Tambah, ubah, dan hapus emoji dan idiom milikmu, serta lihat atau hapus kata yang dipelajari
+1.0.1 · Cadangan dan pemulihan kini mencakup kata yang dipelajari, emoji sendiri, dan idiom sendiri
+1.0.1 · Menghormati mode penyamaran, saran di kolom web, dan ukuran kisi emoji
+1.0.1 · Baris gaya ketik di papan ketik dan pilihan tentang apa yang terjadi saat kamu memilih gaya
+1.0.1 · Saran idiom saat masih mengetik kata, seperti có chí → chí thì nên
+1.0.1 · Kotak uji papan ketik dan pelajaran Telex dan VNI
+1.0.1 · Antarmuka dalam 15 bahasa

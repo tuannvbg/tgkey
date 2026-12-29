@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.
 1.0.1 · 28/12/2026 · Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.
 1.0.1 · 28/12/2026 · Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.
 1.0.1 · 28/12/2026 · Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).

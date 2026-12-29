@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
 1.0.1 · 28/12/2026 · Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.
 1.0.1 · 28/12/2026 · Lekce psaní už v cvičném poli nezačínají velkým písmenem.
 1.0.1 · 28/12/2026 · Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).

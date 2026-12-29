@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tr_540996f97de4" formatted="false">Penampilan</string>
+    <string name="tr_33f0741f9e26" formatted="false">Perihal</string>
+    <string name="tr_5c9676b4db6a" formatted="false">‹  Kembali</string>
+    <string name="tr_68df5c34fdfa" formatted="false">Pintasan dan nota</string>
+    <string name="tr_996d386c5f56" formatted="false">TGKey ialah papan kekunci lalai anda</string>
+    <string name="tr_38ee5c3e9aa7" formatted="false">Cuba menaip dalam mana-mana medan teks.</string>
+    <string name="tr_38fb823aa848" formatted="false">TGKey telah diaktifkan</string>
+    <string name="tr_807fdf73099c" formatted="false">Pilih TGKey sebagai papan kekunci lalai untuk menggunakannya.</string>
+    <string name="tr_ac0cec04b586" formatted="false">TGKey belum diaktifkan</string>
+    <string name="tr_67772c75ed08" formatted="false">Aktifkan TGKey dalam tetapan sistem untuk mula menaip.</string>
+    <string name="tr_981e6c9c225b" formatted="false">Aktifkan TGKey dalam tetapan sistem</string>
+    <string name="tr_bcd05df5396d" formatted="false">Buka senarai papan kekunci telefon</string>
+    <string name="tr_ca01a38deabe" formatted="false">Pilih TGKey sebagai papan kekunci lalai</string>
+    <string name="tr_ed878664e999" formatted="false">Buka pemilih papan kekunci</string>
+    <string name="tr_1854205f6078" formatted="false">Cuba papan kekunci</string>
+    <string name="tr_84fc29f507e0" formatted="false">Ketik di sini, pilih TGKey dengan butang tukar papan kekunci, kemudian taip</string>
+    <string name="tr_3285c728559f" formatted="false">Telex standard: tanda nada ditaip selepas huruf, seperti dalam UniKey.</string>
+    <string name="tr_68edda536164" formatted="false">Telex Smart: taip tanda nada sebelum atau selepas tanda huruf; toisw dan toiws kedua-duanya menjadi tới.</string>
+    <string name="tr_c0d69412d514" formatted="false">VNI: tanda ditaip dengan kekunci nombor; 1–5 ialah tanda nada, 6–8 ialah tanda huruf.</string>
+    <string name="tr_dbac00413b10" formatted="false">Microsoft: susun atur bahasa Vietnam Windows; 1 ă, 2 â, 3 ê, 4 ô, dan 5–9 ialah tanda nada.</string>
+    <string name="tr_7c674527e605" formatted="false">Berlatih Telex atau VNI dengan 19 baris pendek</string>
+    <string name="tr_edbcd1b4e65e" formatted="false">Kekalkan perkataan Inggeris biasa seperti yang ditaip</string>
+    <string name="tr_addbb025003d" formatted="false">Kedudukan nada</string>
+    <string name="tr_9700c7dfd2d6" formatted="false">Tempat tanda nada diletakkan pada oa, oe, uy: gaya baharu (hoà, thuý) atau gaya lama (hòa, thúy).</string>
+    <string name="tr_5b8f388e4265" formatted="false">hoà, thuý</string>
+    <string name="tr_0f2bdb0b0177" formatted="false">hòa, thúy</string>
+    <string name="tr_05f31756d786" formatted="false">hoà, thuý (gaya baharu)</string>
+    <string name="tr_84ac95e3a4e6" formatted="false">hòa, thúy (gaya lama)</string>
+    <string name="tr_952d2a7b78d0" formatted="false">Semakan ejaan</string>
+    <string name="tr_dc9a91d4bd7b" formatted="false">Tambah tanda hanya apabila perkataan mengikut peraturan ejaan bahasa Vietnam.</string>
+    <string name="tr_5faa5f547e8f" formatted="false">Pulihkan kekunci apabila salah</string>
+    <string name="tr_f805099c600e" formatted="false">Apabila perkataan yang siap bukan bahasa Vietnam yang sah, kekunci yang tepat anda tekan dikembalikan. Memerlukan Semakan ejaan.</string>
+    <string name="tr_ff4615d2c5b9" formatted="false">Getaran ringan pada setiap tekanan kekunci</string>
+    <string name="tr_6e3de4c1d068" formatted="false">Paparan baris gaya menaip</string>
+    <string name="tr_3bcd14e713c9" formatted="false">Lalai: sentiasa kelihatan supaya anda tahu gaya menaip yang aktif. TGKey: dipaparkan beberapa saat apabila papan kekunci dibuka atau gaya berubah.</string>
+    <string name="tr_3e324d949b05" formatted="false">Lalai (sentiasa dipaparkan)</string>
+    <string name="tr_f43d6dcd60e8" formatted="false">TGKey (dipaparkan beberapa saat)</string>
+    <string name="tr_90c1c46dba1c" formatted="false">Cadangan emoji</string>
+    <string name="tr_37a6623e71cf" formatted="false">Tunjukkan emoji pada bar cadangan apabila anda menaip perkataan seperti mưa, ok, cảm ơn</string>
+    <string name="tr_43a66ee960ea" formatted="false">Cadangan frasa</string>
+    <string name="tr_69763f95e368" formatted="false">Cadangkan sambungan simpulan bahasa, peribahasa dan frasa biasa</string>
+    <string name="tr_e99ce704b2ba" formatted="false">Saiz grid emoji</string>
+    <string name="tr_eaa464a312ae" formatted="false">TGKey: emoji besar yang membesar mengikut ketinggian papan kekunci. Vikey: gaya asal, 3 baris dan 7 lajur.</string>
+    <string name="tr_82553307d675" formatted="false">TGKey (besar, pilih 3–6 baris)</string>
+    <string name="tr_870d1a9cef7f" formatted="false">Vikey (3 baris, 7 lajur)</string>
+    <string name="tr_53b4b0e3ad54" formatted="false">Gaya cadangan frasa</string>
+    <string name="tr_d6c5bfe05daa" formatted="false">TGKey: simpulan bahasa dan peribahasa (taip chó: chó cắn áo rách). TKey: kata majmuk dua perkataan (chó con, chó mèo). Laban Key: melengkapkan perkataan yang sedang anda taip (chóng, chóng mặt).</string>
+    <string name="tr_23d0007b219d" formatted="false">TGKey (lalai): simpulan bahasa dan peribahasa</string>
+    <string name="tr_0d843a443cc8" formatted="false">TKey: kata majmuk dua perkataan</string>
+    <string name="tr_2077d026f39d" formatted="false">Laban Key: melengkapkan perkataan yang sedang anda taip</string>
+    <string name="tr_a90bd425436f" formatted="false">Susun atur bar cadangan</string>
+    <string name="tr_b2d5248e18a6" formatted="false">TGKey: nota di kiri, tetapan di kanan. TKey: menambah pembahagi antara sel. Laban Key: butang menu di kiri, butang emoji di kanan (tahan untuk tetapan).</string>
+    <string name="tr_9edbf4091fb7" formatted="false">TGKey (lalai)</string>
+    <string name="tr_db93f06a2cda" formatted="false">TKey: dengan pembahagi</string>
+    <string name="tr_9a5dbcf6b4ca" formatted="false">Laban Key: menu dan emoji</string>
+    <string name="tr_8d9b556f9ad0" formatted="false">Konteks cadangan</string>
+    <string name="tr_ad5e362bf825" formatted="false">Standard: menyimpan perkataan yang anda taip sebelum ini supaya frasa dicadangkan dengan betul, malah dalam medan sembang. Lanjutan: turut mencadangkan perkataan seterusnya daripada pasangan perkataan.</string>
+    <string name="tr_c7166341c30e" formatted="false">Lanjutan</string>
+    <string name="tr_befebe121d2d" formatted="false">Standard</string>
+    <string name="tr_492f861d828c" formatted="false">Standard (kekalkan konteks)</string>
+    <string name="tr_58ae4d16b4b8" formatted="false">Lanjutan (cadangkan perkataan seterusnya daripada pasangan perkataan)</string>
+    <string name="tr_8e197babbdcb" formatted="false">Pelajari perkataan yang kerap ditaip</string>
+    <string name="tr_b31576f63113" formatted="false">Cadangan mengutamakan perkataan dan frasa yang paling kerap anda gunakan. Hanya perkataan disimpan, pada peranti ini; medan kata laluan, web dan e-mel dilangkau.</string>
+    <string name="tr_0d9cd7febf05" formatted="false">Hormati mod menyamar</string>
+    <string name="tr_d97e071558d9" formatted="false">Apabila aplikasi meminta papan kekunci tidak belajar (contohnya tab menyamar pelayar), TGKey berhenti mempelajari perkataan yang anda taip di situ. Mati secara lalai: TGKey belajar di mana-mana kecuali medan kata laluan.</string>
+    <string name="tr_de5a3da3ee5c" formatted="false">Cadangan dalam medan web dan pelayar</string>
+    <string name="tr_aa5a7637911a" formatted="false">Hidup: cadangkan, betulkan dan pelajari perkataan walaupun dalam medan yang diminta halaman web supaya tiada cadangan (seperti Gemini atau kotak carian). Medan kata laluan, alamat web dan e-mel masih dilangkau.</string>
+    <string name="tr_ac8c400791d7" formatted="false">Padam perkataan yang dipelajari</string>
+    <string name="tr_4ed187a8456c" formatted="false">Padam</string>
+    <string name="tr_994d8afca2c6" formatted="false">Lihat dan padam perkataan satu demi satu</string>
+    <string name="tr_2cdee8ecba5f" formatted="false">Buka</string>
+    <string name="tr_52cfa6251d08" formatted="false">Emoji tersuai untuk perkataan</string>
+    <string name="tr_67d473bffc9b" formatted="false">Pilih emoji anda sendiri untuk satu perkataan atau frasa dua perkataan</string>
+    <string name="tr_e8b811cfd006" formatted="false">Simpulan bahasa dan frasa tersuai</string>
+    <string name="tr_af8d96d6d26e" formatted="false">Tambah, edit atau padam frasa supaya bar cadangan boleh meneka sambungannya</string>
+    <string name="tr_87ec4546e2b7" formatted="false">Baris nombor</string>
+    <string name="tr_96f0453dfb1d" formatted="false">Tunjukkan baris 1–0 di atas huruf</string>
+    <string name="tr_287e5bd92cd7" formatted="false">Baris kekunci pembangun</string>
+    <string name="tr_b8e6615f2536" formatted="false">Esc, Tab, Ctrl, anak panah, / - | (berguna dalam Termux)</string>
+    <string name="tr_bb9e25085aa0" formatted="false">Susun atur</string>
+    <string name="tr_cce7dada4351" formatted="false">Saiz kekunci: {0}%</string>
+    <string name="tr_0e94b862f826" formatted="false">Mod satu tangan</string>
+    <string name="tr_258f00b252b2" formatted="false">Mati</string>
+    <string name="tr_c8b3d56a1df9" formatted="false">Kiri</string>
+    <string name="tr_5fe4c314f84e" formatted="false">Kanan</string>
+    <string name="tr_d5f71ca601fd" formatted="false">Saiz kekunci dan mod satu tangan berkuat kuasa pada kali seterusnya papan kekunci dibuka. Dalam mod satu tangan, butang ↔ di sebelah papan kekunci mengembalikan lebar penuh; hidupkannya semula di sini.</string>
+    <string name="tr_6b071d3aa53f" formatted="false">Berkuat kuasa pada kali seterusnya papan kekunci dibuka. Beberapa palet warna diadaptasi daripada VietTelex (MIT).</string>
+    <string name="tr_a4e132c5d1f1" formatted="false">Senarai pintasan</string>
+    <string name="tr_3ad46538a4ee" formatted="false">{0} item</string>
+    <string name="tr_3a51fc152d71" formatted="false">vn=Việt Nam</string>
+    <string name="tr_e0c3cf407f7c" formatted="false">Senarai nota</string>
+    <string name="tr_ee77551e0668" formatted="false">{0} nota</string>
+    <string name="tr_9c8c6d475e7c" formatted="false">Ketik butang nota di sebelah kiri bar cadangan untuk membuka nota dan papan keratan semasa menaip.</string>
+    <string name="tr_f788ec39ea57" formatted="false">Aplikasi yang TGKey dimatikan</string>
+    <string name="tr_044ae8b6ba1b" formatted="false">Pilih aplikasi</string>
+    <string name="tr_d9d47aaf7f64" formatted="false">{0} aplikasi</string>
+    <string name="tr_3e3bf3db3d34" formatted="false">Dalam aplikasi ini TGKey menaip tepat kekunci yang anda tekan: tiada Telex, tiada cadangan. Sesuai untuk Termux dan permainan.</string>
+    <string name="tr_318152bd60a3" formatted="false">Bahasa mengikut aplikasi</string>
+    <string name="tr_2c75606b435c" formatted="false">Setiap aplikasi boleh dibuka sendiri dalam bahasa Vietnam atau Inggeris. Apabila anda meninggalkan aplikasi, TGKey kembali ke bahasa yang anda gunakan.</string>
+    <string name="tr_ff61af5dd157" formatted="false">Sandaran</string>
+    <string name="tr_4da20206ca71" formatted="false">Eksport dan import nota</string>
+    <string name="tr_1d1ab7b38274" formatted="false">Nota dan nota yang disematkan.</string>
+    <string name="tr_fd5dbb53d432" formatted="false">Eksport dan import pintasan</string>
+    <string name="tr_41dca917cf90" formatted="false">Pintasan, senarai aplikasi yang TGKey dimatikan dan bahasa mengikut aplikasi. Sekurang-kurangnya satu item mesti kekal dihidupkan.</string>
+    <string name="tr_2e5f3e96d181" formatted="false">Eksport dan import perkataan yang dipelajari</string>
+    <string name="tr_cdd08ece2df3" formatted="false">Perkataan yang kerap anda taip, serta emoji tersuai untuk perkataan (kunci \"emoji\") dan simpulan bahasa tersuai (kunci \"idioms\"); import digabungkan tanpa pendua.</string>
+    <string name="tr_6344f903b4fa" formatted="false">Digabungkan dengan data sedia ada; pendua dilangkau</string>
+    <string name="tr_161b29a06cba" formatted="false">Eksport untuk menyimpan data anda apabila menyahpasang atau memasang semula TGKey. Import hanya mengambil item yang dihidupkan, menggabungkannya dan melangkau pendua.</string>
+    <string name="tr_3a9fe3fab317" formatted="false">nota</string>
+    <string name="tr_baeaf6615944" formatted="false">pintasan</string>
+    <string name="tr_feb29a8d8ded" formatted="false">perkataan yang dipelajari</string>
+    <string name="tr_ef5bd9069cea" formatted="false">Sekurang-kurangnya satu item mesti kekal dihidupkan.</string>
+    <string name="tr_ad35b2da797e" formatted="false">Vietnam</string>
+    <string name="tr_8f1ead032c35" formatted="false">Inggeris</string>
+    <string name="tr_a57a8ecd0ae9" formatted="false">Lalai</string>
+    <string name="tr_69892ca30a58" formatted="false">Pilih bahasa menaip untuk setiap aplikasi. Setiap kali anda membuka aplikasi, TGKey bertukar ke bahasa itu. \"Lalai\" mengekalkan bahasa yang sedang anda gunakan.</string>
+    <string name="tr_31072f10aee3" formatted="false">Dalam aplikasi yang anda hidupkan, papan kekunci menaip tepat kekunci yang anda tekan: tiada Telex, tiada cadangan, tiada pembetulan. Sesuai untuk Termux atau permainan.</string>
+    <string name="tr_15e6c87a83de" formatted="false">Cari aplikasi</string>
+    <string name="tr_1d29929b6afc" formatted="false">Fail sandaran dieksport.</string>
+    <string name="tr_be9354b76a07" formatted="false">Tidak dapat menulis fail.</string>
+    <string name="tr_69716ad7aab4" formatted="false">Fail tidak dalam format yang betul.</string>
+    <string name="tr_4114392728f7" formatted="false">Diimport {0} nota, {1} pintasan, {2} aplikasi, {3} perkataan, {4} emoji dan {5} frasa baharu.</string>
+    <string name="tr_6289f98c21d6" formatted="false">Lalai sistem</string>
+    <string name="tr_9026a724b04f" formatted="false">Edit</string>
+    <string name="tr_48fef36040e0" formatted="false">Perkataan atau frasa dua perkataan</string>
+    <string name="tr_b1e63c6c8054" formatted="false">Cari emoji mengikut nama (cth. bão, mèo)</string>
+    <string name="tr_1777621abffb" formatted="false">Tiada emoji dipilih</string>
+    <string name="tr_d4e25da365e7" formatted="false">Cari dalam senarai</string>
+    <string name="tr_976e5d2f671b" formatted="false">Tidak ditemui</string>
+    <string name="tr_ce5fa64fea2c" formatted="false">Dipadam</string>
+    <string name="tr_655374ef1c3e" formatted="false">Disimpan</string>
+    <string name="tr_5ece87433bb7" formatted="false">Frasa baharu, 2 hingga 12 perkataan</string>
+    <string name="tr_529bc966e3f0" formatted="false">Taip keseluruhan frasa, contohnya: mưa dầm thấm lâu</string>
+    <string name="tr_d9cb420e0120" formatted="false">Tambah</string>
+    <string name="tr_66037bda2668" formatted="false">anda</string>
+    <string name="tr_402d5edffcce" formatted="false">Frasa memerlukan 2 hingga 12 perkataan</string>
+    <string name="tr_4ad088d6a8fe" formatted="false">Frasa sudah wujud</string>
+    <string name="tr_dd85c7d4968b" formatted="false">Padam semua perkataan dan pasangan perkataan yang dipelajari pada peranti ini?</string>
+    <string name="tr_fe0b19f631af" formatted="false">Taip nota…</string>
+    <string name="tr_94db65304f39" formatted="false">Nota belum disimpan. Keluar tanpa menyimpan?</string>
+    <string name="tr_8df314f50401" formatted="false">Keluar</string>
+    <string name="tr_55a74504201e" formatted="false">Kekal</string>
+    <string name="tr_56391bf7d5bc" formatted="false">Tampal</string>
+    <string name="tr_25bf8c8d219c" formatted="false">PADAM</string>
+    <string name="tr_56c94d5574c4" formatted="false">Nota dipadam.</string>
+    <string name="tr_16cb10f34fc1" formatted="false">BATAL</string>
+    <string name="tr_a0fc7e9d4224" formatted="false">SIMPAN</string>
+    <string name="tr_96d759d32919" formatted="false">Nota disimpan.</string>
+    <string name="tr_8c6365d0b2de" formatted="false">Singkatan (a–z, 0–9)</string>
+    <string name="tr_6e9d92997142" formatted="false">Teks ganti</string>
+    <string name="tr_69aabd1da71e" formatted="false">Pintasan belum disimpan. Keluar tanpa menyimpan?</string>
+    <string name="tr_a10840abe5ea" formatted="false">Pintasan dipadam.</string>
+    <string name="tr_c8cc9637515b" formatted="false">Masukkan singkatan dan teksnya.</string>
+    <string name="tr_a6788f2db5af" formatted="false">Pintasan disimpan.</string>
+    <string name="tr_02cb4a3d1a62" formatted="false">Item dipadam.</string>
+    <string name="tr_acf62e8103a1" formatted="false">{0} item dipadam (item yang disematkan dikekalkan).</string>
+    <string name="tr_6faf43e97376" formatted="false">NOTA</string>
+    <string name="tr_b462743ad6db" formatted="false">PAPAN KERATAN</string>
+    <string name="tr_948e1ca14905" formatted="false">PINTASAN</string>
+    <string name="tr_983f35179be3" formatted="false">Tiada apa-apa ditemui.</string>
+    <string name="tr_6b0f5c408ecb" formatted="false">Belum ada apa-apa di sini.</string>
+    <string name="tr_3cd11b1054a3" formatted="false">Cari: {0}  ✕</string>
+    <string name="tr_f9126c1ec850" formatted="false">★ untuk menyemat · tekan lama untuk memadam</string>
+    <string name="tr_2524bba6b77f" formatted="false">Terbaharu</string>
+    <string name="tr_e710d3a7ebde" formatted="false">KETIK SEKALI LAGI UNTUK MEMADAM</string>
+    <string name="tr_4d386b94a01d" formatted="false">PADAM SEMUA</string>
+    <string name="tr_b8d7a69b02ae" formatted="false">Padam item ini?</string>
+    <string name="tr_9daba04f6694" formatted="false">Batal</string>
+    <string name="tr_7aa12994f2e4" formatted="false">Padam sekarang</string>
+    <string name="tr_bb387ee0e8d3" formatted="false">Simpan sebagai nota</string>
+    <string name="tr_cd56d21c571f" formatted="false">Disimpan ke nota.</string>
+    <string name="tr_73e699130fe3" formatted="false">Padam</string>
+    <string name="tr_837e2b872a0f" formatted="false">Singkatan (a–z, 0–9)…</string>
+    <string name="tr_03279a74f2f4" formatted="false">Teks ganti untuk “{0}”…</string>
+    <string name="tr_fcfab47b0ee2" formatted="false">Cari…</string>
+    <string name="tr_d96780d9c474" formatted="false">Nota dikemas kini.</string>
+    <string name="tr_0b5a5ad83eb3" formatted="false">Nota disimpan. Teruskan menaip atau ketik ✕ untuk kembali.</string>
+    <string name="tr_4210a46a157f" formatted="false">Masukkan singkatan dahulu.</string>
+    <string name="tr_8cdb9243d5d2" formatted="false">Masukkan teks ganti.</string>
+    <string name="tr_59780e045877" formatted="false">Pintasan dikemas kini.</string>
+    <string name="tr_182c1f0a5f3b" formatted="false">Pintasan “{0}” disimpan. Teruskan menaip atau ketik ✕ untuk kembali.</string>
+    <string name="tr_572107083c42" formatted="false">aplikasi yang TGKey dimatikan</string>
+    <string name="tr_96227508b2ae" formatted="false">medan kata laluan, web atau e-mel</string>
+    <string name="tr_3db493740cd4" formatted="false">medan yang meminta tiada cadangan</string>
+    <string name="tr_8fe0455d7159" formatted="false">{0} · tiada cadangan: {1}</string>
+    <string name="tr_ab8ffba3e216" formatted="false">Inggeris, ketik untuk bertukar ke bahasa Vietnam</string>
+    <string name="tr_05db6aef9d4a" formatted="false">Vietnam, ketik untuk bertukar ke bahasa Inggeris</string>
+    <string name="tr_4a4c0ee620f0" formatted="false">Cari emoji (Inggeris/Vietnam)…</string>
+    <string name="tr_e6c842d98f94" formatted="false">Belum ada data emoji</string>
+    <string name="tr_11234691c95b" formatted="false">Baris emoji</string>
+    <string name="tr_e7506036874f" formatted="false">{0} baris emoji</string>
+    <string name="tr_54aacd6acd49" formatted="false">Belum ada emoji terkini</string>
+    <string name="tr_54370fa58313" formatted="false">Memuatkan emoji…</string>
+    <string name="tr_e6cff64dfe60" formatted="false">Gelap OLED</string>
+    <string name="tr_ea8827efb5dc" formatted="false">Kontras tinggi</string>
+    <string name="tr_1d62563822a1" formatted="false">Gaya iPhone</string>
+    <string name="tr_0e61c29eacf0" formatted="false">Kelabu neutral</string>
+    <string name="tr_eb6e7edcee90" formatted="false">Biru langit</string>
+    <string name="tr_f7c66923af09" formatted="false">Pudina</string>
+    <string name="tr_51c424f0b950" formatted="false">Lavender</string>
+    <string name="tr_5ed48951e8ca" formatted="false">Hijau</string>
+    <string name="tr_0de304c99209" formatted="false">Pic</string>
+    <string name="tr_f605c2710718" formatted="false">Merah jambu</string>
+    <string name="tr_c08c6434556d" formatted="false">Laut</string>
+    <string name="tr_a116607ea892" formatted="false">Bunga aprikot emas Tet</string>
+    <string name="tr_738c7d9f6bf1" formatted="false">Krismas bersalji</string>
+    <string name="tr_d6e4228cbc13" formatted="false">Krismas</string>
+    <string name="tr_aeb318dd9095" formatted="false">Tet</string>
+    <string name="tr_71a4d3cda8c4" formatted="false">Angkasa</string>
+    <string name="tr_328cec4fa30a" formatted="false">Emoji tersuai ({0})</string>
+    <string name="tr_2805944c4f63" formatted="false">Dipilih: {0}</string>
+    <string name="tr_c06528fa79d6" formatted="false">Simpulan bahasa dan frasa ({0})</string>
+    <string name="tr_88c6a3e6ab08" formatted="false">Perkataan yang dipelajari ({0})</string>
+    <string name="tr_7bf2fa265cc0" formatted="false">Eksport {0} ke fail</string>
+    <string name="tr_c07743feb928" formatted="false">Import {0} daripada fail</string>
+    <string name="tr_07363a215dba" formatted="false">Selesai</string>
+    <string name="tr_1a691070b36b" formatted="false">Tetapan</string>
+    <string name="tr_65aa88c071f6" formatted="false">Alat</string>
+    <string name="tr_c4be013ba379" formatted="false">Ciri</string>
+    <string name="tr_2eaf13f9c939" formatted="false">Perubahan terkini</string>
+    <string name="tr_1327514c96be" formatted="false">Semua perubahan</string>
+</resources>

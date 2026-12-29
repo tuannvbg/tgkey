@@ -1,6 +1,6 @@
 # TGKey
 
-[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · **🇱🇦 ລາວ** · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇹🇼 繁體中文](README.zh-TW.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · **🇱🇦 ລາວ** · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md) · [🇪🇸 Español](README.es.md) · [🇮🇩 Bahasa Indonesia](README.id.md) · [🇧🇷 Português](README.pt.md) · [🇵🇱 Polski](README.pl.md) · [🇲🇾 Bahasa Melayu](README.ms.md) · [🇹🇭 ไทย](README.th.md)
 
 > ໃນ Windows ທຸງອາດສະແດງເປັນຕົວອັກສອນ (VN, GB). ແກ້ໄຂດ້ວຍ [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
@@ -24,15 +24,15 @@
 - **🗣️ ພາສາຕາມແອັບ** — ແຕ່ລະແອັບສາມາດເປີດເປັນພາສາຫວຽດນາມ ຫຼື ອັງກິດ. ເມື່ອອອກຈາກແອັບ TGKey ຈະກັບໄປໃຊ້ພາສາທີ່ທ່ານໃຊ້ຢູ່.
 - **🎓 ຮຽນພິມ** — ຝຶກ Telex, VNI ຫຼື Microsoft ດ້ວຍແຖວສັ້ນ 19 ແຖວ ແລ້ວລອງການປິດເຄື່ອງໝາຍອັດຕະໂນມັດໃນຫ້ອງທົດລອງ: 10 ແຖວ ຄະແນນເຕັມ 100 ແລະ ຄວາມໄວການພິມ.
 - **💾 ສົ່ງອອກ ແລະນຳເຂົ້າ** — ສຳຮອງບັນທຶກ, ທາງລັດ, ຄຳທີ່ຮຽນຮູ້, ອີໂມຈິແລະປະໂຫຍກຂອງເຈົ້າໄປເປັນໄຟລ໌ JSON; ການນຳເຂົ້າຈະລວມແລະຂ້າມລາຍການຊ້ຳ.
-- **🌐 15 ພາສາໜ້າຈໍ** — ການຕັ້ງຄ່າ, ແຜງແປ້ນພິມ ແລະບັນທຶກເວີຊັນ ຕາມພາສາທີ່ເຈົ້າເລືອກສຳລັບ TGKey.
+- **🌐 22 ພາສາໜ້າຈໍ** — ການຕັ້ງຄ່າ, ແຜງແປ້ນພິມ ແລະບັນທຶກເວີຊັນ ຕາມພາສາທີ່ເຈົ້າເລືອກສຳລັບ TGKey.
 
 ## 🆕 ສິ່ງໃໝ່ໃນ 1.0.1
 
+- ເພີ່ມ 7 ພາສາໜ້າຈໍ (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): ລວມທັງໝົດ 22 ພາສາ.
 - ບໍລິບົດຄຳແນະນຳດຽວນີ້ຕັ້ງເປັນ “ຂັ້ນສູງ” ໂດຍຄ່າເລີ່ມຕົ້ນ: ຄຳຖັດໄປຈະຖືກແນະນຳຫຼັງຈາກເວັ້ນວັກ.
 - ບົດຮຽນພິມຈະບໍ່ປ່ຽນຕົວອັກສອນທຳອິດເປັນຕົວໃຫຍ່ໃນຊ່ອງຝຶກອີກຕໍ່ໄປ.
 - ຄຳແນະນຳວະລີຮອງຮັບທັງສອງແບບເຄື່ອງໝາຍວັນນະຍຸດ (khoẻ ແລະ khỏe ແມ່ນຄຳດຽວກັນ).
 - ເພີ່ມເສັ້ນແບ່ງ ແລະ ໄລຍະຫ່າງດ້ານຂ້າງລະຫວ່າງຊ່ອງຄຳແນະນຳໃນທຸກທີມ.
-- ເພີ່ມບໍລິບົດຄຳແນະນຳ: ມາດຕະຖານເກັບຄຳທີ່ພິມໃນຊ່ອງສົນທະນາ. ຂັ້ນສູງເພີ່ມຄຳແນະນຳຄຳຖັດໄປ.
 
 ## 📸 ພາບໜ້າຈໍ
 
@@ -44,9 +44,9 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="ໂໝດມືດຽວ: ຂວາ"><br><sub>ໂໝດມືດຽວ: ຂວາ</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ"><br><sub>ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ</sub></td></tr>
 </table>
 
-## 🌐 15 ພາສາໜ້າຈໍ
+## 🌐 22 ພາສາໜ້າຈໍ
 
-🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇹🇼 繁體中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская · 🇪🇸 Español · 🇮🇩 Bahasa Indonesia · 🇧🇷 Português · 🇵🇱 Polski · 🇲🇾 Bahasa Melayu · 🇹🇭 ไทย
 
 ## 📥 ດາວໂຫຼດ ແລະຕິດຕັ້ງ
 
