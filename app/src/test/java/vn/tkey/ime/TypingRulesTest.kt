@@ -10,13 +10,15 @@ class TypingRulesTest {
     fun capitalizesAtStartAndAfterSentenceEnd() {
         assertTrue(TypingRules.capitalize(true, true, 'h', null))
         assertTrue(TypingRules.capitalize(true, true, 'h', "Xong. "))
-        assertTrue(TypingRules.capitalize(true, true, 'h', "Sao?"))
+        assertTrue(TypingRules.capitalize(true, true, 'h', "Sao? "))
         assertTrue(TypingRules.capitalize(true, true, 'h', "Dòng một\n"))
     }
 
     @Test
     fun keepsLowercaseInsideSentence() {
         assertFalse(TypingRules.capitalize(true, true, 'h', "toi "))
+        assertFalse(TypingRules.capitalize(true, true, 'h', "index."))
+        assertFalse(TypingRules.capitalize(true, true, 'h', "x?"))
         assertFalse(TypingRules.capitalize(true, false, 'h', "Xong. "))
         assertFalse(TypingRules.capitalize(false, true, 'h', "Xong. "))
     }

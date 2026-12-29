@@ -9,9 +9,10 @@ object TypingRules {
 
     /** True when the next letter should start a new sentence. */
     fun startsSentence(before: String?): Boolean {
-        val text = before.orEmpty().trimEnd()
+        val text = before.orEmpty()
         if (text.isEmpty()) return true
-        return text.last() in ".!?\u2026\n"
+        if (text.last() == '\n') return true
+        return text.last().isWhitespace() && text.trimEnd().lastOrNull()?.let { it in ".!?\u2026\n" } == true
     }
 
     /** True when this letter must be typed in upper case. */
