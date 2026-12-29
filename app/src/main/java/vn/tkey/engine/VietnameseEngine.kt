@@ -267,7 +267,8 @@ class VietnameseEngine(
             pendingIndex = before.pendingIndex
             append(key.lowercaseChar(), key.isUpperCase())
             val waitingTone = spec.toneKeys[key.lowercaseChar()]
-            if (freeMarks && waitingTone != null) {
+            // A tone key typed before any vowel (fo, for, form) is a plain letter, not a mark to keep for later.
+            if (freeMarks && waitingTone != null && bases.dropLast(1).any { it in "aeiouy\u01B0" }) {
                 pendingTone = waitingTone
                 pendingChar = key.lowercaseChar()
                 pendingUpper = key.isUpperCase()
