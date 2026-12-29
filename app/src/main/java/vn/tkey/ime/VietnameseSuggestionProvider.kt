@@ -88,6 +88,7 @@ class VietnameseSuggestionProvider(context: Context) {
             added++
         }
         edit.apply()
+        weightsCache = null
         if (added > 0) learnedCache = null
         return added
     }
@@ -104,11 +105,13 @@ class VietnameseSuggestionProvider(context: Context) {
             }
         }
         edit.apply()
+        weightsCache = null
         learnedCache = null
     }
 
     fun forgetAll() {
         prefs.edit().clear().apply()
+        weightsCache = null
         learnedCache = null
     }
 
@@ -125,10 +128,7 @@ class VietnameseSuggestionProvider(context: Context) {
         val key = normalize(prefix)
         if (key.isEmpty()) return emptyList()
         val exact = prefix.lowercase()
-        val weights = HashMap<String, Int>()
-        for ((name, value) in prefs.all) {
-            if (name.startsWith("word:") && value is Int) weights[name.removePrefix("word:")] = value
-        }
+        val weights = weights()
         class Cand(val text: String, val folded: String, val rank: Int)
         val seen = HashSet<String>()
         val found = ArrayList<Cand>()
@@ -266,6 +266,7 @@ class VietnameseSuggestionProvider(context: Context) {
         val folded = normalize(word)
         if (count == 0) edit.putString("seen:$folded", word.trim().lowercase())
         edit.apply()
+        weightsCache = null
         if (count == 1) learnedCache = null
     }
 
@@ -276,6 +277,19 @@ class VietnameseSuggestionProvider(context: Context) {
     }
 
     private fun weight(word: String): Int = prefs.getInt("word:" + normalize(word), 0)
+
+    /** Trong so cac tu da hoc, giu san trong bo nho: doc lai toan bo cai dat moi phim rat cham. */
+    @Volatile private var weightsCache: Map<String, Int>? = null
+
+    private fun weights(): Map<String, Int> {
+        weightsCache?.let { return it }
+        val map = HashMap<String, Int>()
+        for ((name, value) in prefs.all) {
+            if (name.startsWith("word:") && value is Int) map[name.removePrefix("word:")] = value
+        }
+        weightsCache = map
+        return map
+    }
 
     init {
         // Nap san va chuan hoa tu dien o luong nen de lan go dau tien khong bi khung.
