@@ -26,7 +26,10 @@
 - **💾 Xuất và nhập** — Sao lưu ghi chú, gõ tắt, từ đã học, emoji và thành ngữ của bạn ra file JSON; nhập sẽ gộp và bỏ mục trùng.
 - **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 
+- **✍️ Dấu tự do** — Gõ dấu sau khi đã gõ chữ: `thong` rồi `o` ra “thông”, `dang` rồi `d` ra “đang”, và xoá trọn chữ cái để gõ nhanh hơn.
+
 ## 🆕 Có gì mới ở 1.0.1
+- Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).
 
 - Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.
 - Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.

@@ -26,7 +26,10 @@
 - **💾 Export a import** — Zálohujte poznámky, zkratky, naučená slova, svá emoji a rčení do souboru JSON; import data sloučí a přeskočí duplicity.
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 
+- **✍️ Volné znaky** — Pište znaménka po písmenech: `thong` a pak `o` dá „thông“, `dang` a pak `d` dá „đang“, a celé písmeno lze smazat, abyste psali rychleji.
+
 ## 🆕 Co je nového v 1.0.1
+- Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).
 
 - Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
 - Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.

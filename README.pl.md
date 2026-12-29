@@ -26,7 +26,10 @@
 - **💾 Eksport i import** — Kopia zapasowa notatek, skrótów, zapamiętanych słów, twoich emoji i idiomów w pliku JSON; import łączy dane i pomija duplikaty.
 - **🌐 22 języki interfejsu** — Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey.
 
+- **✍️ Wolne znaki** — Wpisuj znaki po literach: `thong`, potem `o` daje „thông“, `dang`, potem `d` daje „đang“, a całą literę można usunąć, aby pisać szybciej.
+
 ## 🆕 Nowości w 1.0.1
+- Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
 
 - Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.
 - Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.
