@@ -1,0 +1,69 @@
+1.0.1 · 28/12/2026 · Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
+1.0.1 · 28/12/2026 · Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.
+1.0.1 · 28/12/2026 · Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).
+1.0.1 · 28/12/2026 · Trennlinien und seitlicher Abstand zwischen den Vorschlagsfeldern in jedem Design hinzugefügt.
+1.0.1 · 28/12/2026 · Vorschlagskontext hinzugefügt: „Standard“ behält die getippten Wörter in Chatfeldern. „Erweitert“ schlägt zusätzlich das nächste Wort vor.
+1.0.1 · 28/12/2026 · Die Dialoge für Notizen und Kürzel folgen jetzt dem TKey-Stil.
+1.0.1 · 28/12/2026 · Das Kürzel plxt ersetzt das Wort jetzt durch Perplexity, statt es anzuhängen.
+1.0.1 · 28/12/2026 · 180 Phrasen zu Reisen, Hotel und Gastronomie für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 97 Phrasen zu Gesundheitswesen, Apotheke und Gesundheitsdienste für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 87 Phrasen zu Energie, Umwelt und Klimawandel für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 187 Phrasen zu IT, Telekommunikation und Digitalisierung für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 158 Phrasen zu Finanzen, Bankwesen und Geldanlage für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 143 Phrasen zu Bildung, Ausbildung und Beschäftigung für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 159 Phrasen zu Landwirtschaft, ländliche Entwicklung und Fischerei für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 269 Phrasen zu Medizin, Gesundheitsversorgung und Gesundheit für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 149 Phrasen zu Verkehr, Fracht und Logistik für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 156 Phrasen zu Energie, Strom und Kraftstoffe für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 196 Phrasen zu Umwelt, Klima und Ökologie für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 211 Phrasen zu Wissenschaft, Technik und Ingenieurwesen für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 158 Phrasen zu Recht, Verwaltung und Verfahren für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 211 Phrasen zu Wirtschaft, Finanzen und Börse für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 324 Phrasen zu Bildung, Schule und Studium für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 351 Phrasen zu Gesundheit, Medizin und Krankheiten für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 448 Phrasen zu Essen, Reisen und Einkaufen für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 395 Phrasen zu Sport, Unterhaltung und Spiele für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 318 Phrasen zu Wissenschaft, Technologie und KI für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 1.146 gemischte vietnamesisch-englische Phrasen für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 472 Phrasen zu Familie, Erziehung und Schönheit für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 336 Phrasen zu Kultur, Geschichte, Religion, Wirtschaft und Gesellschaft für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 413 Phrasen zu Verwaltung, Politik, Diplomatie und Militär für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 383 Phrasen zu Naturwissenschaften für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 827 Phrasen zu Landwirtschaft, Fischerei, Umwelt und Energie für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 589 Phrasen zu Sport für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 739 Phrasen zu Bau, Architektur und Innenausbau für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 832 Phrasen zu Reisen, Hotel, Restaurant und Küche für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 794 Phrasen zu Bildung und Ausbildung für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 876 Phrasen zu Verwaltung und öffentlichen Dienst für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 1.036 Phrasen zu Büro und Personalwesen für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 1.300 Phrasen zu Alltag und Nachrichten für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 916 Phrasen zu Marketing und Kommunikation für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 1.106 Phrasen zu Informationstechnik für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 1.904 Phrasen zu Recht und Rechtswesen für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · Der Emoji-Hinweis findet jetzt exakte Emoji-Namen (zum Beispiel „gấu“), dazu 1.708 Phrasen zu Finanzen und Volkswirtschaft.
+1.0.1 · 28/12/2026 · 1.502 Phrasen zu Medizin und Gesundheit für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 2.028 Phrasen zu Technik, Ingenieurwesen und IT für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · 2.296 weitere gängige integrierte Phrasen für Vorschläge hinzugefügt.
+1.0.1 · 28/12/2026 · Phrasenvorschläge bevorzugen jetzt Ihre eigenen Phrasen, dann integrierte Redewendungen, dann Wörterbuchwörter; lange Vorschläge nutzen das Emoji-Feld, wenn es leer ist.
+1.0.1 · 28/12/2026 · Kuratierte Phrasenvorschläge haben Vorrang, Vietnamesisch ist in Webadressfeldern erlaubt, und gedrückte Tasten werden hervorgehoben.
+1.0.1 · 28/12/2026 · Vorschläge respektieren die getippten Zeichen: „chân“ schlägt nicht mehr „chăng“ vor.
+1.0.1 · 28/12/2026 · Automatische Großschreibung, Punkt per doppeltem Leerzeichen, Englisch für Web- und E-Mail-Felder, Tastenklick-Ton.
+1.0.1 · 28/12/2026 · Neue Option „Position des Tonzeichens“: neuer Stil (hoà, thuý) oder alter Stil (hòa, thúy), wie in Vikey
+1.0.1 · 28/12/2026 · Neue Option „Tasten zurücksetzen, wenn falsch“; „Rechtschreibprüfung“ umbenannt
+1.0.1 · Vorschläge vervollständigen jetzt zuerst das getippte Wort (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Vorschlagsfelder behoben, die kurze Wörter nicht anzeigten
+1.0.1 · Wörterbuch auf etwa 8.700 Silben und über 54.000 gängige Zusammensetzungen für Vorschläge erweitert (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Schnellere Vorschläge: Das Wörterbuch lädt im Hintergrund, und handverlesene Phrasen stehen zuerst
+1.0.1 · Die Zeile mit dem Eingabestil zeigt, warum Vorschläge in einem Feld aus sind
+1.0.1 · Der Eingabestil Microsoft hat jetzt ă â ê ô đ ư ơ: Tasten 1–4, 0, [ und ]; Ziffern am Wortanfang bleiben Ziffern
+1.0.1 · „Vietnamesisch tippen lernen“ hat einen Microsoft-Tab
+1.0.1 · Ausprobierbereich für automatisch schließende Zeichen: 10 Zeilen, eine Punktzahl von 100, Tippgeschwindigkeit
+1.0.1 · Automatisch schließende Zeichen (Beta): ie, ye und uou werden von selbst zu iê, yê und ươu
+1.0.1 · Bibliothek der Redewendungen und Phrasen auf über 600 Einträge gewachsen
+1.0.1 · Eigene Emoji und Redewendungen hinzufügen, bearbeiten und löschen sowie gelernte Wörter ansehen oder löschen
+1.0.1 · Sicherung und Wiederherstellung umfassen jetzt gelernte Wörter, eigene Emoji und eigene Redewendungen
+1.0.1 · Inkognito-Modus respektieren, Vorschläge in Webfeldern und Größe des Emoji-Rasters
+1.0.1 · Eingabestil-Zeile auf der Tastatur und eine Auswahl, was beim Wählen eines Stils passiert
+1.0.1 · Redewendungs-Vorschläge schon während des Tippens eines Wortes, wie có chí → chí thì nên
+1.0.1 · Tastatur-Testfeld sowie Telex- und VNI-Lektionen
+1.0.1 · Oberfläche in 15 Sprachen

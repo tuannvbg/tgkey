@@ -1,0 +1,69 @@
+1.0.1 · 28/12/2026 · Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.
+1.0.1 · 28/12/2026 · Lekce psaní už v cvičném poli nezačínají velkým písmenem.
+1.0.1 · 28/12/2026 · Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).
+1.0.1 · 28/12/2026 · Přidány dělicí čáry a boční odsazení mezi buňky návrhů ve všech motivech.
+1.0.1 · 28/12/2026 · Přidán Kontext návrhů: Standardní ponechá napsaná slova v chatovacích polích. Rozšířený přidává návrhy dalšího slova.
+1.0.1 · 28/12/2026 · Dialogy poznámek a zkratek nyní sledují styl TKey.
+1.0.1 · 28/12/2026 · Zkratka plxt nyní nahradí slovo textem Perplexity místo připojení za ně.
+1.0.1 · 28/12/2026 · Přidáno 180 frází z oblasti cestování, hotelnictví a stravování pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 97 frází z oblasti zdravotní péče, lékárenství a zdravotních služeb pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 87 frází z oblasti energetiky, životního prostředí a změny klimatu pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 187 frází z oblasti IT, telekomunikací a digitalizace pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 158 frází z oblasti financí, bankovnictví a investic pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 143 frází z oblasti vzdělávání, odborné přípravy a zaměstnanosti pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 159 frází z oblasti zemědělství, rozvoje venkova a rybářství pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 269 frází z oblasti medicíny, zdravotní péče a zdraví pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 149 frází z oblasti dopravy, nákladní dopravy a logistiky pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 156 frází z oblasti energie, elektřiny a paliv pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 196 frází z oblasti životního prostředí, klimatu a ekologie pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 211 frází z oblasti vědy, techniky a inženýrství pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 158 frází z oblasti práva, správy a řízení pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 211 frází z oblasti ekonomiky, financí a burzy pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 324 frází z oblasti vzdělávání, školy a studia pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 351 frází z oblasti zdraví, medicíny a nemocí pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 448 frází z oblasti jídla, cestování a nakupování pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 395 frází z oblasti sportu, zábavy a her pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 318 frází z oblasti vědy, technologií a umělé inteligence pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 1 146 smíšených vietnamsko-anglických frází pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 472 frází z oblasti rodiny, výchovy dětí a krásy pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 336 frází z oblasti kultury, historie, náboženství, ekonomiky a společnosti pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 413 frází z oblasti správy, politiky, diplomacie a armády pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 383 frází z oblasti přírodních věd pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 827 frází z oblasti zemědělství, rybářství, životního prostředí a energetiky pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 589 frází z oblasti sportu pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 739 frází z oblasti stavebnictví, architektury a interiérů pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 832 frází z oblasti cestování, hotelů, restaurací a kuchyně pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 794 frází z oblasti vzdělávání a odborné přípravy pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 876 frází z oblasti správy a veřejných služeb pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 1 036 frází z oblasti kancelářské práce a lidských zdrojů pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 1 300 frází z oblasti každodenního života a zpráv pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 916 frází z oblasti marketingu a komunikace pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 1 106 frází z oblasti informačních technologií pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 1 904 frází z oblasti práva a právních věcí pro návrhy.
+1.0.1 · 28/12/2026 · Nápověda emoji nyní najde přesné názvy emoji (například „gấu“) a navíc 1 708 frází z oblasti financí a ekonomie.
+1.0.1 · 28/12/2026 · Přidáno 1 502 frází z oblasti medicíny a zdraví pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 2 028 frází z oblasti technického inženýrství a IT pro návrhy.
+1.0.1 · 28/12/2026 · Přidáno 2 296 dalších běžných vestavěných frází pro návrhy.
+1.0.1 · 28/12/2026 · Návrhy frází nyní upřednostňují vaše vlastní fráze, poté vestavěná rčení a nakonec slova ze slovníku; dlouhé návrhy využijí pole emoji, když je prázdné.
+1.0.1 · 28/12/2026 · Upřednostněny vybrané návrhy frází, ve webových adresách je povolena vietnamština a stisknuté klávesy se zvýrazňují.
+1.0.1 · 28/12/2026 · Návrhy respektují znaky, které jste napsali: „chân“ už nenavrhuje „chăng“.
+1.0.1 · 28/12/2026 · Automatická velká písmena, tečka dvojitou mezerou, angličtina pro webová a e-mailová pole, zvuk kliknutí kláves.
+1.0.1 · 28/12/2026 · Nová volba Umístění tónového znaku: nový styl (hoà, thuý) nebo starý styl (hòa, thúy), jako ve Vikey
+1.0.1 · 28/12/2026 · Nová volba Vrátit klávesy při chybě; Kontrola pravopisu přejmenována
+1.0.1 · Návrhy nyní nejprve dokončí slovo, které píšete (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Opraveny buňky návrhů, které nezobrazovaly krátká slova
+1.0.1 · Slovník rozšířen na asi 8 700 slabik a více než 54 000 běžných složenin pro návrhy (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Rychlejší návrhy: slovník se načítá na pozadí a ručně vybrané fráze jsou na prvním místě
+1.0.1 · Řádek stylu psaní říká, proč jsou návrhy v poli vypnuté
+1.0.1 · Styl psaní Microsoft nyní má ă â ê ô đ ư ơ: klávesy 1–4, 0, [ a ]; číslice na začátku slova zůstávají číslicemi
+1.0.1 · Naučte se psát vietnamsky má kartu Microsoft
+1.0.1 · Zkušební místnost pro automatické uzavírání značek: 10 řádků, skóre ze 100, rychlost psaní
+1.0.1 · Automatické uzavírání značek (beta): ie, ye a uou se samy změní na iê, yê a ươu
+1.0.1 · Knihovna rčení a frází vzrostla na více než 600 položek
+1.0.1 · Přidávejte, upravujte a mažte vlastní emoji a rčení a prohlížejte či mažte naučená slova
+1.0.1 · Záloha a obnovení nyní zahrnují naučená slova, vlastní emoji a vlastní rčení
+1.0.1 · Respektování anonymního režimu, návrhy ve webových polích a velikost mřížky emoji
+1.0.1 · Řádek stylu psaní na klávesnici a volba, co se stane při výběru stylu
+1.0.1 · Návrhy rčení už při psaní slova, například có chí → chí thì nên
+1.0.1 · Zkušební pole klávesnice a lekce Telex a VNI
+1.0.1 · Rozhraní v 15 jazycích

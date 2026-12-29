@@ -101,6 +101,21 @@ if 'values' in merged:
             if re.search('[\\x00-\\x08\\x0b\\x0c\\x0e-\\x1f\\u202a-\\u202e]', v):
                 fail(os.path.join(res, folder, fn), '"%s" contains a control character' % n)
 
+# CHANGELOG_CHECK: every res/raw*/changelog.txt line is "VERSION . [DATE .] text"; translations should match English.
+def _cl(path):
+    return [l for l in open(path, encoding='utf-8').read().split('\n') if l.strip()]
+_en = os.path.join(res, 'raw', 'changelog.txt')
+if os.path.isfile(_en):
+    _en_lines = _cl(_en)
+    _pat = re.compile(r'^\d+(\.\d+)+ \u00b7 ')
+    for _f in sorted(glob.glob(os.path.join(res, 'raw*', 'changelog.txt'))):
+        _lines = _cl(_f)
+        for _i, _l in enumerate(_lines, 1):
+            if not _pat.match(_l):
+                fail(_f, 'line %d does not start with a version: %r' % (_i, _l[:40]))
+        if _f != _en and len(_lines) != len(_en_lines):
+            warns.append('%s: %d changelog lines but English has %d' % (os.path.relpath(_f, res), len(_lines), len(_en_lines)))
+
 if warns:
     print('WARN: %d untranslated string(s); first: %s' % (len(warns), warns[0]))
 if problems:

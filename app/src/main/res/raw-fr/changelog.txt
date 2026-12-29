@@ -1,0 +1,69 @@
+1.0.1 · 28/12/2026 · Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.
+1.0.1 · 28/12/2026 · Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.
+1.0.1 · 28/12/2026 · Les suggestions d’expressions reconnaissent les deux styles de signes de ton (khoẻ et khỏe sont le même mot).
+1.0.1 · 28/12/2026 · Ajout de séparateurs et de marges latérales entre les cases de suggestion dans tous les thèmes.
+1.0.1 · 28/12/2026 · Ajout du contexte des suggestions : « Standard » garde les mots saisis dans les champs de discussion. « Avancé » ajoute des suggestions de mot suivant.
+1.0.1 · 28/12/2026 · Les boîtes de dialogue des notes et des raccourcis suivent désormais le style TKey.
+1.0.1 · 28/12/2026 · Le raccourci plxt remplace désormais le mot par Perplexity au lieu de l’ajouter à la suite.
+1.0.1 · 28/12/2026 · 180 expressions sur les voyages, l’hôtellerie et la restauration ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 97 expressions sur la santé, la pharmacie et les services de santé ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 87 expressions sur l’énergie, l’environnement et le changement climatique ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 187 expressions sur l’informatique, les télécoms et la numérisation ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 158 expressions sur la finance, la banque et l’investissement ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 143 expressions sur l’éducation, la formation et l’emploi ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 159 expressions sur l’agriculture, le développement rural et la pêche ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 269 expressions sur la médecine, les soins et la santé ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 149 expressions sur le transport, le fret et la logistique ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 156 expressions sur l’énergie, l’électricité et les carburants ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 196 expressions sur l’environnement, le climat et l’écologie ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 211 expressions sur la science, la technologie et l’ingénierie ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 158 expressions sur le droit, l’administration et les procédures ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 211 expressions sur l’économie, la finance et la bourse ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 324 expressions sur l’éducation, l’école et les études ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 351 expressions sur la santé, la médecine et les maladies ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 448 expressions sur la cuisine, les voyages et les achats ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 395 expressions sur le sport, les loisirs et les jeux ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 318 expressions sur la science, la technologie et l’IA ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 1 146 expressions mixtes vietnamien-anglais ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 472 expressions sur la famille, l’éducation des enfants et la beauté ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 336 expressions sur la culture, l’histoire, la religion, l’économie et la société ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 413 expressions sur l’administration, la politique, la diplomatie et l’armée ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 383 expressions sur les sciences naturelles ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 827 expressions sur l’agriculture, la pêche, l’environnement et l’énergie ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 589 expressions sur le sport ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 739 expressions sur la construction, l’architecture et l’aménagement intérieur ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 832 expressions sur les voyages, l’hôtellerie, la restauration et la cuisine ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 794 expressions sur l’éducation et la formation ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 876 expressions sur l’administration et le service public ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 1 036 expressions sur le bureau et les ressources humaines ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 1 300 expressions sur la vie quotidienne et la messagerie ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 916 expressions sur le marketing et la communication ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 1 106 expressions sur les technologies de l’information ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 1 904 expressions sur le droit et le juridique ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · L’indice emoji trouve désormais les noms d’emoji exacts (par exemple « gấu »), avec en plus 1 708 expressions de finance et d’économie.
+1.0.1 · 28/12/2026 · 1 502 expressions sur la médecine et la santé ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 2 028 expressions sur l’ingénierie technique et l’informatique ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · 2 296 expressions intégrées courantes supplémentaires ajoutées aux suggestions.
+1.0.1 · 28/12/2026 · Les suggestions d’expressions privilégient désormais vos propres expressions, puis les idiomes intégrés, puis les mots du dictionnaire ; les longues suggestions utilisent la case emoji quand elle est vide.
+1.0.1 · 28/12/2026 · Priorité aux suggestions d’expressions sélectionnées, vietnamien autorisé dans les champs d’adresse web et mise en évidence des touches pressées.
+1.0.1 · 28/12/2026 · Les suggestions respectent les signes saisis : « chân » ne suggère plus « chăng ».
+1.0.1 · 28/12/2026 · Majuscule automatique, point par double espace, anglais pour les champs web et e-mail, son de clic des touches.
+1.0.1 · 28/12/2026 · Nouvelle option Placement du ton : nouveau style (hoà, thuý) ou ancien style (hòa, thúy), comme dans Vikey
+1.0.1 · 28/12/2026 · Nouvelle option Rétablir les touches en cas d’erreur ; Vérification orthographique renommée
+1.0.1 · Les suggestions complètent désormais d’abord le mot saisi (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Correction des cases de suggestion qui n’affichaient pas les mots courts
+1.0.1 · Dictionnaire porté à environ 8 700 syllabes et plus de 54 000 mots composés courants pour les suggestions (khuyến → khuyến mãi, khuyến khích)
+1.0.1 · Suggestions plus rapides : le dictionnaire se charge en arrière-plan et les expressions choisies à la main passent en premier
+1.0.1 · La ligne du style de saisie indique pourquoi les suggestions sont désactivées dans un champ
+1.0.1 · Le style de saisie Microsoft a désormais ă â ê ô đ ư ơ : touches 1–4, 0, [ et ] ; les chiffres en début de mot restent des chiffres
+1.0.1 · « Apprendre à taper en vietnamien » a un onglet Microsoft
+1.0.1 · Salle d’essai pour la fermeture auto des signes : 10 lignes, un score sur 100, vitesse de frappe
+1.0.1 · Fermeture auto des signes (bêta) : ie, ye et uou se ferment d’eux-mêmes en iê, yê et ươu
+1.0.1 · La bibliothèque d’idiomes et d’expressions dépasse désormais 600 entrées
+1.0.1 · Ajoutez, modifiez et supprimez vos propres emoji et idiomes, et consultez ou supprimez les mots appris
+1.0.1 · La sauvegarde et la restauration incluent désormais les mots appris, vos emoji et vos idiomes
+1.0.1 · Respect du mode navigation privée, suggestions dans les champs web et taille de la grille d’emoji
+1.0.1 · Ligne du style de saisie sur le clavier et choix de ce qui se passe quand on sélectionne un style
+1.0.1 · Suggestions d’idiomes pendant la saisie d’un mot, comme có chí → chí thì nên
+1.0.1 · Zone de test du clavier et leçons Telex et VNI
+1.0.1 · Interface en 15 langues
