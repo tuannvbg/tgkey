@@ -68,4 +68,19 @@ class FreeMarksTest {
     fun theSecondWAfterTheStandaloneUHornStaysALetter() {
         assertEquals("tw", typed("tww"))
     }
+
+    @Test
+    fun strokeOfDAtTheStartOfAnUnfinishedWord() {
+        assertEquals("\u0111uoc", typed("duocd"))
+        assertEquals("\u0111\u01b0\u01a1c", typed("duocdw"))
+        assertEquals("\u0111\u01b0\u1ee3c", typed("duocdwj"))
+        assertEquals("\u0110\u01b0\u1ee3c", typed("DuocDWJ"))
+    }
+
+    @Test
+    fun strokeOfDStillWorksOnAFinishedWord() {
+        assertEquals("\u0111i", typed("did"))
+        assertEquals("\u0111ang", typed("dangd"))
+        assertEquals("duocd", typed("duocd", free = false))
+    }
 }
