@@ -170,6 +170,10 @@ class VietnameseEngine(
     /** Tu dang bi giu nguyen vi nhan ra la tieng Anh. */
     private var rawKept = false
 
+    /** True once a double press (ss, rr, ww...) cancelled a mark in this word, so the raw keys are not the intended text. */
+    var undoUsed = false
+        private set
+
     val text: String get() = render()
 
     /** The keys pressed for the current word, exactly as typed. */
@@ -319,7 +323,7 @@ class VietnameseEngine(
             }
             bases.add('w')
             upper.add(isUpper)
-            forceAccept = true
+            forceAccept = true; undoUsed = true
             replaceTone()
             return render()
         }
@@ -331,7 +335,7 @@ class VietnameseEngine(
 
         if (bases.lastOrNull() == '\u01B0' && !mods.containsKey(bases.lastIndex)) {
             bases[bases.lastIndex] = 'w'
-            forceAccept = true
+            forceAccept = true; undoUsed = true
             return render()
         }
 
@@ -407,6 +411,7 @@ class VietnameseEngine(
         history.clear()
         rawKeys.clear()
         rawKept = false
+        undoUsed = false
         auto.clear()
     }
 
@@ -415,7 +420,7 @@ class VietnameseEngine(
             tone = null; toneIndex = null
             append(low, isUpper)
             // Telex: bam phim dau lan hai de huy dau (carr -> car), du chu khong hop le
-            if (low.isLetter()) forceAccept = true
+            if (low.isLetter()) { forceAccept = true; undoUsed = true }; undoUsed = true
             return
         }
         val idx = TonePlacer.place(bases, mods, modernTone)

@@ -65,4 +65,14 @@ class EnglishDetectionTest {
         assertEquals(false, EnglishDetector.shouldKeepRaw("as", "á"))
         assertEquals(false, EnglishDetector.shouldKeepRaw("too", "tô"))
     }
+
+    @Test fun doublePressUndoIsNotRestoredAsRawKeys() {
+        val engine = VietnameseEngine(Method.TELEX)
+        for (k in "tesst") engine.feed(k)
+        assertEquals("test", engine.text)
+        assertEquals(true, engine.undoUsed)
+        val plain = VietnameseEngine(Method.TELEX)
+        for (k in "test") plain.feed(k)
+        assertEquals(false, plain.undoUsed)
+    }
 }
