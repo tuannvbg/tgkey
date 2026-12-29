@@ -577,7 +577,7 @@ class VietnameseEngine(
         mods.remove(idx)
         // The stroke of d at the start of a word is taken even when the rest is not a
         // word yet: duoc + d -> \u0111uoc, then w and j finish \u0111\u01b0\u1ee3c.
-        if (idx == 0 || SyllableValidator.isValid(render())) return true
+        if (idx == 0) { forceAccept = true; return true }
         bases[idx] = 'd'
         return false
     }
