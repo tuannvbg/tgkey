@@ -329,6 +329,11 @@ class VietnameseEngine(
             return render()
         }
 
+        if (freeMarks && applyFreeModifier(low, isUpper)) {
+            replaceTone()
+            return render()
+        }
+
         val direct = spec.directKeys[low]
         if (direct != null && (low == '[' || low == ']' || bases.lastOrNull()?.isLetter() == true)) {
             append(direct.base, isUpper)
@@ -548,6 +553,36 @@ class VietnameseEngine(
             mods[idx - 1] = Modifier.HORN
         }
         return true
+    }
+
+    /**
+     * Free marks for the letter keys (mu, trang, moc): the vowel a mark belongs to may
+     * already have a consonant after it (thong + o -> thong with o circumflex, than + a ->
+     * than with a circumflex). The key only becomes a mark when the result is a valid
+     * syllable; otherwise it stays a plain letter. Pressing it again takes the mark off.
+     */
+    private fun applyFreeModifier(low: Char, isUpper: Boolean): Boolean {
+        val rule = spec.letterRules.firstOrNull { it.key == low && it.onBase != null } ?: return false
+        for (idx in bases.indices.reversed()) {
+            if (idx == bases.lastIndex) continue
+            val base = bases[idx]
+            if (base != rule.onBase) continue
+            val paired = low == 'w' && base == 'o' && idx > 0 && bases[idx - 1] == 'u'
+            if (mods[idx] == rule.modifier) {
+                // The same key again: the mark comes off, the word keeps the plain vowel.
+                mods.remove(idx)
+                if (paired) mods.remove(idx - 1)
+                undoUsed = true
+                return true
+            }
+            if (mods.containsKey(idx)) continue
+            mods[idx] = rule.modifier
+            if (paired) mods[idx - 1] = Modifier.HORN
+            if (SyllableValidator.isValid(render())) return true
+            mods.remove(idx)
+            if (paired) mods.remove(idx - 1)
+        }
+        return false
     }
 
     /** Dung lai tu dang go bang dung cac phim goc, bo moi bien doi. */
