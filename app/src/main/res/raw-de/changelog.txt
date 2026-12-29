@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
 1.0.1 · 29/12/2026 · 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
 1.0.1 · 28/12/2026 · Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
 1.0.1 · 28/12/2026 · Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.

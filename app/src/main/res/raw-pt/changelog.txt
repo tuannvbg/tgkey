@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).
 1.0.1 · 29/12/2026 · Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.
 1.0.1 · 28/12/2026 · O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.
 1.0.1 · 28/12/2026 · As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.

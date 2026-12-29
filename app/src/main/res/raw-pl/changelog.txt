@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
 1.0.1 · 29/12/2026 · Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.
 1.0.1 · 28/12/2026 · Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.
 1.0.1 · 28/12/2026 · Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.
