@@ -23,5 +23,8 @@ jobs:
       - name: Unit tests (Kotlin + CSV)
         run: gradle test --no-daemon
 
+      - name: Engine trace (diagnostic)
+        run: gradle test --no-daemon --tests "*EnglishTraceTest*" -i 2>&1 | grep TRACE || true
+
       - name: Cross-check CSV with Python
         run: python3 run_tests.py
