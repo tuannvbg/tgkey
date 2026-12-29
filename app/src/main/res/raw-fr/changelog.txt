@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.
 1.0.1 · 29/12/2026 · Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).
 1.0.1 · 29/12/2026 · 7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.
 1.0.1 · 28/12/2026 · Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.

@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.
 1.0.1 · 29/12/2026 · Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).
 1.0.1 · 29/12/2026 · Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.
 1.0.1 · 28/12/2026 · El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.

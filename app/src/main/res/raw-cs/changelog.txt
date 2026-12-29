@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.
 1.0.1 · 29/12/2026 · Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).
 1.0.1 · 29/12/2026 · Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
 1.0.1 · 28/12/2026 · Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.

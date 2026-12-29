@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.
 1.0.1 · 29/12/2026 · Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).
 1.0.1 · 29/12/2026 · Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.
 1.0.1 · 28/12/2026 · Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.

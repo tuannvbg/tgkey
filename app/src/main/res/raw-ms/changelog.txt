@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.
 1.0.1 · 29/12/2026 · Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).
 1.0.1 · 29/12/2026 · Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.
 1.0.1 · 28/12/2026 · Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.

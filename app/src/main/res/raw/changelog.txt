@@ -1,3 +1,4 @@
+1.0.1 · 29/12/2026 · Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
 1.0.1 · 29/12/2026 · Fix: a tone now lands on the ư made by a lone w (twj → tự).
 1.0.1 · 29/12/2026 · Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
 1.0.1 · 28/12/2026 · Suggestion context now defaults to Advanced: next words are suggested after a space.
