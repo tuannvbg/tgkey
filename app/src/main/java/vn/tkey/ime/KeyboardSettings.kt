@@ -106,6 +106,10 @@ class KeyboardSettings(context: Context) {
         set(value) = prefs.edit().putBoolean("key_sound", value).apply()
 
     /** Het tu ma khong phai am tiet tieng Viet thi tra lai dung cac phim da go. */
+    var deleteWholeLetter: Boolean
+        get() = prefs.getBoolean("delete_whole_letter", false)
+        set(value) = prefs.edit().putBoolean("delete_whole_letter", value).apply()
+
     var restoreInvalid: Boolean
         get() = prefs.getBoolean("restore_invalid", false)
         set(value) = prefs.edit().putBoolean("restore_invalid", value).apply()

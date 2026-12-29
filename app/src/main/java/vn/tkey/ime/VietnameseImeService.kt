@@ -1788,6 +1788,12 @@ class VietnameseImeService : InputMethodService() {
         }
         val ic = currentInputConnection ?: return
         val oldLength = engine.text.length
+        if (settings.deleteWholeLetter && !literal && oldLength > 0) {
+            val composing = engine.text
+            val end = composing.offsetByCodePoints(composing.length, -1)
+            if (ic.commitText(composing.substring(0, end), 1)) resetWord()
+            return
+        }
         val restored = engine.undo()
         if (restored != null) {
             composingEnd = composingEnd?.let { it - oldLength + restored.length }

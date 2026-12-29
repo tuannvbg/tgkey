@@ -476,6 +476,9 @@ class SettingsActivity : Activity() {
             toggleRow(tr("Trả lại phím khi sai"), tr("Khi gõ xong một từ không phải tiếng Việt hợp lệ, trả lại đúng các phím đã gõ. Cần bật Kiểm tra chính tả."), settings.restoreInvalid) {
                 settings.restoreInvalid = it
             },
+            toggleRow(tr("Xóa trọn chữ cái"), tr("Bật: tô → t. Tắt: tô → to khi đang gõ Telex."), settings.deleteWholeLetter) {
+                settings.deleteWholeLetter = it
+            },
             toggleRow(tr("Rung khi bấm phím"), tr("Rung nhẹ mỗi lần chạm phím"), settings.vibrate) {
                 settings.vibrate = it
             },
