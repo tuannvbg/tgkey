@@ -53,4 +53,19 @@ class FreeMarksTest {
         assertEquals("thongo", typed("thongo", free = false))
         assertEquals("dangd", typed("dangd", free = false))
     }
+
+    @Test
+    fun aToneOnTheStandaloneUHorn() {
+        assertEquals("t\u1ef1", typed("twj"))
+        assertEquals("t\u1ee9", typed("tws"))
+        assertEquals("t\u1eeb", typed("twf"))
+        assertEquals("t\u1eed", typed("twr"))
+        assertEquals("t\u1eef", typed("twx"))
+        assertEquals("t\u1ef1", typed("tuwj"))
+    }
+
+    @Test
+    fun theSecondWAfterTheStandaloneUHornStaysALetter() {
+        assertEquals("tw", typed("tww"))
+    }
 }
