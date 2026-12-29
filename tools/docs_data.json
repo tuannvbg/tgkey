@@ -38,7 +38,8 @@
   "12-tryout-room",
   "13-one-handed-left",
   "14-one-handed-right",
-  "15-about"
+  "15-about",
+  "16-settings"
  ],
  "langs": {
   "vi": {
@@ -172,7 +173,8 @@
     "Phòng gõ thử Tự đóng mũ",
     "Chế độ một tay: Trái",
     "Chế độ một tay: Phải",
-    "Giới thiệu và thay đổi gần đây"
+    "Giới thiệu và thay đổi gần đây",
+    "Phím gõ nhanh"
    ]
   },
   "en": {
@@ -306,7 +308,8 @@
     "Auto-close marks try-out room",
     "One-handed mode: Left",
     "One-handed mode: Right",
-    "About and recent changes"
+    "About and recent changes",
+    "Quick keys"
    ]
   },
   "zh": {
@@ -440,7 +443,8 @@
     "自动闭合符号试打室",
     "单手模式: 左",
     "单手模式: 右",
-    "关于和最近更新"
+    "关于和最近更新",
+    "快捷键"
    ]
   },
   "zh-TW": {
@@ -564,7 +568,8 @@
     "自動閉合符號試打室",
     "單手模式：左",
     "單手模式：右",
-    "關於與最近的變更"
+    "關於與最近的變更",
+    "快速鍵"
    ],
    "new": [
     "新增可選開關：改良的 Telex（cc = ch、nn = ng、uu = ươ …）、快速聲母（f = ph、j = gi、w = qu）和快速韻尾子音（h = nh、k = ch、g = ng）。",
@@ -708,7 +713,8 @@
     "Пробный зал автозакрытия знаков",
     "Режим одной руки: Слева",
     "Режим одной руки: Справа",
-    "О приложении и последние изменения"
+    "О приложении и последние изменения",
+    "Быстрые клавиши"
    ]
   },
   "fr": {
@@ -842,7 +848,8 @@
     "Salle d’essai de la fermeture auto des signes",
     "Mode une main: Gauche",
     "Mode une main: Droite",
-    "À propos et dernières modifications"
+    "À propos et dernières modifications",
+    "Touches rapides"
    ]
   },
   "de": {
@@ -976,7 +983,8 @@
     "Probierstube für automatisch schließende Zeichen",
     "Einhandmodus: Links",
     "Einhandmodus: Rechts",
-    "Info und letzte Änderungen"
+    "Info und letzte Änderungen",
+    "Schnelltasten"
    ]
   },
   "uk": {
@@ -1110,7 +1118,8 @@
     "Пробна зала автозакриття знаків",
     "Режим однією рукою: Ліворуч",
     "Режим однією рукою: Праворуч",
-    "Про застосунок і останні зміни"
+    "Про застосунок і останні зміни",
+    "Швидкі клавіші"
    ]
   },
   "cs": {
@@ -1244,7 +1253,8 @@
     "Zkušební místnost automatického uzavírání značek",
     "Režim jedné ruky: Vlevo",
     "Režim jedné ruky: Vpravo",
-    "O aplikaci a poslední změny"
+    "O aplikaci a poslední změny",
+    "Rychlé klávesy"
    ]
   },
   "ja": {
@@ -1378,7 +1388,8 @@
     "記号の自動閉じのお試しルーム",
     "片手モード: 左",
     "片手モード: 右",
-    "アプリ情報と最近の変更"
+    "アプリ情報と最近の変更",
+    "クイックキー"
    ]
   },
   "ko": {
@@ -1512,7 +1523,8 @@
     "기호 자동 닫기 체험실",
     "한 손 모드: 왼쪽",
     "한 손 모드: 오른쪽",
-    "정보 및 최근 변경 사항"
+    "정보 및 최근 변경 사항",
+    "빠른 키"
    ]
   },
   "km": {
@@ -1646,7 +1658,8 @@
     "បន្ទប់សាកល្បងបិទសញ្ញាស្វ័យប្រវត្តិ",
     "របៀបប្រើដៃមួយ: ឆ្វេង",
     "របៀបប្រើដៃមួយ: ស្តាំ",
-    "អំពី និងការផ្លាស់ប្តូរថ្មីៗ"
+    "អំពី និងការផ្លាស់ប្តូរថ្មីៗ",
+    "គ្រាប់ចុចលឿន"
    ]
   },
   "lo": {
@@ -1780,7 +1793,8 @@
     "ຫ້ອງທົດລອງປິດເຄື່ອງໝາຍອັດຕະໂນມັດ",
     "ໂໝດມືດຽວ: ຊ້າຍ",
     "ໂໝດມືດຽວ: ຂວາ",
-    "ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ"
+    "ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ",
+    "ປຸ່ມລັດ"
    ]
   },
   "hi": {
@@ -1914,7 +1928,8 @@
     "स्वचालित चिह्न बंद करने का अभ्यास कक्ष",
     "एक हाथ मोड: बाएँ",
     "एक हाथ मोड: दाएँ",
-    "परिचय और हाल के बदलाव"
+    "परिचय और हाल के बदलाव",
+    "त्वरित कुंजियाँ"
    ]
   },
   "ta": {
@@ -2048,7 +2063,8 @@
     "குறிகளைத் தானாக மூடும் சோதனை அறை",
     "ஒரு கை பயன்முறை: இடது",
     "ஒரு கை பயன்முறை: வலது",
-    "பற்றி மற்றும் சமீபத்திய மாற்றங்கள்"
+    "பற்றி மற்றும் சமீபத்திய மாற்றங்கள்",
+    "விரைவு விசைகள்"
    ]
   },
   "be": {
@@ -2182,7 +2198,8 @@
     "Пробны пакой аўтазакрыцця знакаў",
     "Рэжым адной рукі: Злева",
     "Рэжым адной рукі: Справа",
-    "Пра праграму і апошнія змены"
+    "Пра праграму і апошнія змены",
+    "Хуткія клавішы"
    ]
   },
   "es": {
@@ -2306,7 +2323,8 @@
     "Sala de pruebas del cierre automático de marcas",
     "Modo a una mano: izquierda",
     "Modo a una mano: derecha",
-    "Acerca de y cambios recientes"
+    "Acerca de y cambios recientes",
+    "Teclas rápidas"
    ],
    "new": [
     "Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).",
@@ -2440,7 +2458,8 @@
     "Ruang uji coba Tutup tanda otomatis",
     "Mode satu tangan: kiri",
     "Mode satu tangan: kanan",
-    "Tentang dan perubahan terbaru"
+    "Tentang dan perubahan terbaru",
+    "Tombol cepat"
    ],
    "new": [
     "Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).",
@@ -2574,7 +2593,8 @@
     "Sala de testes do fechamento automático de marcas",
     "Modo para uma mão: esquerda",
     "Modo para uma mão: direita",
-    "Sobre e alterações recentes"
+    "Sobre e alterações recentes",
+    "Teclas rápidas"
    ],
    "new": [
     "Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).",
@@ -2708,7 +2728,8 @@
     "Sala prób automatycznego zamykania znaków",
     "Tryb jednej ręki: lewa",
     "Tryb jednej ręki: prawa",
-    "Informacje i ostatnie zmiany"
+    "Informacje i ostatnie zmiany",
+    "Szybkie klawisze"
    ],
    "new": [
     "Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).",
@@ -2842,7 +2863,8 @@
     "Bilik percubaan Tutup tanda automatik",
     "Mod satu tangan: kiri",
     "Mod satu tangan: kanan",
-    "Perihal dan perubahan terkini"
+    "Perihal dan perubahan terkini",
+    "Kekunci pantas"
    ],
    "new": [
     "Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).",
@@ -2976,7 +2998,8 @@
     "ห้องทดลองการปิดเครื่องหมายอัตโนมัติ",
     "โหมดมือเดียว: ซ้าย",
     "โหมดมือเดียว: ขวา",
-    "เกี่ยวกับและการเปลี่ยนแปลงล่าสุด"
+    "เกี่ยวกับและการเปลี่ยนแปลงล่าสุด",
+    "คีย์ลัด"
    ],
    "new": [
     "สวิตช์ใหม่: Telex ปรับปรุง (cc = ch, nn = ng, uu = ươ …), พยัญชนะต้นแบบเร็ว (f = ph, j = gi, w = qu) และพยัญชนะท้ายแบบเร็ว (h = nh, k = ch, g = ng)",
