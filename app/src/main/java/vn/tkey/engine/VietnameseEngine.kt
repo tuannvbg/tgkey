@@ -124,7 +124,9 @@ private data class Snapshot(
     val toneIndex: Int?,
     val raw: String = "",
     val kept: Boolean = false,
-    val auto: Set<Int> = emptySet()
+    val auto: Set<Int> = emptySet(),
+    val pendingTone: Tone? = null,
+    val pendingIndex: Int = -1
 )
 
 /**
@@ -246,9 +248,12 @@ class VietnameseEngine(
 
         if (keepRaw) {
             rebuildFromRaw()
+            pendingTone = null
+            pendingIndex = -1
             rawKept = true
         } else if (!valid) {
             restore(before)
+            pendingIndex = before.pendingIndex
             append(key.lowercaseChar(), key.isUpperCase())
             val waitingTone = spec.toneKeys[key.lowercaseChar()]
             if (freeMarks && waitingTone != null) {
@@ -438,6 +443,10 @@ class VietnameseEngine(
         rawKeys.setLength(0)
         rawKeys.append(prev.raw)
         rawKept = prev.kept
+        pendingTone = prev.pendingTone
+        pendingIndex = prev.pendingIndex
+        prev.bases.getOrNull(pendingIndex)?.let { pendingChar = it }
+        pendingUpper = prev.upper.getOrNull(pendingIndex) ?: false
         return render()
     }
 
@@ -447,6 +456,33 @@ class VietnameseEngine(
         pendingIndex = -1
         if (index in bases.indices) bases.removeAt(index)
         if (index in upper.indices) upper.removeAt(index)
+    }
+
+    /** Resolves a trailing deferred tone at a word boundary without changing edit history. */
+    fun wordForCommit(): String {
+        val mark = pendingTone ?: return text
+        if (pendingIndex < 0 || pendingIndex != bases.lastIndex) return text
+        val saved = snapshot()
+        val original = render()
+        return try {
+            bases.removeAt(bases.lastIndex)
+            upper.removeAt(upper.lastIndex)
+            fun applyMark(): String? {
+                val index = TonePlacer.place(bases, mods, modernTone) ?: return null
+                tone = mark
+                toneIndex = index
+                return render().takeIf { SyllableValidator.isValid(it) }
+            }
+            applyMark()?.let { return it }
+            val u = (0 until bases.lastIndex).firstOrNull {
+                bases[it] == 'u' && bases[it + 1] == 'o' && it !in mods && it + 1 !in mods
+            } ?: return original
+            mods[u] = Modifier.HORN
+            mods[u + 1] = Modifier.HORN
+            applyMark() ?: original
+        } finally {
+            restore(saved)
+        }
     }
 
     fun reset() {
@@ -540,7 +576,7 @@ class VietnameseEngine(
     }
 
     private fun snapshot() =
-        Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex, rawKeys.toString(), rawKept, HashSet(auto))
+        Snapshot(bases.toList(), upper.toList(), HashMap(mods), tone, toneIndex, rawKeys.toString(), rawKept, HashSet(auto), pendingTone, pendingIndex)
 
     private fun restore(s: Snapshot) {
         bases.clear(); bases.addAll(s.bases)
