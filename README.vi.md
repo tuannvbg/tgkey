@@ -1,57 +1,79 @@
 # TGKey
 
-**TGKey** là bộ gõ tiếng Việt cho Android, viết lại từ đầu bằng Kotlin. Dự án lấy ý tưởng từ [TKey](https://github.com/tuannvbg/tkey) của Tuấn Nguyễn, [Vikey](https://vikey.app) của Tony Dinh và OpenKey của Tuyen Mai, và được xây dựng cùng [Perplexity AI](https://www.perplexity.ai).
+**🇻🇳 Tiếng Việt** · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
 
-TGKey là phần mềm mã nguồn mở theo giấy phép GPL-3.0.
+> Trên Windows, cờ có thể hiện thành chữ cái (VN, GB). Sửa bằng [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
 
-## Vì sao có thêm một bộ gõ nữa
+<p align="center"><img src="docs/images/vi/02-emoji-strip.jpg" width="280" alt="TGKey"></p>
 
-TKey phát triển từ Vikey và giữ nguyên bộ máy gõ của Vikey. TGKey thì bắt đầu từ một dự án trống: một mã nguồn Kotlin nhỏ, dễ đọc, trong đó bộ máy gõ, dải gợi ý và màn hình cài đặt đều được viết riêng cho ứng dụng này. Mục tiêu là một bộ gõ dễ đọc, dễ kiểm thử và dễ sửa.
+**TGKey** là bộ gõ tiếng Việt cho Android, viết lại từ đầu bằng Kotlin. Dự án lấy ý tưởng từ [TKey](https://github.com/tuannvbg/tkey) của Tuấn Nguyễn, [Vikey](https://vikey.app) của Tony Dinh và OpenKey của Tuyen Mai, và được xây dựng cùng [Perplexity AI](https://www.perplexity.ai). Mã nguồn mở theo giấy phép GPL-3.0.
 
-## Làm cùng Perplexity AI
+🌐 [tuannvbg.github.io/tgkey](https://tuannvbg.github.io/tgkey/?lang=vi)
 
-TGKey được viết theo cách vibe-coding. Ý tưởng, các quy tắc gõ tiếng Việt và mọi lần thử trên máy thật đều do con người làm; phần mã được viết cùng Perplexity AI. Người làm vẫn phải tự thử và chịu trách nhiệm về kết quả.
+## ✨ Tính năng thêm vào
 
-## Tính năng
+- **⌨️ Kiểu gõ** — Telex, Telex thông minh, VNI và Microsoft. Đổi trong cài đặt, dòng trên bàn phím cho biết kiểu đang dùng. Bộ kiểm tra âm tiết loại những tổ hợp chữ không thể là tiếng Việt nên bạn ít phải sửa hơn.
+- **😀 Emoji** — Gợi ý emoji ngay trên dải gợi ý khi gõ từ ("mưa" ra 🌧, "xe hơi" ra 🚗), bảng emoji đầy đủ có tìm kiếm và nhóm, và "Emoji của tôi" để tự ghép từ với emoji. Chọn lưới gốc của Vikey hoặc emoji cỡ lớn.
+- **💬 Gợi ý cụm từ** — Ngay sau một từ, dải gợi ý đưa kèm từ hay đi theo ("bão" ra "bão táp"); chạm để thêm cả hai. TGKey học những từ bạn hay gõ, chỉ trên máy bạn, và bỏ qua ô mật khẩu, web, email. Bạn có thể tự thêm thành ngữ và cụm từ.
+- **🔄 Tự chuyển Anh/Việt** — Gõ một từ tiếng Anh, bàn phím theo bạn rồi quay lại tiếng Việt. Ô địa chỉ web, email và tìm kiếm web bắt đầu bằng tiếng Anh và trở lại ngôn ngữ của bạn khi bạn rời ô.
+- **📝 Ghi chú** — Lưu, ghim, tìm kiếm, sắp xếp, nhập nhiều ghi chú liên tiếp, cảnh báo khi thoát chưa lưu.
+- **📋 Bảng nhớ tạm** — Những gì bạn vừa sao chép, sẵn sàng để dán lại. Chạm ngôi sao để ghim, nhấn giữ để xoá.
+- **⚡ Gõ tắt** — Gõ viết tắt rồi bấm cách để thay bằng cụm đầy đủ (ví dụ `vn` thành "Việt Nam"); có ghim, tìm kiếm, sắp xếp, xóa có xác nhận.
+- **🎨 Giao diện và hàng số** — Sáng, tối, OLED, tương phản cao và nhiều bảng màu khác, hoặc theo hệ thống. Có hàng số, hàng phím cho lập trình viên, chỉnh cỡ phím và chế độ một tay.
+- **🚫 Ứng dụng tắt TGKey** — Ở những ứng dụng bạn chọn, bàn phím gõ đúng phím bạn bấm: không Telex, không gợi ý, không tự sửa. Hợp với Termux hay game.
+- **🗣️ Ngôn ngữ theo ứng dụng** — Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.
+- **🎓 Học gõ** — Luyện Telex, VNI hoặc Microsoft qua 19 dòng ngắn, rồi thử Tự đóng mũ trong phòng gõ thử: 10 dòng, điểm trên 100 và tốc độ gõ.
+- **💾 Xuất và nhập** — Sao lưu ghi chú, gõ tắt, từ đã học, emoji và thành ngữ của bạn ra file JSON; nhập sẽ gộp và bỏ mục trùng.
+- **🌐 15 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 
-| Tính năng | Mô tả |
-|---|---|
-| ⌨️ Kiểu gõ | Telex, Telex thông minh, VNI và Microsoft. Đổi trong cài đặt, dải gợi ý hiện kiểu đang dùng. |
-| ✅ Kiểm tra âm tiết | Bộ máy loại những tổ hợp chữ không thể là âm tiết tiếng Việt, nhờ vậy gõ ít và sửa ít hơn. |
-| 💬 Gợi ý cụm từ | Sau một từ, dải gợi ý đưa ra những từ thường đi sau nó. Hai chế độ: Chuẩn giữ dải gợi ý gọn, Nâng cao gợi ý từ tiếp theo ngay sau khi gõ dấu cách. Cách so khớp không phân biệt vị trí dấu, nên `khoẻ` và `khỏe` là một từ. |
-| 🌐 Nhận biết tiếng Anh | Gõ một từ tiếng Anh, bộ gõ theo bạn rồi quay lại tiếng Việt. Ở ô địa chỉ web, email và tìm kiếm web, bộ gõ bắt đầu bằng tiếng Anh và trở lại ngôn ngữ của bạn khi rời ô. |
-| 🔤 Dấu và chữ hoa | `ie` thành `iê`, `ye` thành `yê`, `uou` thành `ươu` tự động. Chữ đầu câu được viết hoa, trừ ô tập trong bài học gõ. |
-| 📝 Ghi chú | Viết, sửa và giữ các ghi chú ngắn ngay trong bộ gõ. |
-| 📋 Bộ nhớ tạm | Những gì bạn vừa sao chép, sẵn sàng để dán lại. Nhấn giữ để xoá. |
-| ⚡ Gõ tắt | Mỗi dòng một mục theo dạng `keyword=text`; gõ từ khoá rồi nhấn dấu cách để mở ra. |
-| 🎨 Giao diện và phím | Sáng, tối, xanh dương hoặc theo hệ thống. Có công tắc riêng cho âm thanh phím và rung. |
-| ␣ Chi tiết nhỏ | Nhấn dấu cách hai lần để được dấu chấm và một dấu cách. Một vạch mảnh trên dải gợi ý cho biết kiểu gõ và việc tự đóng dấu đang bật hay tắt. |
-| 🌍 15 ngôn ngữ giao diện | Màn hình cài đặt và các bảng trong bộ gõ theo ngôn ngữ bạn chọn. |
+## 🆕 Có gì mới ở 1.0.1
 
-## Ngôn ngữ giao diện
+- Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.
+- Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.
+- Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).
+- Thêm vạch ngăn và khoảng đệm hai bên giữa các ô gợi ý ở mọi giao diện.
+- Thêm Bối cảnh gợi ý: Tiêu chuẩn giữ các từ đã gõ trong ô trò chuyện. Nâng cao thêm gợi ý từ tiếp theo.
 
-Tiếng Việt và tiếng Anh đã đầy đủ. Mười ba ngôn ngữ còn lại đã dịch phần cài đặt chính và màn hình giới thiệu: 中文, Русский, Français, Deutsch, Українська, Čeština, 日本語, 한국어, ខ្មែរ, ລາວ, हिन्दी, தமிழ், Беларуская.
+## 📸 Ảnh chụp màn hình
 
-Chọn ngôn ngữ ở **Cài đặt bàn phím › Ngôn ngữ giao diện**.
+<table>
+<tr><td align="center" width="33%"><img src="docs/images/vi/01-typing.jpg" width="200" alt="Gõ Telex"><br><sub>Gõ Telex</sub></td><td align="center" width="33%"><img src="docs/images/vi/02-emoji-strip.jpg" width="200" alt="Emoji trên dải gợi ý"><br><sub>Emoji trên dải gợi ý</sub></td><td align="center" width="33%"><img src="docs/images/vi/03-emoji-panel.jpg" width="200" alt="Bảng emoji"><br><sub>Bảng emoji</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/vi/04-notes.jpg" width="200" alt="Ghi chú"><br><sub>Ghi chú</sub></td><td align="center" width="33%"><img src="docs/images/vi/05-clipboard.jpg" width="200" alt="Bảng nhớ tạm"><br><sub>Bảng nhớ tạm</sub></td><td align="center" width="33%"><img src="docs/images/vi/06-shortcuts.jpg" width="200" alt="Gõ tắt"><br><sub>Gõ tắt</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/vi/07-themes.jpg" width="200" alt="Giao diện"><br><sub>Giao diện</sub></td><td align="center" width="33%"><img src="docs/images/vi/08-tools.jpg" width="200" alt="Tiện ích"><br><sub>Tiện ích</sub></td><td align="center" width="33%"><img src="docs/images/vi/09-apps-off.jpg" width="200" alt="Ứng dụng tắt TGKey"><br><sub>Ứng dụng tắt TGKey</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/vi/10-language-per-app.jpg" width="200" alt="Ngôn ngữ theo ứng dụng"><br><sub>Ngôn ngữ theo ứng dụng</sub></td><td align="center" width="33%"><img src="docs/images/vi/11-learn-typing.jpg" width="200" alt="Học gõ tiếng Việt"><br><sub>Học gõ tiếng Việt</sub></td><td align="center" width="33%"><img src="docs/images/vi/12-tryout-room.jpg" width="200" alt="Phòng gõ thử Tự đóng mũ"><br><sub>Phòng gõ thử Tự đóng mũ</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/vi/13-one-handed-left.jpg" width="200" alt="Chế độ một tay: Trái"><br><sub>Chế độ một tay: Trái</sub></td><td align="center" width="33%"><img src="docs/images/vi/14-one-handed-right.jpg" width="200" alt="Chế độ một tay: Phải"><br><sub>Chế độ một tay: Phải</sub></td><td align="center" width="33%"><img src="docs/images/vi/15-about.jpg" width="200" alt="Giới thiệu và thay đổi gần đây"><br><sub>Giới thiệu và thay đổi gần đây</sub></td></tr>
+</table>
 
-## Tải và cài đặt
+## 🌐 15 ngôn ngữ giao diện
 
-Tải APK trong mục Assets của bản phát hành mới nhất ở [Releases](../../releases). Sau khi cài, mở Cài đặt của máy, bật bàn phím TGKey và chọn làm bàn phím đang dùng.
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
 
-## Góp ý và báo lỗi
+## 📥 Tải và cài đặt
 
-Mở [Issues](../../issues/new) trên GitHub. Bạn ghi kèm phiên bản, hiện ở cuối màn hình cài đặt TGKey, và các bước để gặp lỗi.
+Tải file APK trong mục Assets của bản phát hành mới nhất tại [Releases](https://github.com/tuannvbg/tgkey/releases). Sau khi cài, vào Cài đặt của điện thoại, bật bàn phím TGKey và chọn làm bàn phím đang dùng.
 
-## Ghi công và giấy phép
+## 🤝 TGKey và Vikey
 
-- TKey, của Tuấn Nguyễn ([@tuannvbg](https://github.com/tuannvbg)): nguồn của nhiều ý tưởng, cùng kho thành ngữ, gợi ý emoji và một số bản dịch giao diện được dùng lại ở đây.
-- Vikey, do Tony Dinh thiết kế và xây dựng.
-- OpenKey, của Tuyen Mai.
-- TGKey: viết lại từ đầu bằng Kotlin, cùng Perplexity AI.
-- Mã nguồn theo giấy phép **GPL-3.0**; TGKey cũng phát hành theo GPL-3.0. Xem tệp `LICENSE`.
+- **Vikey** do Tony Dinh thiết kế và phát triển, dựa trên dự án mã nguồn mở **OpenKey** của Tuyen Mai.
+- **TKey** của Tuấn Nguyễn phát triển từ Vikey. **TGKey** bắt đầu từ một dự án trống: một mã nguồn Kotlin nhỏ, dễ đọc, trong đó bộ máy gõ, dải gợi ý và màn hình cài đặt đều được viết riêng cho ứng dụng này. TGKey không liên kết với tác giả Vikey.
+- Nếu bạn muốn dùng ứng dụng gốc, hãy dùng Vikey tại [vikey.app](https://vikey.app).
 
-## Chữ ký chính thức
+## 🐞 Góp ý và báo lỗi
 
-Mọi APK của TGKey phát hành trên GitHub Releases đều được ký bằng cùng một khoá.
+Mở [Issues](../../issues/new) trên GitHub (cần tài khoản GitHub). Hãy ghi rõ phiên bản (xem ở cuối màn hình cài đặt TGKey) và các bước tái hiện.
+
+## 🙏 Ghi công và giấy phép
+
+- Vikey, thiết kế và phát triển bởi Tony Dinh.
+- OpenKey, bởi Tuyen Mai.
+- TKey, của Tuấn Nguyễn (@tuannvbg): nguồn của nhiều ý tưởng, cùng kho thành ngữ, gợi ý emoji và một số bản dịch giao diện được dùng lại ở đây.
+- Mã nguồn theo giấy phép **GPL-3.0**; TGKey cũng phát hành theo GPL-3.0. Xem file `LICENSE`.
+- Termux — Fredrik Fornwall khởi tạo, nay do Agnostic Apollo và Henrik Grimler cùng nhóm Termux duy trì: nơi build và chạy thử TGKey.
+- GitHub và GitHub Actions, sáng lập bởi Tom Preston-Werner, Chris Wanstrath, P. J. Hyett và Scott Chacon: lưu mã nguồn, build và ký APK phát hành.
+- Một số bảng màu giao diện tham khảo từ VietTelex của Phil Trinh (giấy phép MIT).
+
+## 🔐 Chữ ký chính thức
+
+Mọi bản APK TGKey phát hành trên GitHub Releases đều được ký bằng cùng một khóa.
 
 SHA-256: `60:08:80:F8:6D:6A:66:D2:57:C9:E6:11:CE:A2:FD:CD:AB:EA:31:F8:5A:AA:B4:BE:EA:4A:F4:2A:B8:13:E5:0E`

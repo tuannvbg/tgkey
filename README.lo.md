@@ -1,0 +1,79 @@
+# TGKey
+
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇰🇭 ខ្មែរ](README.km.md) · **🇱🇦 ລາວ** · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+
+> ໃນ Windows ທຸງອາດສະແດງເປັນຕົວອັກສອນ (VN, GB). ແກ້ໄຂດ້ວຍ [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro).
+
+<p align="center"><img src="docs/images/en/02-emoji-strip.jpg" width="280" alt="TGKey"></p>
+
+**TGKey** ເປັນແປ້ນພິມພາສາຫວຽດນາມສຳລັບ Android ທີ່ຂຽນຈາກສູນດ້ວຍ Kotlin. ມັນຮັບແນວຄິດຈາກ [TKey](https://github.com/tuannvbg/tkey) ຂອງ Tuấn Nguyễn, [Vikey](https://vikey.app) ຂອງ Tony Dinh ແລະ OpenKey ຂອງ Tuyen Mai ແລະ ກຳລັງສ້າງພ້ອມກັບ [Perplexity AI](https://www.perplexity.ai). ໂອເພນຊອດພາຍໃຕ້ໃບອະນຸຍາດ GPL-3.0.
+
+🌐 [tuannvbg.github.io/tgkey](https://tuannvbg.github.io/tgkey/?lang=lo)
+
+## ✨ ຟັງຊັນທີ່ເພີ່ມ
+
+- **⌨️ ຮູບແບບການພິມ** — Telex, Telex ສະຫຼາດ, VNI ແລະ Microsoft. ປ່ຽນໃນການຕັ້ງຄ່າ; ແຖວຢູ່ເໜືອແປ້ນພິມສະແດງຮູບແບບທີ່ໃຊ້ຢູ່. ການກວດພະຍາງຈະປະຕິເສດການປະສົມຕົວອັກສອນທີ່ບໍ່ສາມາດເປັນພາສາຫວຽດນາມໄດ້ ເຮັດໃຫ້ແກ້ໄຂໜ້ອຍລົງ.
+- **😀 ອີໂມຈິ** — ແນະນຳອີໂມຈິຢູ່ແຖບແນະນຳເມື່ອພິມຄຳ ("mưa" ໄດ້ 🌧, "xe hơi" ໄດ້ 🚗), ມີແຜງອີໂມຈິເຕັມຮູບແບບພ້ອມການຄົ້ນຫາແລະໝວດໝູ່, ແລະ "ອີໂມຈິຂອງຂ້ອຍ" ສຳລັບຈັບຄູ່ຄຳກັບອີໂມຈິເອງ. ເລືອກຕາຕະລາງເດີມຂອງ Vikey ຫຼືອີໂມຈິໃຫຍ່ໄດ້.
+- **💬 ຄຳແນະນຳປະໂຫຍກ** — ທັນທີຫຼັງຈາກຄຳໜຶ່ງ ແຖບແນະນຳຄຳນັ້ນພ້ອມຄຳທີ່ມັກຕາມມາ ("bão" ໄດ້ "bão táp"); ແຕະເພື່ອເພີ່ມທັງສອງ. TGKey ຮຽນຮູ້ຄຳທີ່ເຈົ້າໃຊ້ເລື້ອຍໆຢູ່ໃນໂທລະສັບເທົ່ານັ້ນ ແລະຂ້າມຊ່ອງລະຫັດຜ່ານ, ເວັບ ແລະອີເມວ. ເຈົ້າສາມາດເພີ່ມປະໂຫຍກຂອງຕົນເອງໄດ້.
+- **🔄 ປ່ຽນອັງກິດ/ຫວຽດນາມອັດຕະໂນມັດ** — ພິມຄຳອັງກິດ ແປ້ນພິມຈະຕາມທ່ານໄປ ແລ້ວກັບຄືນເປັນພາສາຫວຽດນາມ. ຊ່ອງທີ່ຢູ່ເວັບ ອີເມວ ແລະ ຄົ້ນຫາເວັບເລີ່ມດ້ວຍພາສາອັງກິດ ແລະ ກັບໄປພາສາຂອງທ່ານເມື່ອອອກຈາກຊ່ອງ.
+- **📝 ບັນທຶກ** — ບັນທຶກ, ປັກໝຸດ, ຄົ້ນຫາ, ຈັດລຽງ, ປ້ອນຫຼາຍບັນທຶກຕໍ່ເນື່ອງ ແລະເຕືອນເມື່ອອອກໂດຍບໍ່ໄດ້ບັນທຶກ.
+- **📋 ປະຫວັດຄລິບບອດ** — ສິ່ງທີ່ເພິ່ງຄັດລອກ ພ້ອມວາງອີກຄັ້ງ. ແຕະດາວເພື່ອປັກໝຸດ ກົດຄ້າງເພື່ອລຶບ.
+- **⚡ ທາງລັດ** — ພິມຕົວຫຍໍ້ແລ້ວກົດຍະຫວ່າງເພື່ອປ່ຽນເປັນປະໂຫຍກເຕັມ (ຕົວຢ່າງ `vn` ເປັນ "Việt Nam"); ມີການປັກໝຸດ, ຄົ້ນຫາ, ຈັດລຽງ ແລະລຶບດ້ວຍການຢືນຢັນ.
+- **🎨 ຊຸດສີ ແລະແຖວເລກ** — ສະຫວ່າງ ມືດ OLED ຄວາມຄົມຊັດສູງ ແລະ ຊຸດສີອື່ນໆ ຫຼື ຕາມລະບົບ. ເລືອກແຖວຕົວເລກ ແຖວປຸ່ມນັກພັດທະນາ ຂະໜາດປຸ່ມ ແລະ ໂໝດມືດຽວໄດ້.
+- **🚫 ແອັບທີ່ປິດ TGKey** — ໃນແອັບທີ່ເຈົ້າເລືອກ ແປ້ນພິມພິມຕາມທີ່ກົດແທ້ໆ: ບໍ່ມີ Telex, ບໍ່ມີຄຳແນະນຳ, ບໍ່ມີການແກ້ອັດຕະໂນມັດ. ເໝາະກັບ Termux ຫຼືເກມ.
+- **🗣️ ພາສາຕາມແອັບ** — ແຕ່ລະແອັບສາມາດເປີດເປັນພາສາຫວຽດນາມ ຫຼື ອັງກິດ. ເມື່ອອອກຈາກແອັບ TGKey ຈະກັບໄປໃຊ້ພາສາທີ່ທ່ານໃຊ້ຢູ່.
+- **🎓 ຮຽນພິມ** — ຝຶກ Telex, VNI ຫຼື Microsoft ດ້ວຍແຖວສັ້ນ 19 ແຖວ ແລ້ວລອງການປິດເຄື່ອງໝາຍອັດຕະໂນມັດໃນຫ້ອງທົດລອງ: 10 ແຖວ ຄະແນນເຕັມ 100 ແລະ ຄວາມໄວການພິມ.
+- **💾 ສົ່ງອອກ ແລະນຳເຂົ້າ** — ສຳຮອງບັນທຶກ, ທາງລັດ, ຄຳທີ່ຮຽນຮູ້, ອີໂມຈິແລະປະໂຫຍກຂອງເຈົ້າໄປເປັນໄຟລ໌ JSON; ການນຳເຂົ້າຈະລວມແລະຂ້າມລາຍການຊ້ຳ.
+- **🌐 15 ພາສາໜ້າຈໍ** — ການຕັ້ງຄ່າ, ແຜງແປ້ນພິມ ແລະບັນທຶກເວີຊັນ ຕາມພາສາທີ່ເຈົ້າເລືອກສຳລັບ TGKey.
+
+## 🆕 ສິ່ງໃໝ່ໃນ 1.0.1
+
+- ບໍລິບົດຄຳແນະນຳດຽວນີ້ຕັ້ງເປັນ “ຂັ້ນສູງ” ໂດຍຄ່າເລີ່ມຕົ້ນ: ຄຳຖັດໄປຈະຖືກແນະນຳຫຼັງຈາກເວັ້ນວັກ.
+- ບົດຮຽນພິມຈະບໍ່ປ່ຽນຕົວອັກສອນທຳອິດເປັນຕົວໃຫຍ່ໃນຊ່ອງຝຶກອີກຕໍ່ໄປ.
+- ຄຳແນະນຳວະລີຮອງຮັບທັງສອງແບບເຄື່ອງໝາຍວັນນະຍຸດ (khoẻ ແລະ khỏe ແມ່ນຄຳດຽວກັນ).
+- ເພີ່ມເສັ້ນແບ່ງ ແລະ ໄລຍະຫ່າງດ້ານຂ້າງລະຫວ່າງຊ່ອງຄຳແນະນຳໃນທຸກທີມ.
+- ເພີ່ມບໍລິບົດຄຳແນະນຳ: ມາດຕະຖານເກັບຄຳທີ່ພິມໃນຊ່ອງສົນທະນາ. ຂັ້ນສູງເພີ່ມຄຳແນະນຳຄຳຖັດໄປ.
+
+## 📸 ພາບໜ້າຈໍ
+
+<table>
+<tr><td align="center" width="33%"><img src="docs/images/en/01-typing.jpg" width="200" alt="ພິມ Telex"><br><sub>ພິມ Telex</sub></td><td align="center" width="33%"><img src="docs/images/en/02-emoji-strip.jpg" width="200" alt="ອີໂມຈິຢູ່ແຖບແນະນຳ"><br><sub>ອີໂມຈິຢູ່ແຖບແນະນຳ</sub></td><td align="center" width="33%"><img src="docs/images/en/03-emoji-panel.jpg" width="200" alt="ແຜງອີໂມຈິ"><br><sub>ແຜງອີໂມຈິ</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/04-notes.jpg" width="200" alt="ບັນທຶກ"><br><sub>ບັນທຶກ</sub></td><td align="center" width="33%"><img src="docs/images/en/05-clipboard.jpg" width="200" alt="ຄລິບບອດ"><br><sub>ຄລິບບອດ</sub></td><td align="center" width="33%"><img src="docs/images/en/06-shortcuts.jpg" width="200" alt="ທາງລັດ"><br><sub>ທາງລັດ</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="ຊຸດສີ"><br><sub>ຊຸດສີ</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="ເຄື່ອງມື"><br><sub>ເຄື່ອງມື</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="ແອັບທີ່ປິດ TGKey"><br><sub>ແອັບທີ່ປິດ TGKey</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="ພາສາຕາມແອັບ"><br><sub>ພາສາຕາມແອັບ</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="ຮຽນພິມພາສາຫວຽດນາມ"><br><sub>ຮຽນພິມພາສາຫວຽດນາມ</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="ໂໝດມືດຽວ: ຊ້າຍ"><br><sub>ໂໝດມືດຽວ: ຊ້າຍ</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="ໂໝດມືດຽວ: ຂວາ"><br><sub>ໂໝດມືດຽວ: ຂວາ</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ"><br><sub>ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ</sub></td></tr>
+</table>
+
+## 🌐 15 ພາສາໜ້າຈໍ
+
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+
+## 📥 ດາວໂຫຼດ ແລະຕິດຕັ້ງ
+
+ດາວໂຫຼດ APK ຈາກ Assets ຂອງເວີຊັນຫຼ້າສຸດທີ່ [Releases](https://github.com/tuannvbg/tgkey/releases). ຫຼັງຕິດຕັ້ງ ໃຫ້ເປີດການຕັ້ງຄ່າໂທລະສັບ ເປີດແປ້ນພິມ TGKey ແລ້ວເລືອກເປັນແປ້ນພິມທີ່ໃຊ້ຢູ່.
+
+## 🤝 TGKey ແລະ Vikey
+
+- **Vikey** ອອກແບບແລະພັດທະນາໂດຍ Tony Dinh ອີງໃສ່ໂຄງການໂອເພນຊອດ **OpenKey** ຂອງ Tuyen Mai.
+- **TKey** ຂອງ Tuấn Nguyễn ເຕີບໂຕມາຈາກ Vikey. **TGKey** ເລີ່ມຈາກໂຄງການວ່າງ: ໂຄດ Kotlin ນ້ອຍໆ ທີ່ອ່ານງ່າຍ ເຊິ່ງເຄື່ອງຍົນການພິມ ແຖບຄຳແນະນຳ ແລະ ການຕັ້ງຄ່າຖືກຂຽນສະເພາະແອັບນີ້. ບໍ່ກ່ຽວຂ້ອງກັບຜູ້ຂຽນ Vikey.
+- ຖ້າຢາກໄດ້ແອັບຕົ້ນສະບັບ ໃຫ້ໃຊ້ Vikey ທີ່ [vikey.app](https://vikey.app).
+
+## 🐞 ຄຳຕິຊົມ ແລະລາຍງານຂໍ້ຜິດພາດ
+
+ເປີດ [Issues](../../issues/new) ໃນ GitHub (ຕ້ອງມີບັນຊີ GitHub). ກະລຸນາບອກເວີຊັນ (ສະແດງຢູ່ລຸ່ມສຸດຂອງໜ້າຈໍການຕັ້ງຄ່າ TGKey) ແລະຂັ້ນຕອນເພື່ອເຮັດຊ້ຳ.
+
+## 🙏 ເຄຣດິດ ແລະໃບອະນຸຍາດ
+
+- Vikey ອອກແບບແລະພັດທະນາໂດຍ Tony Dinh.
+- OpenKey ໂດຍ Tuyen Mai.
+- TKey ຂອງ Tuấn Nguyễn (@tuannvbg): ແຫຼ່ງຂອງຫຼາຍແນວຄິດ ແລະ ຂອງສຳນວນ ຄຳບອກອີໂມຈິ ແລະ ການແປສ່ວນຕິດຕໍ່ບາງສ່ວນທີ່ນຳມາໃຊ້ຄືນທີ່ນີ້.
+- ໂຄດຕົ້ນສະບັບຢູ່ພາຍໃຕ້ໃບອະນຸຍາດ **GPL-3.0**; TGKey ກໍເຜີຍແຜ່ພາຍໃຕ້ GPL-3.0 ເຊັ່ນກັນ. ເບິ່ງໄຟລ໌ `LICENSE`.
+- Termux — ສ້າງໂດຍ Fredrik Fornwall ປັດຈຸບັນດູແລໂດຍ Agnostic Apollo, Henrik Grimler ແລະ ທີມ Termux: ບ່ອນສ້າງ ແລະ ທົດສອບ TGKey.
+- GitHub ແລະ GitHub Actions ໂດຍ Tom Preston-Werner, Chris Wanstrath, P. J. Hyett ແລະ Scott Chacon: ເກັບໂຄດ ສ້າງ ແລະ ເຊັນ APK.
+- ຊຸດສີບາງຊຸດດັດແປງຈາກ VietTelex ຂອງ Phil Trinh (ໃບອະນຸຍາດ MIT).
+
+## 🔐 ລາຍເຊັນທາງການ
+
+APK ຂອງ TGKey ທັງໝົດທີ່ເຜີຍແຜ່ໃນ GitHub Releases ລົງລາຍເຊັນດ້ວຍກຸນແຈດຽວກັນ.
+
+SHA-256: `60:08:80:F8:6D:6A:66:D2:57:C9:E6:11:CE:A2:FD:CD:AB:EA:31:F8:5A:AA:B4:BE:EA:4A:F4:2A:B8:13:E5:0E`

@@ -1,0 +1,79 @@
+# TGKey
+
+[🇻🇳 Tiếng Việt](README.vi.md) · [🇬🇧 English](README.md) · [🇨🇳 中文](README.zh.md) · [🇷🇺 Русский](README.ru.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md) · [🇺🇦 Українська](README.uk.md) · [🇨🇿 Čeština](README.cs.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇰🇭 ខ្មែរ](README.km.md) · [🇱🇦 ລາວ](README.lo.md) · [🇮🇳 हिन्दी](README.hi.md) · [🇮🇳 தமிழ்](README.ta.md) · [🇧🇾 Беларуская](README.be.md)
+
+> Windows에서는 국기가 글자(VN, GB)로 보일 수 있습니다. [Flag Emoji for Windows Pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)로 해결하세요.
+
+<p align="center"><img src="docs/images/en/02-emoji-strip.jpg" width="280" alt="TGKey"></p>
+
+**TGKey**는 Kotlin으로 처음부터 새로 만든 Android용 베트남어 키보드입니다. Tuấn Nguyễn의 [TKey](https://github.com/tuannvbg/tkey), Tony Dinh의 [Vikey](https://vikey.app), Tuyen Mai의 OpenKey에서 아이디어를 얻었고 [Perplexity AI](https://www.perplexity.ai)와 함께 만들고 있습니다. GPL-3.0 라이선스의 오픈 소스입니다.
+
+🌐 [tuannvbg.github.io/tgkey](https://tuannvbg.github.io/tgkey/?lang=ko)
+
+## ✨ 추가된 기능
+
+- **⌨️ 입력 방식** — Telex, 스마트 Telex, VNI, Microsoft. 설정에서 바꿀 수 있고 키보드 위의 줄에 현재 방식이 표시됩니다. 음절 검사가 베트남어가 될 수 없는 글자 조합을 거부해 고칠 일이 줄어듭니다.
+- **😀 이모지** — 단어를 입력하면 추천 바에 이모지가 나타납니다("mưa" → 🌧, "xe hơi" → 🚗). 검색과 카테고리가 있는 전체 이모지 패널, 단어와 이모지를 직접 짝지어 두는 "내 이모지"도 있습니다. Vikey 원래 격자나 큰 이모지를 고를 수 있습니다.
+- **💬 구절 추천** — 단어 바로 뒤에 자주 이어지는 단어와 함께 추천합니다("bão" → "bão táp"). 탭하면 둘 다 입력됩니다. TGKey는 자주 쓰는 단어를 휴대폰 안에서만 학습하며 비밀번호, 웹, 이메일 입력란은 건너뜁니다. 나만의 관용구와 구절도 추가할 수 있습니다.
+- **🔄 영어/베트남어 자동 전환** — 영어 단어를 입력하면 키보드가 따라가고 다시 베트남어로 돌아옵니다. 웹 주소, 이메일, 웹 검색 입력란은 영어로 시작하고 입력란을 벗어나면 원래 언어로 돌아갑니다.
+- **📝 메모** — 저장, 고정, 검색, 정렬, 여러 메모 연속 입력, 저장하지 않고 나갈 때 경고.
+- **📋 클립보드 기록** — 최근 복사한 내용을 다시 붙여넣을 수 있습니다. 별을 눌러 고정하고 길게 눌러 삭제하세요.
+- **⚡ 단축 입력** — 줄임말을 입력하고 스페이스를 누르면 전체 문구로 바뀝니다(예: `vn` → "Việt Nam"). 고정, 검색, 정렬, 확인 후 삭제를 지원합니다.
+- **🎨 테마와 숫자 줄** — 라이트, 다크, OLED, 고대비 등 더 많은 색상 테마 또는 시스템 설정을 따릅니다. 숫자 줄, 개발자 키 줄, 키 크기 조절, 한 손 모드를 선택할 수 있습니다.
+- **🚫 TGKey를 끄는 앱** — 선택한 앱에서는 누른 키가 그대로 입력됩니다. Telex, 추천, 자동 고침이 없습니다. Termux나 게임에 좋습니다.
+- **🗣️ 앱별 언어** — 앱마다 베트남어 또는 영어로 열 수 있습니다. 앱에서 나가면 TGKey가 쓰던 언어로 돌아갑니다.
+- **🎓 타자 배우기** — 19개의 짧은 줄로 Telex, VNI, Microsoft를 연습한 뒤, 체험실에서 기호 자동 닫기를 써 보세요. 10줄, 100점 만점 점수, 입력 속도를 보여 줍니다.
+- **💾 내보내기와 가져오기** — 메모, 단축 입력, 학습한 단어, 내 이모지, 관용구를 JSON 파일로 백업합니다. 가져오기는 병합하고 중복은 건너뜁니다.
+- **🌐 15개 표시 언어** — 설정, 키보드 패널, 빌드 노트가 TGKey에서 고른 언어를 따릅니다.
+
+## 🆕 1.0.1 새로운 기능
+
+- 추천 문맥의 기본값이 이제 '고급'입니다. 스페이스 뒤에 다음 단어를 추천합니다.
+- 타이핑 레슨의 연습 입력란에서 첫 글자를 더 이상 자동으로 대문자로 만들지 않습니다.
+- 문구 추천이 두 가지 성조 기호 방식을 모두 인식합니다(khoẻ와 khỏe는 같은 단어).
+- 모든 테마에서 추천 칸 사이에 구분선과 좌우 여백을 추가했습니다.
+- 추천 문맥을 추가했습니다. 표준은 채팅 입력란에서 입력한 단어를 유지하고, 고급은 다음 단어 추천을 더합니다.
+
+## 📸 스크린샷
+
+<table>
+<tr><td align="center" width="33%"><img src="docs/images/en/01-typing.jpg" width="200" alt="Telex 입력"><br><sub>Telex 입력</sub></td><td align="center" width="33%"><img src="docs/images/en/02-emoji-strip.jpg" width="200" alt="추천 바의 이모지"><br><sub>추천 바의 이모지</sub></td><td align="center" width="33%"><img src="docs/images/en/03-emoji-panel.jpg" width="200" alt="이모지 패널"><br><sub>이모지 패널</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/04-notes.jpg" width="200" alt="메모"><br><sub>메모</sub></td><td align="center" width="33%"><img src="docs/images/en/05-clipboard.jpg" width="200" alt="클립보드"><br><sub>클립보드</sub></td><td align="center" width="33%"><img src="docs/images/en/06-shortcuts.jpg" width="200" alt="단축 입력"><br><sub>단축 입력</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="테마"><br><sub>테마</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="도구"><br><sub>도구</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="TGKey를 끄는 앱"><br><sub>TGKey를 끄는 앱</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="앱별 언어"><br><sub>앱별 언어</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="베트남어 입력 배우기"><br><sub>베트남어 입력 배우기</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="한 손 모드: 왼쪽"><br><sub>한 손 모드: 왼쪽</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="한 손 모드: 오른쪽"><br><sub>한 손 모드: 오른쪽</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="정보 및 최근 변경 사항"><br><sub>정보 및 최근 변경 사항</sub></td></tr>
+</table>
+
+## 🌐 15개 표시 언어
+
+🇻🇳 Tiếng Việt · 🇬🇧 English · 🇨🇳 中文 · 🇷🇺 Русский · 🇫🇷 Français · 🇩🇪 Deutsch · 🇺🇦 Українська · 🇨🇿 Čeština · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇰🇭 ខ្មែរ · 🇱🇦 ລາວ · 🇮🇳 हिन्दी · 🇮🇳 தமிழ் · 🇧🇾 Беларуская
+
+## 📥 다운로드 및 설치
+
+[Releases](https://github.com/tuannvbg/tgkey/releases)의 최신 릴리스 Assets에서 APK를 내려받으세요. 설치 후 휴대폰 설정에서 TGKey 키보드를 켜고 현재 키보드로 선택하세요.
+
+## 🤝 TGKey와 Vikey
+
+- **Vikey**는 Tony Dinh이 설계하고 개발했으며, Tuyen Mai의 오픈 소스 프로젝트 **OpenKey**를 기반으로 합니다.
+- Tuấn Nguyễn의 **TKey**는 Vikey에서 자랐습니다. **TGKey**는 빈 프로젝트에서 시작합니다. 입력 엔진, 추천 바, 설정이 모두 이 앱만을 위해 쓰인 작고 읽기 쉬운 Kotlin 코드입니다. Vikey 저자와는 관련이 없습니다.
+- 원본 앱을 원하시면 [vikey.app](https://vikey.app)의 Vikey를 사용하세요.
+
+## 🐞 의견과 버그 신고
+
+GitHub에서 [Issues](../../issues/new)를 열어 주세요(GitHub 계정 필요). 버전(TGKey 설정 화면 맨 아래에 표시)과 재현 방법을 적어 주세요.
+
+## 🙏 크레딧과 라이선스
+
+- Vikey: Tony Dinh이 설계하고 개발.
+- OpenKey: Tuyen Mai.
+- Tuấn Nguyễn(@tuannvbg)의 TKey: 많은 아이디어의 출처이며, 여기서 다시 쓴 관용구, 이모지 힌트, 일부 인터페이스 번역의 출처입니다.
+- 소스 코드는 **GPL-3.0** 라이선스이며 TGKey도 GPL-3.0으로 공개됩니다. `LICENSE` 파일을 참고하세요.
+- Termux — Fredrik Fornwall이 만들고, 현재 Agnostic Apollo, Henrik Grimler와 Termux 팀이 유지합니다: TGKey를 빌드하고 테스트하는 곳입니다.
+- GitHub와 GitHub Actions(Tom Preston-Werner, Chris Wanstrath, P. J. Hyett, Scott Chacon 설립): 소스 보관, APK 빌드 및 서명.
+- 일부 테마 색상표는 Phil Trinh의 VietTelex(MIT 라이선스)를 참고했습니다.
+
+## 🔐 공식 서명
+
+GitHub Releases에 게시된 모든 TGKey APK는 같은 키로 서명됩니다.
+
+SHA-256: `60:08:80:F8:6D:6A:66:D2:57:C9:E6:11:CE:A2:FD:CD:AB:EA:31:F8:5A:AA:B4:BE:EA:4A:F4:2A:B8:13:E5:0E`
