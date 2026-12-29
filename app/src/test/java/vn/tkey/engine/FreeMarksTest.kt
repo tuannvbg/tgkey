@@ -1,0 +1,56 @@
+package vn.tkey.engine
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+/** Free marks: a tone, a circumflex, a horn or the stroke of d may be typed late. */
+class FreeMarksTest {
+
+    private fun typed(keys: String, method: Method = Method.TELEX, free: Boolean = true): String {
+        val engine = VietnameseEngine(method, freeMarks = free)
+        for (c in keys) engine.feed(c)
+        return engine.text
+    }
+
+    @Test
+    fun circumflexAfterConsonant() {
+        assertEquals("th\u00f4ng", typed("thongo"))
+        assertEquals("th\u00e2n", typed("thana"))
+        assertEquals("th\u00eam", typed("theme"))
+    }
+
+    @Test
+    fun hornAfterConsonant() {
+        assertEquals("th\u01b0\u01a1ng", typed("thuongw"))
+    }
+
+    @Test
+    fun strokeOfD() {
+        assertEquals("\u0111ang", typed("dangd"))
+        assertEquals("\u0111i", typed("did"))
+        assertEquals("\u0111\u1eb9p", typed("depdj"))
+    }
+
+    @Test
+    fun theSameKeyAgainTakesTheMarkOff() {
+        assertEquals("thong", typed("thongoo"))
+        assertEquals("dang", typed("dangdd"))
+    }
+
+    @Test
+    fun onlyAValidSyllableTakesTheMark() {
+        assertEquals("hoaa", typed("hoaa"))
+    }
+
+    @Test
+    fun englishWordsStayWhole() {
+        assertEquals("test", typed("test"))
+        assertEquals("perplexity", typed("perplexity"))
+    }
+
+    @Test
+    fun withoutFreeMarksTheKeysStayLetters() {
+        assertEquals("thongo", typed("thongo", free = false))
+        assertEquals("dangd", typed("dangd", free = false))
+    }
+}
