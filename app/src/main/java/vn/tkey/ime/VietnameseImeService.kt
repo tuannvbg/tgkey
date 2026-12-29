@@ -1728,7 +1728,9 @@ class VietnameseImeService : InputMethodService() {
                 recent.clear()
                 return
             }
-            if (!isLessonField() && TypingRules.capitalize(settings.autoCapital, true, c, before)) {
+            if (!isLessonField() && (toolsInput != null || TypingRules.fieldAllowsCaps(currentInputEditorInfo?.inputType ?: 0)) &&
+                TypingRules.capitalize(settings.autoCapital, true, c, before)
+            ) {
                 c = c.uppercaseChar()
             }
         }
