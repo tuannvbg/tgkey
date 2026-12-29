@@ -482,6 +482,15 @@ class SettingsActivity : Activity() {
             toggleRow(tr("Thêm dấu tự do"), tr("Giữ phím dấu gõ sớm và đặt dấu khi từ đã đủ: truongf rồi w thành trường."), settings.freeMarks) {
                 settings.freeMarks = it
             },
+            toggleRow(tr("Telex cải tiến"), tr("Gõ đôi ở đầu từ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th. Gõ uu ra ươ (nuucs ra nước)."), settings.telexPlus) {
+                settings.telexPlus = it
+            },
+            toggleRow(tr("Gõ nhanh phụ âm đầu"), tr("Ở đầu từ: f = ph, j = gi, w = qu. Ví dụ: was ra quá. Chỉ dùng với Telex."), settings.quickStart) {
+                settings.quickStart = it
+            },
+            toggleRow(tr("Gõ nhanh phụ âm cuối"), tr("Sau nguyên âm: h = nh, k = ch, g = ng. Ví dụ: arh ra ảnh."), settings.quickEnd) {
+                settings.quickEnd = it
+            },
             toggleRow(tr("Rung khi bấm phím"), tr("Rung nhẹ mỗi lần chạm phím"), settings.vibrate) {
                 settings.vibrate = it
             },

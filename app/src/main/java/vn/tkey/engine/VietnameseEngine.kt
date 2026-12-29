@@ -149,7 +149,13 @@ class VietnameseEngine(
     /** New tone placement (as in Vikey/TKey): the mark goes on the second vowel of oa, oe, uy (hoa+f gives hoà, thuý). */
     private val modernTone: Boolean = false,
     /** Free marks: a tone key pressed too early is kept and applied once the word becomes valid. */
-    private val freeMarks: Boolean = false
+    private val freeMarks: Boolean = false,
+    /** Doubled keys at the start of a word: cc gives ch, gg gi, kk kh, nn ng, pp ph, qq qu, tt th; uu gives uo with horns. */
+    private val telexPlus: Boolean = false,
+    /** Quick initials at the start of a word (Telex): f gives ph, j gives gi, w gives qu. */
+    private val quickStart: Boolean = false,
+    /** Quick finals after a vowel: h gives nh, k gives ch, g gives ng. */
+    private val quickEnd: Boolean = false
 ) {
 
     private val spec: MethodSpec = RuleTables.of(method)
@@ -173,6 +179,9 @@ class VietnameseEngine(
 
     /** Tu dang bi giu nguyen vi nhan ra la tieng Anh. */
     private var rawKept = false
+
+    /** True once a quick key rewrote part of this word, so the raw keys are not English evidence. */
+    private var quickUsed = false
 
     /** True once a double press (ss, rr, ww...) cancelled a mark in this word, so the raw keys are not the intended text. */
     var undoUsed = false
@@ -240,7 +249,7 @@ class VietnameseEngine(
 
         // A mark that was just accepted on purpose wins over English detection:
         // duocd must stay \u0111uoc, not fall back to the keys as typed.
-        val keepRaw = englishDetection && !forceAccept && EnglishDetector.shouldKeepRaw(
+        val keepRaw = englishDetection && !forceAccept && !quickUsed && EnglishDetector.shouldKeepRaw(
             raw = rawKeys.toString(),
             vietnamese = result,
             toneKeys = spec.toneKeys.keys,
@@ -270,7 +279,8 @@ class VietnameseEngine(
 
     /** Go lai cac phim goc nhu tieng Viet; tra ve null neu khong ra am tiet hop le. */
     private fun vietnameseFromRaw(raw: String): VietnameseEngine? {
-        val replay = VietnameseEngine(spec.method, validate, englishDetection = false, autoMarks = autoMarks, modernTone = modernTone)
+        val replay = VietnameseEngine(spec.method, validate, englishDetection = false, autoMarks = autoMarks, modernTone = modernTone,
+            telexPlus = telexPlus, quickStart = quickStart, quickEnd = quickEnd)
         for (c in raw) replay.feed(c)
         val text = replay.render()
         if (text.isEmpty()) return null
@@ -313,6 +323,11 @@ class VietnameseEngine(
         val low = key.lowercaseChar()
         val isUpper = key.isUpperCase()
 
+        if ((telexPlus || quickStart || quickEnd) && applyQuickKey(low, isUpper)) {
+            replaceTone()
+            return render()
+        }
+
         val pressedTone = spec.toneKeys[low]
         if (pressedTone != null) {
             applyTone(pressedTone, low, isUpper)
@@ -352,6 +367,73 @@ class VietnameseEngine(
         append(low, isUpper)
         replaceTone()
         return render()
+    }
+
+    /** Laban-style shortcuts; undone when the result would not be a Vietnamese syllable. */
+    private fun applyQuickKey(low: Char, isUpper: Boolean): Boolean {
+        val telex = spec.method == Method.TELEX || spec.method == Method.TELEX_SMART
+        val saved = snapshot()
+        var done = false
+        if (quickStart && telex && bases.isEmpty()) {
+            val pair = when (low) {
+                'f' -> "ph"
+                'j' -> "gi"
+                'w' -> "qu"
+                else -> null
+            }
+            if (pair != null) {
+                append(pair[0], isUpper)
+                append(pair[1], false)
+                done = true
+            }
+        }
+        if (!done && telexPlus && telex) done = applyDoubledKey(low, isUpper)
+        if (!done && quickEnd) done = applyQuickFinal(low, isUpper)
+        if (!done) return false
+        if (validate && !SyllableValidator.isAcceptable(render())) {
+            restore(saved)
+            return false
+        }
+        quickUsed = true
+        return true
+    }
+
+    private fun applyDoubledKey(low: Char, isUpper: Boolean): Boolean {
+        val last = bases.lastOrNull() ?: return false
+        val idx = bases.lastIndex
+        if (low == 'u' && last == 'u' && tone == null && idx !in mods) {
+            if (idx > 0 && bases[idx - 1] == 'q') return false
+            mods[idx] = Modifier.HORN
+            append('o', isUpper)
+            mods[idx + 1] = Modifier.HORN
+            return true
+        }
+        if (bases.size == 1 && last == low && idx !in mods) {
+            val second = when (low) {
+                'c', 'k', 'p', 't' -> 'h'
+                'g' -> 'i'
+                'n' -> 'g'
+                'q' -> 'u'
+                else -> return false
+            }
+            append(second, isUpper)
+            return true
+        }
+        return false
+    }
+
+    private fun applyQuickFinal(low: Char, isUpper: Boolean): Boolean {
+        val pair = when (low) {
+            'h' -> "nh"
+            'k' -> "ch"
+            'g' -> "ng"
+            else -> return false
+        }
+        val last = bases.lastOrNull() ?: return false
+        if (last !in "aeiouy\u01B0") return false
+        append(pair[0], isUpper)
+        append(pair[1], isUpper)
+        return true
     }
 
     /**
@@ -505,6 +587,7 @@ class VietnameseEngine(
         history.clear()
         rawKeys.clear()
         rawKept = false
+        quickUsed = false
         undoUsed = false
         auto.clear()
     }

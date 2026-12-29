@@ -118,6 +118,7 @@ class VietnameseImeService : InputMethodService() {
     private var engineAuto = false
     private var engineModern = false
     private var engineFree = false
+    private var engineQuick = ""
     private var statusView: TextView? = null
     private val hideStatus = Runnable { statusView?.visibility = View.INVISIBLE }
     private var ctrlKey: TextView? = null
@@ -242,7 +243,7 @@ class VietnameseImeService : InputMethodService() {
         captureClip()
         flashStatus()
         if (settings.method != method || engineAuto != settings.autoMarks || engineModern != settings.modernTone ||
-            engineFree != settings.freeMarks
+            engineFree != settings.freeMarks || engineQuick != quickKey()
         ) {
             method = settings.method
             currentInputConnection?.finishComposingText()
@@ -1636,18 +1637,24 @@ class VietnameseImeService : InputMethodService() {
 
     // ---------------------------------------------------------------- go phim
 
+    private fun quickKey() = "${settings.telexPlus}${settings.quickStart}${settings.quickEnd}"
+
     private fun rebuildEngine(keepWord: Boolean = false) {
         val word = if (keepWord) engine.text else ""
         engineAuto = settings.autoMarks
         engineModern = settings.modernTone
         engineFree = settings.freeMarks
+        engineQuick = quickKey()
         engine = VietnameseEngine(
             method,
             validate = settings.validation,
             englishDetection = settings.englishDetection,
             autoMarks = engineAuto,
             modernTone = engineModern,
-            freeMarks = engineFree
+            freeMarks = engineFree,
+            telexPlus = settings.telexPlus,
+            quickStart = settings.quickStart,
+            quickEnd = settings.quickEnd
         )
         if (word.isNotEmpty()) {
             for (c in word) engine.feed(c)

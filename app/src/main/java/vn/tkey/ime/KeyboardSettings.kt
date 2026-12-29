@@ -114,6 +114,18 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("free_marks", false)
         set(value) = prefs.edit().putBoolean("free_marks", value).apply()
 
+    var telexPlus: Boolean
+        get() = prefs.getBoolean("telex_plus", false)
+        set(value) = prefs.edit().putBoolean("telex_plus", value).apply()
+
+    var quickStart: Boolean
+        get() = prefs.getBoolean("quick_start", false)
+        set(value) = prefs.edit().putBoolean("quick_start", value).apply()
+
+    var quickEnd: Boolean
+        get() = prefs.getBoolean("quick_end", false)
+        set(value) = prefs.edit().putBoolean("quick_end", value).apply()
+
     var restoreInvalid: Boolean
         get() = prefs.getBoolean("restore_invalid", false)
         set(value) = prefs.edit().putBoolean("restore_invalid", value).apply()
