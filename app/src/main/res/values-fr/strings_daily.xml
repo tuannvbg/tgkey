@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">Belle journée à toi|Je te souhaite de la joie|Reste serein|La joie des petites choses|Tout ira bien|Prends soin de toi|Tu y arriveras !|Pas à pas|Tu t’en sors très bien|Respire, tout va bien|Demain sera meilleur|Crois en toi</string>
+    <string name="fest_emoji">Ajouter un emoji aux vœux</string>
+    <string name="fest_emoji_sub">Ajoute un petit emoji aux vœux de tous les jours. Les vœux de fête ne changent pas.</string>
+    <string name="fest_today">Aujourd’hui : %1$s</string>
+    <string name="fest_off_today">Désactiver aujourd’hui</string>
+</resources>

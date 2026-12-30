@@ -42,6 +42,13 @@ object Festivals {
 
     fun byId(id: String?): Festival? = all.firstOrNull { it.id == id }
 
+    /** True from 29 December to 2 January: the new year's greeting and the year in sparks belong on the keyboard then. */
+    fun nearNewYear(c: Calendar): Boolean {
+        val m = c.get(Calendar.MONTH)
+        val d = c.get(Calendar.DAY_OF_MONTH)
+        return (m == 11 && d >= 29) || (m == 0 && d <= 2)
+    }
+
     /** The festival of the day (solar and lunar), or null. [off] holds the ids the user turned off. */
     fun active(c: Calendar, off: Set<String> = emptySet()): String? {
         val m = c.get(Calendar.MONTH)

@@ -819,14 +819,33 @@ class SettingsActivity : Activity() {
         content.addView(footnote(tr("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.")))
 
         content.addView(caption(getString(R.string.fest_title)))
-        addCard(
-            toggleRow(getString(R.string.fest_title), getString(R.string.fest_sub), FestPrefs.enabled(this)) {
-                FestPrefs.setEnabled(this, it)
-            },
-            row(getString(R.string.fest_list), null, chevron()) {
-                startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java))
-            }
-        )
+        val festModes = getString(R.string.fest_modes).split("|")
+        val festToday = FestPrefs.todayFestival(this)
+        val festRows = ArrayList<View>()
+        if (festToday != null) {
+            val name = Festivals.greeting(festToday, FestPrefs.language(this)) ?: festToday
+            festRows.add(row(getString(R.string.fest_today, name), null, linkText(getString(R.string.fest_off_today))) {
+                FestPrefs.dismissToday(this, festToday)
+                render()
+            })
+        }
+        festRows.add(row(getString(R.string.fest_effect), getString(R.string.fest_sub), chevron(festModes.getOrElse(FestPrefs.mode(this)) { "" })) {
+            AlertDialog.Builder(this)
+                .setTitle(getString(R.string.fest_effect))
+                .setSingleChoiceItems(festModes.toTypedArray(), FestPrefs.mode(this)) { d, which ->
+                    FestPrefs.setMode(this, which)
+                    d.dismiss()
+                    render()
+                }
+                .show()
+        })
+        festRows.add(toggleRow(getString(R.string.fest_emoji), getString(R.string.fest_emoji_sub), FestPrefs.emojiOn(this)) {
+            FestPrefs.setEmojiOn(this, it)
+        })
+        festRows.add(row(getString(R.string.fest_list), null, chevron()) {
+            startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java))
+        })
+        addCard(*festRows.toTypedArray())
 
         content.addView(caption(tr("Sao lưu")))
         addCard(

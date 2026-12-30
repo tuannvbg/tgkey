@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">Krásný den|Přeji ti radost|Měj klid|Radost v maličkostech|Všechno dobře dopadne|Buď zdravý|Zvládneš to!|Krok za krokem|Daří se ti skvěle|Nadechni se, bude to dobré|Zítra bude lépe|Věř v sebe</string>
+    <string name="fest_emoji">Přidat emoji k přáním</string>
+    <string name="fest_emoji_sub">Přidá malé emoji k každodenním přáním. Sváteční přání zůstanou beze změny.</string>
+    <string name="fest_today">Dnes: %1$s</string>
+    <string name="fest_off_today">Dnes vypnout</string>
+</resources>

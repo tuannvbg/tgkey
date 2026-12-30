@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">すてきな一日を|たくさんの喜びがありますように|穏やかに過ごしてね|小さなことに喜びを|きっとうまくいくよ|健康でいてね|きっとできるよ！|一歩ずつ進もう|とてもよく頑張っているよ|深呼吸して、大丈夫|明日はもっと良くなる|自分を信じて</string>
+    <string name="fest_emoji">ひとことに絵文字を付ける</string>
+    <string name="fest_emoji_sub">毎日のひとことに小さな絵文字を付けます。祝日のあいさつは変わりません。</string>
+    <string name="fest_today">今日：%1$s</string>
+    <string name="fest_off_today">今日は切る</string>
+</resources>

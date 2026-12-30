@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">Chúc bạn một ngày vui vẻ|Chúc bạn nhiều niềm vui|Bình an nhé|Hạnh phúc từ những điều nhỏ|Mọi việc sẽ thuận lợi|Chúc bạn sức khỏe|Cố lên, bạn làm được!|Từng bước một thôi|Bạn đã làm rất tốt rồi|Hít thở sâu, mọi chuyện ổn thôi|Ngày mai sẽ tốt hơn|Hãy tin vào chính mình</string>
+    <string name="fest_emoji">Thêm emoji vào lời chúc</string>
+    <string name="fest_emoji_sub">Thêm một emoji nhỏ vào câu chúc thường ngày. Câu chúc ngày lễ giữ nguyên.</string>
+    <string name="fest_today">Hôm nay: %1$s</string>
+    <string name="fest_off_today">Tắt hôm nay</string>
+</resources>

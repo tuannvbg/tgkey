@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">Que tengas un lindo día|Te deseo alegría|Mantén la calma|Alegría en las pequeñas cosas|Todo saldrá bien|Cuídate mucho|¡Tú puedes!|Paso a paso|Lo estás haciendo genial|Respira, todo está bien|Mañana será mejor|Cree en ti</string>
+    <string name="fest_emoji">Añadir emoji a los deseos</string>
+    <string name="fest_emoji_sub">Añade un pequeño emoji a los deseos diarios. Los saludos de festivos no cambian.</string>
+    <string name="fest_today">Hoy: %1$s</string>
+    <string name="fest_off_today">Desactivar hoy</string>
+</resources>

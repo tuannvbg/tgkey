@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">ຂໍໃຫ້ມື້ນີ້ເປັນມື້ທີ່ດີ|ຂໍໃຫ້ມີຄວາມສຸກຫຼາຍໆ|ຂໍໃຫ້ສະຫງົບສຸກ|ຄວາມສຸກຈາກສິ່ງນ້ອຍໆ|ທຸກຢ່າງຈະດີ|ຂໍໃຫ້ມີສຸຂະພາບແຂງແຮງ|ເຈົ້າເຮັດໄດ້!|ເທື່ອລະບາດກ້າວ|ເຈົ້າເຮັດໄດ້ດີຫຼາຍ|ຫາຍໃຈເລິກໆ ທຸກຢ່າງດີ|ມື້ອື່ນຈະດີກວ່າ|ເຊື່ອໃນຕົວເອງ</string>
+    <string name="fest_emoji">ເພີ່ມອີໂມຈິໃສ່ຄຳອວຍພອນ</string>
+    <string name="fest_emoji_sub">ເພີ່ມອີໂມຈິນ້ອຍໆໃສ່ຄຳອວຍພອນປະຈຳວັນ. ຄຳອວຍພອນວັນບຸນຍັງຄືເກົ່າ.</string>
+    <string name="fest_today">ມື້ນີ້: %1$s</string>
+    <string name="fest_off_today">ປິດມື້ນີ້</string>
+</resources>

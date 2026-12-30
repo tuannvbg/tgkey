@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">Tenha um ótimo dia|Desejo muita alegria|Fique em paz|Alegria nas pequenas coisas|Tudo vai dar certo|Cuide da sua saúde|Você consegue!|Um passo de cada vez|Você está indo muito bem|Respire fundo, vai ficar tudo bem|Amanhã será melhor|Acredite em você</string>
+    <string name="fest_emoji">Adicionar emoji aos votos</string>
+    <string name="fest_emoji_sub">Adiciona um pequeno emoji aos votos do dia a dia. As saudações de festas não mudam.</string>
+    <string name="fest_today">Hoje: %1$s</string>
+    <string name="fest_off_today">Desativar hoje</string>
+</resources>

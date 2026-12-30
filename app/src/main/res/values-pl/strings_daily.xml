@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">Miłego dnia|Życzę ci radości|Zachowaj spokój|Radość z drobiazgów|Wszystko będzie dobrze|Dbaj o zdrowie|Dasz radę!|Krok po kroku|Świetnie ci idzie|Weź oddech, będzie dobrze|Jutro będzie lepiej|Uwierz w siebie</string>
+    <string name="fest_emoji">Dodaj emoji do życzeń</string>
+    <string name="fest_emoji_sub">Dodaje małe emoji do codziennych życzeń. Życzenia świąteczne pozostają bez zmian.</string>
+    <string name="fest_today">Dziś: %1$s</string>
+    <string name="fest_off_today">Wyłącz na dziś</string>
+</resources>

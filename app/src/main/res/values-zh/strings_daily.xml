@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">祝你今天愉快|祝你开心快乐|愿你平安|小确幸最珍贵|一切都会顺利|祝你身体健康|你一定可以！|一步一步来|你做得很好|深呼吸，没事的|明天会更好|相信自己</string>
+    <string name="fest_emoji">在祝福语后加表情</string>
+    <string name="fest_emoji_sub">在日常祝福语后加一个小表情，节日问候语不变。</string>
+    <string name="fest_today">今天：%1$s</string>
+    <string name="fest_off_today">今天关闭</string>
+</resources>

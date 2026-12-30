@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_daily">즐거운 하루 보내세요|기쁨 가득하길 바라요|평안하세요|작은 것에서 찾는 행복|모든 일이 잘될 거예요|건강하세요|할 수 있어요!|한 걸음씩 가요|정말 잘하고 있어요|숨을 쉬어요, 괜찮아요|내일은 더 좋을 거예요|자신을 믿으세요</string>
+    <string name="fest_emoji">덕담에 이모지 넣기</string>
+    <string name="fest_emoji_sub">평소 덕담에 작은 이모지를 붙입니다. 명절 인사는 그대로입니다.</string>
+    <string name="fest_today">오늘: %1$s</string>
+    <string name="fest_off_today">오늘은 끄기</string>
+</resources>
