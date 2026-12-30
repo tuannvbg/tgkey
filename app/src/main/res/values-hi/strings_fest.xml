@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">त्योहार</string>
+    <string name="fest_sub">त्योहारों के दिन प्रभाव और आतिशबाज़ी</string>
+    <string name="fw_pick_title">आतिशबाज़ी की शैली</string>
+    <string name="fest_effect">ऊपर का प्रभाव</string>
+    <string name="fest_modes">त्योहार के अनुसार|बंद|बर्फ़|कॉन्फ़ेटी|पंखुड़ियाँ|आतिशबाज़ी</string>
+    <string name="fw_styles">क्लासिक|सरल|भव्य|आकृतियाँ|हर कुंजी पर एक|यादृच्छिक</string>
+    <string name="fest_list">साल के त्योहार</string>
+</resources>

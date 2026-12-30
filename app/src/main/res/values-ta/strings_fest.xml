@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">விழாக்கள்</string>
+    <string name="fest_sub">விழா நாட்களில் விளைவுகளும் பட்டாசுகளும்</string>
+    <string name="fw_pick_title">பட்டாசு பாணி</string>
+    <string name="fest_effect">மேல் விளைவு</string>
+    <string name="fest_modes">விழாவுக்கு ஏற்ப|அணை|பனி|வண்ணத் துகள்|இதழ்கள்|பட்டாசு</string>
+    <string name="fw_styles">கிளாசிக்|எளிய|பிரமாண்டம்|வடிவங்கள்|ஒவ்வொரு விசைக்கும் ஒன்று|சீரற்ற</string>
+    <string name="fest_list">ஆண்டின் விழாக்கள்</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">명절·기념일</string>
+    <string name="fest_sub">기념일의 효과와 불꽃놀이</string>
+    <string name="fw_pick_title">불꽃놀이 스타일</string>
+    <string name="fest_effect">상단 효과</string>
+    <string name="fest_modes">기념일에 맞춤|끔|눈|색종이|꽃잎|불꽃놀이</string>
+    <string name="fw_styles">클래식|심플|화려함|도형|키마다 하나|무작위</string>
+    <string name="fest_list">올해의 기념일</string>
+</resources>

@@ -759,6 +759,10 @@ class SettingsActivity : Activity() {
             }
         }
         addCard(*rows.toTypedArray())
+        content.addView(View(this), LinearLayout.LayoutParams(-1, dp(16)))
+        addCard(row(getString(R.string.fest_title), getString(R.string.fest_sub), chevron()) {
+            startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java))
+        })
     }
 
     // ---------------------------------------------------------------- tab 3: go tat va ghi chu

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Festividades</string>
+    <string name="fest_sub">Efeitos e fogos de artifício em dias festivos</string>
+    <string name="fw_pick_title">Estilo de fogos de artifício</string>
+    <string name="fest_effect">Efeito superior</string>
+    <string name="fest_modes">Conforme a festividade|Desligado|Neve|Confete|Pétalas|Fogos de artifício</string>
+    <string name="fw_styles">Clássico|Simples|Grandioso|Formas|Um por tecla|Aleatório</string>
+    <string name="fest_list">Festividades do ano</string>
+</resources>

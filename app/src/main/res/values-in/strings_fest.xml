@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Hari raya</string>
+    <string name="fest_sub">Efek dan kembang api pada hari raya</string>
+    <string name="fw_pick_title">Gaya kembang api</string>
+    <string name="fest_effect">Efek atas</string>
+    <string name="fest_modes">Sesuai hari raya|Mati|Salju|Konfeti|Kelopak|Kembang api</string>
+    <string name="fw_styles">Klasik|Sederhana|Megah|Bentuk|Satu per tombol|Acak</string>
+    <string name="fest_list">Hari raya setahun</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">ເທດສະການ</string>
+    <string name="fest_sub">ເອັບເຟັກ ແລະ ດອກໄມ້ໄຟໃນວັນບຸນ</string>
+    <string name="fw_pick_title">ຮູບແບບດອກໄມ້ໄຟ</string>
+    <string name="fest_effect">ເອັບເຟັກດ້ານເທິງ</string>
+    <string name="fest_modes">ຕາມວັນບຸນ|ປິດ|ຫິມະ|ເຈ້ຍສີ|ກີບດອກໄມ້|ດອກໄມ້ໄຟ</string>
+    <string name="fw_styles">ຄລາສສິກ|ງ່າຍໆ|ຍິ່ງໃຫຍ່|ຮູບຮ່າງ|ໜຶ່ງລູກຕໍ່ປຸ່ມ|ສຸ່ມ</string>
+    <string name="fest_list">ວັນບຸນຕະຫຼອດປີ</string>
+</resources>

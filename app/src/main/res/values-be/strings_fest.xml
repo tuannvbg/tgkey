@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Святы</string>
+    <string name="fest_sub">Эфекты і феерверк у святочныя дні</string>
+    <string name="fw_pick_title">Стыль феерверку</string>
+    <string name="fest_effect">Эфект уверсе</string>
+    <string name="fest_modes">Па святочным днях|Выкл.|Снег|Канфеці|Пялёсткі|Феерверк</string>
+    <string name="fw_styles">Класічны|Просты|Грандыёзны|Фігуры|Адзін на клавішу|Выпадковы</string>
+    <string name="fest_list">Святы года</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">เทศกาล</string>
+    <string name="fest_sub">เอฟเฟกต์และดอกไม้ไฟในวันเทศกาล</string>
+    <string name="fw_pick_title">สไตล์ดอกไม้ไฟ</string>
+    <string name="fest_effect">เอฟเฟกต์ด้านบน</string>
+    <string name="fest_modes">ตามวันเทศกาล|ปิด|หิมะ|กระดาษสี|กลีบดอกไม้|ดอกไม้ไฟ</string>
+    <string name="fw_styles">คลาสสิก|เรียบง่าย|อลังการ|รูปร่าง|หนึ่งลูกต่อหนึ่งปุ่ม|สุ่ม</string>
+    <string name="fest_list">เทศกาลตลอดปี</string>
+</resources>

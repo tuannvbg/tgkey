@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Feiertage</string>
+    <string name="fest_sub">Effekte und Feuerwerk an Festtagen</string>
+    <string name="fw_pick_title">Feuerwerksstil</string>
+    <string name="fest_effect">Effekt oben</string>
+    <string name="fest_modes">Nach Festtag|Aus|Schnee|Konfetti|Blüten|Feuerwerk</string>
+    <string name="fw_styles">Klassisch|Einfach|Großartig|Formen|Eines pro Taste|Zufällig</string>
+    <string name="fest_list">Feste des Jahres</string>
+</resources>

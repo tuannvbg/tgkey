@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Праздники</string>
+    <string name="fest_sub">Эффекты и салют в праздничные дни</string>
+    <string name="fw_pick_title">Стиль салюта</string>
+    <string name="fest_effect">Эффект сверху</string>
+    <string name="fest_modes">По празднику|Выкл.|Снег|Конфетти|Лепестки|Салют</string>
+    <string name="fw_styles">Классический|Простой|Грандиозный|Фигуры|Один на клавишу|Случайный</string>
+    <string name="fest_list">Праздники года</string>
+</resources>

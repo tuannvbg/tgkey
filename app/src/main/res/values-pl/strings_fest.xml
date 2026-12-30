@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Święta</string>
+    <string name="fest_sub">Efekty i fajerwerki w dni świąteczne</string>
+    <string name="fw_pick_title">Styl fajerwerków</string>
+    <string name="fest_effect">Efekt na górze</string>
+    <string name="fest_modes">Według święta|Wyłączone|Śnieg|Konfetti|Płatki|Fajerwerki</string>
+    <string name="fw_styles">Klasyczny|Prosty|Wspaniały|Kształty|Jeden na klawisz|Losowy</string>
+    <string name="fest_list">Święta w roku</string>
+</resources>

@@ -149,6 +149,8 @@ class VietnameseImeService : InputMethodService() {
     private val letterKeys = ArrayList<Pair<TextView, Char>>()
     private val slots = ArrayList<TextView>()
     private val slotDividers = ArrayList<View>()
+    private var festive: FestiveView? = null
+    private var renderedFest = ""
     private val pending = ArrayList<String>()
     private val pendingKind = ArrayList<Int>()
     private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
@@ -250,7 +252,7 @@ class VietnameseImeService : InputMethodService() {
             rebuildEngine()
             setInputView(onCreateInputView())
         } else if (renderedTheme != settings.themeId || renderedNight != systemNight() ||
-            renderedRows != rowsKey()
+            renderedRows != rowsKey() || renderedFest != FestPrefs.signature(this)
         ) {
             setInputView(onCreateInputView())
         } else if (!engine.text.isEmpty()) {
@@ -1188,6 +1190,7 @@ class VietnameseImeService : InputMethodService() {
         renderedTheme = settings.themeId
         renderedNight = systemNight()
         renderedRows = rowsKey()
+        renderedFest = FestPrefs.signature(this)
         letterKeys.clear()
         for (anim in slotAnims) anim?.cancel()
         slotAnims.fill(null)
@@ -1203,6 +1206,19 @@ class VietnameseImeService : InputMethodService() {
         box.orientation = LinearLayout.VERTICAL
         box.setBackgroundColor(boardColor())
         box.setPadding(dp(3), dp(2), dp(3), dp(4))
+
+        // The festive band: snow, petals, confetti or fireworks on a festival day (or the effect the user picked).
+        festive = null
+        if (toolsInput == null && !emojiSearch) {
+            val fx = FestiveView(this)
+            val bgc = boardColor()
+            val light = (0.299 * android.graphics.Color.red(bgc) + 0.587 * android.graphics.Color.green(bgc) +
+                0.114 * android.graphics.Color.blue(bgc)) / 255.0 > 0.55
+            if (FestPrefs.configure(fx, this, light)) {
+                box.addView(fx, LinearLayout.LayoutParams(-1, dp(56)))
+                festive = fx
+            }
+        }
 
         statusView = null
         if (settings.typingStatus && toolsInput == null && !emojiSearch) {
@@ -1716,6 +1732,7 @@ class VietnameseImeService : InputMethodService() {
         currentInputEditorInfo?.privateImeOptions == "vn.tkey.lesson"
 
     private fun put(c0: Char) {
+        festive?.kick()
         var c = c0
         val icForRules = currentInputConnection
         if (icForRules != null && !literal && !webField && engine.text.isEmpty()) {

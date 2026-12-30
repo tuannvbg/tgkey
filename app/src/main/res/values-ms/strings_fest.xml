@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Perayaan</string>
+    <string name="fest_sub">Kesan dan bunga api pada hari perayaan</string>
+    <string name="fw_pick_title">Gaya bunga api</string>
+    <string name="fest_effect">Kesan atas</string>
+    <string name="fest_modes">Mengikut perayaan|Mati|Salji|Konfeti|Kelopak|Bunga api</string>
+    <string name="fw_styles">Klasik|Ringkas|Hebat|Bentuk|Satu setiap kekunci|Rawak</string>
+    <string name="fest_list">Perayaan sepanjang tahun</string>
+</resources>

@@ -66,5 +66,9 @@
             android:excludeFromRecents="true"
             android:theme="@android:style/Theme.DeviceDefault.Light.Dialog"
             android:windowSoftInputMode="stateVisible|adjustResize" />
+        <activity
+            android:name="vn.tkey.ime.FestivalActivity"
+            android:exported="false"
+            android:label="@string/fest_title" />
     </application>
 </manifest>

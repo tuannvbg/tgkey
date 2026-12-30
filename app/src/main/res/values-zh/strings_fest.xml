@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">节日</string>
+    <string name="fest_sub">节日当天的特效与烟花</string>
+    <string name="fw_pick_title">烟花样式</string>
+    <string name="fest_effect">顶部特效</string>
+    <string name="fest_modes">随节日|关闭|雪花|彩纸|花瓣|烟花</string>
+    <string name="fw_styles">经典|简约|盛大|图形|每键一发|随机</string>
+    <string name="fest_list">全年节日</string>
+</resources>

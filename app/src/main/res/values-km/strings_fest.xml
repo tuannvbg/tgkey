@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">ពិធីបុណ្យ</string>
+    <string name="fest_sub">ឥទ្ធិពល និងកាំជ្រួចក្នុងថ្ងៃបុណ្យ</string>
+    <string name="fw_pick_title">រចនាប័ទ្មកាំជ្រួច</string>
+    <string name="fest_effect">ឥទ្ធិពលខាងលើ</string>
+    <string name="fest_modes">តាមថ្ងៃបុណ្យ|បិទ|ព្រិល|ក្រដាសពណ៌|ស្លឹកផ្កា|កាំជ្រួច</string>
+    <string name="fw_styles">បុរាណ|សាមញ្ញ|ធំអស្ចារ្យ|រូបរាង|មួយក្នុងមួយគ្រាប់ចុច|ចៃដន្យ</string>
+    <string name="fest_list">ពិធីបុណ្យប្រចាំឆ្នាំ</string>
+</resources>

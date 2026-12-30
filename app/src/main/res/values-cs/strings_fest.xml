@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Svátky</string>
+    <string name="fest_sub">Efekty a ohňostroj ve svátečních dnech</string>
+    <string name="fw_pick_title">Styl ohňostroje</string>
+    <string name="fest_effect">Horní efekt</string>
+    <string name="fest_modes">Podle svátku|Vypnuto|Sníh|Konfety|Okvětní lístky|Ohňostroj</string>
+    <string name="fw_styles">Klasický|Jednoduchý|Velkolepý|Tvary|Jeden na klávesu|Náhodný</string>
+    <string name="fest_list">Svátky roku</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">節日</string>
+    <string name="fest_sub">節日當天的特效與煙火</string>
+    <string name="fw_pick_title">煙火樣式</string>
+    <string name="fest_effect">頂部特效</string>
+    <string name="fest_modes">隨節日|關閉|雪花|彩紙|花瓣|煙火</string>
+    <string name="fw_styles">經典|簡約|盛大|圖形|每鍵一發|隨機</string>
+    <string name="fest_list">全年節日</string>
+</resources>

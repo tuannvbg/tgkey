@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Свята</string>
+    <string name="fest_sub">Ефекти та феєрверк у святкові дні</string>
+    <string name="fw_pick_title">Стиль феєрверку</string>
+    <string name="fest_effect">Ефект угорі</string>
+    <string name="fest_modes">За святом|Вимк.|Сніг|Конфеті|Пелюстки|Феєрверк</string>
+    <string name="fw_styles">Класичний|Простий|Грандіозний|Фігури|Один на клавішу|Випадковий</string>
+    <string name="fest_list">Свята року</string>
+</resources>

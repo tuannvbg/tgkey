@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">祝祭日</string>
+    <string name="fest_sub">祝祭日のエフェクトと花火</string>
+    <string name="fw_pick_title">花火のスタイル</string>
+    <string name="fest_effect">上部のエフェクト</string>
+    <string name="fest_modes">祝祭日に合わせる|オフ|雪|紙吹雪|花びら|花火</string>
+    <string name="fw_styles">クラシック|シンプル|豪華|図形|キーごとに1発|ランダム</string>
+    <string name="fest_list">一年の祝祭日</string>
+</resources>

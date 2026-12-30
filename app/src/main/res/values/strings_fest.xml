@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Festivals</string>
+    <string name="fest_sub">Effects and fireworks on festival days</string>
+    <string name="fw_pick_title">Fireworks style</string>
+    <string name="fest_effect">Top effect</string>
+    <string name="fest_modes">By festival day|Off|Snow|Confetti|Blossoms|Fireworks</string>
+    <string name="fw_styles">Classic|Simple|Grand|Shapes|One per key|Random</string>
+    <string name="fest_list">Festivals of the year</string>
+</resources>

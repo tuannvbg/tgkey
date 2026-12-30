@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fest_title">Lễ hội</string>
+    <string name="fest_sub">Hiệu ứng và pháo hoa vào ngày lễ</string>
+    <string name="fw_pick_title">Kiểu pháo hoa</string>
+    <string name="fest_effect">Hiệu ứng phía trên</string>
+    <string name="fest_modes">Theo ngày lễ|Tắt|Tuyết|Pháo giấy|Hoa rơi|Pháo hoa</string>
+    <string name="fw_styles">Cổ điển|Đơn giản|Hoành tráng|Hình dạng|Mỗi phím một quả|Ngẫu nhiên</string>
+    <string name="fest_list">Các ngày lễ trong năm</string>
+</resources>
