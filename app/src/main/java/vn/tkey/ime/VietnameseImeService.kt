@@ -1722,6 +1722,11 @@ class VietnameseImeService : InputMethodService() {
 
     /** Che do VI: mot tu vua xong va da bi giu nguyen vi la tieng Anh thi chuyen sang EN. */
     private fun autoSwitchViWordEnd() {
+        val dbgRaw = engine.rawText // DEBUG-AS
+        if (dbgRaw.length >= 4) { // DEBUG-AS
+            val dbgNow = SystemClock.uptimeMillis() // DEBUG-AS
+            android.widget.Toast.makeText(this, "raw=$dbgRaw shown=${engine.text}\nheld=${engine.englishHeld} undo=${engine.undoUsed} dict=${vn.tkey.engine.EnglishWords.contains(dbgRaw)} pz=${autoSwitch.active(dbgNow)}\nv1=${vn.tkey.engine.SyllableValidator.isValid(dbgRaw)} v2=${vn.tkey.engine.SyllableValidator.isValid(engine.text)} t1=${autoSwitch.toEnglish(dbgNow, engine.englishHeld, engine.undoUsed, dbgRaw)} t2=${autoSwitch.toEnglishWord(dbgNow, dbgRaw, engine.text, engine.undoUsed)}", android.widget.Toast.LENGTH_LONG).show() // DEBUG-AS
+        } // DEBUG-AS
         if (effectiveEnglish || !autoSwitchActive()) return
         val now = SystemClock.uptimeMillis()
         if (autoSwitch.toEnglish(now, engine.englishHeld, engine.undoUsed, engine.rawText) ||
