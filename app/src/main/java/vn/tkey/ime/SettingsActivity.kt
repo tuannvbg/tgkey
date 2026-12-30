@@ -453,6 +453,15 @@ class SettingsActivity : Activity() {
             toggleRow(tr("Nhận diện tiếng Anh"), tr("Giữ nguyên từ tiếng Anh thông dụng"), settings.englishDetection) {
                 settings.englishDetection = it
             },
+            toggleRow(tr("Tự chuyển Anh/Việt"), tr("Tự chuyển sang tiếng Anh khi gõ từ tiếng Anh, và về tiếng Việt khi gõ từ tiếng Việt. Tắt: bàn phím luôn ở yên ngôn ngữ đang chọn, chỉ đổi khi bạn chạm VI/EN."), settings.autoSwitch) {
+                settings.autoSwitch = it
+                render()
+            },
+            *(if (settings.autoSwitch) arrayOf<View>(
+                toggleRow(tr("Tạm dừng 5 giây"), tr("Sau khi bạn chạm VI/EN, không tự chuyển trong 5 giây."), settings.autoSwitchPause) {
+                    settings.autoSwitchPause = it
+                }
+            ) else emptyArray<View>()),
             row(
                 tr("Đặt dấu"),
                 tr("Vị trí dấu trên oa, oe, uy: kiểu mới (hoà, thuý) hoặc kiểu cũ (hòa, thúy)."),

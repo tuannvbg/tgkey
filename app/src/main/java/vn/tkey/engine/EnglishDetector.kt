@@ -85,6 +85,9 @@ object EnglishDetector {
     /** Phu am khong bao gio dung cuoi am tiet tieng Viet. */
     private val BAD_CODAS = listOf("b", "d", "g", "h", "k", "l", "r", "s", "v", "f", "j", "w", "z")
 
+    /** True khi [word] la mot tu tieng Anh thong dung trong danh sach. */
+    fun isCommonEnglish(word: String): Boolean = stripToneAndCase(word) in ENGLISH_ONLY
+
     private fun stripToneAndCase(word: String): String {
         val nfd = java.text.Normalizer.normalize(word, java.text.Normalizer.Form.NFD)
         val sb = StringBuilder()

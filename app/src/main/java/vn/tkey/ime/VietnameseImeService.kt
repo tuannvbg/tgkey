@@ -110,6 +110,12 @@ class VietnameseImeService : InputMethodService() {
     private var composingEnd: Int? = null
     private var cursor: Int? = null
     private var lastWord = ""
+
+    // Tu chuyen Anh/Viet (theo TKey): chi chay khi cong tac bat; tat thi khong dung toi ngon ngu.
+    private val autoSwitch = vn.tkey.engine.AutoSwitch()
+    private val autoEnglishWord = StringBuilder()
+    private var autoUndoUntil = 0L
+    private var autoPrevEnglish = false
     private var repeatTask: Runnable? = null
 
     // emoji: bang emoji (panel), che do tim emoji (search)
@@ -168,6 +174,8 @@ class VietnameseImeService : InputMethodService() {
         method = settings.method
         rebuildEngine()
         cursor = info?.initialSelEnd?.takeIf { it >= 0 }
+        autoEnglishWord.setLength(0)
+        autoUndoUntil = 0L
         val type = info?.inputType ?: 0
         val variation = type and InputType.TYPE_MASK_VARIATION
         val isText = (type and InputType.TYPE_MASK_CLASS) == InputType.TYPE_CLASS_TEXT
@@ -1066,6 +1074,8 @@ class VietnameseImeService : InputMethodService() {
             resetWord()
             lastWord = ""
             effectiveEnglish = !english
+            autoSwitch.manual(SystemClock.uptimeMillis())
+            autoUndoUntil = 0L
             setInputView(onCreateInputView())
         }
         key.contentDescription = if (english) tr("Tiếng Anh, chạm để chuyển sang tiếng Việt")
@@ -1655,6 +1665,65 @@ class VietnameseImeService : InputMethodService() {
 
     private fun quickKey() = "${settings.telexPlus}${settings.quickStart}${settings.quickEnd}"
 
+    // ---------------------------------------------------------------- tu chuyen Anh/Viet (theo TKey)
+
+    private fun autoSwitchActive(): Boolean {
+        autoSwitch.enabled = settings.autoSwitch
+        autoSwitch.pauseAfterManual = settings.autoSwitchPause
+        if (!autoSwitch.enabled || literal || webField || excludedNow) return false
+        val pkg = lastPackage
+        return pkg == null || appLanguages.get(pkg) == null
+    }
+
+    private fun autoSwitchTo(english: Boolean) {
+        autoPrevEnglish = effectiveEnglish
+        autoUndoUntil = SystemClock.uptimeMillis() + 3000L
+        effectiveEnglish = english
+        ui.post { setInputView(onCreateInputView()) }
+    }
+
+    /** Che do VI: mot tu vua xong va da bi giu nguyen vi la tieng Anh thi chuyen sang EN. */
+    private fun autoSwitchViWordEnd() {
+        if (effectiveEnglish || !autoSwitchActive()) return
+        val now = SystemClock.uptimeMillis()
+        if (autoSwitch.toEnglish(now, engine.englishHeld, engine.undoUsed, engine.rawText)) autoSwitchTo(true)
+    }
+
+    /** Che do EN: gom cac phim cua tu; het tu ma la tieng Viet hop le thi sua tu do va chuyen ve VI. */
+    private fun autoSwitchEnKey(c: Char) {
+        if (c.isLetterOrDigit()) autoUndoUntil = 0L
+        if (!effectiveEnglish || !autoSwitchActive()) {
+            autoEnglishWord.setLength(0)
+            return
+        }
+        if (c.isLetterOrDigit() && c.code < 128) {
+            autoEnglishWord.append(c)
+            return
+        }
+        val raw = autoEnglishWord.toString()
+        autoEnglishWord.setLength(0)
+        if (raw.isEmpty()) return
+        val vi = autoSwitch.vietnameseFor(SystemClock.uptimeMillis(), raw, method) ?: return
+        val ic = currentInputConnection ?: return
+        if (ic.getTextBeforeCursor(raw.length, 0)?.toString() != raw) return
+        ic.deleteSurroundingText(raw.length, 0)
+        ic.commitText(vi, 1)
+        autoSwitchTo(false)
+    }
+
+    /** Bam xoa ngay sau mot lan tu chuyen: tra ve ngon ngu cu va tam dung tu chuyen. */
+    private fun autoSwitchUndo() {
+        if (effectiveEnglish && autoEnglishWord.isNotEmpty()) autoEnglishWord.setLength(autoEnglishWord.length - 1)
+        if (autoUndoUntil == 0L) return
+        val now = SystemClock.uptimeMillis()
+        val fresh = now <= autoUndoUntil
+        autoUndoUntil = 0L
+        if (!fresh) return
+        effectiveEnglish = autoPrevEnglish
+        autoSwitch.manual(now)
+        ui.post { setInputView(onCreateInputView()) }
+    }
+
     private fun rebuildEngine(keepWord: Boolean = false) {
         val word = if (keepWord) engine.text else ""
         engineAuto = settings.autoMarks
@@ -1764,6 +1833,7 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val ic = currentInputConnection ?: return
+        autoSwitchEnKey(c)
         if (effectiveEnglish) {
             ic.commitText(c.toString(), 1)
             return
@@ -1783,7 +1853,8 @@ class VietnameseImeService : InputMethodService() {
                 }
             }
             if (!literal) {
-                val resolved = engine.wordForCommit()
+                autoSwitchViWordEnd()
+            val resolved = engine.wordForCommit()
                 if (resolved != word && ic.setComposingText(resolved, 1)) word = resolved
             }
             if (!literal && settings.validation && settings.restoreInvalid && word.isNotEmpty() && !engine.undoUsed) {
@@ -1807,6 +1878,7 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val before = engine.text.length
+        autoUndoUntil = 0L
         val next = engine.feed(c)
         composingEnd = (composingEnd ?: cursor)?.let { it - before + next.length }
         if (!ic.setComposingText(next, 1)) resetWord()
@@ -1822,6 +1894,7 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val ic = currentInputConnection ?: return
+        autoSwitchUndo()
         val oldLength = engine.text.length
         if (settings.deleteWholeLetter && !literal && oldLength > 0) {
             val composing = engine.text

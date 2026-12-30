@@ -65,6 +65,16 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("english_mode", false)
         set(value) = prefs.edit().putBoolean("english_mode", value).apply()
 
+    /** Tu chuyen Anh/Viet (theo TKey). Tat thi bo may khong bao gio tu doi ngon ngu. */
+    var autoSwitch: Boolean
+        get() = prefs.getBoolean("auto_switch", false)
+        set(value) = prefs.edit().putBoolean("auto_switch", value).apply()
+
+    /** Sau khi cham VI/EN, tam dung tu chuyen 5 giay. */
+    var autoSwitchPause: Boolean
+        get() = prefs.getBoolean("auto_switch_pause", true)
+        set(value) = prefs.edit().putBoolean("auto_switch_pause", value).apply()
+
     /** Goi y emoji tren thanh goi y. */
     var emojiHints: Boolean
         get() = prefs.getBoolean("emoji_hints", true)

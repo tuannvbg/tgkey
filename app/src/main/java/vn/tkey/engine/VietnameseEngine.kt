@@ -201,6 +201,9 @@ class VietnameseEngine(
     /** The keys pressed for the current word, exactly as typed. */
     val rawText: String get() = rawKeys.toString()
 
+    /** True khi tu dang go dang duoc giu nguyen vi nhan ra la tieng Anh. */
+    val englishHeld: Boolean get() = rawKept
+
     /** Vi tri dat dau thanh trong tu dang go, null neu khong co dau. */
     val tonePosition: Int? get() = toneIndex
 
