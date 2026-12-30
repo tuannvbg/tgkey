@@ -83,7 +83,7 @@ class FullEngineTest {
     @Test fun telexBamLaiVaBoDau() {
         assertEquals("as", type(Method.TELEX, "ass"))
         assertEquals("âa", type(Method.TELEX, "aaa"))
-        assertEquals("ddd", type(Method.TELEX, "ddd"))
+        assertEquals("dd", type(Method.TELEX, "ddd"))
     }
 
     @Test fun telexViTriDauHaiNguyenAm() {

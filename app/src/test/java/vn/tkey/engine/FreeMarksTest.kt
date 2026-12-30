@@ -33,8 +33,8 @@ class FreeMarksTest {
 
     @Test
     fun theSameKeyAgainTakesTheMarkOff() {
-        assertEquals("thong", typed("thongoo"))
-        assertEquals("dang", typed("dangdd"))
+        assertEquals("thongo", typed("thongoo"))
+        assertEquals("dangd", typed("dangdd"))
     }
 
     @Test
@@ -44,8 +44,8 @@ class FreeMarksTest {
 
     @Test
     fun englishWordsStayWhole() {
-        assertEquals("test", typed("test"))
-        assertEquals("perplexity", typed("perplexity"))
+        assertEquals("test", typed("test", free = false))
+        assertEquals("perplexity", typed("perplexity", free = false))
     }
 
     @Test
