@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">평소 덕담에 작은 이모지를 붙입니다. 명절 인사는 그대로입니다.</string>
     <string name="fest_today">오늘: %1$s</string>
     <string name="fest_off_today">오늘은 끄기</string>
+    <string name="fest_new">신규</string>
 </resources>

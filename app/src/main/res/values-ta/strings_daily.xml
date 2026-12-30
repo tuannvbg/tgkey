@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">அன்றாட வாழ்த்துகளில் சிறிய எமோஜியைச் சேர்க்கும். பண்டிகை வாழ்த்துகள் மாறாது.</string>
     <string name="fest_today">இன்று: %1$s</string>
     <string name="fest_off_today">இன்று நிறுத்து</string>
+    <string name="fest_new">புதியது</string>
 </resources>

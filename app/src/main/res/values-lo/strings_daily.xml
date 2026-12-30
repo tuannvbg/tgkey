@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">ເພີ່ມອີໂມຈິນ້ອຍໆໃສ່ຄຳອວຍພອນປະຈຳວັນ. ຄຳອວຍພອນວັນບຸນຍັງຄືເກົ່າ.</string>
     <string name="fest_today">ມື້ນີ້: %1$s</string>
     <string name="fest_off_today">ປິດມື້ນີ້</string>
+    <string name="fest_new">ໃໝ່</string>
 </resources>

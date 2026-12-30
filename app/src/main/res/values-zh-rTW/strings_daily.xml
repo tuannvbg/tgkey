@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">在日常祝福語後加一個小表情符號，節日問候語不變。</string>
     <string name="fest_today">今天：%1$s</string>
     <string name="fest_off_today">今天關閉</string>
+    <string name="fest_new">新</string>
 </resources>

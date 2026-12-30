@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Dodaje małe emoji do codziennych życzeń. Życzenia świąteczne pozostają bez zmian.</string>
     <string name="fest_today">Dziś: %1$s</string>
     <string name="fest_off_today">Wyłącz na dziś</string>
+    <string name="fest_new">Nowość</string>
 </resources>

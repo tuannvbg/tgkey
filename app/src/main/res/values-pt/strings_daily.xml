@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Adiciona um pequeno emoji aos votos do dia a dia. As saudações de festas não mudam.</string>
     <string name="fest_today">Hoje: %1$s</string>
     <string name="fest_off_today">Desativar hoje</string>
+    <string name="fest_new">Novo</string>
 </resources>

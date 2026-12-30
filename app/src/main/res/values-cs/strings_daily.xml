@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Přidá malé emoji k každodenním přáním. Sváteční přání zůstanou beze změny.</string>
     <string name="fest_today">Dnes: %1$s</string>
     <string name="fest_off_today">Dnes vypnout</string>
+    <string name="fest_new">Nové</string>
 </resources>

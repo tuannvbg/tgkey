@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Добавляет маленький эмодзи к повседневным пожеланиям. Праздничные поздравления не меняются.</string>
     <string name="fest_today">Сегодня: %1$s</string>
     <string name="fest_off_today">Выключить сегодня</string>
+    <string name="fest_new">Новое</string>
 </resources>

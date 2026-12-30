@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Añade un pequeño emoji a los deseos diarios. Los saludos de festivos no cambian.</string>
     <string name="fest_today">Hoy: %1$s</string>
     <string name="fest_off_today">Desactivar hoy</string>
+    <string name="fest_new">Nuevo</string>
 </resources>

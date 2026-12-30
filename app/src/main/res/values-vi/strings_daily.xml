@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Thêm một emoji nhỏ vào câu chúc thường ngày. Câu chúc ngày lễ giữ nguyên.</string>
     <string name="fest_today">Hôm nay: %1$s</string>
     <string name="fest_off_today">Tắt hôm nay</string>
+    <string name="fest_new">Mới</string>
 </resources>

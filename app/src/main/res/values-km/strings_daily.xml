@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">បន្ថែមអ៊ីម៉ូជីតូចមួយទៅពាក្យជូនពរប្រចាំថ្ងៃ។ ពាក្យជូនពរថ្ងៃបុណ្យនៅដដែល។</string>
     <string name="fest_today">ថ្ងៃនេះ៖ %1$s</string>
     <string name="fest_off_today">បិទថ្ងៃនេះ</string>
+    <string name="fest_new">ថ្មី</string>
 </resources>

@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Menambah emoji kecil pada ucapan harian. Ucapan perayaan kekal sama.</string>
     <string name="fest_today">Hari ini: %1$s</string>
     <string name="fest_off_today">Matikan hari ini</string>
+    <string name="fest_new">Baharu</string>
 </resources>

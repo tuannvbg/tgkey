@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">เพิ่มอีโมจิเล็ก ๆ ในคำอวยพรประจำวัน คำอวยพรวันสำคัญยังเหมือนเดิม</string>
     <string name="fest_today">วันนี้: %1$s</string>
     <string name="fest_off_today">ปิดวันนี้</string>
+    <string name="fest_new">ใหม่</string>
 </resources>

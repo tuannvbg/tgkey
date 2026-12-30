@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">रोज़ की शुभकामनाओं में एक छोटा इमोजी जोड़ता है। त्योहार की शुभकामनाएँ वैसी ही रहती हैं।</string>
     <string name="fest_today">आज: %1$s</string>
     <string name="fest_off_today">आज बंद करें</string>
+    <string name="fest_new">नया</string>
 </resources>

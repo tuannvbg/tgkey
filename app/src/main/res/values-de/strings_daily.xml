@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Fügt den Alltagswünschen ein kleines Emoji hinzu. Festtagsgrüße bleiben unverändert.</string>
     <string name="fest_today">Heute: %1$s</string>
     <string name="fest_off_today">Heute aus</string>
+    <string name="fest_new">Neu</string>
 </resources>

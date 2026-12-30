@@ -818,7 +818,54 @@ class SettingsActivity : Activity() {
         )
         content.addView(footnote(tr("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.")))
 
-        content.addView(caption(getString(R.string.fest_title)))
+        // festival section
+        val festBanner = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            background = android.graphics.drawable.GradientDrawable(
+                android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
+                intArrayOf(0xFF1B1464.toInt(), 0xFF6A1B9A.toInt(), 0xFFE5384F.toInt())
+            ).apply { cornerRadius = dp(20).toFloat() }
+            clipToOutline = true
+            isClickable = true
+            setOnClickListener { startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java)) }
+            val fx = FestiveView(this@SettingsActivity).apply {
+                autoDemo = true
+                onLight = false
+                season = FireworksStyles.resolve(FestSeason.FIREWORKS_TKEY, FestPrefs.style(this@SettingsActivity), true, random = 0)
+                tone = 1
+                val wishes = FestPrefs.dailyWishes(this@SettingsActivity)
+                greetingList = wishes
+                greeting = wishes.firstOrNull()
+            }
+            addView(fx, LinearLayout.LayoutParams(-1, dp(56)))
+            val icon = "\uD83C\uDF86"
+            addView(LinearLayout(this@SettingsActivity).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+                setPadding(dp(16), dp(10), dp(16), dp(2))
+                addView(TextView(this@SettingsActivity).apply {
+                    text = if (android.graphics.Paint().hasGlyph(icon)) icon + "  " + getString(R.string.fest_title) else getString(R.string.fest_title)
+                    textSize = 22f
+                    setTypeface(typeface, Typeface.BOLD)
+                    setTextColor(android.graphics.Color.WHITE)
+                }, LinearLayout.LayoutParams(0, -2, 1f))
+                addView(TextView(this@SettingsActivity).apply {
+                    text = getString(R.string.fest_new)
+                    textSize = 12f
+                    setTypeface(typeface, Typeface.BOLD)
+                    setTextColor(android.graphics.Color.WHITE)
+                    setPadding(dp(10), dp(3), dp(10), dp(3))
+                    background = rounded(0xFFFF9800.toInt(), dp(12))
+                })
+            })
+            addView(TextView(this@SettingsActivity).apply {
+                text = getString(R.string.fest_sub)
+                textSize = 14f
+                setTextColor(0xCCFFFFFF.toInt())
+                setPadding(dp(16), 0, dp(16), dp(14))
+            })
+        }
+        content.addView(festBanner, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(20); bottomMargin = dp(10) })
         val festModes = getString(R.string.fest_modes).split("|")
         val festToday = FestPrefs.todayFestival(this)
         val festRows = ArrayList<View>()

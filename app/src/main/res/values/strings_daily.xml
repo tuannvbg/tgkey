@@ -5,4 +5,5 @@
     <string name="fest_emoji_sub">Adds a small emoji to everyday wishes. Festival greetings stay as they are.</string>
     <string name="fest_today">Today: %1$s</string>
     <string name="fest_off_today">Off today</string>
+    <string name="fest_new">New</string>
 </resources>
