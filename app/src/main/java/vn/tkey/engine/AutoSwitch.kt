@@ -51,6 +51,22 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
         if (!SyllableValidator.isValid(text)) return null
         return text
     }
+    /**
+     * Goi y tren thanh goi y khi dang o EN (theo TKey: goi y luon hien, khong xet thoi gian tam dung).
+     * Chi tra ve khi cong tac Tu chuyen dang bat; tat thi luon null.
+     */
+    fun suggestionFor(raw: String, method: Method): String? {
+        if (!enabled || raw.length < MIN_SUGGEST_KEYS) return null
+        if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
+        if (EnglishDetector.isCommonEnglish(raw)) return null
+        val engine = VietnameseEngine(method)
+        for (c in raw) engine.feed(c)
+        val text = engine.text
+        if (engine.englishHeld || text.isEmpty() || text.equals(raw, ignoreCase = true)) return null
+        if (!SyllableValidator.isValid(text)) return null
+        return text
+    }
+
 
     companion object {
         /** Tu tieng Anh can it nhat chung nay chu cai moi tinh la bang chung. */
@@ -58,5 +74,6 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
 
         /** Tu go o che do EN can it nhat chung nay phim moi duoc xet chuyen ve VI. */
         const val MIN_VIETNAMESE_KEYS = 4
+        const val MIN_SUGGEST_KEYS = 3
     }
 }

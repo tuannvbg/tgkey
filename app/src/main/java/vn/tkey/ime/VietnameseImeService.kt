@@ -60,6 +60,7 @@ private const val KIND_WORD = 0
 private const val KIND_EMOJI = 1
 private const val KIND_PHRASE = 2
 private const val KIND_PHRASE_MID = 3
+private const val KIND_VI = 4
 
 private data class ToolItem(
     val key: String,
@@ -1427,7 +1428,9 @@ class VietnameseImeService : InputMethodService() {
         if (!literal && !noSuggest && slots.isNotEmpty()) {
             restoreContext()
             val word = engine.text
-            if (word.isEmpty()) {
+            if (effectiveEnglish && autoEnglishWord.isNotEmpty() && autoSwitchActive()) {
+                enViCells()
+            } else if (word.isEmpty()) {
                 if (!toolCells() && !effectiveEnglish) idleCells()
             } else {
                 // Thu tu uu tien: cum rieng cua nguoi dung, thanh ngu co san, roi moi toi goi y tu dien.
@@ -1618,6 +1621,10 @@ class VietnameseImeService : InputMethodService() {
             return
         }
         val kind = pendingKind.getOrNull(index) ?: KIND_WORD
+        if (effectiveEnglish && autoEnglishWord.isNotEmpty() && autoSwitchActive() && (kind == KIND_VI || kind == KIND_WORD)) {
+            pickEnglishCell(word, kind == KIND_VI)
+            return
+        }
         if (kind == KIND_EMOJI) {
             val typed = engine.text
             if (typed.isNotEmpty()) {
@@ -1666,6 +1673,33 @@ class VietnameseImeService : InputMethodService() {
     private fun quickKey() = "${settings.telexPlus}${settings.quickStart}${settings.quickEnd}"
 
     // ---------------------------------------------------------------- tu chuyen Anh/Viet (theo TKey)
+    /** Che do EN, Tu chuyen bat: o dau la chu dang go, o ke la chu Viet neu cac phim go ra am tiet hop le (theo TKey). */
+    private fun enViCells() {
+        val raw = autoEnglishWord.toString()
+        addPending(raw, KIND_WORD)
+        val vi = autoSwitch.suggestionFor(raw, method) ?: return
+        addPending(vi, KIND_VI)
+    }
+
+    /** Cham o goi y khi dang o EN: chu Viet thi thay chu tho va ve VI; chu goc thi giu nguyen, o lai EN. */
+    private fun pickEnglishCell(word: String, vietnamese: Boolean) {
+        val ic = currentInputConnection ?: return
+        val raw = autoEnglishWord.toString()
+        autoEnglishWord.setLength(0)
+        if (ic.getTextBeforeCursor(raw.length, 0)?.toString() != raw) { updateSuggestions(); return }
+        if (vietnamese) {
+            ic.deleteSurroundingText(raw.length, 0)
+            ic.commitText(word + " ", 1)
+            lastWord = word
+            resetWord()
+            autoSwitchTo(false)
+        } else {
+            ic.commitText(" ", 1)
+            lastWord = raw
+            updateSuggestions()
+        }
+    }
+
 
     private fun autoSwitchActive(): Boolean {
         autoSwitch.enabled = settings.autoSwitch
