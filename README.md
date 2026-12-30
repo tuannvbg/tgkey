@@ -27,19 +27,18 @@
 - **🎓 Learn to type** — Practise Telex, VNI or Microsoft with 19 short lines, then try Auto-close marks in the try-out room: 10 lines, a score out of 100 and your typing speed.
 - **💾 Export and import** — Back up notes, shortcuts, learned words, your emoji and your idioms to a JSON file; import merges and skips duplicates.
 - **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
+- **🎆 Festivals** — Effects and fireworks on festival days
 
 ## 🆕 What’s new in 1.0.2
 
+- Added Festivals: snow, petals, confetti and fireworks on 18 festival days (solar and lunar), with greetings in 22 languages.
+- Festivals are in the Tools tab: choose By festival day, Off or an effect of your own, pick the fireworks style and switch each festival on or off.
+- Added everyday wishes with emoji, shown in random order when you pick an effect yourself; a switch turns the emoji off.
+- Added Off today: turn the festival effect off for one day only.
+- The Festivals banner, the snow and the wishes now follow the keyboard theme.
 - New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).
 - Fix: a tone now lands on the ư made by a lone w (twj → tự).
 - Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
-- Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
-- Suggestion context now defaults to Advanced: next words are suggested after a space.
-- Typing lessons no longer capitalize the first letter in the practice field.
-- Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).
-- Added dividers and side padding between suggestion cells in every theme.
-- Fix: with free marks on, a tone key waits only for a, e or i, so thra, thre and thri take the mark while thro, thfo and fo stay as typed.
-- Fix: words with a stroke of d (đc, đk, đt) no longer fall back to the keys (ddc, ddk, ddt).
 
 ## 📸 Screenshots
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Themes"><br><sub>Themes</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Tools"><br><sub>Tools</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Apps where TGKey is off"><br><sub>Apps where TGKey is off</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Language per app"><br><sub>Language per app</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Learn Vietnamese typing"><br><sub>Learn Vietnamese typing</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="One-handed mode: Left"><br><sub>One-handed mode: Left</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="One-handed mode: Right"><br><sub>One-handed mode: Right</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="About and recent changes"><br><sub>About and recent changes</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Quick keys"><br><sub>Quick keys</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Festivals"><br><sub>Festivals</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Effects and fireworks on festival days"><br><sub>Effects and fireworks on festival days</sub></td></tr>
 </table>
 
 ## 🌐 22 interface languages

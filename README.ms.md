@@ -27,19 +27,18 @@
 - **🎓 Belajar menaip** — Berlatih Telex, VNI atau Microsoft dengan 19 baris pendek, kemudian cuba Tutup tanda automatik di bilik percubaan: 10 baris, skor daripada 100 dan kelajuan menaip anda.
 - **💾 Eksport dan import** — Sandarkan nota, pintasan, perkataan yang dipelajari, emoji dan simpulan bahasa anda ke fail JSON; import menggabungkan dan melangkau pendua.
 - **🌐 22 bahasa antara muka** — Tetapan, panel papan kekunci dan log perubahan mengikut bahasa yang anda pilih untuk TGKey.
+- **🎆 Perayaan** — Kesan dan bunga api pada hari perayaan
 
 ## 🆕 Yang baharu dalam 1.0.2
 
+- Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.
+- Perayaan berada di tab Alat: pilih Ikut hari perayaan, Mati atau kesan pilihan sendiri, pilih gaya bunga api dan hidupkan setiap perayaan secara berasingan.
+- Ditambah ucapan harian dengan emoji: dipaparkan secara rawak apabila anda memilih kesan sendiri; emoji boleh dimatikan.
+- Ditambah Matikan hari ini: mematikan kesan perayaan untuk sehari sahaja.
+- Sepanduk Perayaan, salji dan ucapan kini sepadan dengan tema papan kekunci.
 - Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).
 - Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).
 - Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.
-- Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.
-- Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.
-- Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.
-- Cadangan frasa sepadan dengan kedua-dua gaya tanda nada (khoẻ dan khỏe ialah perkataan yang sama).
-- Menambah pembahagi dan pelapik sisi antara sel cadangan dalam setiap tema.
-- Pembetulan: dengan tanda bebas, kekunci nada hanya menunggu a, e atau i, jadi thra, thre dan thri menerima nada manakala thro, thfo dan fo kekal seperti ditaip.
-- Pembetulan: perkataan dengan garis pada d (đc, đk, đt) tidak lagi kembali kepada kekunci asal (ddc, ddk, ddt).
 
 ## 📸 Tangkapan skrin
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Tema"><br><sub>Tema</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Alat"><br><sub>Alat</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Aplikasi yang TGKey dimatikan"><br><sub>Aplikasi yang TGKey dimatikan</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Bahasa mengikut aplikasi"><br><sub>Bahasa mengikut aplikasi</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Belajar menaip bahasa Vietnam"><br><sub>Belajar menaip bahasa Vietnam</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Mod satu tangan: kiri"><br><sub>Mod satu tangan: kiri</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Mod satu tangan: kanan"><br><sub>Mod satu tangan: kanan</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Perihal dan perubahan terkini"><br><sub>Perihal dan perubahan terkini</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Kekunci pantas"><br><sub>Kekunci pantas</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Perayaan"><br><sub>Perayaan</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Kesan dan bunga api pada hari perayaan"><br><sub>Kesan dan bunga api pada hari perayaan</sub></td></tr>
 </table>
 
 ## 🌐 22 bahasa antara muka

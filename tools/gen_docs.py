@@ -8,7 +8,7 @@ ORDER, SHOTS, L = D['order'], D['shots'], D['langs']
 REPO = 'https://github.com/tuannvbg/tgkey'
 SITE = 'https://tuannvbg.github.io/tgkey/'
 SHA = '60:08:80:F8:6D:6A:66:D2:57:C9:E6:11:CE:A2:FD:CD:AB:EA:31:F8:5A:AA:B4:BE:EA:4A:F4:2A:B8:13:E5:0E'
-VER = '1.0.1'
+VER = '1.0.2'
 HERO = '02-emoji-strip'
 
 def readme_name(l):

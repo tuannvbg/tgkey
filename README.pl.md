@@ -27,19 +27,18 @@
 - **🎓 Nauka pisania** — Ćwicz Telex, VNI lub Microsoft na 19 krótkich wierszach, a potem wypróbuj automatyczne zamykanie znaków w sali prób: 10 wierszy, wynik na 100 i szybkość pisania.
 - **💾 Eksport i import** — Kopia zapasowa notatek, skrótów, zapamiętanych słów, twoich emoji i idiomów w pliku JSON; import łączy dane i pomija duplikaty.
 - **🌐 22 języki interfejsu** — Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey.
+- **🎆 Święta** — Efekty i fajerwerki w dni świąteczne
 
 ## 🆕 Nowości w 1.0.2
 
+- Dodano święta: śnieg, płatki, konfetti i fajerwerki w 18 dniach świątecznych (kalendarz słoneczny i księżycowy) z życzeniami w 22 językach.
+- Święta są na karcie Narzędzia: wybierz Według świąt, Wyłączone lub własny efekt, styl fajerwerków i włączaj każde święto osobno.
+- Dodano codzienne życzenia z emoji: pojawiają się w losowej kolejności, gdy sam wybierzesz efekt; emoji można wyłączyć.
+- Dodano Wyłącz na dziś: wyłącza efekt świąteczny tylko na jeden dzień.
+- Baner Święta, śnieg i życzenia pasują teraz do motywu klawiatury.
 - Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
 - Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
 - Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.
-- Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.
-- Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.
-- Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.
-- Podpowiedzi fraz rozpoznają oba style znaków tonów (khoẻ i khỏe to to samo słowo).
-- Dodano separatory i odstępy boczne między komórkami podpowiedzi we wszystkich motywach.
-- Poprawka: przy swobodnych znakach diakrytycznych klawisz tonu czeka tylko na a, e lub i, więc thra, thre i thri dostają znak, a thro, thfo i fo pozostają takie, jak wpisane.
-- Poprawka: słowa z kreską przy d (đc, đk, đt) nie wracają już do pierwotnych klawiszy (ddc, ddk, ddt).
 
 ## 📸 Zrzuty ekranu
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Motywy"><br><sub>Motywy</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Narzędzia"><br><sub>Narzędzia</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Aplikacje, w których TGKey jest wyłączony"><br><sub>Aplikacje, w których TGKey jest wyłączony</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Język dla aplikacji"><br><sub>Język dla aplikacji</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Nauka pisania po wietnamsku"><br><sub>Nauka pisania po wietnamsku</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Tryb jednej ręki: lewa"><br><sub>Tryb jednej ręki: lewa</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Tryb jednej ręki: prawa"><br><sub>Tryb jednej ręki: prawa</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Informacje i ostatnie zmiany"><br><sub>Informacje i ostatnie zmiany</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Szybkie klawisze"><br><sub>Szybkie klawisze</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Święta"><br><sub>Święta</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Efekty i fajerwerki w dni świąteczne"><br><sub>Efekty i fajerwerki w dni świąteczne</sub></td></tr>
 </table>
 
 ## 🌐 22 języki interfejsu

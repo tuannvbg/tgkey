@@ -27,19 +27,18 @@
 - **🎓 Học gõ** — Luyện Telex, VNI hoặc Microsoft qua 19 dòng ngắn, rồi thử Tự đóng mũ trong phòng gõ thử: 10 dòng, điểm trên 100 và tốc độ gõ.
 - **💾 Xuất và nhập** — Sao lưu ghi chú, gõ tắt, từ đã học, emoji và thành ngữ của bạn ra file JSON; nhập sẽ gộp và bỏ mục trùng.
 - **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
+- **🎆 Lễ hội** — Hiệu ứng và pháo hoa vào ngày lễ
 
 ## 🆕 Có gì mới ở 1.0.2
 
+- Thêm Lễ hội: tuyết, hoa rơi, pháo giấy và pháo hoa vào 18 ngày lễ (dương lịch và âm lịch), kèm lời chúc bằng 22 ngôn ngữ.
+- Lễ hội nằm ở tab Tiện ích: chọn Theo ngày lễ, Tắt hoặc một hiệu ứng riêng, chọn kiểu pháo hoa và bật tắt từng ngày lễ.
+- Thêm câu chúc thường ngày kèm emoji, hiện ngẫu nhiên khi bạn tự chọn hiệu ứng; có công tắc tắt emoji.
+- Thêm Tắt hôm nay: tắt hiệu ứng lễ hội chỉ trong một ngày.
+- Biểu ngữ Lễ hội, tuyết và câu chúc giờ hợp màu theme bàn phím.
 - Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).
 - Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).
 - Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.
-- Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.
-- Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.
-- Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.
-- Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).
-- Thêm vạch ngăn và khoảng đệm hai bên giữa các ô gợi ý ở mọi giao diện.
-- Sửa: khi bật dấu tự do, phím dấu chỉ chờ nguyên âm a, e, i, nên thra, thre, thri có dấu còn thro, thfo, fo giữ nguyên như đã gõ.
-- Sửa: từ có gạch của d (đc, đk, đt) không còn bị trả về phím gốc (ddc, ddk, ddt).
 
 ## 📸 Ảnh chụp màn hình
 
@@ -49,7 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/vi/07-themes.jpg" width="200" alt="Giao diện"><br><sub>Giao diện</sub></td><td align="center" width="33%"><img src="docs/images/vi/08-tools.jpg" width="200" alt="Tiện ích"><br><sub>Tiện ích</sub></td><td align="center" width="33%"><img src="docs/images/vi/09-apps-off.jpg" width="200" alt="Ứng dụng tắt TGKey"><br><sub>Ứng dụng tắt TGKey</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/vi/10-language-per-app.jpg" width="200" alt="Ngôn ngữ theo ứng dụng"><br><sub>Ngôn ngữ theo ứng dụng</sub></td><td align="center" width="33%"><img src="docs/images/vi/11-learn-typing.jpg" width="200" alt="Học gõ tiếng Việt"><br><sub>Học gõ tiếng Việt</sub></td><td align="center" width="33%"><img src="docs/images/vi/12-tryout-room.jpg" width="200" alt="Phòng gõ thử Tự đóng mũ"><br><sub>Phòng gõ thử Tự đóng mũ</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/vi/13-one-handed-left.jpg" width="200" alt="Chế độ một tay: Trái"><br><sub>Chế độ một tay: Trái</sub></td><td align="center" width="33%"><img src="docs/images/vi/14-one-handed-right.jpg" width="200" alt="Chế độ một tay: Phải"><br><sub>Chế độ một tay: Phải</sub></td><td align="center" width="33%"><img src="docs/images/vi/15-about.jpg" width="200" alt="Giới thiệu và thay đổi gần đây"><br><sub>Giới thiệu và thay đổi gần đây</sub></td></tr>
-<tr><td align="center" width="33%"><img src="docs/images/vi/16-settings.jpg" width="200" alt="Phím gõ nhanh"><br><sub>Phím gõ nhanh</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/vi/16-settings.jpg" width="200" alt="Phím gõ nhanh"><br><sub>Phím gõ nhanh</sub></td><td align="center" width="33%"><img src="docs/images/vi/17-festival.jpg" width="200" alt="Lễ hội"><br><sub>Lễ hội</sub></td><td align="center" width="33%"><img src="docs/images/vi/18-festival-tools.jpg" width="200" alt="Hiệu ứng và pháo hoa vào ngày lễ"><br><sub>Hiệu ứng và pháo hoa vào ngày lễ</sub></td></tr>
 </table>
 
 ## 🌐 22 ngôn ngữ giao diện

@@ -27,19 +27,18 @@
 - **🎓 Aprende a escribir** — Practica Telex, VNI o Microsoft con 19 líneas cortas y prueba el cierre automático de marcas en la sala de pruebas: 10 líneas, una puntuación sobre 100 y tu velocidad de escritura.
 - **💾 Exportar e importar** — Copia de seguridad de notas, atajos, palabras aprendidas, tus emoji y tus modismos en un archivo JSON; al importar se combinan y se omiten los duplicados.
 - **🌐 22 idiomas de interfaz** — Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey.
+- **🎆 Festividades** — Efectos y fuegos artificiales en días festivos
 
 ## 🆕 Novedades de la 1.0.2
 
+- Añadidas las fiestas: nieve, pétalos, confeti y fuegos artificiales en 18 días festivos (calendario solar y lunar), con saludos en 22 idiomas.
+- Las fiestas están en la pestaña Herramientas: elige Por día festivo, Desactivado o un efecto propio, el estilo de los fuegos artificiales y activa cada fiesta por separado.
+- Añadidos deseos diarios con emoji: aparecen en orden aleatorio cuando eliges un efecto tú mismo; el emoji se puede desactivar.
+- Añadido Desactivar hoy: apaga el efecto festivo solo por un día.
+- El banner de fiestas, la nieve y los deseos ahora combinan con el tema del teclado.
 - Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).
 - Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).
 - Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.
-- Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.
-- El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.
-- Las lecciones de escritura ya no ponen en mayúscula la primera letra en el campo de práctica.
-- Las sugerencias de frases reconocen ambos estilos de tono (khoẻ y khỏe son la misma palabra).
-- Se añadieron separadores y margen lateral entre las celdas de sugerencias en todos los temas.
-- Corrección: con los tonos libres, la tecla de tono solo espera a, e o i, así que thra, thre y thri llevan tono mientras thro, thfo y fo quedan tal cual.
-- Corrección: las palabras con la barra de la d (đc, đk, đt) ya no vuelven a las teclas originales (ddc, ddk, ddt).
 
 ## 📸 Capturas de pantalla
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Temas"><br><sub>Temas</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Herramientas"><br><sub>Herramientas</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Aplicaciones donde TGKey está desactivado"><br><sub>Aplicaciones donde TGKey está desactivado</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Idioma por aplicación"><br><sub>Idioma por aplicación</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Aprende a escribir en vietnamita"><br><sub>Aprende a escribir en vietnamita</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Modo a una mano: izquierda"><br><sub>Modo a una mano: izquierda</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Modo a una mano: derecha"><br><sub>Modo a una mano: derecha</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Acerca de y cambios recientes"><br><sub>Acerca de y cambios recientes</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Teclas rápidas"><br><sub>Teclas rápidas</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Festividades"><br><sub>Festividades</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Efectos y fuegos artificiales en días festivos"><br><sub>Efectos y fuegos artificiales en días festivos</sub></td></tr>
 </table>
 
 ## 🌐 22 idiomas de interfaz

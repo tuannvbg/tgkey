@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Přidány svátky: sníh, okvětní lístky, konfety a ohňostroje v 18 svátečních dnech (podle slunečního i lunárního kalendáře) s přáními v 22 jazycích.
+1.0.2 · 30/12/2026 · Svátky na kartě Nástroje: vyberte Podle svátků, Vypnuto nebo vlastní efekt, zvolte styl ohňostroje a zapínejte svátky jednotlivě.
+1.0.2 · 30/12/2026 · Přidána každodenní přání s emoji: zobrazují se v náhodném pořadí, když si efekt vyberete sami; emoji lze vypnout.
+1.0.2 · 30/12/2026 · Přidáno Dnes vypnout: sváteční efekt vypnete jen na jeden den.
+1.0.2 · 30/12/2026 · Banner Svátky, sníh i přání nyní ladí s motivem klávesnice.
 1.0.1 · 29/12/2026 · Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.
 1.0.1 · 29/12/2026 · Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).

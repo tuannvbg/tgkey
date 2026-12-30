@@ -27,19 +27,18 @@
 - **🎓 学习打字** — 用 19 行短句练习 Telex、VNI 或 Microsoft,再到试打室体验自动闭合符号:10 行、满分 100 的得分和打字速度。
 - **💾 导出和导入** — 将笔记、快捷输入、已学词语、你的表情和成语备份为 JSON 文件;导入时合并并跳过重复项。
 - **🌐 22 种界面语言** — 设置、键盘面板和版本说明都会跟随你为 TGKey 选择的语言。
+- **🎆 节日** — 节日当天的特效与烟花
 
 ## 🆕 1.0.2 版本更新
 
+- 新增节日功能：18个节日（公历和农历）会出现雪花、花瓣、彩纸和烟花，并附有22种语言的祝福语。
+- 节日设置位于“工具”标签：可选择按节日、关闭或自选效果，选择烟花样式，并逐个开关节日。
+- 新增带表情的日常祝福语：自选效果时随机显示，可关闭表情。
+- 新增“今天关闭”：只在当天关闭节日效果。
+- 节日横幅、雪花和祝福语现在会跟随键盘主题配色。
 - 新增可选开关：改进的 Telex（cc = ch、nn = ng、uu = ươ …）、快速声母（f = ph、j = gi、w = qu）和快速韵尾辅音（h = nh、k = ch、g = ng）。
 - 修复：单独输入 w 生成的 ư 现在能正确添加声调符号（twj → tự）。
 - 修复：词首的 d 能加上横杠，所以 duoc 再按 d、w、j 得到 được。
-- 新增 7 种界面语言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 种。
-- 建议上下文现在默认为“高级”：输入空格后会建议下一个单词。
-- 打字课程不再把练习框中的第一个字母自动大写。
-- 短语建议同时匹配两种声调符号写法（khoẻ 和 khỏe 是同一个词）。
-- 在所有主题中为建议格之间添加了分隔线和左右边距。
-- 修复：开启自由声调后，声调键只等待 a、e、i，因此 thra、thre、thri 会加声调，而 thro、thfo、fo 保持原样。
-- 修复：含 d 横杠的词（đc、đk、đt）不再退回原始按键（ddc、ddk、ddt）。
 
 ## 📸 截图
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="主题"><br><sub>主题</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="工具"><br><sub>工具</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="关闭 TGKey 的应用"><br><sub>关闭 TGKey 的应用</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="按应用设置语言"><br><sub>按应用设置语言</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="学习越南语输入"><br><sub>学习越南语输入</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="单手模式: 左"><br><sub>单手模式: 左</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="单手模式: 右"><br><sub>单手模式: 右</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="关于和最近更新"><br><sub>关于和最近更新</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="快捷键"><br><sub>快捷键</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="节日"><br><sub>节日</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="节日当天的特效与烟花"><br><sub>节日当天的特效与烟花</sub></td></tr>
 </table>
 
 ## 🌐 22 种界面语言

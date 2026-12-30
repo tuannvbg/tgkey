@@ -27,19 +27,18 @@
 - **🎓 Aprender a digitar** — Pratique Telex, VNI ou Microsoft com 19 linhas curtas e experimente o fechamento automático de marcas na sala de testes: 10 linhas, uma pontuação de 100 e sua velocidade de digitação.
 - **💾 Exportar e importar** — Faça backup de notas, atalhos, palavras aprendidas, seus emoji e suas expressões em um arquivo JSON; a importação mescla e ignora duplicatas.
 - **🌐 22 idiomas de interface** — As configurações, os painéis do teclado e o registro de alterações seguem o idioma que você escolher para o TGKey.
+- **🎆 Festividades** — Efeitos e fogos de artifício em dias festivos
 
 ## 🆕 Novidades da 1.0.2
 
+- Adicionadas as festividades: neve, pétalas, confete e fogos de artifício em 18 dias festivos (calendário solar e lunar), com saudações em 22 idiomas.
+- As festividades ficam na aba Ferramentas: escolha Por dia festivo, Desativado ou um efeito próprio, o estilo dos fogos e ative cada festividade separadamente.
+- Adicionados votos diários com emoji: aparecem em ordem aleatória quando você escolhe um efeito; o emoji pode ser desativado.
+- Adicionado Desativar hoje: desliga o efeito festivo por um dia apenas.
+- O banner das festividades, a neve e os votos agora combinam com o tema do teclado.
 - Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).
 - Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).
 - Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.
-- Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.
-- O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.
-- As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.
-- As sugestões de frases reconhecem os dois estilos de tom (khoẻ e khỏe são a mesma palavra).
-- Foram adicionados divisores e margem lateral entre as células de sugestões em todos os temas.
-- Correção: com os tons livres, a tecla de tom espera apenas a, e ou i, então thra, thre e thri recebem o tom enquanto thro, thfo e fo ficam como digitados.
-- Correção: palavras com a barra do d (đc, đk, đt) não voltam mais às teclas originais (ddc, ddk, ddt).
 
 ## 📸 Capturas de tela
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Temas"><br><sub>Temas</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Ferramentas"><br><sub>Ferramentas</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Apps em que o TGKey fica desativado"><br><sub>Apps em que o TGKey fica desativado</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Idioma por app"><br><sub>Idioma por app</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Aprender a digitar em vietnamita"><br><sub>Aprender a digitar em vietnamita</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Modo para uma mão: esquerda"><br><sub>Modo para uma mão: esquerda</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Modo para uma mão: direita"><br><sub>Modo para uma mão: direita</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Sobre e alterações recentes"><br><sub>Sobre e alterações recentes</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Teclas rápidas"><br><sub>Teclas rápidas</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Festividades"><br><sub>Festividades</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Efeitos e fogos de artifício em dias festivos"><br><sub>Efeitos e fogos de artifício em dias festivos</sub></td></tr>
 </table>
 
 ## 🌐 22 idiomas de interface

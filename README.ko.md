@@ -27,19 +27,18 @@
 - **🎓 타자 배우기** — 19개의 짧은 줄로 Telex, VNI, Microsoft를 연습한 뒤, 체험실에서 기호 자동 닫기를 써 보세요. 10줄, 100점 만점 점수, 입력 속도를 보여 줍니다.
 - **💾 내보내기와 가져오기** — 메모, 단축 입력, 학습한 단어, 내 이모지, 관용구를 JSON 파일로 백업합니다. 가져오기는 병합하고 중복은 건너뜁니다.
 - **🌐 22개 표시 언어** — 설정, 키보드 패널, 빌드 노트가 TGKey에서 고른 언어를 따릅니다.
+- **🎆 명절·기념일** — 기념일의 효과와 불꽃놀이
 
 ## 🆕 1.0.2 새로운 기능
 
+- 명절 기능 추가: 18개 기념일(양력·음력)에 눈, 꽃잎, 색종이, 불꽃놀이를 보여 주고 22개 언어 인사말을 곁들입니다.
+- 명절은 도구 탭에 있어요: 기념일에 맞춤, 끄기, 직접 고른 효과 중에서 선택하고 불꽃놀이 스타일과 기념일별 켜기/끄기를 정할 수 있어요.
+- 효과를 직접 고르면 이모지가 붙은 일상 덕담이 무작위로 나와요. 이모지는 끌 수 있어요.
+- ‘오늘은 끄기’ 추가: 하루만 명절 효과를 끌 수 있어요.
+- 명절 배너, 눈, 덕담이 이제 키보드 테마 색에 맞춰져요.
 - 새 옵션: 개선된 Telex(cc = ch, nn = ng, uu = ươ …), 빠른 초성 자음(f = ph, j = gi, w = qu), 빠른 종성 자음(h = nh, k = ch, g = ng).
 - 수정: 단독 w로 만들어진 ư에 성조 부호가 적용됩니다 (twj → tự).
 - 수정: 단어 첫 d의 획이 적용되어 duoc 다음 d, w, j를 누르면 được가 됩니다.
-- 인터페이스 언어 7개를 추가했습니다(español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 총 22개.
-- 추천 문맥의 기본값이 이제 '고급'입니다. 스페이스 뒤에 다음 단어를 추천합니다.
-- 타이핑 레슨의 연습 입력란에서 첫 글자를 더 이상 자동으로 대문자로 만들지 않습니다.
-- 문구 추천이 두 가지 성조 기호 방식을 모두 인식합니다(khoẻ와 khỏe는 같은 단어).
-- 모든 테마에서 추천 칸 사이에 구분선과 좌우 여백을 추가했습니다.
-- 수정: 자유 성조에서는 성조 키가 a, e, i만 기다리므로 thra, thre, thri에는 성조가 붙고 thro, thfo, fo는 입력한 그대로 남습니다.
-- 수정: d의 획이 있는 단어(đc, đk, đt)가 원래 키(ddc, ddk, ddt)로 되돌아가지 않습니다.
 
 ## 📸 스크린샷
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="테마"><br><sub>테마</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="도구"><br><sub>도구</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="TGKey를 끄는 앱"><br><sub>TGKey를 끄는 앱</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="앱별 언어"><br><sub>앱별 언어</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="베트남어 입력 배우기"><br><sub>베트남어 입력 배우기</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="한 손 모드: 왼쪽"><br><sub>한 손 모드: 왼쪽</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="한 손 모드: 오른쪽"><br><sub>한 손 모드: 오른쪽</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="정보 및 최근 변경 사항"><br><sub>정보 및 최근 변경 사항</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="빠른 키"><br><sub>빠른 키</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="명절·기념일"><br><sub>명절·기념일</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="기념일의 효과와 불꽃놀이"><br><sub>기념일의 효과와 불꽃놀이</sub></td></tr>
 </table>
 
 ## 🌐 22개 표시 언어

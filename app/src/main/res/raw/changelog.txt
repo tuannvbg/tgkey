@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Added Festivals: snow, petals, confetti and fireworks on 18 festival days (solar and lunar), with greetings in 22 languages.
+1.0.2 · 30/12/2026 · Festivals are in the Tools tab: choose By festival day, Off or an effect of your own, pick the fireworks style and switch each festival on or off.
+1.0.2 · 30/12/2026 · Added everyday wishes with emoji, shown in random order when you pick an effect yourself; a switch turns the emoji off.
+1.0.2 · 30/12/2026 · Added Off today: turn the festival effect off for one day only.
+1.0.2 · 30/12/2026 · The Festivals banner, the snow and the wishes now follow the keyboard theme.
 1.0.1 · 29/12/2026 · New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
 1.0.1 · 29/12/2026 · Fix: a tone now lands on the ư made by a lone w (twj → tự).

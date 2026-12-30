@@ -27,19 +27,18 @@
 - **🎓 入力を学ぶ** — 19行の短い文でTelex、VNI、Microsoftを練習し、お試しルームで記号の自動閉じを試せます。10行、100点満点のスコア、入力速度が分かります。
 - **💾 エクスポートとインポート** — メモ、ショートカット、学習した単語、マイ絵文字、慣用句を JSON ファイルにバックアップできます。インポートは統合され、重複は除かれます。
 - **🌐 22 の表示言語** — 設定、キーボードのパネル、ビルドノートは TGKey で選んだ言語に従います。
+- **🎆 祝祭日** — 祝祭日のエフェクトと花火
 
 ## 🆕 1.0.2 の新機能
 
+- 祝日機能を追加：18の祝祭日（新暦・旧暦）に雪、花びら、紙吹雪、花火を表示し、22言語のあいさつを添えます。
+- 祝日は「ツール」タブに：祝日に合わせる・オフ・好きな効果を選び、花火の種類と祝日ごとのオン/オフを設定できます。
+- 効果を自分で選んだときに、絵文字付きの毎日のひとことをランダムに表示。絵文字はオフにできます。
+- 「今日はオフ」を追加：その日だけ祝日の効果を止められます。
+- 祝日のバナー、雪、ひとことがキーボードのテーマの色に合うようになりました。
 - 新しいオプション: Telex の改良（cc = ch、nn = ng、uu = ươ …）、語頭の子音（f = ph、j = gi、w = qu）、語末の子音（h = nh、k = ch、g = ng）。
 - 修正: 単独の w で作られた ư に声調記号が付くようになりました (twj → tự)。
 - 修正: 語頭の d のストロークが入るようになり、duoc のあと d、w、j で được になります。
-- インターフェース言語を7つ追加しました（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：合計22言語。
-- 候補のコンテキストの初期設定が「拡張」になりました。スペースの後に次の単語を提案します。
-- タイピングレッスンの練習欄で、先頭の文字を自動で大文字にしなくなりました。
-- フレーズ候補が両方の声調記号スタイルに対応しました（khoẻとkhỏeは同じ単語として扱います）。
-- すべてのテーマで、候補セルの間に区切り線と左右の余白を追加しました。
-- 修正: 自由な声調では、声調キーは a・e・i だけを待つため、thra・thre・thri には声調が付き、thro・thfo・fo は入力どおりになります。
-- 修正: d のストロークを含む語（đc、đk、đt）が元のキー（ddc、ddk、ddt）に戻らなくなりました。
 
 ## 📸 スクリーンショット
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="テーマ"><br><sub>テーマ</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="ツール"><br><sub>ツール</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="TGKey をオフにするアプリ"><br><sub>TGKey をオフにするアプリ</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="アプリごとの言語"><br><sub>アプリごとの言語</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="ベトナム語入力を学ぶ"><br><sub>ベトナム語入力を学ぶ</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="片手モード: 左"><br><sub>片手モード: 左</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="片手モード: 右"><br><sub>片手モード: 右</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="アプリ情報と最近の変更"><br><sub>アプリ情報と最近の変更</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="クイックキー"><br><sub>クイックキー</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="祝祭日"><br><sub>祝祭日</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="祝祭日のエフェクトと花火"><br><sub>祝祭日のエフェクトと花火</sub></td></tr>
 </table>
 
 ## 🌐 22 の表示言語

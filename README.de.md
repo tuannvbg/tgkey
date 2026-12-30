@@ -27,19 +27,18 @@
 - **🎓 Tippen lernen** — Übe Telex, VNI oder Microsoft mit 19 kurzen Zeilen und probiere dann „Zeichen automatisch schließen“ in der Probierstube aus: 10 Zeilen, eine Punktzahl von 100 und deine Tippgeschwindigkeit.
 - **💾 Export und Import** — Sichere Notizen, Kürzel, gelernte Wörter, deine Emoji und Redewendungen in einer JSON-Datei; der Import führt zusammen und überspringt Duplikate.
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
+- **🎆 Feiertage** — Effekte und Feuerwerk an Festtagen
 
 ## 🆕 Was ist neu in 1.0.2
 
+- Feiertage hinzugefügt: Schnee, Blütenblätter, Konfetti und Feuerwerk an 18 Festtagen (Sonnen- und Mondkalender) mit Grüßen in 22 Sprachen.
+- Feiertage im Tab Werkzeuge: Nach Feiertag, Aus oder einen eigenen Effekt wählen, den Feuerwerksstil festlegen und jeden Feiertag einzeln ein- oder ausschalten.
+- Alltagswünsche mit Emoji hinzugefügt: Sie erscheinen in zufälliger Reihenfolge, wenn Sie selbst einen Effekt wählen; die Emoji lassen sich abschalten.
+- Heute aus hinzugefügt: Den Festtagseffekt nur für einen Tag ausschalten.
+- Banner, Schnee und Wünsche der Feiertage passen sich jetzt dem Tastaturdesign an.
 - Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
 - Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
 - Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
-- 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
-- Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
-- Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.
-- Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).
-- Trennlinien und seitlicher Abstand zwischen den Vorschlagsfeldern in jedem Design hinzugefügt.
-- Behoben: Bei freien Zeichen wartet eine Ton-Taste nur auf a, e oder i, daher erhalten thra, thre und thri den Ton, während thro, thfo und fo bleiben wie getippt.
-- Behoben: Wörter mit dem Strich am d (đc, đk, đt) fallen nicht mehr auf die Tasten zurück (ddc, ddk, ddt).
 
 ## 📸 Screenshots
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Designs"><br><sub>Designs</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Extras"><br><sub>Extras</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Apps ohne TGKey"><br><sub>Apps ohne TGKey</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Sprache pro App"><br><sub>Sprache pro App</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Vietnamesisch tippen lernen"><br><sub>Vietnamesisch tippen lernen</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Einhandmodus: Links"><br><sub>Einhandmodus: Links</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Einhandmodus: Rechts"><br><sub>Einhandmodus: Rechts</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Info und letzte Änderungen"><br><sub>Info und letzte Änderungen</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Schnelltasten"><br><sub>Schnelltasten</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Feiertage"><br><sub>Feiertage</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Effekte und Feuerwerk an Festtagen"><br><sub>Effekte und Feuerwerk an Festtagen</sub></td></tr>
 </table>
 
 ## 🌐 22 Oberflächensprachen

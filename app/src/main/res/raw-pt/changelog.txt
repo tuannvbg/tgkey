@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Adicionadas as festividades: neve, pétalas, confete e fogos de artifício em 18 dias festivos (calendário solar e lunar), com saudações em 22 idiomas.
+1.0.2 · 30/12/2026 · As festividades ficam na aba Ferramentas: escolha Por dia festivo, Desativado ou um efeito próprio, o estilo dos fogos e ative cada festividade separadamente.
+1.0.2 · 30/12/2026 · Adicionados votos diários com emoji: aparecem em ordem aleatória quando você escolhe um efeito; o emoji pode ser desativado.
+1.0.2 · 30/12/2026 · Adicionado Desativar hoje: desliga o efeito festivo por um dia apenas.
+1.0.2 · 30/12/2026 · O banner das festividades, a neve e os votos agora combinam com o tema do teclado.
 1.0.1 · 29/12/2026 · Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.
 1.0.1 · 29/12/2026 · Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).

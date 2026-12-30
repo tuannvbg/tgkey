@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Dodano święta: śnieg, płatki, konfetti i fajerwerki w 18 dniach świątecznych (kalendarz słoneczny i księżycowy) z życzeniami w 22 językach.
+1.0.2 · 30/12/2026 · Święta są na karcie Narzędzia: wybierz Według świąt, Wyłączone lub własny efekt, styl fajerwerków i włączaj każde święto osobno.
+1.0.2 · 30/12/2026 · Dodano codzienne życzenia z emoji: pojawiają się w losowej kolejności, gdy sam wybierzesz efekt; emoji można wyłączyć.
+1.0.2 · 30/12/2026 · Dodano Wyłącz na dziś: wyłącza efekt świąteczny tylko na jeden dzień.
+1.0.2 · 30/12/2026 · Baner Święta, śnieg i życzenia pasują teraz do motywu klawiatury.
 1.0.1 · 29/12/2026 · Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.
 1.0.1 · 29/12/2026 · Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).

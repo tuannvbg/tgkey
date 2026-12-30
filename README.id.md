@@ -27,19 +27,18 @@
 - **🎓 Belajar mengetik** — Latih Telex, VNI, atau Microsoft dengan 19 baris pendek, lalu coba Tutup tanda otomatis di ruang uji coba: 10 baris, skor dari 100, dan kecepatan mengetikmu.
 - **💾 Ekspor dan impor** — Cadangkan catatan, pintasan, kata yang dipelajari, emoji, dan idiom milikmu ke file JSON; impor menggabungkan dan melewati duplikat.
 - **🌐 22 bahasa antarmuka** — Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey.
+- **🎆 Hari raya** — Efek dan kembang api pada hari raya
 
 ## 🆕 Yang baru di 1.0.2
 
+- Ditambahkan Perayaan: salju, kelopak, konfeti, dan kembang api pada 18 hari raya (kalender matahari dan bulan), dengan ucapan dalam 22 bahasa.
+- Perayaan ada di tab Alat: pilih Sesuai hari raya, Mati, atau efek pilihan sendiri, pilih gaya kembang api, dan nyalakan tiap perayaan secara terpisah.
+- Ditambahkan ucapan harian dengan emoji: tampil acak saat Anda memilih efek sendiri; emoji bisa dimatikan.
+- Ditambahkan Matikan hari ini: mematikan efek perayaan hanya untuk satu hari.
+- Spanduk Perayaan, salju, dan ucapan kini serasi dengan tema keyboard.
 - Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).
 - Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).
 - Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.
-- Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.
-- Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.
-- Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.
-- Saran frasa cocok dengan kedua gaya tanda nada (khoẻ dan khỏe adalah kata yang sama).
-- Menambahkan pembatas dan jarak samping antar sel saran di setiap tema.
-- Perbaikan: dengan tanda bebas, tombol nada hanya menunggu a, e, atau i, jadi thra, thre, dan thri diberi nada sedangkan thro, thfo, dan fo tetap seperti diketik.
-- Perbaikan: kata dengan garis pada d (đc, đk, đt) tidak lagi kembali ke tombol asli (ddc, ddk, ddt).
 
 ## 📸 Tangkapan layar
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Tema"><br><sub>Tema</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Alat"><br><sub>Alat</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Aplikasi tempat TGKey dimatikan"><br><sub>Aplikasi tempat TGKey dimatikan</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Bahasa per aplikasi"><br><sub>Bahasa per aplikasi</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Belajar mengetik bahasa Vietnam"><br><sub>Belajar mengetik bahasa Vietnam</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Mode satu tangan: kiri"><br><sub>Mode satu tangan: kiri</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Mode satu tangan: kanan"><br><sub>Mode satu tangan: kanan</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="Tentang dan perubahan terbaru"><br><sub>Tentang dan perubahan terbaru</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Tombol cepat"><br><sub>Tombol cepat</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Hari raya"><br><sub>Hari raya</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Efek dan kembang api pada hari raya"><br><sub>Efek dan kembang api pada hari raya</sub></td></tr>
 </table>
 
 ## 🌐 22 bahasa antarmuka

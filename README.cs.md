@@ -27,19 +27,18 @@
 - **🎓 Učení psaní** — Procvičujte Telex, VNI nebo Microsoft na 19 krátkých řádcích a pak vyzkoušejte automatické uzavírání značek ve zkušební místnosti: 10 řádků, skóre ze 100 a rychlost psaní.
 - **💾 Export a import** — Zálohujte poznámky, zkratky, naučená slova, svá emoji a rčení do souboru JSON; import data sloučí a přeskočí duplicity.
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
+- **🎆 Svátky** — Efekty a ohňostroj ve svátečních dnech
 
 ## 🆕 Co je nového v 1.0.2
 
+- Přidány svátky: sníh, okvětní lístky, konfety a ohňostroje v 18 svátečních dnech (podle slunečního i lunárního kalendáře) s přáními v 22 jazycích.
+- Svátky na kartě Nástroje: vyberte Podle svátků, Vypnuto nebo vlastní efekt, zvolte styl ohňostroje a zapínejte svátky jednotlivě.
+- Přidána každodenní přání s emoji: zobrazují se v náhodném pořadí, když si efekt vyberete sami; emoji lze vypnout.
+- Přidáno Dnes vypnout: sváteční efekt vypnete jen na jeden den.
+- Banner Svátky, sníh i přání nyní ladí s motivem klávesnice.
 - Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).
 - Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).
 - Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.
-- Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
-- Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.
-- Lekce psaní už v cvičném poli nezačínají velkým písmenem.
-- Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).
-- Přidány dělicí čáry a boční odsazení mezi buňky návrhů ve všech motivech.
-- Oprava: při volné diakritice čeká klávesa tónu jen na a, e nebo i, takže thra, thre a thri dostanou znaménko, kdežto thro, thfo a fo zůstanou jak napsané.
-- Oprava: slova s čárkou u d (đc, đk, đt) se už nevracejí k původním klávesám (ddc, ddk, ddt).
 
 ## 📸 Snímky obrazovky
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Motivy"><br><sub>Motivy</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Nástroje"><br><sub>Nástroje</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Aplikace bez TGKey"><br><sub>Aplikace bez TGKey</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Jazyk podle aplikace"><br><sub>Jazyk podle aplikace</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Učení vietnamského psaní"><br><sub>Učení vietnamského psaní</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Režim jedné ruky: Vlevo"><br><sub>Režim jedné ruky: Vlevo</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Režim jedné ruky: Vpravo"><br><sub>Režim jedné ruky: Vpravo</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="O aplikaci a poslední změny"><br><sub>O aplikaci a poslední změny</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Rychlé klávesy"><br><sub>Rychlé klávesy</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Svátky"><br><sub>Svátky</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Efekty a ohňostroj ve svátečních dnech"><br><sub>Efekty a ohňostroj ve svátečních dnech</sub></td></tr>
 </table>
 
 ## 🌐 22 jazyků rozhraní

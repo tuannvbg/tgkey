@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Feiertage hinzugefügt: Schnee, Blütenblätter, Konfetti und Feuerwerk an 18 Festtagen (Sonnen- und Mondkalender) mit Grüßen in 22 Sprachen.
+1.0.2 · 30/12/2026 · Feiertage im Tab Werkzeuge: Nach Feiertag, Aus oder einen eigenen Effekt wählen, den Feuerwerksstil festlegen und jeden Feiertag einzeln ein- oder ausschalten.
+1.0.2 · 30/12/2026 · Alltagswünsche mit Emoji hinzugefügt: Sie erscheinen in zufälliger Reihenfolge, wenn Sie selbst einen Effekt wählen; die Emoji lassen sich abschalten.
+1.0.2 · 30/12/2026 · Heute aus hinzugefügt: Den Festtagseffekt nur für einen Tag ausschalten.
+1.0.2 · 30/12/2026 · Banner, Schnee und Wünsche der Feiertage passen sich jetzt dem Tastaturdesign an.
 1.0.1 · 29/12/2026 · Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
 1.0.1 · 29/12/2026 · Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).

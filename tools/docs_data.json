@@ -39,7 +39,9 @@
   "13-one-handed-left",
   "14-one-handed-right",
   "15-about",
-  "16-settings"
+  "16-settings",
+  "17-festival",
+  "18-festival-tools"
  ],
  "langs": {
   "vi": {
@@ -68,16 +70,16 @@
    "intro": "<strong>TGKey</strong> là bộ gõ tiếng Việt cho Android, viết lại từ đầu bằng Kotlin. Dự án lấy ý tưởng từ <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> của Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> của Tony Dinh và OpenKey của Tuyen Mai, và được xây dựng cùng <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Mã nguồn mở theo giấy phép GPL-3.0.",
    "title": "TGKey - Bộ gõ tiếng Việt cho Android, viết lại từ đầu",
    "desc": "TGKey là bộ gõ tiếng Việt nhỏ gọn, dễ đọc, có ghi chú, bộ nhớ tạm, gõ tắt, gợi ý emoji và cụm từ, giao diện màu và 22 ngôn ngữ, được làm cùng Perplexity AI.",
-   "h_new": "🆕 Có gì mới ở 1.0.1",
+   "h_new": "🆕 Có gì mới ở 1.0.2",
    "new": [
+    "Thêm Lễ hội: tuyết, hoa rơi, pháo giấy và pháo hoa vào 18 ngày lễ (dương lịch và âm lịch), kèm lời chúc bằng 22 ngôn ngữ.",
+    "Lễ hội nằm ở tab Tiện ích: chọn Theo ngày lễ, Tắt hoặc một hiệu ứng riêng, chọn kiểu pháo hoa và bật tắt từng ngày lễ.",
+    "Thêm câu chúc thường ngày kèm emoji, hiện ngẫu nhiên khi bạn tự chọn hiệu ứng; có công tắc tắt emoji.",
+    "Thêm Tắt hôm nay: tắt hiệu ứng lễ hội chỉ trong một ngày.",
+    "Biểu ngữ Lễ hội, tuyết và câu chúc giờ hợp màu theme bàn phím.",
     "Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).",
     "Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).",
-    "Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.",
-    "Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.",
-    "Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.",
-    "Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.",
-    "Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).",
-    "Thêm vạch ngăn và khoảng đệm hai bên giữa các ô gợi ý ở mọi giao diện."
+    "Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được."
    ],
    "f": [
     [
@@ -139,6 +141,10 @@
     [
      "🌐 22 ngôn ngữ giao diện",
      "Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey."
+    ],
+    [
+     "🎆 Lễ hội",
+     "Hiệu ứng và pháo hoa vào ngày lễ"
     ]
    ],
    "h_vikey": "🤝 TGKey và Vikey",
@@ -174,7 +180,9 @@
     "Chế độ một tay: Trái",
     "Chế độ một tay: Phải",
     "Giới thiệu và thay đổi gần đây",
-    "Phím gõ nhanh"
+    "Phím gõ nhanh",
+    "Lễ hội",
+    "Hiệu ứng và pháo hoa vào ngày lễ"
    ]
   },
   "en": {
@@ -203,16 +211,16 @@
    "intro": "<strong>TGKey</strong> is a Vietnamese keyboard for Android, written from scratch in Kotlin. It takes ideas from <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> by Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> by Tony Dinh and OpenKey by Tuyen Mai, and it is built together with <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Open source under the GPL-3.0 license.",
    "title": "TGKey - Vietnamese keyboard for Android, written from scratch",
    "desc": "TGKey is a small, readable Vietnamese keyboard with notes, clipboard history, shortcuts, emoji and phrase suggestions, themes and 22 interface languages, built with Perplexity AI.",
-   "h_new": "🆕 What’s new in 1.0.1",
+   "h_new": "🆕 What’s new in 1.0.2",
    "new": [
+    "Added Festivals: snow, petals, confetti and fireworks on 18 festival days (solar and lunar), with greetings in 22 languages.",
+    "Festivals are in the Tools tab: choose By festival day, Off or an effect of your own, pick the fireworks style and switch each festival on or off.",
+    "Added everyday wishes with emoji, shown in random order when you pick an effect yourself; a switch turns the emoji off.",
+    "Added Off today: turn the festival effect off for one day only.",
+    "The Festivals banner, the snow and the wishes now follow the keyboard theme.",
     "New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).",
     "Fix: a tone now lands on the ư made by a lone w (twj → tự).",
-    "Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.",
-    "Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.",
-    "Suggestion context now defaults to Advanced: next words are suggested after a space.",
-    "Typing lessons no longer capitalize the first letter in the practice field.",
-    "Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).",
-    "Added dividers and side padding between suggestion cells in every theme."
+    "Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được."
    ],
    "f": [
     [
@@ -274,6 +282,10 @@
     [
      "🌐 22 interface languages",
      "The settings, keyboard panels and build notes follow the language you pick for TGKey."
+    ],
+    [
+     "🎆 Festivals",
+     "Effects and fireworks on festival days"
     ]
    ],
    "h_vikey": "🤝 TGKey and Vikey",
@@ -309,7 +321,9 @@
     "One-handed mode: Left",
     "One-handed mode: Right",
     "About and recent changes",
-    "Quick keys"
+    "Quick keys",
+    "Festivals",
+    "Effects and fireworks on festival days"
    ]
   },
   "zh": {
@@ -338,16 +352,16 @@
    "intro": "<strong>TGKey</strong> 是一款用 Kotlin 从零开始编写的 Android 越南语输入法。它借鉴了 Tuấn Nguyễn 的 <a href=\"https://github.com/tuannvbg/tkey\">TKey</a>、Tony Dinh 的 <a href=\"https://vikey.app\">Vikey</a> 和 Tuyen Mai 的 OpenKey 的想法,并与 <a href=\"https://www.perplexity.ai\">Perplexity AI</a> 共同打造。采用 GPL-3.0 许可证开源。",
    "title": "TGKey - 从零开始编写的 Android 越南语输入法",
    "desc": "TGKey 是一款小巧易读的越南语输入法,带有笔记、剪贴板历史、快捷输入、表情与短语建议、主题和 22 种界面语言,与 Perplexity AI 共同打造。",
-   "h_new": "🆕 1.0.1 版本更新",
+   "h_new": "🆕 1.0.2 版本更新",
    "new": [
+    "新增节日功能：18个节日（公历和农历）会出现雪花、花瓣、彩纸和烟花，并附有22种语言的祝福语。",
+    "节日设置位于“工具”标签：可选择按节日、关闭或自选效果，选择烟花样式，并逐个开关节日。",
+    "新增带表情的日常祝福语：自选效果时随机显示，可关闭表情。",
+    "新增“今天关闭”：只在当天关闭节日效果。",
+    "节日横幅、雪花和祝福语现在会跟随键盘主题配色。",
     "新增可选开关：改进的 Telex（cc = ch、nn = ng、uu = ươ …）、快速声母（f = ph、j = gi、w = qu）和快速韵尾辅音（h = nh、k = ch、g = ng）。",
     "修复：单独输入 w 生成的 ư 现在能正确添加声调符号（twj → tự）。",
-    "修复：词首的 d 能加上横杠，所以 duoc 再按 d、w、j 得到 được。",
-    "新增 7 种界面语言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 种。",
-    "建议上下文现在默认为“高级”：输入空格后会建议下一个单词。",
-    "打字课程不再把练习框中的第一个字母自动大写。",
-    "短语建议同时匹配两种声调符号写法（khoẻ 和 khỏe 是同一个词）。",
-    "在所有主题中为建议格之间添加了分隔线和左右边距。"
+    "修复：词首的 d 能加上横杠，所以 duoc 再按 d、w、j 得到 được。"
    ],
    "f": [
     [
@@ -409,6 +423,10 @@
     [
      "🌐 22 种界面语言",
      "设置、键盘面板和版本说明都会跟随你为 TGKey 选择的语言。"
+    ],
+    [
+     "🎆 节日",
+     "节日当天的特效与烟花"
     ]
    ],
    "h_vikey": "🤝 TGKey 与 Vikey",
@@ -444,7 +462,9 @@
     "单手模式: 左",
     "单手模式: 右",
     "关于和最近更新",
-    "快捷键"
+    "快捷键",
+    "节日",
+    "节日当天的特效与烟花"
    ]
   },
   "zh-TW": {
@@ -454,7 +474,7 @@
    "btn_dl": "下載",
    "btn_src": "原始碼",
    "h_feat": "✨ 新增功能",
-   "h_new": "🆕 1.0.1 新功能",
+   "h_new": "🆕 1.0.2 新功能",
    "h_shots": "📸 螢幕截圖",
    "h_langs": "🌐 22 種介面語言",
    "h_dl": "📥 下載與安裝",
@@ -537,6 +557,10 @@
     [
      "🌐 22 種介面語言",
      "設定、鍵盤面板和更新紀錄都會跟隨你為 TGKey 選擇的語言。"
+    ],
+    [
+     "🎆 節日",
+     "節日當天的特效與煙火"
     ]
    ],
    "v": [
@@ -569,17 +593,19 @@
     "單手模式：左",
     "單手模式：右",
     "關於與最近的變更",
-    "快速鍵"
+    "快速鍵",
+    "節日",
+    "節日當天的特效與煙火"
    ],
    "new": [
+    "新增節日功能：18個節日（國曆和農曆）會出現雪花、花瓣、彩紙和煙火，並附有22種語言的祝福語。",
+    "節日設定位於「工具」分頁：可選擇依節日、關閉或自選效果，選擇煙火樣式，並逐一開關節日。",
+    "新增帶表情符號的日常祝福語：自選效果時隨機顯示，可關閉表情符號。",
+    "新增「今天關閉」：只在當天關閉節日效果。",
+    "節日橫幅、雪花和祝福語現在會跟隨鍵盤主題配色。",
     "新增可選開關：改良的 Telex（cc = ch、nn = ng、uu = ươ …）、快速聲母（f = ph、j = gi、w = qu）和快速韻尾子音（h = nh、k = ch、g = ng）。",
     "修正：單獨輸入 w 產生的 ư 現在能正確加上聲調符號（twj → tự）。",
-    "修正：詞首的 d 能加上橫槓，所以 duoc 再按 d、w、j 得到 được。",
-    "新增 7 種介面語言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 種。",
-    "建議的上下文現在預設為進階：輸入空白後會建議下一個字。",
-    "輸入課程不再讓練習欄位的第一個字母自動大寫。",
-    "片語建議可同時比對兩種聲調符號寫法（khoẻ 和 khỏe 是同一個字）。",
-    "在所有主題中，建議格之間新增了分隔線和側邊間距。"
+    "修正：詞首的 d 能加上橫槓，所以 duoc 再按 d、w、j 得到 được。"
    ]
   },
   "ru": {
@@ -608,16 +634,16 @@
    "intro": "<strong>TGKey</strong> — вьетнамская клавиатура для Android, написанная с нуля на Kotlin. Она берёт идеи из <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> Tony Dinh и OpenKey Tuyen Mai и создаётся вместе с <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Открытый код по лицензии GPL-3.0.",
    "title": "TGKey - Вьетнамская клавиатура для Android, написанная с нуля",
    "desc": "TGKey — небольшая и понятная вьетнамская клавиатура с заметками, историей буфера обмена, сокращениями, подсказками эмодзи и фраз, темами и 22 языками интерфейса, созданная вместе с Perplexity AI.",
-   "h_new": "🆕 Что нового в 1.0.1",
+   "h_new": "🆕 Что нового в 1.0.2",
    "new": [
+    "Добавлены праздники: снег, лепестки, конфетти и фейерверки в 18 праздничных дней (по солнечному и лунному календарю) с поздравлениями на 22 языках.",
+    "Праздники во вкладке «Инструменты»: выберите «По праздникам», «Выкл.» или свой эффект, стиль фейерверка и включайте праздники по отдельности.",
+    "Добавлены повседневные пожелания с эмодзи: они появляются в случайном порядке, когда вы сами выбираете эффект; эмодзи можно отключить.",
+    "Добавлено «Выключить сегодня»: отключает праздничный эффект только на один день.",
+    "Праздничный баннер, снег и пожелания теперь подбираются под тему клавиатуры.",
     "Новые переключатели: улучшенный Telex (cc = ch, nn = ng, uu = ươ …), быстрые начальные согласные (f = ph, j = gi, w = qu) и конечные (h = nh, k = ch, g = ng).",
     "Исправлено: диакритические знаки теперь ставятся на ư, созданную одиночной w (twj → tự).",
-    "Исправлено: штрих у d принимается в начале слова, поэтому duoc, затем d, w, j даёт được.",
-    "Добавлено 7 языков интерфейса (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): всего 22.",
-    "Контекст подсказок теперь по умолчанию «Расширенный»: следующие слова предлагаются после пробела.",
-    "Уроки ввода больше не ставят заглавную первую букву в поле для практики.",
-    "Подсказки фраз учитывают оба стиля тоновых знаков (khoẻ и khỏe — одно и то же слово).",
-    "Добавлены разделители и боковые отступы между ячейками подсказок во всех темах."
+    "Исправлено: штрих у d принимается в начале слова, поэтому duoc, затем d, w, j даёт được."
    ],
    "f": [
     [
@@ -679,6 +705,10 @@
     [
      "🌐 22 языка интерфейса",
      "Настройки, панели клавиатуры и заметки о сборке следуют языку, выбранному для TGKey."
+    ],
+    [
+     "🎆 Праздники",
+     "Эффекты и салют в праздничные дни"
     ]
    ],
    "h_vikey": "🤝 TGKey и Vikey",
@@ -714,7 +744,9 @@
     "Режим одной руки: Слева",
     "Режим одной руки: Справа",
     "О приложении и последние изменения",
-    "Быстрые клавиши"
+    "Быстрые клавиши",
+    "Праздники",
+    "Эффекты и салют в праздничные дни"
    ]
   },
   "fr": {
@@ -743,16 +775,16 @@
    "intro": "<strong>TGKey</strong> est un clavier vietnamien pour Android, écrit de zéro en Kotlin. Il reprend des idées de <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> de Tuấn Nguyễn, de <a href=\"https://vikey.app\">Vikey</a> de Tony Dinh et d’OpenKey de Tuyen Mai, et il est construit avec <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Open source sous licence GPL-3.0.",
    "title": "TGKey - Clavier vietnamien pour Android, écrit de zéro",
    "desc": "TGKey est un petit clavier vietnamien lisible, avec notes, historique du presse-papiers, raccourcis, suggestions d’emoji et d’expressions, thèmes et 22 langues d’interface, conçu avec Perplexity AI.",
-   "h_new": "🆕 Nouveautés de la version 1.0.1",
+   "h_new": "🆕 Nouveautés de la version 1.0.2",
    "new": [
+    "Ajout des fêtes : neige, pétales, confettis et feux d’artifice pendant 18 jours de fête (calendriers solaire et lunaire), avec des vœux en 22 langues.",
+    "Les fêtes sont dans l’onglet Outils : choisissez Selon la fête, Désactivé ou un effet à vous, le style des feux d’artifice et activez chaque fête séparément.",
+    "Ajout de vœux quotidiens avec emoji : ils s’affichent dans un ordre aléatoire quand vous choisissez vous-même un effet ; l’emoji peut être désactivé.",
+    "Ajout de « Désactiver aujourd’hui » : coupe l’effet de fête pour un seul jour.",
+    "La bannière des fêtes, la neige et les vœux s’accordent désormais au thème du clavier.",
     "Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).",
     "Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).",
-    "Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.",
-    "7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.",
-    "Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.",
-    "Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.",
-    "Les suggestions d’expressions reconnaissent les deux styles de signes de ton (khoẻ et khỏe sont le même mot).",
-    "Ajout de séparateurs et de marges latérales entre les cases de suggestion dans tous les thèmes."
+    "Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được."
    ],
    "f": [
     [
@@ -814,6 +846,10 @@
     [
      "🌐 22 langues d’interface",
      "Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey."
+    ],
+    [
+     "🎆 Fêtes",
+     "Effets et feux d’artifice les jours de fête"
     ]
    ],
    "h_vikey": "🤝 TGKey et Vikey",
@@ -849,7 +885,9 @@
     "Mode une main: Gauche",
     "Mode une main: Droite",
     "À propos et dernières modifications",
-    "Touches rapides"
+    "Touches rapides",
+    "Fêtes",
+    "Effets et feux d’artifice les jours de fête"
    ]
   },
   "de": {
@@ -878,16 +916,16 @@
    "intro": "<strong>TGKey</strong> ist eine vietnamesische Tastatur für Android, von Grund auf in Kotlin geschrieben. Sie übernimmt Ideen von <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> von Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> von Tony Dinh und OpenKey von Tuyen Mai und entsteht gemeinsam mit <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Open Source unter der GPL-3.0-Lizenz.",
    "title": "TGKey - Vietnamesische Tastatur für Android, von Grund auf neu geschrieben",
    "desc": "TGKey ist eine kleine, gut lesbare vietnamesische Tastatur mit Notizen, Zwischenablage-Verlauf, Kürzeln, Emoji- und Phrasenvorschlägen, Designs und 22 Oberflächensprachen, gebaut mit Perplexity AI.",
-   "h_new": "🆕 Was ist neu in 1.0.1",
+   "h_new": "🆕 Was ist neu in 1.0.2",
    "new": [
+    "Feiertage hinzugefügt: Schnee, Blütenblätter, Konfetti und Feuerwerk an 18 Festtagen (Sonnen- und Mondkalender) mit Grüßen in 22 Sprachen.",
+    "Feiertage im Tab Werkzeuge: Nach Feiertag, Aus oder einen eigenen Effekt wählen, den Feuerwerksstil festlegen und jeden Feiertag einzeln ein- oder ausschalten.",
+    "Alltagswünsche mit Emoji hinzugefügt: Sie erscheinen in zufälliger Reihenfolge, wenn Sie selbst einen Effekt wählen; die Emoji lassen sich abschalten.",
+    "Heute aus hinzugefügt: Den Festtagseffekt nur für einen Tag ausschalten.",
+    "Banner, Schnee und Wünsche der Feiertage passen sich jetzt dem Tastaturdesign an.",
     "Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).",
     "Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).",
-    "Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.",
-    "7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.",
-    "Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.",
-    "Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.",
-    "Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).",
-    "Trennlinien und seitlicher Abstand zwischen den Vorschlagsfeldern in jedem Design hinzugefügt."
+    "Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được."
    ],
    "f": [
     [
@@ -949,6 +987,10 @@
     [
      "🌐 22 Oberflächensprachen",
      "Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst."
+    ],
+    [
+     "🎆 Feiertage",
+     "Effekte und Feuerwerk an Festtagen"
     ]
    ],
    "h_vikey": "🤝 TGKey und Vikey",
@@ -984,7 +1026,9 @@
     "Einhandmodus: Links",
     "Einhandmodus: Rechts",
     "Info und letzte Änderungen",
-    "Schnelltasten"
+    "Schnelltasten",
+    "Feiertage",
+    "Effekte und Feuerwerk an Festtagen"
    ]
   },
   "uk": {
@@ -1013,16 +1057,16 @@
    "intro": "<strong>TGKey</strong> — в’єтнамська клавіатура для Android, написана з нуля на Kotlin. Вона бере ідеї з <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> Tony Dinh та OpenKey Tuyen Mai і створюється разом із <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Відкритий код за ліцензією GPL-3.0.",
    "title": "TGKey - В’єтнамська клавіатура для Android, написана з нуля",
    "desc": "TGKey — невелика й зрозуміла в’єтнамська клавіатура з нотатками, історією буфера обміну, скороченнями, підказками емодзі та фраз, темами і 22 мовами інтерфейсу, створена разом із Perplexity AI.",
-   "h_new": "🆕 Що нового в 1.0.1",
+   "h_new": "🆕 Що нового в 1.0.2",
    "new": [
+    "Додано свята: сніг, пелюстки, конфеті та феєрверки у 18 святкових днів (за сонячним і місячним календарем) із привітаннями 22 мовами.",
+    "Свята у вкладці «Інструменти»: оберіть «За святами», «Вимкнено» або власний ефект, стиль феєрверку та вмикайте свята окремо.",
+    "Додано щоденні побажання з емодзі: вони з’являються у випадковому порядку, коли ви самі обираєте ефект; емодзі можна вимкнути.",
+    "Додано «Вимкнути сьогодні»: святковий ефект вимикається лише на один день.",
+    "Святковий банер, сніг і побажання тепер пасують до теми клавіатури.",
     "Нові перемикачі: покращений Telex (cc = ch, nn = ng, uu = ươ …), швидкі початкові приголосні (f = ph, j = gi, w = qu) і кінцеві (h = nh, k = ch, g = ng).",
     "Виправлено: діакритичні знаки тепер ставляться на ư, створену поодиноким w (twj → tự).",
-    "Виправлено: риска в d приймається на початку слова, тож duoc, потім d, w, j дає được.",
-    "Додано 7 мов інтерфейсу (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): разом 22.",
-    "Контекст підказок тепер за промовчанням «Розширений»: наступні слова пропонуються після пробілу.",
-    "Уроки введення більше не ставлять велику першу літеру в полі для практики.",
-    "Підказки фраз враховують обидва стилі тонових знаків (khoẻ і khỏe — одне й те саме слово).",
-    "Додано роздільники та бічні відступи між комірками підказок в усіх темах."
+    "Виправлено: риска в d приймається на початку слова, тож duoc, потім d, w, j дає được."
    ],
    "f": [
     [
@@ -1084,6 +1128,10 @@
     [
      "🌐 22 мови інтерфейсу",
      "Налаштування, панелі клавіатури та нотатки про збірку відповідають мові, яку ви обрали для TGKey."
+    ],
+    [
+     "🎆 Свята",
+     "Ефекти та феєрверк у святкові дні"
     ]
    ],
    "h_vikey": "🤝 TGKey і Vikey",
@@ -1119,7 +1167,9 @@
     "Режим однією рукою: Ліворуч",
     "Режим однією рукою: Праворуч",
     "Про застосунок і останні зміни",
-    "Швидкі клавіші"
+    "Швидкі клавіші",
+    "Свята",
+    "Ефекти та феєрверк у святкові дні"
    ]
   },
   "cs": {
@@ -1148,16 +1198,16 @@
    "intro": "<strong>TGKey</strong> je vietnamská klávesnice pro Android napsaná od nuly v Kotlinu. Přebírá nápady z <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> od Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> od Tony Dinha a OpenKey od Tuyen Mai a vzniká společně s <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Open source pod licencí GPL-3.0.",
    "title": "TGKey - Vietnamská klávesnice pro Android, napsaná od nuly",
    "desc": "TGKey je malá, čitelná vietnamská klávesnice s poznámkami, historií schránky, zkratkami, návrhy emoji a frází, motivy a 22 jazyky rozhraní, vytvořená s Perplexity AI.",
-   "h_new": "🆕 Co je nového v 1.0.1",
+   "h_new": "🆕 Co je nového v 1.0.2",
    "new": [
+    "Přidány svátky: sníh, okvětní lístky, konfety a ohňostroje v 18 svátečních dnech (podle slunečního i lunárního kalendáře) s přáními v 22 jazycích.",
+    "Svátky na kartě Nástroje: vyberte Podle svátků, Vypnuto nebo vlastní efekt, zvolte styl ohňostroje a zapínejte svátky jednotlivě.",
+    "Přidána každodenní přání s emoji: zobrazují se v náhodném pořadí, když si efekt vyberete sami; emoji lze vypnout.",
+    "Přidáno Dnes vypnout: sváteční efekt vypnete jen na jeden den.",
+    "Banner Svátky, sníh i přání nyní ladí s motivem klávesnice.",
     "Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).",
     "Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).",
-    "Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.",
-    "Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.",
-    "Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.",
-    "Lekce psaní už v cvičném poli nezačínají velkým písmenem.",
-    "Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).",
-    "Přidány dělicí čáry a boční odsazení mezi buňky návrhů ve všech motivech."
+    "Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được."
    ],
    "f": [
     [
@@ -1219,6 +1269,10 @@
     [
      "🌐 22 jazyků rozhraní",
      "Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete."
+    ],
+    [
+     "🎆 Svátky",
+     "Efekty a ohňostroj ve svátečních dnech"
     ]
    ],
    "h_vikey": "🤝 TGKey a Vikey",
@@ -1254,7 +1308,9 @@
     "Režim jedné ruky: Vlevo",
     "Režim jedné ruky: Vpravo",
     "O aplikaci a poslední změny",
-    "Rychlé klávesy"
+    "Rychlé klávesy",
+    "Svátky",
+    "Efekty a ohňostroj ve svátečních dnech"
    ]
   },
   "ja": {
@@ -1283,16 +1339,16 @@
    "intro": "<strong>TGKey</strong>は、Kotlinでゼロから書いたAndroid用のベトナム語キーボードです。Tuấn Nguyễnさんの<a href=\"https://github.com/tuannvbg/tkey\">TKey</a>、Tony Dinhさんの<a href=\"https://vikey.app\">Vikey</a>、Tuyen MaiさんのOpenKeyからアイデアを得て、<a href=\"https://www.perplexity.ai\">Perplexity AI</a>と一緒に作っています。GPL-3.0ライセンスのオープンソースです。",
    "title": "TGKey - ゼロから書いたAndroid用ベトナム語キーボード",
    "desc": "TGKeyは、メモ、クリップボード履歴、ショートカット、絵文字とフレーズの候補、テーマ、22言語のインターフェースを備えた、小さくて読みやすいベトナム語キーボードです。Perplexity AIと一緒に作りました。",
-   "h_new": "🆕 1.0.1 の新機能",
+   "h_new": "🆕 1.0.2 の新機能",
    "new": [
+    "祝日機能を追加：18の祝祭日（新暦・旧暦）に雪、花びら、紙吹雪、花火を表示し、22言語のあいさつを添えます。",
+    "祝日は「ツール」タブに：祝日に合わせる・オフ・好きな効果を選び、花火の種類と祝日ごとのオン/オフを設定できます。",
+    "効果を自分で選んだときに、絵文字付きの毎日のひとことをランダムに表示。絵文字はオフにできます。",
+    "「今日はオフ」を追加：その日だけ祝日の効果を止められます。",
+    "祝日のバナー、雪、ひとことがキーボードのテーマの色に合うようになりました。",
     "新しいオプション: Telex の改良（cc = ch、nn = ng、uu = ươ …）、語頭の子音（f = ph、j = gi、w = qu）、語末の子音（h = nh、k = ch、g = ng）。",
     "修正: 単独の w で作られた ư に声調記号が付くようになりました (twj → tự)。",
-    "修正: 語頭の d のストロークが入るようになり、duoc のあと d、w、j で được になります。",
-    "インターフェース言語を7つ追加しました（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：合計22言語。",
-    "候補のコンテキストの初期設定が「拡張」になりました。スペースの後に次の単語を提案します。",
-    "タイピングレッスンの練習欄で、先頭の文字を自動で大文字にしなくなりました。",
-    "フレーズ候補が両方の声調記号スタイルに対応しました（khoẻとkhỏeは同じ単語として扱います）。",
-    "すべてのテーマで、候補セルの間に区切り線と左右の余白を追加しました。"
+    "修正: 語頭の d のストロークが入るようになり、duoc のあと d、w、j で được になります。"
    ],
    "f": [
     [
@@ -1354,6 +1410,10 @@
     [
      "🌐 22 の表示言語",
      "設定、キーボードのパネル、ビルドノートは TGKey で選んだ言語に従います。"
+    ],
+    [
+     "🎆 祝祭日",
+     "祝祭日のエフェクトと花火"
     ]
    ],
    "h_vikey": "🤝 TGKey と Vikey",
@@ -1389,7 +1449,9 @@
     "片手モード: 左",
     "片手モード: 右",
     "アプリ情報と最近の変更",
-    "クイックキー"
+    "クイックキー",
+    "祝祭日",
+    "祝祭日のエフェクトと花火"
    ]
   },
   "ko": {
@@ -1418,16 +1480,16 @@
    "intro": "<strong>TGKey</strong>는 Kotlin으로 처음부터 새로 만든 Android용 베트남어 키보드입니다. Tuấn Nguyễn의 <a href=\"https://github.com/tuannvbg/tkey\">TKey</a>, Tony Dinh의 <a href=\"https://vikey.app\">Vikey</a>, Tuyen Mai의 OpenKey에서 아이디어를 얻었고 <a href=\"https://www.perplexity.ai\">Perplexity AI</a>와 함께 만들고 있습니다. GPL-3.0 라이선스의 오픈 소스입니다.",
    "title": "TGKey - 처음부터 새로 만든 Android용 베트남어 키보드",
    "desc": "TGKey는 메모, 클립보드 기록, 단축어, 이모지와 문구 추천, 테마, 22개 언어 인터페이스를 갖춘 작고 읽기 쉬운 베트남어 키보드로, Perplexity AI와 함께 만들었습니다.",
-   "h_new": "🆕 1.0.1 새로운 기능",
+   "h_new": "🆕 1.0.2 새로운 기능",
    "new": [
+    "명절 기능 추가: 18개 기념일(양력·음력)에 눈, 꽃잎, 색종이, 불꽃놀이를 보여 주고 22개 언어 인사말을 곁들입니다.",
+    "명절은 도구 탭에 있어요: 기념일에 맞춤, 끄기, 직접 고른 효과 중에서 선택하고 불꽃놀이 스타일과 기념일별 켜기/끄기를 정할 수 있어요.",
+    "효과를 직접 고르면 이모지가 붙은 일상 덕담이 무작위로 나와요. 이모지는 끌 수 있어요.",
+    "‘오늘은 끄기’ 추가: 하루만 명절 효과를 끌 수 있어요.",
+    "명절 배너, 눈, 덕담이 이제 키보드 테마 색에 맞춰져요.",
     "새 옵션: 개선된 Telex(cc = ch, nn = ng, uu = ươ …), 빠른 초성 자음(f = ph, j = gi, w = qu), 빠른 종성 자음(h = nh, k = ch, g = ng).",
     "수정: 단독 w로 만들어진 ư에 성조 부호가 적용됩니다 (twj → tự).",
-    "수정: 단어 첫 d의 획이 적용되어 duoc 다음 d, w, j를 누르면 được가 됩니다.",
-    "인터페이스 언어 7개를 추가했습니다(español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 총 22개.",
-    "추천 문맥의 기본값이 이제 '고급'입니다. 스페이스 뒤에 다음 단어를 추천합니다.",
-    "타이핑 레슨의 연습 입력란에서 첫 글자를 더 이상 자동으로 대문자로 만들지 않습니다.",
-    "문구 추천이 두 가지 성조 기호 방식을 모두 인식합니다(khoẻ와 khỏe는 같은 단어).",
-    "모든 테마에서 추천 칸 사이에 구분선과 좌우 여백을 추가했습니다."
+    "수정: 단어 첫 d의 획이 적용되어 duoc 다음 d, w, j를 누르면 được가 됩니다."
    ],
    "f": [
     [
@@ -1489,6 +1551,10 @@
     [
      "🌐 22개 표시 언어",
      "설정, 키보드 패널, 빌드 노트가 TGKey에서 고른 언어를 따릅니다."
+    ],
+    [
+     "🎆 명절·기념일",
+     "기념일의 효과와 불꽃놀이"
     ]
    ],
    "h_vikey": "🤝 TGKey와 Vikey",
@@ -1524,7 +1590,9 @@
     "한 손 모드: 왼쪽",
     "한 손 모드: 오른쪽",
     "정보 및 최근 변경 사항",
-    "빠른 키"
+    "빠른 키",
+    "명절·기념일",
+    "기념일의 효과와 불꽃놀이"
    ]
   },
   "km": {
@@ -1553,16 +1621,16 @@
    "intro": "<strong>TGKey</strong> ជាក្តារចុចភាសាវៀតណាមសម្រាប់ Android សរសេរពីដើមដោយ Kotlin។ វាយកគំនិតពី <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> របស់ Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> របស់ Tony Dinh និង OpenKey របស់ Tuyen Mai ហើយកំពុងបង្កើតជាមួយ <a href=\"https://www.perplexity.ai\">Perplexity AI</a>។ កូដបើកចំហក្រោមអាជ្ញាបណ្ណ GPL-3.0។",
    "title": "TGKey - ក្តារចុចភាសាវៀតណាមសម្រាប់ Android សរសេរពីដើម",
    "desc": "TGKey ជាក្តារចុចភាសាវៀតណាមតូច និងងាយអាន មានកំណត់ចំណាំ ប្រវត្តិក្ដារតម្បៀតខ្ទាស់ ផ្លូវកាត់ ការណែនាំអ៊ីម៉ូជី និងឃ្លា ស្បែកពណ៌ និងចំណុចប្រទាក់ ២២ ភាសា ដែលបង្កើតជាមួយ Perplexity AI។",
-   "h_new": "🆕 អ្វីដែលថ្មីក្នុង 1.0.1",
+   "h_new": "🆕 អ្វីដែលថ្មីក្នុង 1.0.2",
    "new": [
+    "បានបន្ថែមពិធីបុណ្យ៖ ព្រិល ផ្កាបក់ ក្រដាសពណ៌ និងកាំជ្រួច ក្នុង ១៨ ថ្ងៃបុណ្យ (ប្រតិទិនសុរិយគតិ និងចន្ទគតិ) ជាមួយពាក្យជូនពរ ២២ ភាសា។",
+    "ពិធីបុណ្យនៅក្នុងផ្ទាំងឧបករណ៍៖ ជ្រើសតាមថ្ងៃបុណ្យ បិទ ឬឥទ្ធិពលផ្ទាល់ខ្លួន ជ្រើសរចនាបថកាំជ្រួច ហើយបើក ឬបិទពិធីនីមួយៗ។",
+    "បានបន្ថែមពាក្យជូនពរប្រចាំថ្ងៃជាមួយអ៊ីម៉ូជី៖ បង្ហាញដោយចៃដន្យពេលអ្នកជ្រើសឥទ្ធិពលខ្លួនឯង ហើយអាចបិទអ៊ីម៉ូជីបាន។",
+    "បានបន្ថែម បិទថ្ងៃនេះ៖ បិទឥទ្ធិពលពិធីបុណ្យតែមួយថ្ងៃ។",
+    "បដាពិធីបុណ្យ ព្រិល និងពាក្យជូនពរ ឥឡូវស័ក្តិសមនឹងរចនាប័ទ្មក្តារចុច។",
     "ជម្រើសថ្មី៖ Telex កែលម្អ (cc = ch, nn = ng, uu = ươ …), ព្យញ្ជនៈដើមលឿន (f = ph, j = gi, w = qu) និងព្យញ្ជនៈចុងលឿន (h = nh, k = ch, g = ng)។",
     "កែតម្រូវ៖ សញ្ញាសំឡេងឥឡូវដាក់លើ ư ដែលបង្កើតដោយ w តែមួយ (twj → tự)។",
-    "កែតម្រូវ៖ ស្នាមរបស់ d ត្រូវបានយកនៅដើមពាក្យ ដូច្នេះ duoc រួច d, w, j បាន được។",
-    "បានបន្ថែមភាសាចំណុចប្រទាក់ ៧ (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português)៖ សរុប ២២ ភាសា។",
-    "បរិបទការណែនាំឥឡូវនេះលំនាំដើមជា “កម្រិតខ្ពស់”៖ ពាក្យបន្ទាប់ត្រូវបានណែនាំបន្ទាប់ពីដកឃ្លា។",
-    "មេរៀនវាយលែងសរសេរអក្សរទីមួយជាអក្សរធំក្នុងប្រអប់អនុវត្តទៀតហើយ។",
-    "ការណែនាំឃ្លាផ្គូផ្គងទាំងពីរស្ទីលសញ្ញាសំឡេង (khoẻ និង khỏe ជាពាក្យតែមួយ)។",
-    "បានបន្ថែមខ្សែបន្ទាត់ខណ្ឌចែក និងគម្លាតចំហៀងរវាងក្រឡាណែនាំ ក្នុងគ្រប់ស្បែក។"
+    "កែតម្រូវ៖ ស្នាមរបស់ d ត្រូវបានយកនៅដើមពាក្យ ដូច្នេះ duoc រួច d, w, j បាន được។"
    ],
    "f": [
     [
@@ -1624,6 +1692,10 @@
     [
      "🌐 ភាសាចំណុចប្រទាក់ ២២",
      "ការកំណត់ ផ្ទាំងក្តារចុច និងកំណត់ចំណាំកំណែ ទាំងអស់ធ្វើតាមភាសាដែលអ្នកជ្រើសសម្រាប់ TGKey។"
+    ],
+    [
+     "🎆 ពិធីបុណ្យ",
+     "ឥទ្ធិពល និងកាំជ្រួចក្នុងថ្ងៃបុណ្យ"
     ]
    ],
    "h_vikey": "🤝 TGKey និង Vikey",
@@ -1659,7 +1731,9 @@
     "របៀបប្រើដៃមួយ: ឆ្វេង",
     "របៀបប្រើដៃមួយ: ស្តាំ",
     "អំពី និងការផ្លាស់ប្តូរថ្មីៗ",
-    "គ្រាប់ចុចលឿន"
+    "គ្រាប់ចុចលឿន",
+    "ពិធីបុណ្យ",
+    "ឥទ្ធិពល និងកាំជ្រួចក្នុងថ្ងៃបុណ្យ"
    ]
   },
   "lo": {
@@ -1688,16 +1762,16 @@
    "intro": "<strong>TGKey</strong> ເປັນແປ້ນພິມພາສາຫວຽດນາມສຳລັບ Android ທີ່ຂຽນຈາກສູນດ້ວຍ Kotlin. ມັນຮັບແນວຄິດຈາກ <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> ຂອງ Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> ຂອງ Tony Dinh ແລະ OpenKey ຂອງ Tuyen Mai ແລະ ກຳລັງສ້າງພ້ອມກັບ <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. ໂອເພນຊອດພາຍໃຕ້ໃບອະນຸຍາດ GPL-3.0.",
    "title": "TGKey - ແປ້ນພິມພາສາຫວຽດນາມສຳລັບ Android ທີ່ຂຽນຈາກສູນ",
    "desc": "TGKey ເປັນແປ້ນພິມພາສາຫວຽດນາມນ້ອຍໆ ທີ່ອ່ານງ່າຍ ມີບັນທຶກ ປະຫວັດຄລິບບອດ ທາງລັດ ຄຳແນະນຳອີໂມຈິ ແລະ ວະລີ ຊຸດສີ ແລະ ສ່ວນຕິດຕໍ່ 22 ພາສາ ສ້າງຂຶ້ນພ້ອມກັບ Perplexity AI.",
-   "h_new": "🆕 ສິ່ງໃໝ່ໃນ 1.0.1",
+   "h_new": "🆕 ສິ່ງໃໝ່ໃນ 1.0.2",
    "new": [
+    "ເພີ່ມເທດສະການ: ຫິມະ, ກີບດອກໄມ້, ເຈ້ຍສີ ແລະ ດອກໄມ້ໄຟ ໃນ 18 ວັນເທດສະການ (ປະຕິທິນສຸລິຍະຄະຕິ ແລະ ຈັນທະຄະຕິ) ພ້ອມຄຳອວຍພອນ 22 ພາສາ.",
+    "ເທດສະການຢູ່ແຖບເຄື່ອງມື: ເລືອກຕາມວັນເທດສະການ, ປິດ ຫຼື ເອັບເຟັກທີ່ເລືອກເອງ, ເລືອກແບບດອກໄມ້ໄຟ ແລະ ເປີດ/ປິດແຕ່ລະເທດສະການ.",
+    "ເພີ່ມຄຳອວຍພອນປະຈຳວັນພ້ອມອີໂມຈິ: ສະແດງແບບສຸ່ມເມື່ອເຈົ້າເລືອກເອັບເຟັກເອງ ແລະ ປິດອີໂມຈິໄດ້.",
+    "ເພີ່ມ ປິດມື້ນີ້: ປິດເອັບເຟັກເທດສະການພຽງມື້ດຽວ.",
+    "ແບນເນີເທດສະການ, ຫິມະ ແລະ ຄຳອວຍພອນ ຕອນນີ້ເຂົ້າກັບທີມຄີບອດແລ້ວ.",
     "ຕົວເລືອກໃໝ່: Telex ປັບປຸງ (cc = ch, nn = ng, uu = ươ …), ພະຍັນຊະນະຕົ້ນແບບໄວ (f = ph, j = gi, w = qu) ແລະ ພະຍັນຊະນະທ້າຍແບບໄວ (h = nh, k = ch, g = ng).",
     "ແກ້ໄຂ: ວັນນະຍຸດຕອນນີ້ວາງເທິງ ư ທີ່ເກີດຈາກ w ດຽວ (twj → tự).",
-    "ແກ້ໄຂ: ຂີດຂອງ d ຖືກຮັບເອົາຢູ່ຕົ້ນຄຳ ດັ່ງນັ້ນ duoc ແລ້ວ d, w, j ໄດ້ được.",
-    "ເພີ່ມ 7 ພາສາໜ້າຈໍ (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): ລວມທັງໝົດ 22 ພາສາ.",
-    "ບໍລິບົດຄຳແນະນຳດຽວນີ້ຕັ້ງເປັນ “ຂັ້ນສູງ” ໂດຍຄ່າເລີ່ມຕົ້ນ: ຄຳຖັດໄປຈະຖືກແນະນຳຫຼັງຈາກເວັ້ນວັກ.",
-    "ບົດຮຽນພິມຈະບໍ່ປ່ຽນຕົວອັກສອນທຳອິດເປັນຕົວໃຫຍ່ໃນຊ່ອງຝຶກອີກຕໍ່ໄປ.",
-    "ຄຳແນະນຳວະລີຮອງຮັບທັງສອງແບບເຄື່ອງໝາຍວັນນະຍຸດ (khoẻ ແລະ khỏe ແມ່ນຄຳດຽວກັນ).",
-    "ເພີ່ມເສັ້ນແບ່ງ ແລະ ໄລຍະຫ່າງດ້ານຂ້າງລະຫວ່າງຊ່ອງຄຳແນະນຳໃນທຸກທີມ."
+    "ແກ້ໄຂ: ຂີດຂອງ d ຖືກຮັບເອົາຢູ່ຕົ້ນຄຳ ດັ່ງນັ້ນ duoc ແລ້ວ d, w, j ໄດ້ được."
    ],
    "f": [
     [
@@ -1759,6 +1833,10 @@
     [
      "🌐 22 ພາສາໜ້າຈໍ",
      "ການຕັ້ງຄ່າ, ແຜງແປ້ນພິມ ແລະບັນທຶກເວີຊັນ ຕາມພາສາທີ່ເຈົ້າເລືອກສຳລັບ TGKey."
+    ],
+    [
+     "🎆 ເທດສະການ",
+     "ເອັບເຟັກ ແລະ ດອກໄມ້ໄຟໃນວັນບຸນ"
     ]
    ],
    "h_vikey": "🤝 TGKey ແລະ Vikey",
@@ -1794,7 +1872,9 @@
     "ໂໝດມືດຽວ: ຊ້າຍ",
     "ໂໝດມືດຽວ: ຂວາ",
     "ກ່ຽວກັບ ແລະ ການປ່ຽນແປງຫຼ້າສຸດ",
-    "ປຸ່ມລັດ"
+    "ປຸ່ມລັດ",
+    "ເທດສະການ",
+    "ເອັບເຟັກ ແລະ ດອກໄມ້ໄຟໃນວັນບຸນ"
    ]
   },
   "hi": {
@@ -1823,16 +1903,16 @@
    "intro": "<strong>TGKey</strong> Android के लिए वियतनामी कीबोर्ड है, जिसे Kotlin में शुरू से लिखा गया है। यह Tuấn Nguyễn के <a href=\"https://github.com/tuannvbg/tkey\">TKey</a>, Tony Dinh के <a href=\"https://vikey.app\">Vikey</a> और Tuyen Mai के OpenKey से विचार लेता है, और <a href=\"https://www.perplexity.ai\">Perplexity AI</a> के साथ बनाया जा रहा है। GPL-3.0 लाइसेंस के तहत ओपन सोर्स।",
    "title": "TGKey - शुरू से लिखा गया Android के लिए वियतनामी कीबोर्ड",
    "desc": "TGKey एक छोटा, पढ़ने में आसान वियतनामी कीबोर्ड है, जिसमें नोट्स, क्लिपबोर्ड इतिहास, शॉर्टकट, इमोजी और वाक्यांश सुझाव, थीम और 22 इंटरफ़ेस भाषाएँ हैं। इसे Perplexity AI के साथ बनाया गया है।",
-   "h_new": "🆕 1.0.1 में नया क्या है",
+   "h_new": "🆕 1.0.2 में नया क्या है",
    "new": [
+    "त्योहार जोड़े गए: 18 त्योहारों के दिनों (सौर और चंद्र कैलेंडर) में बर्फ, पंखुड़ियाँ, कॉन्फ़ेटी और आतिशबाज़ी, 22 भाषाओं में शुभकामनाओं के साथ।",
+    "त्योहार अब टूल्स टैब में हैं: त्योहार के दिन के अनुसार, बंद या अपना प्रभाव चुनें, आतिशबाज़ी की शैली चुनें और हर त्योहार अलग से चालू या बंद करें।",
+    "इमोजी के साथ रोज़ की शुभकामनाएँ जोड़ी गईं: जब आप खुद प्रभाव चुनते हैं तो वे बेतरतीब क्रम में दिखती हैं; इमोजी बंद किए जा सकते हैं।",
+    "‘आज बंद करें’ जोड़ा गया: त्योहार का प्रभाव सिर्फ़ एक दिन के लिए बंद करें।",
+    "त्योहार का बैनर, बर्फ और शुभकामनाएँ अब कीबोर्ड थीम के रंगों से मेल खाती हैं।",
     "नए वैकल्पिक स्विच: बेहतर Telex (cc = ch, nn = ng, uu = ươ …), तेज़ शुरुआती व्यंजन (f = ph, j = gi, w = qu) और तेज़ अंतिम व्यंजन (h = nh, k = ch, g = ng)।",
     "सुधार: अकेले w से बने ư पर अब स्वर चिह्न लगता है (twj → tự)।",
-    "सुधार: शब्द के आरंभ में d पर रेखा लगती है, इसलिए duoc फिर d, w, j से được बनता है।",
-    "7 इंटरफ़ेस भाषाएँ जोड़ी गईं (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): कुल 22।",
-    "सुझाव संदर्भ अब डिफ़ॉल्ट रूप से उन्नत है: स्पेस के बाद अगले शब्द सुझाए जाते हैं।",
-    "टाइपिंग पाठों में अब अभ्यास वाले फ़ील्ड का पहला अक्षर अपने-आप बड़ा नहीं होता।",
-    "वाक्यांश सुझाव दोनों स्वर-चिह्न शैलियों से मेल खाते हैं (khoẻ और khỏe एक ही शब्द हैं)।",
-    "सभी थीम में सुझाव खानों के बीच विभाजक और किनारों पर खाली जगह जोड़ी गई।"
+    "सुधार: शब्द के आरंभ में d पर रेखा लगती है, इसलिए duoc फिर d, w, j से được बनता है।"
    ],
    "f": [
     [
@@ -1894,6 +1974,10 @@
     [
      "🌐 22 इंटरफ़ेस भाषाएँ",
      "सेटिंग्स, कीबोर्ड पैनल और बिल्ड नोट्स उसी भाषा में दिखते हैं जो आप TGKey के लिए चुनते हैं।"
+    ],
+    [
+     "🎆 त्योहार",
+     "त्योहारों के दिन प्रभाव और आतिशबाज़ी"
     ]
    ],
    "h_vikey": "🤝 TGKey और Vikey",
@@ -1929,7 +2013,9 @@
     "एक हाथ मोड: बाएँ",
     "एक हाथ मोड: दाएँ",
     "परिचय और हाल के बदलाव",
-    "त्वरित कुंजियाँ"
+    "त्वरित कुंजियाँ",
+    "त्योहार",
+    "त्योहारों के दिन प्रभाव और आतिशबाज़ी"
    ]
   },
   "ta": {
@@ -1958,16 +2044,16 @@
    "intro": "<strong>TGKey</strong> என்பது Kotlin-இல் தொடக்கத்திலிருந்து எழுதப்பட்ட Android வியட்நாமிய விசைப்பலகை. இது Tuấn Nguyễn-இன் <a href=\"https://github.com/tuannvbg/tkey\">TKey</a>, Tony Dinh-இன் <a href=\"https://vikey.app\">Vikey</a>, Tuyen Mai-இன் OpenKey ஆகியவற்றிலிருந்து யோசனைகளை எடுத்து, <a href=\"https://www.perplexity.ai\">Perplexity AI</a> உடன் இணைந்து உருவாக்கப்படுகிறது. GPL-3.0 உரிமத்தில் திறந்த மூலம்.",
    "title": "TGKey - தொடக்கத்திலிருந்து எழுதப்பட்ட Android வியட்நாமிய விசைப்பலகை",
    "desc": "TGKey என்பது குறிப்புகள், நகலெடுத்தவற்றின் வரலாறு, குறுக்குவழிகள், எமோஜி மற்றும் சொற்றொடர் பரிந்துரைகள், தோற்றங்கள், 22 இடைமுக மொழிகளுடன் கூடிய சிறிய, படிக்க எளிய வியட்நாமிய விசைப்பலகை. இது Perplexity AI உடன் இணைந்து உருவாக்கப்பட்டது.",
-   "h_new": "🆕 1.0.1 பதிப்பில் புதியவை",
+   "h_new": "🆕 1.0.2 பதிப்பில் புதியவை",
    "new": [
+    "திருவிழாக்கள் சேர்க்கப்பட்டன: 18 விழா நாட்களில் (சூரிய, சந்திர நாட்காட்டி) பனி, பூ இதழ்கள், கான்ஃபெட்டி, வாணவேடிக்கை, 22 மொழிகளில் வாழ்த்துகளுடன்.",
+    "திருவிழாக்கள் கருவிகள் தாவலில் உள்ளன: விழா நாளின்படி, நிறுத்து அல்லது சொந்த விளைவைத் தேர்ந்தெடுக்கவும்; வாணவேடிக்கை பாணியைத் தேர்ந்து ஒவ்வொரு விழாவையும் தனித்தனியாக இயக்கலாம்.",
+    "எமோஜியுடன் அன்றாட வாழ்த்துகள் சேர்க்கப்பட்டன: நீங்களே விளைவைத் தேர்ந்தால் அவை சீரற்ற வரிசையில் வரும்; எமோஜியை அணைக்கலாம்.",
+    "‘இன்று நிறுத்து’ சேர்க்கப்பட்டது: திருவிழா விளைவை ஒரு நாள் மட்டும் நிறுத்தலாம்.",
+    "திருவிழா பேனர், பனி, வாழ்த்துகள் இப்போது விசைப்பலகை தீமுடன் பொருந்துகின்றன.",
     "புதிய விருப்பங்கள்: மேம்படுத்தப்பட்ட Telex (cc = ch, nn = ng, uu = ươ …), விரைவு முதல் மெய்யெழுத்துகள் (f = ph, j = gi, w = qu), விரைவு இறுதி மெய்யெழுத்துகள் (h = nh, k = ch, g = ng).",
     "சரிசெய்தல்: ஒற்றை w உருவாக்கும் ư மீது இப்போது சொல் அடையாளம் இடப்படுகிறது (twj → tự).",
-    "சரிசெய்தல்: சொல்லின் தொடக்கத்தில் d-இன் கோடு ஏற்கப்படுகிறது, எனவே duoc பின் d, w, j → được.",
-    "7 இடைமுக மொழிகள் சேர்க்கப்பட்டன (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): மொத்தம் 22.",
-    "பரிந்துரைச் சூழல் இப்போது இயல்பாக “மேம்பட்டது”: இடைவெளிக்குப் பிறகு அடுத்த சொற்கள் பரிந்துரைக்கப்படும்.",
-    "தட்டச்சுப் பாடங்கள் இனி பயிற்சிப் புலத்தில் முதல் எழுத்தைப் பெரிதாக்காது.",
-    "சொற்றொடர் பரிந்துரைகள் இரு தொனிக் குறி முறைகளையும் பொருத்துகின்றன (khoẻ, khỏe ஒரே சொல்).",
-    "எல்லாத் தோற்றங்களிலும் பரிந்துரைக் கலங்களுக்கு இடையே பிரிப்புக் கோடுகளும் பக்க இடைவெளியும் சேர்க்கப்பட்டன."
+    "சரிசெய்தல்: சொல்லின் தொடக்கத்தில் d-இன் கோடு ஏற்கப்படுகிறது, எனவே duoc பின் d, w, j → được."
    ],
    "f": [
     [
@@ -2029,6 +2115,10 @@
     [
      "🌐 22 இடைமுக மொழிகள்",
      "அமைப்புகள், விசைப்பலகை பலகங்கள், கட்டமைப்புக் குறிப்புகள் நீங்கள் TGKey க்குத் தேர்ந்தெடுக்கும் மொழியைப் பின்பற்றும்."
+    ],
+    [
+     "🎆 விழாக்கள்",
+     "விழா நாட்களில் விளைவுகளும் பட்டாசுகளும்"
     ]
    ],
    "h_vikey": "🤝 TGKey மற்றும் Vikey",
@@ -2064,7 +2154,9 @@
     "ஒரு கை பயன்முறை: இடது",
     "ஒரு கை பயன்முறை: வலது",
     "பற்றி மற்றும் சமீபத்திய மாற்றங்கள்",
-    "விரைவு விசைகள்"
+    "விரைவு விசைகள்",
+    "விழாக்கள்",
+    "விழா நாட்களில் விளைவுகளும் பட்டாசுகளும்"
    ]
   },
   "be": {
@@ -2093,16 +2185,16 @@
    "intro": "<strong>TGKey</strong> — в’етнамская клавіятура для Android, напісаная з нуля на Kotlin. Яна бярэ ідэі з <a href=\"https://github.com/tuannvbg/tkey\">TKey</a> Tuấn Nguyễn, <a href=\"https://vikey.app\">Vikey</a> Tony Dinh і OpenKey Tuyen Mai і ствараецца разам з <a href=\"https://www.perplexity.ai\">Perplexity AI</a>. Адкрыты код пад ліцэнзіяй GPL-3.0.",
    "title": "TGKey - В’етнамская клавіятура для Android, напісаная з нуля",
    "desc": "TGKey — невялікая і зразумелая в’етнамская клавіятура з нататкамі, гісторыяй буфера абмену, скарачэннямі, падказкамі эмодзі і фраз, тэмамі і 22 мовамі інтэрфейсу, створаная разам з Perplexity AI.",
-   "h_new": "🆕 Што новага ў 1.0.1",
+   "h_new": "🆕 Што новага ў 1.0.2",
    "new": [
+    "Дададзены святы: снег, пялёсткі, канфеці і феерверкі ў 18 святочных дзён (па сонечным і месяцовым календары) з віншаваннямі на 22 мовах.",
+    "Святы на ўкладцы «Інструменты»: абярыце «Па святах», «Выкл.» або ўласны эфект, стыль феерверка і ўключайце святы паасобку.",
+    "Дададзены штодзённыя пажаданні з эмодзі: яны паказваюцца ў выпадковым парадку, калі вы самі выбіраеце эфект; эмодзі можна выключыць.",
+    "Дададзена «Выключыць сёння»: святочны эфект выключаецца толькі на адзін дзень.",
+    "Святочны банер, снег і пажаданні цяпер пасуюць да тэмы клавіятуры.",
     "Новыя пераключальнікі: палепшаны Telex (cc = ch, nn = ng, uu = ươ …), хуткія пачатковыя зычныя (f = ph, j = gi, w = qu) і канцавыя (h = nh, k = ch, g = ng).",
     "Выпраўлена: знакі тону цяпер ставяцца на ư, створаную адзіночнай w (twj → tự).",
-    "Выпраўлена: рыска ў d прымаецца ў пачатку слова, таму duoc, потым d, w, j дае được.",
-    "Дададзена 7 моў інтэрфейсу (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): усяго 22.",
-    "Кантэкст падказак цяпер па змаўчанні «Пашыраны»: наступныя словы прапануюцца пасля прабелу.",
-    "Урокі ўводу больш не ставяць вялікай першую літару ў полі для практыкі.",
-    "Падказкі фраз улічваюць абодва стылі танальных знакаў (khoẻ і khỏe — адно і тое ж слова).",
-    "Дададзены раздзяляльнікі і бакавыя водступы паміж ячэйкамі падказак ва ўсіх тэмах."
+    "Выпраўлена: рыска ў d прымаецца ў пачатку слова, таму duoc, потым d, w, j дае được."
    ],
    "f": [
     [
@@ -2164,6 +2256,10 @@
     [
      "🌐 22 мовы інтэрфейсу",
      "Налады, панэлі клавіятуры і нататкі пра зборку адпавядаюць мове, якую вы абралі для TGKey."
+    ],
+    [
+     "🎆 Святы",
+     "Эфекты і феерверк у святочныя дні"
     ]
    ],
    "h_vikey": "🤝 TGKey і Vikey",
@@ -2199,7 +2295,9 @@
     "Рэжым адной рукі: Злева",
     "Рэжым адной рукі: Справа",
     "Пра праграму і апошнія змены",
-    "Хуткія клавішы"
+    "Хуткія клавішы",
+    "Святы",
+    "Эфекты і феерверк у святочныя дні"
    ]
   },
   "es": {
@@ -2209,7 +2307,7 @@
    "btn_dl": "Descargar",
    "btn_src": "Código fuente",
    "h_feat": "✨ Funciones añadidas",
-   "h_new": "🆕 Novedades de la 1.0.1",
+   "h_new": "🆕 Novedades de la 1.0.2",
    "h_shots": "📸 Capturas de pantalla",
    "h_langs": "🌐 22 idiomas de interfaz",
    "h_dl": "📥 Descarga e instalación",
@@ -2292,6 +2390,10 @@
     [
      "🌐 22 idiomas de interfaz",
      "Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey."
+    ],
+    [
+     "🎆 Festividades",
+     "Efectos y fuegos artificiales en días festivos"
     ]
    ],
    "v": [
@@ -2324,17 +2426,19 @@
     "Modo a una mano: izquierda",
     "Modo a una mano: derecha",
     "Acerca de y cambios recientes",
-    "Teclas rápidas"
+    "Teclas rápidas",
+    "Festividades",
+    "Efectos y fuegos artificiales en días festivos"
    ],
    "new": [
+    "Añadidas las fiestas: nieve, pétalos, confeti y fuegos artificiales en 18 días festivos (calendario solar y lunar), con saludos en 22 idiomas.",
+    "Las fiestas están en la pestaña Herramientas: elige Por día festivo, Desactivado o un efecto propio, el estilo de los fuegos artificiales y activa cada fiesta por separado.",
+    "Añadidos deseos diarios con emoji: aparecen en orden aleatorio cuando eliges un efecto tú mismo; el emoji se puede desactivar.",
+    "Añadido Desactivar hoy: apaga el efecto festivo solo por un día.",
+    "El banner de fiestas, la nieve y los deseos ahora combinan con el tema del teclado.",
     "Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).",
     "Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).",
-    "Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.",
-    "Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.",
-    "El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.",
-    "Las lecciones de escritura ya no ponen en mayúscula la primera letra en el campo de práctica.",
-    "Las sugerencias de frases reconocen ambos estilos de tono (khoẻ y khỏe son la misma palabra).",
-    "Se añadieron separadores y margen lateral entre las celdas de sugerencias en todos los temas."
+    "Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được."
    ]
   },
   "id": {
@@ -2344,7 +2448,7 @@
    "btn_dl": "Unduh",
    "btn_src": "Kode sumber",
    "h_feat": "✨ Fitur tambahan",
-   "h_new": "🆕 Yang baru di 1.0.1",
+   "h_new": "🆕 Yang baru di 1.0.2",
    "h_shots": "📸 Tangkapan layar",
    "h_langs": "🌐 22 bahasa antarmuka",
    "h_dl": "📥 Unduh dan pasang",
@@ -2427,6 +2531,10 @@
     [
      "🌐 22 bahasa antarmuka",
      "Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey."
+    ],
+    [
+     "🎆 Hari raya",
+     "Efek dan kembang api pada hari raya"
     ]
    ],
    "v": [
@@ -2459,17 +2567,19 @@
     "Mode satu tangan: kiri",
     "Mode satu tangan: kanan",
     "Tentang dan perubahan terbaru",
-    "Tombol cepat"
+    "Tombol cepat",
+    "Hari raya",
+    "Efek dan kembang api pada hari raya"
    ],
    "new": [
+    "Ditambahkan Perayaan: salju, kelopak, konfeti, dan kembang api pada 18 hari raya (kalender matahari dan bulan), dengan ucapan dalam 22 bahasa.",
+    "Perayaan ada di tab Alat: pilih Sesuai hari raya, Mati, atau efek pilihan sendiri, pilih gaya kembang api, dan nyalakan tiap perayaan secara terpisah.",
+    "Ditambahkan ucapan harian dengan emoji: tampil acak saat Anda memilih efek sendiri; emoji bisa dimatikan.",
+    "Ditambahkan Matikan hari ini: mematikan efek perayaan hanya untuk satu hari.",
+    "Spanduk Perayaan, salju, dan ucapan kini serasi dengan tema keyboard.",
     "Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).",
     "Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).",
-    "Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.",
-    "Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.",
-    "Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.",
-    "Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.",
-    "Saran frasa cocok dengan kedua gaya tanda nada (khoẻ dan khỏe adalah kata yang sama).",
-    "Menambahkan pembatas dan jarak samping antar sel saran di setiap tema."
+    "Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được."
    ]
   },
   "pt": {
@@ -2479,7 +2589,7 @@
    "btn_dl": "Baixar",
    "btn_src": "Código-fonte",
    "h_feat": "✨ Recursos adicionados",
-   "h_new": "🆕 Novidades da 1.0.1",
+   "h_new": "🆕 Novidades da 1.0.2",
    "h_shots": "📸 Capturas de tela",
    "h_langs": "🌐 22 idiomas de interface",
    "h_dl": "📥 Baixar e instalar",
@@ -2562,6 +2672,10 @@
     [
      "🌐 22 idiomas de interface",
      "As configurações, os painéis do teclado e o registro de alterações seguem o idioma que você escolher para o TGKey."
+    ],
+    [
+     "🎆 Festividades",
+     "Efeitos e fogos de artifício em dias festivos"
     ]
    ],
    "v": [
@@ -2594,17 +2708,19 @@
     "Modo para uma mão: esquerda",
     "Modo para uma mão: direita",
     "Sobre e alterações recentes",
-    "Teclas rápidas"
+    "Teclas rápidas",
+    "Festividades",
+    "Efeitos e fogos de artifício em dias festivos"
    ],
    "new": [
+    "Adicionadas as festividades: neve, pétalas, confete e fogos de artifício em 18 dias festivos (calendário solar e lunar), com saudações em 22 idiomas.",
+    "As festividades ficam na aba Ferramentas: escolha Por dia festivo, Desativado ou um efeito próprio, o estilo dos fogos e ative cada festividade separadamente.",
+    "Adicionados votos diários com emoji: aparecem em ordem aleatória quando você escolhe um efeito; o emoji pode ser desativado.",
+    "Adicionado Desativar hoje: desliga o efeito festivo por um dia apenas.",
+    "O banner das festividades, a neve e os votos agora combinam com o tema do teclado.",
     "Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).",
     "Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).",
-    "Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.",
-    "Adicionados 7 idiomas de interface (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 no total.",
-    "O contexto de sugestões agora é Avançado por padrão: as próximas palavras são sugeridas depois de um espaço.",
-    "As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.",
-    "As sugestões de frases reconhecem os dois estilos de tom (khoẻ e khỏe são a mesma palavra).",
-    "Foram adicionados divisores e margem lateral entre as células de sugestões em todos os temas."
+    "Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được."
    ]
   },
   "pl": {
@@ -2614,7 +2730,7 @@
    "btn_dl": "Pobierz",
    "btn_src": "Kod źródłowy",
    "h_feat": "✨ Dodane funkcje",
-   "h_new": "🆕 Nowości w 1.0.1",
+   "h_new": "🆕 Nowości w 1.0.2",
    "h_shots": "📸 Zrzuty ekranu",
    "h_langs": "🌐 22 języki interfejsu",
    "h_dl": "📥 Pobieranie i instalacja",
@@ -2697,6 +2813,10 @@
     [
      "🌐 22 języki interfejsu",
      "Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey."
+    ],
+    [
+     "🎆 Święta",
+     "Efekty i fajerwerki w dni świąteczne"
     ]
    ],
    "v": [
@@ -2729,17 +2849,19 @@
     "Tryb jednej ręki: lewa",
     "Tryb jednej ręki: prawa",
     "Informacje i ostatnie zmiany",
-    "Szybkie klawisze"
+    "Szybkie klawisze",
+    "Święta",
+    "Efekty i fajerwerki w dni świąteczne"
    ],
    "new": [
+    "Dodano święta: śnieg, płatki, konfetti i fajerwerki w 18 dniach świątecznych (kalendarz słoneczny i księżycowy) z życzeniami w 22 językach.",
+    "Święta są na karcie Narzędzia: wybierz Według świąt, Wyłączone lub własny efekt, styl fajerwerków i włączaj każde święto osobno.",
+    "Dodano codzienne życzenia z emoji: pojawiają się w losowej kolejności, gdy sam wybierzesz efekt; emoji można wyłączyć.",
+    "Dodano Wyłącz na dziś: wyłącza efekt świąteczny tylko na jeden dzień.",
+    "Baner Święta, śnieg i życzenia pasują teraz do motywu klawiatury.",
     "Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).",
     "Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).",
-    "Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.",
-    "Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.",
-    "Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.",
-    "Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.",
-    "Podpowiedzi fraz rozpoznają oba style znaków tonów (khoẻ i khỏe to to samo słowo).",
-    "Dodano separatory i odstępy boczne między komórkami podpowiedzi we wszystkich motywach."
+    "Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được."
    ]
   },
   "ms": {
@@ -2749,7 +2871,7 @@
    "btn_dl": "Muat turun",
    "btn_src": "Kod sumber",
    "h_feat": "✨ Ciri tambahan",
-   "h_new": "🆕 Yang baharu dalam 1.0.1",
+   "h_new": "🆕 Yang baharu dalam 1.0.2",
    "h_shots": "📸 Tangkapan skrin",
    "h_langs": "🌐 22 bahasa antara muka",
    "h_dl": "📥 Muat turun dan pasang",
@@ -2832,6 +2954,10 @@
     [
      "🌐 22 bahasa antara muka",
      "Tetapan, panel papan kekunci dan log perubahan mengikut bahasa yang anda pilih untuk TGKey."
+    ],
+    [
+     "🎆 Perayaan",
+     "Kesan dan bunga api pada hari perayaan"
     ]
    ],
    "v": [
@@ -2864,17 +2990,19 @@
     "Mod satu tangan: kiri",
     "Mod satu tangan: kanan",
     "Perihal dan perubahan terkini",
-    "Kekunci pantas"
+    "Kekunci pantas",
+    "Perayaan",
+    "Kesan dan bunga api pada hari perayaan"
    ],
    "new": [
+    "Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.",
+    "Perayaan berada di tab Alat: pilih Ikut hari perayaan, Mati atau kesan pilihan sendiri, pilih gaya bunga api dan hidupkan setiap perayaan secara berasingan.",
+    "Ditambah ucapan harian dengan emoji: dipaparkan secara rawak apabila anda memilih kesan sendiri; emoji boleh dimatikan.",
+    "Ditambah Matikan hari ini: mematikan kesan perayaan untuk sehari sahaja.",
+    "Sepanduk Perayaan, salji dan ucapan kini sepadan dengan tema papan kekunci.",
     "Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).",
     "Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).",
-    "Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.",
-    "Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.",
-    "Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.",
-    "Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.",
-    "Cadangan frasa sepadan dengan kedua-dua gaya tanda nada (khoẻ dan khỏe ialah perkataan yang sama).",
-    "Menambah pembahagi dan pelapik sisi antara sel cadangan dalam setiap tema."
+    "Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được."
    ]
   },
   "th": {
@@ -2884,7 +3012,7 @@
    "btn_dl": "ดาวน์โหลด",
    "btn_src": "ซอร์สโค้ด",
    "h_feat": "✨ ฟีเจอร์ที่เพิ่ม",
-   "h_new": "🆕 มีอะไรใหม่ใน 1.0.1",
+   "h_new": "🆕 มีอะไรใหม่ใน 1.0.2",
    "h_shots": "📸 ภาพหน้าจอ",
    "h_langs": "🌐 ภาษาอินเทอร์เฟซ 22 ภาษา",
    "h_dl": "📥 ดาวน์โหลดและติดตั้ง",
@@ -2967,6 +3095,10 @@
     [
      "🌐 ภาษาอินเทอร์เฟซ 22 ภาษา",
      "การตั้งค่า แผงแป้นพิมพ์ และบันทึกการเปลี่ยนแปลงเป็นไปตามภาษาที่คุณเลือกให้ TGKey"
+    ],
+    [
+     "🎆 เทศกาล",
+     "เอฟเฟกต์และดอกไม้ไฟในวันเทศกาล"
     ]
    ],
    "v": [
@@ -2999,17 +3131,19 @@
     "โหมดมือเดียว: ซ้าย",
     "โหมดมือเดียว: ขวา",
     "เกี่ยวกับและการเปลี่ยนแปลงล่าสุด",
-    "คีย์ลัด"
+    "คีย์ลัด",
+    "เทศกาล",
+    "เอฟเฟกต์และดอกไม้ไฟในวันเทศกาล"
    ],
    "new": [
+    "เพิ่มเทศกาล: หิมะ กลีบดอกไม้ กระดาษสี และพลุใน 18 วันเทศกาล (ปฏิทินสุริยคติและจันทรคติ) พร้อมคำอวยพร 22 ภาษา",
+    "เทศกาลอยู่ในแท็บเครื่องมือ: เลือกตามวันเทศกาล ปิด หรือเอฟเฟกต์ที่ต้องการ เลือกแบบพลุ และเปิดปิดแต่ละเทศกาลได้",
+    "เพิ่มคำอวยพรประจำวันพร้อมอีโมจิ: แสดงแบบสุ่มเมื่อคุณเลือกเอฟเฟกต์เอง และปิดอีโมจิได้",
+    "เพิ่ม ปิดวันนี้: ปิดเอฟเฟกต์เทศกาลเพียงวันเดียว",
+    "แบนเนอร์เทศกาล หิมะ และคำอวยพรเข้ากับธีมแป้นพิมพ์แล้ว",
     "สวิตช์ใหม่: Telex ปรับปรุง (cc = ch, nn = ng, uu = ươ …), พยัญชนะต้นแบบเร็ว (f = ph, j = gi, w = qu) และพยัญชนะท้ายแบบเร็ว (h = nh, k = ch, g = ng)",
     "แก้ไข: วรรณยุกต์ใช้กับ ư ที่เกิดจาก w เดี่ยวได้แล้ว (twj → tự).",
-    "แก้ไข: ขีดของ d ถูกใช้ที่ต้นคำ ดังนั้น duoc แล้ว d, w, j ได้ được",
-    "เพิ่มภาษาอินเทอร์เฟซ 7 ภาษา (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): รวมทั้งหมด 22 ภาษา",
-    "บริบทคำแนะนำตอนนี้ตั้งค่าเริ่มต้นเป็นขั้นสูง: แนะนำคำถัดไปหลังเว้นวรรค",
-    "บทเรียนการพิมพ์ไม่ทำให้ตัวอักษรแรกเป็นตัวพิมพ์ใหญ่ในช่องฝึกอีกต่อไป",
-    "คำแนะนำวลีรองรับเครื่องหมายวรรณยุกต์ทั้งสองแบบ (khoẻ และ khỏe เป็นคำเดียวกัน)",
-    "เพิ่มเส้นคั่นและระยะขอบด้านข้างระหว่างช่องคำแนะนำในทุกธีม"
+    "แก้ไข: ขีดของ d ถูกใช้ที่ต้นคำ ดังนั้น duoc แล้ว d, w, j ได้ được"
    ]
   }
  }

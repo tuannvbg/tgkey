@@ -27,19 +27,18 @@
 - **🎓 Apprendre à taper** — Entraînez-vous à Telex, VNI ou Microsoft avec 19 lignes courtes, puis essayez la fermeture auto des signes dans la salle d’essai : 10 lignes, un score sur 100 et votre vitesse de frappe.
 - **💾 Export et import** — Sauvegardez notes, raccourcis, mots appris, vos emoji et vos expressions dans un fichier JSON ; l’import fusionne et ignore les doublons.
 - **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
+- **🎆 Fêtes** — Effets et feux d’artifice les jours de fête
 
 ## 🆕 Nouveautés de la version 1.0.2
 
+- Ajout des fêtes : neige, pétales, confettis et feux d’artifice pendant 18 jours de fête (calendriers solaire et lunaire), avec des vœux en 22 langues.
+- Les fêtes sont dans l’onglet Outils : choisissez Selon la fête, Désactivé ou un effet à vous, le style des feux d’artifice et activez chaque fête séparément.
+- Ajout de vœux quotidiens avec emoji : ils s’affichent dans un ordre aléatoire quand vous choisissez vous-même un effet ; l’emoji peut être désactivé.
+- Ajout de « Désactiver aujourd’hui » : coupe l’effet de fête pour un seul jour.
+- La bannière des fêtes, la neige et les vœux s’accordent désormais au thème du clavier.
 - Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).
 - Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).
 - Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.
-- 7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.
-- Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.
-- Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.
-- Les suggestions d’expressions reconnaissent les deux styles de signes de ton (khoẻ et khỏe sont le même mot).
-- Ajout de séparateurs et de marges latérales entre les cases de suggestion dans tous les thèmes.
-- Correction : avec les tons libres, une touche de ton n’attend que a, e ou i ; thra, thre et thri prennent donc le ton, tandis que thro, thfo et fo restent tels quels.
-- Correction : les mots avec la barre du d (đc, đk, đt) ne reviennent plus aux touches d’origine (ddc, ddk, ddt).
 
 ## 📸 Captures d’écran
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="Thèmes"><br><sub>Thèmes</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="Outils"><br><sub>Outils</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="Applications sans TGKey"><br><sub>Applications sans TGKey</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="Langue par application"><br><sub>Langue par application</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="Apprendre à taper en vietnamien"><br><sub>Apprendre à taper en vietnamien</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="Mode une main: Gauche"><br><sub>Mode une main: Gauche</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="Mode une main: Droite"><br><sub>Mode une main: Droite</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="À propos et dernières modifications"><br><sub>À propos et dernières modifications</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="Touches rapides"><br><sub>Touches rapides</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="Fêtes"><br><sub>Fêtes</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="Effets et feux d’artifice les jours de fête"><br><sub>Effets et feux d’artifice les jours de fête</sub></td></tr>
 </table>
 
 ## 🌐 22 langues d’interface

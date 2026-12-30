@@ -27,19 +27,18 @@
 - **🎓 學習輸入** — 用 19 行短句練習 Telex、VNI 或 Microsoft，再到試打室體驗自動閉合符號：10 行、滿分 100 的分數和你的打字速度。
 - **💾 匯出與匯入** — 將筆記、快速輸入、已學習的字詞、你的表情符號和成語備份成 JSON 檔案；匯入時會合併並略過重複項目。
 - **🌐 22 種介面語言** — 設定、鍵盤面板和更新紀錄都會跟隨你為 TGKey 選擇的語言。
+- **🎆 節日** — 節日當天的特效與煙火
 
 ## 🆕 1.0.2 新功能
 
+- 新增節日功能：18個節日（國曆和農曆）會出現雪花、花瓣、彩紙和煙火，並附有22種語言的祝福語。
+- 節日設定位於「工具」分頁：可選擇依節日、關閉或自選效果，選擇煙火樣式，並逐一開關節日。
+- 新增帶表情符號的日常祝福語：自選效果時隨機顯示，可關閉表情符號。
+- 新增「今天關閉」：只在當天關閉節日效果。
+- 節日橫幅、雪花和祝福語現在會跟隨鍵盤主題配色。
 - 新增可選開關：改良的 Telex（cc = ch、nn = ng、uu = ươ …）、快速聲母（f = ph、j = gi、w = qu）和快速韻尾子音（h = nh、k = ch、g = ng）。
 - 修正：單獨輸入 w 產生的 ư 現在能正確加上聲調符號（twj → tự）。
 - 修正：詞首的 d 能加上橫槓，所以 duoc 再按 d、w、j 得到 được。
-- 新增 7 種介面語言（español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português）：共 22 種。
-- 建議的上下文現在預設為進階：輸入空白後會建議下一個字。
-- 輸入課程不再讓練習欄位的第一個字母自動大寫。
-- 片語建議可同時比對兩種聲調符號寫法（khoẻ 和 khỏe 是同一個字）。
-- 在所有主題中，建議格之間新增了分隔線和側邊間距。
-- 修正：開啟自由聲調後，聲調鍵只等待 a、e、i，因此 thra、thre、thri 會加上聲調，而 thro、thfo、fo 保持原樣。
-- 修正：含有 d 橫槓的詞（đc、đk、đt）不再退回原始按鍵（ddc、ddk、ddt）。
 
 ## 📸 螢幕截圖
 
@@ -49,6 +48,7 @@
 <tr><td align="center" width="33%"><img src="docs/images/en/07-themes.jpg" width="200" alt="主題"><br><sub>主題</sub></td><td align="center" width="33%"><img src="docs/images/en/08-tools.jpg" width="200" alt="工具"><br><sub>工具</sub></td><td align="center" width="33%"><img src="docs/images/en/09-apps-off.jpg" width="200" alt="關閉 TGKey 的應用程式"><br><sub>關閉 TGKey 的應用程式</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/10-language-per-app.jpg" width="200" alt="各應用程式的語言"><br><sub>各應用程式的語言</sub></td><td align="center" width="33%"><img src="docs/images/en/11-learn-typing.jpg" width="200" alt="學習越南語輸入"><br><sub>學習越南語輸入</sub></td><td align="center" width="33%"><img src="docs/images/en/13-one-handed-left.jpg" width="200" alt="單手模式：左"><br><sub>單手模式：左</sub></td></tr>
 <tr><td align="center" width="33%"><img src="docs/images/en/14-one-handed-right.jpg" width="200" alt="單手模式：右"><br><sub>單手模式：右</sub></td><td align="center" width="33%"><img src="docs/images/en/15-about.jpg" width="200" alt="關於與最近的變更"><br><sub>關於與最近的變更</sub></td><td align="center" width="33%"><img src="docs/images/en/16-settings.jpg" width="200" alt="快速鍵"><br><sub>快速鍵</sub></td></tr>
+<tr><td align="center" width="33%"><img src="docs/images/en/17-festival.jpg" width="200" alt="節日"><br><sub>節日</sub></td><td align="center" width="33%"><img src="docs/images/en/18-festival-tools.jpg" width="200" alt="節日當天的特效與煙火"><br><sub>節日當天的特效與煙火</sub></td></tr>
 </table>
 
 ## 🌐 22 種介面語言

@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Thêm Lễ hội: tuyết, hoa rơi, pháo giấy và pháo hoa vào 18 ngày lễ (dương lịch và âm lịch), kèm lời chúc bằng 22 ngôn ngữ.
+1.0.2 · 30/12/2026 · Lễ hội nằm ở tab Tiện ích: chọn Theo ngày lễ, Tắt hoặc một hiệu ứng riêng, chọn kiểu pháo hoa và bật tắt từng ngày lễ.
+1.0.2 · 30/12/2026 · Thêm câu chúc thường ngày kèm emoji, hiện ngẫu nhiên khi bạn tự chọn hiệu ứng; có công tắc tắt emoji.
+1.0.2 · 30/12/2026 · Thêm Tắt hôm nay: tắt hiệu ứng lễ hội chỉ trong một ngày.
+1.0.2 · 30/12/2026 · Biểu ngữ Lễ hội, tuyết và câu chúc giờ hợp màu theme bàn phím.
 1.0.1 · 29/12/2026 · Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.
 1.0.1 · 29/12/2026 · Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).

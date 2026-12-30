@@ -1,3 +1,8 @@
+1.0.2 · 30/12/2026 · Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.
+1.0.2 · 30/12/2026 · Perayaan berada di tab Alat: pilih Ikut hari perayaan, Mati atau kesan pilihan sendiri, pilih gaya bunga api dan hidupkan setiap perayaan secara berasingan.
+1.0.2 · 30/12/2026 · Ditambah ucapan harian dengan emoji: dipaparkan secara rawak apabila anda memilih kesan sendiri; emoji boleh dimatikan.
+1.0.2 · 30/12/2026 · Ditambah Matikan hari ini: mematikan kesan perayaan untuk sehari sahaja.
+1.0.2 · 30/12/2026 · Sepanduk Perayaan, salji dan ucapan kini sepadan dengan tema papan kekunci.
 1.0.1 · 29/12/2026 · Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).
 1.0.1 · 29/12/2026 · Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.
 1.0.1 · 29/12/2026 · Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).
