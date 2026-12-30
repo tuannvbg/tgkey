@@ -167,6 +167,7 @@ class VietnameseImeService : InputMethodService() {
         super.onCreate()
         Thread {
             try { applicationContext.assets.open("words_en.txt").bufferedReader().useLines { vn.tkey.engine.EnglishWords.load(it) } } catch (e: Throwable) { }
+            try { applicationContext.assets.open("words_vn.txt").bufferedReader().useLines { vn.tkey.engine.EnglishWords.loadVn(it) } } catch (e: Throwable) { }
         }.start()
         val app = applicationContext
         Thread { EmojiStore.load(app) }.start()
