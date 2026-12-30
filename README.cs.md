@@ -38,6 +38,8 @@
 - Lekce psaní už v cvičném poli nezačínají velkým písmenem.
 - Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).
 - Přidány dělicí čáry a boční odsazení mezi buňky návrhů ve všech motivech.
+- Oprava: při volné diakritice čeká klávesa tónu jen na a, e nebo i, takže thra, thre a thri dostanou znaménko, kdežto thro, thfo a fo zůstanou jak napsané.
+- Oprava: slova s čárkou u d (đc, đk, đt) se už nevracejí k původním klávesám (ddc, ddk, ddt).
 
 ## 📸 Snímky obrazovky
 

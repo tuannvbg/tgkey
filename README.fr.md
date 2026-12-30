@@ -38,6 +38,8 @@
 - Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.
 - Les suggestions d’expressions reconnaissent les deux styles de signes de ton (khoẻ et khỏe sont le même mot).
 - Ajout de séparateurs et de marges latérales entre les cases de suggestion dans tous les thèmes.
+- Correction : avec les tons libres, une touche de ton n’attend que a, e ou i ; thra, thre et thri prennent donc le ton, tandis que thro, thfo et fo restent tels quels.
+- Correction : les mots avec la barre du d (đc, đk, đt) ne reviennent plus aux touches d’origine (ddc, ddk, ddt).
 
 ## 📸 Captures d’écran
 

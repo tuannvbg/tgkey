@@ -38,6 +38,8 @@
 - Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.
 - Cadangan frasa sepadan dengan kedua-dua gaya tanda nada (khoẻ dan khỏe ialah perkataan yang sama).
 - Menambah pembahagi dan pelapik sisi antara sel cadangan dalam setiap tema.
+- Pembetulan: dengan tanda bebas, kekunci nada hanya menunggu a, e atau i, jadi thra, thre dan thri menerima nada manakala thro, thfo dan fo kekal seperti ditaip.
+- Pembetulan: perkataan dengan garis pada d (đc, đk, đt) tidak lagi kembali kepada kekunci asal (ddc, ddk, ddt).
 
 ## 📸 Tangkapan skrin
 

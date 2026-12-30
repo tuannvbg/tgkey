@@ -38,6 +38,8 @@
 - Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.
 - Saran frasa cocok dengan kedua gaya tanda nada (khoẻ dan khỏe adalah kata yang sama).
 - Menambahkan pembatas dan jarak samping antar sel saran di setiap tema.
+- Perbaikan: dengan tanda bebas, tombol nada hanya menunggu a, e, atau i, jadi thra, thre, dan thri diberi nada sedangkan thro, thfo, dan fo tetap seperti diketik.
+- Perbaikan: kata dengan garis pada d (đc, đk, đt) tidak lagi kembali ke tombol asli (ddc, ddk, ddt).
 
 ## 📸 Tangkapan layar
 

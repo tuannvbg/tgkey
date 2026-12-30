@@ -38,6 +38,8 @@
 - Las lecciones de escritura ya no ponen en mayúscula la primera letra en el campo de práctica.
 - Las sugerencias de frases reconocen ambos estilos de tono (khoẻ y khỏe son la misma palabra).
 - Se añadieron separadores y margen lateral entre las celdas de sugerencias en todos los temas.
+- Corrección: con los tonos libres, la tecla de tono solo espera a, e o i, así que thra, thre y thri llevan tono mientras thro, thfo y fo quedan tal cual.
+- Corrección: las palabras con la barra de la d (đc, đk, đt) ya no vuelven a las teclas originales (ddc, ddk, ddt).
 
 ## 📸 Capturas de pantalla
 

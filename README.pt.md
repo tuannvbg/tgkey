@@ -38,6 +38,8 @@
 - As lições de digitação não colocam mais em maiúscula a primeira letra no campo de prática.
 - As sugestões de frases reconhecem os dois estilos de tom (khoẻ e khỏe são a mesma palavra).
 - Foram adicionados divisores e margem lateral entre as células de sugestões em todos os temas.
+- Correção: com os tons livres, a tecla de tom espera apenas a, e ou i, então thra, thre e thri recebem o tom enquanto thro, thfo e fo ficam como digitados.
+- Correção: palavras com a barra do d (đc, đk, đt) não voltam mais às teclas originais (ddc, ddk, ddt).
 
 ## 📸 Capturas de tela
 

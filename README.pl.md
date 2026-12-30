@@ -38,6 +38,8 @@
 - Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.
 - Podpowiedzi fraz rozpoznają oba style znaków tonów (khoẻ i khỏe to to samo słowo).
 - Dodano separatory i odstępy boczne między komórkami podpowiedzi we wszystkich motywach.
+- Poprawka: przy swobodnych znakach diakrytycznych klawisz tonu czeka tylko na a, e lub i, więc thra, thre i thri dostają znak, a thro, thfo i fo pozostają takie, jak wpisane.
+- Poprawka: słowa z kreską przy d (đc, đk, đt) nie wracają już do pierwotnych klawiszy (ddc, ddk, ddt).
 
 ## 📸 Zrzuty ekranu
 

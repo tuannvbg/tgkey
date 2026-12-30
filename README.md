@@ -38,6 +38,8 @@
 - Typing lessons no longer capitalize the first letter in the practice field.
 - Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).
 - Added dividers and side padding between suggestion cells in every theme.
+- Fix: with free marks on, a tone key waits only for a, e or i, so thra, thre and thri take the mark while thro, thfo and fo stay as typed.
+- Fix: words with a stroke of d (đc, đk, đt) no longer fall back to the keys (ddc, ddk, ddt).
 
 ## 📸 Screenshots
 

@@ -38,6 +38,8 @@
 - Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.
 - Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).
 - Thêm vạch ngăn và khoảng đệm hai bên giữa các ô gợi ý ở mọi giao diện.
+- Sửa: khi bật dấu tự do, phím dấu chỉ chờ nguyên âm a, e, i, nên thra, thre, thri có dấu còn thro, thfo, fo giữ nguyên như đã gõ.
+- Sửa: từ có gạch của d (đc, đk, đt) không còn bị trả về phím gốc (ddc, ddk, ddt).
 
 ## 📸 Ảnh chụp màn hình
 

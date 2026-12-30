@@ -38,6 +38,8 @@
 - Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.
 - Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).
 - Trennlinien und seitlicher Abstand zwischen den Vorschlagsfeldern in jedem Design hinzugefügt.
+- Behoben: Bei freien Zeichen wartet eine Ton-Taste nur auf a, e oder i, daher erhalten thra, thre und thri den Ton, während thro, thfo und fo bleiben wie getippt.
+- Behoben: Wörter mit dem Strich am d (đc, đk, đt) fallen nicht mehr auf die Tasten zurück (ddc, ddk, ddt).
 
 ## 📸 Screenshots
 
