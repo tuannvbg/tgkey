@@ -1884,7 +1884,9 @@ class VietnameseImeService : InputMethodService() {
         var c = c0
         val icForRules = currentInputConnection
         if (icForRules != null && !literal && !webField && engine.text.isEmpty()) {
-            val before = icForRules.getTextBeforeCursor(2, 0)?.toString()
+            val needBefore = (c == ' ' && settings.doubleSpace) ||
+                (c.isLetter() && c.isLowerCase() && settings.autoCapital)
+            val before = if (needBefore) icForRules.getTextBeforeCursor(2, 0)?.toString() else null
             if (TypingRules.doubleSpacePeriod(settings.doubleSpace, true, c, before)) {
                 icForRules.deleteSurroundingText(1, 0)
                 icForRules.commitText(". ", 1)
