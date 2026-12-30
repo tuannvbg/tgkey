@@ -86,6 +86,7 @@ class VietnameseImeService : InputMethodService() {
     private var method = Method.TELEX
     private var engine = VietnameseEngine(method)
     private var literal = false
+    private var dbgType = 0
     /** O web, email hoac dia chi web: bat dau bang tieng Anh. */
     private var webField = false
     private var webEnglishNow = false
@@ -182,6 +183,7 @@ class VietnameseImeService : InputMethodService() {
         autoEnglishWord.setLength(0)
         autoUndoUntil = 0L
         val type = info?.inputType ?: 0
+        dbgType = type
         val variation = type and InputType.TYPE_MASK_VARIATION
         val isText = (type and InputType.TYPE_MASK_CLASS) == InputType.TYPE_CLASS_TEXT
         // Per-app typing language: apply the app's rule when the app changes, restore the user's choice after.
@@ -1095,7 +1097,7 @@ class VietnameseImeService : InputMethodService() {
         // Cho biet vi sao thanh goi y dang tat o o nhap nay.
         val why = when {
             excludedNow -> tr("\u1EE9ng d\u1EE5ng t\u1EA1m t\u1EAFt TGKey")
-            literal -> tr("\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email")
+            literal -> "[0x" + Integer.toHexString(dbgType) + "] " + tr("\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email")
             noSuggest -> tr("\u00F4 y\u00EAu c\u1EA7u kh\u00F4ng g\u1EE3i \u00FD")
             else -> null
         }
