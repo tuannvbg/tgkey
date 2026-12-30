@@ -29,6 +29,22 @@ class FestiveView @JvmOverloads constructor(
             invalidate()
         }
 
+    /** The keyboard theme's accent colour (0: none). The snow and the wishes take it, so they fit the theme. */
+    var accent: Int = 0
+        set(value) { field = value; invalidate() }
+
+    private fun themeMix(base: Int, with: Int, ratio: Float): Int {
+        fun ch(shift: Int): Int {
+            val x = (base shr shift) and 0xFF
+            val y = (with shr shift) and 0xFF
+            return (x + (y - x) * ratio).toInt().coerceIn(0, 255)
+        }
+        return (ch(16) shl 16) or (ch(8) shl 8) or ch(0)
+    }
+
+    /** The colour of the greeting under a theme: the accent, darker on a light board and lighter on a dark one (RGB only). */
+    private fun themedText(): Int = if (onLight) themeMix(accent and 0xFFFFFF, 0x000000, 0.25f) else themeMix(accent and 0xFFFFFF, 0xFFFFFF, 0.55f)
+
     /** A key was pressed: the "one rocket per key" style launches one. */
     fun kick() {
         if (season == FestSeason.FIREWORKS_TYPING) spawnTap()
@@ -96,7 +112,7 @@ class FestiveView @JvmOverloads constructor(
                     val y = ((animT * speed + rx) % 1f) * h
                     val x = rx * w + sin(animT * (0.8f + rs) + i.toFloat()) * w * 0.01f
                     val r = unit * (0.6f + rs * 0.9f)
-                    paint.color = 0xCCFFFFFF.toInt()
+                    paint.color = if (onLight) ((0xB0 shl 24) or (if (accent != 0) themeMix(accent and 0xFFFFFF, 0x000000, 0.1f) else 0x5C8FD6)) else 0xCCFFFFFF.toInt()
                     canvas.drawCircle(x, y, r, paint)
                 }
             }
@@ -266,9 +282,10 @@ class FestiveView @JvmOverloads constructor(
             if (ef == 3) canvas.clipRect(x0 - 2f, 0f, x0 + tw * (cyc / 1.4f).coerceIn(0f, 1f) + 2f, band * 1.3f)
             canvas.translate(dx, dy)
             canvas.scale(sc, sc, x0 + tw / 2f, band / 2f)
-            val glow = if (onLight) 0x00FFFFFF else if (side == 0) 0x00FFC107 else 0x00FF6F00
+            val themed = tone == 0 && accent != 0
+            val glow = if (themed) (if (onLight) 0x00FFFFFF else (accent and 0xFFFFFF)) else if (onLight) 0x00FFFFFF else if (side == 0) 0x00FFC107 else 0x00FF6F00
             txtPaint.setShadowLayer(unit * 3f, 0f, 0f, (alpha shl 24) or glow)
-            txtPaint.color = (alpha shl 24) or (if (onLight) (if (side == 0) 0x00E65100 else 0x00B71C1C) else if (side == 0) 0x00FFF59D else 0x00FFD54F)
+            txtPaint.color = (alpha shl 24) or (if (themed) themedText() else if (onLight) (if (side == 0) 0x00E65100 else 0x00B71C1C) else if (side == 0) 0x00FFF59D else 0x00FFD54F)
             canvas.drawText(text, x0, baseY, txtPaint)
             txtPaint.clearShadowLayer()
             canvas.restoreToCount(save)

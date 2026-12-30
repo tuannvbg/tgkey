@@ -1214,7 +1214,7 @@ class VietnameseImeService : InputMethodService() {
             val bgc = boardColor()
             val light = (0.299 * android.graphics.Color.red(bgc) + 0.587 * android.graphics.Color.green(bgc) +
                 0.114 * android.graphics.Color.blue(bgc)) / 255.0 > 0.55
-            if (FestPrefs.configure(fx, this, light)) {
+            if (FestPrefs.configure(fx, this, light, palette().accent)) {
                 box.addView(fx, LinearLayout.LayoutParams(-1, dp(56)))
                 festive = fx
             }

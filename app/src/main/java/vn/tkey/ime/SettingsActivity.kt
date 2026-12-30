@@ -819,20 +819,31 @@ class SettingsActivity : Activity() {
         content.addView(footnote(tr("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.")))
 
         // festival section
+        val festPal = Themes.resolve(settings.themeId, dark())
+        fun festMix(base: Int, with: Int, ratio: Float): Int {
+            fun ch(shift: Int): Int {
+                val x = (base shr shift) and 0xFF
+                val y = (with shr shift) and 0xFF
+                return (x + (y - x) * ratio).toInt().coerceIn(0, 255)
+            }
+            return (0xFF shl 24) or (ch(16) shl 16) or (ch(8) shl 8) or ch(0)
+        }
+        fun festLight(c: Int): Boolean = (0.299 * android.graphics.Color.red(c) + 0.587 * android.graphics.Color.green(c) +
+            0.114 * android.graphics.Color.blue(c)) / 255.0 > 0.55
         val festBanner = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             background = android.graphics.drawable.GradientDrawable(
                 android.graphics.drawable.GradientDrawable.Orientation.TL_BR,
-                intArrayOf(0xFF1B1464.toInt(), 0xFF6A1B9A.toInt(), 0xFFE5384F.toInt())
+                intArrayOf(festMix(festPal.bg, festPal.accent, 0.1f), festMix(festPal.bg, festPal.accent, 0.3f), festMix(festPal.bg, festPal.accent, 0.55f))
             ).apply { cornerRadius = dp(20).toFloat() }
             clipToOutline = true
             isClickable = true
             setOnClickListener { startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java)) }
             val fx = FestiveView(this@SettingsActivity).apply {
                 autoDemo = true
-                onLight = false
+                onLight = festLight(festPal.bg)
+                accent = festPal.accent
                 season = FireworksStyles.resolve(FestSeason.FIREWORKS_TKEY, FestPrefs.style(this@SettingsActivity), true, random = 0)
-                tone = 1
                 val wishes = FestPrefs.dailyWishes(this@SettingsActivity)
                 greetingList = wishes
                 greeting = wishes.firstOrNull()
@@ -847,21 +858,21 @@ class SettingsActivity : Activity() {
                     text = if (android.graphics.Paint().hasGlyph(icon)) icon + "  " + getString(R.string.fest_title) else getString(R.string.fest_title)
                     textSize = 22f
                     setTypeface(typeface, Typeface.BOLD)
-                    setTextColor(android.graphics.Color.WHITE)
+                    setTextColor(festPal.ink)
                 }, LinearLayout.LayoutParams(0, -2, 1f))
                 addView(TextView(this@SettingsActivity).apply {
                     text = getString(R.string.fest_new)
                     textSize = 12f
                     setTypeface(typeface, Typeface.BOLD)
-                    setTextColor(android.graphics.Color.WHITE)
+                    setTextColor(if (festLight(festPal.accent)) 0xFF111114.toInt() else android.graphics.Color.WHITE)
                     setPadding(dp(10), dp(3), dp(10), dp(3))
-                    background = rounded(0xFFFF9800.toInt(), dp(12))
+                    background = rounded(festPal.accent, dp(12))
                 })
             })
             addView(TextView(this@SettingsActivity).apply {
                 text = getString(R.string.fest_sub)
                 textSize = 14f
-                setTextColor(0xCCFFFFFF.toInt())
+                setTextColor((0xCC shl 24) or (festPal.ink and 0xFFFFFF))
                 setPadding(dp(16), 0, dp(16), dp(14))
             })
         }

@@ -124,7 +124,7 @@ object FestPrefs {
     }
 
     /** Sets up [view] for today. Returns true when there is an effect to show. */
-    fun configure(view: FestiveView, c: Context, onLight: Boolean): Boolean {
+    fun configure(view: FestiveView, c: Context, onLight: Boolean, accent: Int = 0): Boolean {
         val now = Calendar.getInstance()
         val m = mode(c)
         val style = style(c)
@@ -132,6 +132,7 @@ object FestPrefs {
         val active = todayFestival(c, now)
         val festival = Festivals.byId(active)
         view.onLight = onLight
+        view.accent = accent
         view.season = when (m) {
             MODE_AUTO -> if (festival != null) FireworksStyles.resolve(festival.season, style, festival.shapesOK) else FestSeason.NONE
             MODE_SNOW -> FestSeason.SNOW
