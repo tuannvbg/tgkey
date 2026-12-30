@@ -185,6 +185,7 @@ class VietnameseEngine(
 
     /** True once a double press (ss, rr, ww...) cancelled a mark in this word, so the raw keys are not the intended text. */
     var undoUsed = false
+    private var freeMarkUndone = false
         private set
 
     /** Tone key kept because the word was not valid yet; applied once the word becomes valid. */
@@ -603,6 +604,7 @@ class VietnameseEngine(
     }
 
     fun reset() {
+        freeMarkUndone = false
         pendingTone = null
         pendingIndex = -1
         bases.clear(); upper.clear(); mods.clear()
@@ -697,6 +699,7 @@ class VietnameseEngine(
      * syllable; otherwise it stays a plain letter. Pressing it again takes the mark off.
      */
     private fun applyFreeModifier(low: Char, isUpper: Boolean): Boolean {
+        if (freeMarkUndone) return false
         val rule = spec.letterRules.firstOrNull { it.key == low && it.onBase != null } ?: return false
         for (idx in bases.indices.reversed()) {
             if (idx == bases.lastIndex) continue
@@ -704,9 +707,15 @@ class VietnameseEngine(
             if (base != rule.onBase) continue
             val paired = low == 'w' && base == 'o' && idx > 0 && bases[idx - 1] == 'u'
             if (mods[idx] == rule.modifier) {
-                // The same key again: the mark comes off, the word keeps the plain vowel.
+                // The same key again: the mark comes off and the key stays as a plain letter
+                // (them + e = them with a circumflex, press e again = theme). Later keys of
+                // this kind stay plain letters for the rest of the word.
                 mods.remove(idx)
                 if (paired) mods.remove(idx - 1)
+                append(low, isUpper)
+                if (rawKeys.isNotEmpty()) rawKeys.setLength(rawKeys.length - 1)
+                freeMarkUndone = true
+                forceAccept = true
                 undoUsed = true
                 return true
             }
