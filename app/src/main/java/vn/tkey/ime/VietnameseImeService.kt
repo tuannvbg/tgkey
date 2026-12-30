@@ -86,6 +86,7 @@ class VietnameseImeService : InputMethodService() {
     private var method = Method.TELEX
     private var engine = VietnameseEngine(method)
     private var literal = false
+    private var rawType = 0
     /** O web, email hoac dia chi web: bat dau bang tieng Anh. */
     private var webField = false
     private var webEnglishNow = false
@@ -182,6 +183,7 @@ class VietnameseImeService : InputMethodService() {
         autoEnglishWord.setLength(0)
         autoUndoUntil = 0L
         val type = info?.inputType ?: 0
+        rawType = type
         val variation = type and InputType.TYPE_MASK_VARIATION
         val typeClass = type and InputType.TYPE_MASK_CLASS
         val isText = typeClass == InputType.TYPE_CLASS_TEXT ||
@@ -245,6 +247,21 @@ class VietnameseImeService : InputMethodService() {
             setInputView(onCreateInputView())
         }
         updateSuggestions()
+    }
+
+    private fun literalReason(): String {
+        val cls = rawType and InputType.TYPE_MASK_CLASS
+        val variation = rawType and InputType.TYPE_MASK_VARIATION
+        return when {
+            cls == InputType.TYPE_CLASS_TEXT && variation in setOf(
+                InputType.TYPE_TEXT_VARIATION_PASSWORD,
+                InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD,
+                InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD
+            ) -> tr("\u00F4 m\u1EADt kh\u1EA9u")
+            cls == InputType.TYPE_CLASS_NUMBER || cls == InputType.TYPE_CLASS_PHONE || cls == InputType.TYPE_CLASS_DATETIME ->
+                tr("\u00F4 s\u1ED1 ho\u1EB7c \u0111i\u1EC7n tho\u1EA1i")
+            else -> tr("\u00F4 nh\u1EADp th\u00F4 (kh\u00F4ng b\u1ECF d\u1EA5u)")
+        }
     }
 
     override fun onFinishInput() {
@@ -1097,7 +1114,7 @@ class VietnameseImeService : InputMethodService() {
         // Cho biet vi sao thanh goi y dang tat o o nhap nay.
         val why = when {
             excludedNow -> tr("\u1EE9ng d\u1EE5ng t\u1EA1m t\u1EAFt TGKey")
-            literal -> tr("\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email")
+            literal -> literalReason()
             noSuggest -> tr("\u00F4 y\u00EAu c\u1EA7u kh\u00F4ng g\u1EE3i \u00FD")
             else -> null
         }
