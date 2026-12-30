@@ -165,6 +165,9 @@ class VietnameseImeService : InputMethodService() {
 
     override fun onCreate() {
         super.onCreate()
+        Thread {
+            try { applicationContext.assets.open("words_en.txt").bufferedReader().useLines { vn.tkey.engine.EnglishWords.load(it) } } catch (e: Throwable) { }
+        }.start()
         val app = applicationContext
         Thread { EmojiStore.load(app) }.start()
         UserEmoji.init(app)
@@ -1720,7 +1723,8 @@ class VietnameseImeService : InputMethodService() {
     private fun autoSwitchViWordEnd() {
         if (effectiveEnglish || !autoSwitchActive()) return
         val now = SystemClock.uptimeMillis()
-        if (autoSwitch.toEnglish(now, engine.englishHeld, engine.undoUsed, engine.rawText)) autoSwitchTo(true)
+        if (autoSwitch.toEnglish(now, engine.englishHeld, engine.undoUsed, engine.rawText) ||
+            autoSwitch.toEnglishWord(now, engine.rawText, engine.text, engine.undoUsed)) autoSwitchTo(true)
     }
 
     /** Che do EN: gom cac phim cua tu; het tu ma la tieng Viet hop le thi sua tu do va chuyen ve VI. */

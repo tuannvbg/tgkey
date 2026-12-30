@@ -43,7 +43,7 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
     fun vietnameseFor(now: Long, raw: String, method: Method): String? {
         if (!active(now) || raw.length < MIN_VIETNAMESE_KEYS) return null
         if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
-        if (EnglishDetector.isCommonEnglish(raw)) return null
+        if (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw)) return null
         val engine = VietnameseEngine(method)
         for (c in raw) engine.feed(c)
         val text = engine.text
@@ -58,7 +58,7 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
     fun suggestionFor(raw: String, method: Method): String? {
         if (!enabled || raw.length < MIN_SUGGEST_KEYS) return null
         if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
-        if (EnglishDetector.isCommonEnglish(raw)) return null
+        if (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw)) return null
         val engine = VietnameseEngine(method)
         for (c in raw) engine.feed(c)
         val text = engine.text
@@ -66,6 +66,19 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
         if (!SyllableValidator.isValid(text)) return null
         return text
     }
+    /**
+     * VI sang EN theo tu dien: tu vua go xong ([raw] la cac phim, [shown] la chu dang hien) co trong
+     * tu dien tieng Anh ma khong doc ra am tiet tieng Viet hop le. Tieng Viet van duoc uu tien:
+     * "tin", "ban" hay "how" (ra "ho") khong bi chuyen. Dung cho tu khong bi Telex doi chu nhu tablet.
+     */
+    fun toEnglishWord(now: Long, raw: String, shown: String, undoUsed: Boolean): Boolean {
+        if (!active(now) || undoUsed) return false
+        if (raw.length < MIN_ENGLISH_LETTERS || raw.any { it.code >= 128 || !it.isLetter() }) return false
+        if (!EnglishWords.contains(raw)) return false
+        if (SyllableValidator.isValid(raw) || SyllableValidator.isValid(shown)) return false
+        return true
+    }
+
 
 
     companion object {
