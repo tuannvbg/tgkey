@@ -939,6 +939,14 @@ class VietnameseImeService : InputMethodService() {
         row.addView(View(this), LinearLayout.LayoutParams(0, 1, weight))
     }
 
+    private val suggestTask = Runnable { updateSuggestions() }
+
+    /** Gop cac lan lam moi goi y khi go nhanh: chu hien truoc, goi y tinh sau cho trang thai moi nhat. */
+    private fun scheduleSuggestions() {
+        ui.removeCallbacks(suggestTask)
+        ui.postDelayed(suggestTask, 40)
+    }
+
     private fun makeKey(label: String, special: Boolean = false, size: Float = 20f, onTap: () -> Unit): TextView {
         val tv = TextView(this)
         tv.text = label
@@ -950,7 +958,7 @@ class VietnameseImeService : InputMethodService() {
         tv.setOnClickListener {
             tap()
             onTap()
-            updateSuggestions()
+            scheduleSuggestions()
         }
         return tv
     }
