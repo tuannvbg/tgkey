@@ -24,7 +24,7 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
         if (pauseAfterManual) pausedUntil = now + pauseMs
     }
 
-    fun active(now: Long): Boolean = enabled && now >= pausedUntil
+    private fun active(now: Long): Boolean = enabled && now >= pausedUntil
 
     /**
      * VI sang EN: mot tu vua go xong ma bo may da giu nguyen vi la tieng Anh ([heldEnglish]).
