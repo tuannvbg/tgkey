@@ -759,10 +759,6 @@ class SettingsActivity : Activity() {
             }
         }
         addCard(*rows.toTypedArray())
-        content.addView(View(this), LinearLayout.LayoutParams(-1, dp(16)))
-        addCard(row(getString(R.string.fest_title), getString(R.string.fest_sub), chevron()) {
-            startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java))
-        })
     }
 
     // ---------------------------------------------------------------- tab 3: go tat va ghi chu
@@ -821,6 +817,16 @@ class SettingsActivity : Activity() {
             row(tr("Chọn ứng dụng"), tr("{0} ứng dụng", appLanguages.all().size), chevron()) { showAppPicker(true) }
         )
         content.addView(footnote(tr("Mỗi ứng dụng có thể tự mở bằng tiếng Việt hoặc tiếng Anh. Rời ứng dụng, TGKey trả lại ngôn ngữ bạn đang dùng.")))
+
+        content.addView(caption(getString(R.string.fest_title)))
+        addCard(
+            toggleRow(getString(R.string.fest_title), getString(R.string.fest_sub), FestPrefs.enabled(this)) {
+                FestPrefs.setEnabled(this, it)
+            },
+            row(getString(R.string.fest_list), null, chevron()) {
+                startActivity(Intent(this@SettingsActivity, FestivalActivity::class.java))
+            }
+        )
 
         content.addView(caption(tr("Sao lưu")))
         addCard(

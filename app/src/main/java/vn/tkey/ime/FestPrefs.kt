@@ -11,6 +11,7 @@ object FestPrefs {
     private const val MODE = "fest_mode"
     private const val STYLE = "fest_fireworks"
     private const val ON_PREFIX = "fest_on_"
+    private const val ENABLED = "fest_enabled"
 
     /** The top effect: 0 by festival day, 1 off, 2 snow, 3 confetti, 4 blossoms, 5 fireworks. */
     const val MODE_AUTO = 0
@@ -22,6 +23,10 @@ object FestPrefs {
 
     private fun prefs(c: Context): SharedPreferences =
         c.applicationContext.getSharedPreferences(KeyboardSettings.FILE, Context.MODE_PRIVATE)
+
+    /** The master switch of the festival band. On unless the user turned it off. */
+    fun enabled(c: Context): Boolean = prefs(c).getBoolean(ENABLED, true)
+    fun setEnabled(c: Context, on: Boolean) = prefs(c).edit().putBoolean(ENABLED, on).apply()
 
     fun mode(c: Context): Int = prefs(c).getInt(MODE, MODE_AUTO).coerceIn(0, 5)
     fun setMode(c: Context, value: Int) = prefs(c).edit().putInt(MODE, value.coerceIn(0, 5)).apply()
@@ -52,6 +57,7 @@ object FestPrefs {
 
     /** A short text that changes when the band would look different, so the keyboard knows to rebuild it. */
     fun signature(c: Context): String {
+        if (!enabled(c)) return "disabled"
         val m = mode(c)
         val active = if (m == MODE_AUTO) Festivals.active(Calendar.getInstance(), off(c)) else null
         return "$m|${style(c)}|${active ?: "-"}|${language(c)}"
@@ -71,6 +77,7 @@ object FestPrefs {
 
     /** Sets up [view] for today. Returns true when there is an effect to show. */
     fun configure(view: FestiveView, c: Context, onLight: Boolean): Boolean {
+        if (!enabled(c)) return false
         val now = Calendar.getInstance()
         val m = mode(c)
         val style = style(c)
