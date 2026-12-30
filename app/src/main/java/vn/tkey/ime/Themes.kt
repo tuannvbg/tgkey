@@ -5,7 +5,8 @@ package vn.tkey.ime
  * (https://github.com/ptrinh/VietTelex, MIT License, (c) 2026 Phil Trinh),
  * themes/builtin-themes.json. Chi lay mau tinh; khong co hieu ung hay am thanh.
  */
-data class Palette(val bg: Int, val key: Int, val special: Int, val ink: Int, val accent: Int)
+data class Palette(val bg: Int, val key: Int, val special: Int, val ink: Int, val accent: Int,
+                   val rim: Int = 0, val shadow: Int = 0)
 
 /** [dark] la bang mau khi may dang o che do toi; mac dinh giong [light]. */
 class ThemeDef(val id: String, val name: String, val light: Palette, val dark: Palette = light)
@@ -27,6 +28,11 @@ object Themes {
         "contrast", "Tương phản cao",
         light = Palette(0xFF000000.toInt(), 0xFF141414.toInt(), 0xFF4D4D4D.toInt(), 0xFFFFFFFF.toInt(), 0xFFFFD60A.toInt())
     ),
+        ThemeDef("glass", "iOS Glass",
+            light = Palette(0xFFD1D5DB.toInt(), 0xFFFFFFFF.toInt(), 0xFFAEB3BE.toInt(), 0xFF000000.toInt(), 0xFF007AFF.toInt(),
+                rim = 0x66FFFFFF.toInt(), shadow = 0x4D898A8D.toInt()),
+            dark = Palette(0xFF1C1C1E.toInt(), 0xFF3A3A3C.toInt(), 0xFF2C2C2E.toInt(), 0xFFFFFFFF.toInt(), 0xFF0A84FF.toInt(),
+                rim = 0x33FFFFFF.toInt(), shadow = 0x80000000.toInt())),
         ThemeDef(
         "iphone", "Kiểu iPhone",
         light = Palette(0xFFD1D4DB.toInt(), 0xFFFFFFFF.toInt(), 0xFFABB1BA.toInt(), 0xFF000000.toInt(), 0xFF007AFF.toInt()),

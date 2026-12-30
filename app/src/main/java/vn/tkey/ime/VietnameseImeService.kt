@@ -906,8 +906,23 @@ class VietnameseImeService : InputMethodService() {
         val normal = if (special) colors.special else colors.key
         val pressed = mix(normal, Color.rgb(82, 155, 255), 0.48f)
         return StateListDrawable().apply {
-            addState(intArrayOf(android.R.attr.state_pressed), shape(pressed))
-            addState(intArrayOf(), shape(normal))
+            addState(intArrayOf(android.R.attr.state_pressed), keyShape(pressed, colors))
+            addState(intArrayOf(), keyShape(normal, colors))
+        }
+    }
+
+    // Phim co vien sang va bong chan phim (theme kinh); khong co thi ve nhu cu.
+    private fun keyShape(color: Int, colors: Palette): android.graphics.drawable.Drawable {
+        if (colors.rim == 0 && colors.shadow == 0) return shape(color)
+        val face = shape(color).apply {
+            if (colors.rim != 0) {
+                val w = (0.8f * resources.displayMetrics.density).toInt().coerceAtLeast(1)
+                setStroke(w, colors.rim)
+            }
+        }
+        if (colors.shadow == 0) return face
+        return android.graphics.drawable.LayerDrawable(arrayOf(shape(colors.shadow), face)).apply {
+            setLayerInset(1, 0, 0, 0, dp(1))
         }
     }
 
