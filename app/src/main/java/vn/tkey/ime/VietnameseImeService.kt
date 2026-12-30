@@ -955,10 +955,27 @@ class VietnameseImeService : InputMethodService() {
         tv.setTextColor(textColor())
         tv.background = keyBackground(special)
         tv.isClickable = true
-        tv.setOnClickListener {
+        var firedDown = false
+        val fire = {
             tap()
             onTap()
             scheduleSuggestions()
+        }
+        tv.setOnTouchListener { v, ev ->
+            when (ev.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    firedDown = false
+                    if (!v.hasOnLongClickListeners()) {
+                        firedDown = true
+                        fire()
+                    }
+                }
+                MotionEvent.ACTION_CANCEL -> firedDown = false
+            }
+            false
+        }
+        tv.setOnClickListener {
+            if (firedDown) firedDown = false else fire()
         }
         return tv
     }
