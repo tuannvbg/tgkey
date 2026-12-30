@@ -28,7 +28,7 @@
 - **💾 Eksport i import** — Kopia zapasowa notatek, skrótów, zapamiętanych słów, twoich emoji i idiomów w pliku JSON; import łączy dane i pomija duplikaty.
 - **🌐 22 języki interfejsu** — Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey.
 
-## 🆕 Nowości w 1.0.1
+## 🆕 Nowości w 1.0.2
 
 - Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
 - Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).

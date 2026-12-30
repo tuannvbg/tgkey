@@ -28,7 +28,7 @@
 - **💾 Export und Import** — Sichere Notizen, Kürzel, gelernte Wörter, deine Emoji und Redewendungen in einer JSON-Datei; der Import führt zusammen und überspringt Duplikate.
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 
-## 🆕 Was ist neu in 1.0.1
+## 🆕 Was ist neu in 1.0.2
 
 - Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
 - Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).

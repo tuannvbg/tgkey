@@ -28,7 +28,7 @@
 - **💾 Export et import** — Sauvegardez notes, raccourcis, mots appris, vos emoji et vos expressions dans un fichier JSON ; l’import fusionne et ignore les doublons.
 - **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
 
-## 🆕 Nouveautés de la version 1.0.1
+## 🆕 Nouveautés de la version 1.0.2
 
 - Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).
 - Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).

@@ -28,7 +28,7 @@
 - **💾 Eksport dan import** — Sandarkan nota, pintasan, perkataan yang dipelajari, emoji dan simpulan bahasa anda ke fail JSON; import menggabungkan dan melangkau pendua.
 - **🌐 22 bahasa antara muka** — Tetapan, panel papan kekunci dan log perubahan mengikut bahasa yang anda pilih untuk TGKey.
 
-## 🆕 Yang baharu dalam 1.0.1
+## 🆕 Yang baharu dalam 1.0.2
 
 - Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).
 - Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).

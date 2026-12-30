@@ -28,7 +28,7 @@
 - **💾 Export a import** — Zálohujte poznámky, zkratky, naučená slova, svá emoji a rčení do souboru JSON; import data sloučí a přeskočí duplicity.
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 
-## 🆕 Co je nového v 1.0.1
+## 🆕 Co je nového v 1.0.2
 
 - Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).
 - Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).

@@ -28,7 +28,7 @@
 - **💾 Exportar e importar** — Copia de seguridad de notas, atajos, palabras aprendidas, tus emoji y tus modismos en un archivo JSON; al importar se combinan y se omiten los duplicados.
 - **🌐 22 idiomas de interfaz** — Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey.
 
-## 🆕 Novedades de la 1.0.1
+## 🆕 Novedades de la 1.0.2
 
 - Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).
 - Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).
