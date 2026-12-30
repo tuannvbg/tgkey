@@ -406,6 +406,9 @@ class SettingsActivity : Activity() {
             addView(EditText(this@SettingsActivity).apply {
                 hint = tr("Chạm vào đây, chọn TGKey bằng nút đổi bàn phím rồi gõ")
                 textSize = 17f
+                inputType = android.text.InputType.TYPE_CLASS_TEXT or
+                    android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES or
+                    android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE
                 minLines = 2
                 gravity = Gravity.TOP
                 setTextColor(ink())
