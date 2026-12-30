@@ -1,3 +1,5 @@
+1.0.3 · 30/12/2026 · Ajout du changement automatique anglais/vietnamien (désactivé par défaut) : en mode vietnamien, un mot anglais fait passer le clavier en anglais. Désactivé, le clavier ne change jamais de lui-même.
+1.0.3 · 30/12/2026 · Le changement automatique utilise une liste de mots anglais de TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0) ; un mot qui se lit comme une syllabe vietnamienne reste en vietnamien.
 1.0.2 · 30/12/2026 · Ajout des fêtes : neige, pétales, confettis et feux d’artifice pendant 18 jours de fête (calendriers solaire et lunaire), avec des vœux en 22 langues.
 1.0.2 · 30/12/2026 · Les fêtes sont dans l’onglet Outils : choisissez Selon la fête, Désactivé ou un effet à vous, le style des feux d’artifice et activez chaque fête séparément.
 1.0.2 · 30/12/2026 · Ajout de vœux quotidiens avec emoji : ils s’affichent dans un ordre aléatoire quand vous choisissez vous-même un effet ; l’emoji peut être désactivé.

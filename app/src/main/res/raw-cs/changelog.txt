@@ -1,3 +1,5 @@
+1.0.3 · 30/12/2026 · Přidáno automatické přepínání angličtina/vietnamština (ve výchozím stavu vypnuto): ve vietnamském režimu anglické slovo přepne klávesnici do angličtiny. Když je vypnuto, klávesnice se nikdy nepřepne sama.
+1.0.3 · 30/12/2026 · Automatické přepínání používá seznam anglických slov z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); slovo, které lze číst jako vietnamskou slabiku, zůstane vietnamské.
 1.0.2 · 30/12/2026 · Přidány svátky: sníh, okvětní lístky, konfety a ohňostroje v 18 svátečních dnech (podle slunečního i lunárního kalendáře) s přáními v 22 jazycích.
 1.0.2 · 30/12/2026 · Svátky na kartě Nástroje: vyberte Podle svátků, Vypnuto nebo vlastní efekt, zvolte styl ohňostroje a zapínejte svátky jednotlivě.
 1.0.2 · 30/12/2026 · Přidána každodenní přání s emoji: zobrazují se v náhodném pořadí, když si efekt vyberete sami; emoji lze vypnout.

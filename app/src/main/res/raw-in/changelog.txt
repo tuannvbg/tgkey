@@ -1,3 +1,5 @@
+1.0.3 · 30/12/2026 · Ditambahkan alih otomatis Inggris/Vietnam (nonaktif secara bawaan): dalam mode Vietnam, kata Inggris mengalihkan keyboard ke bahasa Inggris. Saat nonaktif, keyboard tidak pernah beralih sendiri.
+1.0.3 · 30/12/2026 · Alih otomatis memakai daftar kata Inggris dari TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); kata yang terbaca sebagai suku kata Vietnam tetap dalam bahasa Vietnam.
 1.0.2 · 30/12/2026 · Ditambahkan Perayaan: salju, kelopak, konfeti, dan kembang api pada 18 hari raya (kalender matahari dan bulan), dengan ucapan dalam 22 bahasa.
 1.0.2 · 30/12/2026 · Perayaan ada di tab Alat: pilih Sesuai hari raya, Mati, atau efek pilihan sendiri, pilih gaya kembang api, dan nyalakan tiap perayaan secara terpisah.
 1.0.2 · 30/12/2026 · Ditambahkan ucapan harian dengan emoji: tampil acak saat Anda memilih efek sendiri; emoji bisa dimatikan.

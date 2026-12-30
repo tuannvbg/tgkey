@@ -1,3 +1,5 @@
+1.0.3 · 30/12/2026 · Ditambah pertukaran automatik Inggeris/Vietnam (dimatikan secara lalai): dalam mod Vietnam, perkataan Inggeris menukar papan kekunci kepada bahasa Inggeris. Apabila dimatikan, papan kekunci tidak pernah bertukar sendiri.
+1.0.3 · 30/12/2026 · Pertukaran automatik menggunakan senarai perkataan Inggeris daripada TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); perkataan yang dibaca sebagai suku kata Vietnam kekal dalam bahasa Vietnam.
 1.0.2 · 30/12/2026 · Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.
 1.0.2 · 30/12/2026 · Perayaan berada di tab Alat: pilih Ikut hari perayaan, Mati atau kesan pilihan sendiri, pilih gaya bunga api dan hidupkan setiap perayaan secara berasingan.
 1.0.2 · 30/12/2026 · Ditambah ucapan harian dengan emoji: dipaparkan secara rawak apabila anda memilih kesan sendiri; emoji boleh dimatikan.

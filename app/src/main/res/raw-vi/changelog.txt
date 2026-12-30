@@ -1,3 +1,5 @@
+1.0.3 · 30/12/2026 · Thêm Tự chuyển Anh/Việt (mặc định tắt): ở chế độ Việt, gặp từ tiếng Anh bàn phím tự chuyển sang tiếng Anh. Khi tắt, bàn phím tuyệt đối không tự chuyển.
+1.0.3 · 30/12/2026 · Tự chuyển dùng danh sách từ tiếng Anh của TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); từ đọc ra được một âm tiết tiếng Việt vẫn giữ tiếng Việt.
 1.0.2 · 30/12/2026 · Thêm Lễ hội: tuyết, hoa rơi, pháo giấy và pháo hoa vào 18 ngày lễ (dương lịch và âm lịch), kèm lời chúc bằng 22 ngôn ngữ.
 1.0.2 · 30/12/2026 · Lễ hội nằm ở tab Tiện ích: chọn Theo ngày lễ, Tắt hoặc một hiệu ứng riêng, chọn kiểu pháo hoa và bật tắt từng ngày lễ.
 1.0.2 · 30/12/2026 · Thêm câu chúc thường ngày kèm emoji, hiện ngẫu nhiên khi bạn tự chọn hiệu ứng; có công tắc tắt emoji.

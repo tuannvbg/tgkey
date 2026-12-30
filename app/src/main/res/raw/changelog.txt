@@ -1,3 +1,5 @@
+1.0.3 · 30/12/2026 · Added Auto switch English/Vietnamese (off by default): in Vietnamese mode, an English word switches the keyboard to English. When it is off, the keyboard never switches by itself.
+1.0.3 · 30/12/2026 · Auto switch uses an English word list from TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); a word that reads as a Vietnamese syllable stays Vietnamese.
 1.0.2 · 30/12/2026 · Added Festivals: snow, petals, confetti and fireworks on 18 festival days (solar and lunar), with greetings in 22 languages.
 1.0.2 · 30/12/2026 · Festivals are in the Tools tab: choose By festival day, Off or an effect of your own, pick the fireworks style and switch each festival on or off.
 1.0.2 · 30/12/2026 · Added everyday wishes with emoji, shown in random order when you pick an effect yourself; a switch turns the emoji off.

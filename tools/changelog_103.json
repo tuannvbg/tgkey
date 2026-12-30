@@ -1,0 +1,90 @@
+{
+ "raw": [
+  "Added Auto switch English/Vietnamese (off by default): in Vietnamese mode, an English word switches the keyboard to English. When it is off, the keyboard never switches by itself.",
+  "Auto switch uses an English word list from TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); a word that reads as a Vietnamese syllable stays Vietnamese."
+ ],
+ "raw-vi": [
+  "Thêm Tự chuyển Anh/Việt (mặc định tắt): ở chế độ Việt, gặp từ tiếng Anh bàn phím tự chuyển sang tiếng Anh. Khi tắt, bàn phím tuyệt đối không tự chuyển.",
+  "Tự chuyển dùng danh sách từ tiếng Anh của TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); từ đọc ra được một âm tiết tiếng Việt vẫn giữ tiếng Việt."
+ ],
+ "raw-es": [
+  "Añadido el cambio automático inglés/vietnamita (desactivado por defecto): en modo vietnamita, una palabra en inglés cambia el teclado a inglés. Si está desactivado, el teclado nunca cambia por sí solo.",
+  "El cambio automático usa una lista de palabras en inglés de TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); una palabra que se lee como sílaba vietnamita sigue en vietnamita."
+ ],
+ "raw-fr": [
+  "Ajout du changement automatique anglais/vietnamien (désactivé par défaut) : en mode vietnamien, un mot anglais fait passer le clavier en anglais. Désactivé, le clavier ne change jamais de lui-même.",
+  "Le changement automatique utilise une liste de mots anglais de TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0) ; un mot qui se lit comme une syllabe vietnamienne reste en vietnamien."
+ ],
+ "raw-de": [
+  "Automatischer Wechsel Englisch/Vietnamesisch hinzugefügt (standardmäßig aus): Im vietnamesischen Modus schaltet ein englisches Wort die Tastatur auf Englisch. Ist er aus, wechselt die Tastatur nie von selbst.",
+  "Der automatische Wechsel nutzt eine englische Wortliste von TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); ein Wort, das sich als vietnamesische Silbe lesen lässt, bleibt vietnamesisch."
+ ],
+ "raw-pt": [
+  "Adicionada a troca automática inglês/vietnamita (desativada por padrão): no modo vietnamita, uma palavra em inglês muda o teclado para inglês. Desativada, o teclado nunca troca sozinho.",
+  "A troca automática usa uma lista de palavras em inglês do TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); uma palavra que se lê como sílaba vietnamita continua em vietnamita."
+ ],
+ "raw-pl": [
+  "Dodano automatyczne przełączanie angielski/wietnamski (domyślnie wyłączone): w trybie wietnamskim angielskie słowo przełącza klawiaturę na angielski. Gdy jest wyłączone, klawiatura nigdy nie przełącza się sama.",
+  "Automatyczne przełączanie korzysta z listy angielskich słów z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); słowo czytane jako sylaba wietnamska pozostaje wietnamskie."
+ ],
+ "raw-cs": [
+  "Přidáno automatické přepínání angličtina/vietnamština (ve výchozím stavu vypnuto): ve vietnamském režimu anglické slovo přepne klávesnici do angličtiny. Když je vypnuto, klávesnice se nikdy nepřepne sama.",
+  "Automatické přepínání používá seznam anglických slov z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); slovo, které lze číst jako vietnamskou slabiku, zůstane vietnamské."
+ ],
+ "raw-ru": [
+  "Добавлено автопереключение английский/вьетнамский (по умолчанию выключено): во вьетнамском режиме английское слово переключает клавиатуру на английский. Если выключено, клавиатура никогда не переключается сама.",
+  "Автопереключение использует список английских слов из TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); слово, которое читается как вьетнамский слог, остаётся вьетнамским."
+ ],
+ "raw-uk": [
+  "Додано автоперемикання англійська/в’єтнамська (типово вимкнено): у в’єтнамському режимі англійське слово перемикає клавіатуру на англійську. Коли вимкнено, клавіатура ніколи не перемикається сама.",
+  "Автоперемикання використовує список англійських слів із TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); слово, яке читається як в’єтнамський склад, залишається в’єтнамським."
+ ],
+ "raw-be": [
+  "Дададзена аўтапераключэнне англійская/в’етнамская (па змаўчанні выключана): у в’етнамскім рэжыме англійскае слова пераключае клавіятуру на англійскую. Калі выключана, клавіятура ніколі не пераключаецца сама.",
+  "Аўтапераключэнне выкарыстоўвае спіс англійскіх слоў з TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); слова, якое чытаецца як в’етнамскі склад, застаецца в’етнамскім."
+ ],
+ "raw-ja": [
+  "英語/ベトナム語の自動切り替えを追加しました（初期設定はオフ）。ベトナム語モードで英単語を入力すると、キーボードが英語に切り替わります。オフのときは自動では切り替わりません。",
+  "自動切り替えは TKey の英単語リスト（FrequencyWords、OpenSubtitles、CC BY-SA 4.0）を使います。ベトナム語の音節として読める単語はベトナム語のままです。"
+ ],
+ "raw-ko": [
+  "영어/베트남어 자동 전환을 추가했습니다(기본값은 꺼짐). 베트남어 모드에서 영어 단어를 입력하면 키보드가 영어로 전환됩니다. 꺼 두면 키보드가 스스로 전환하지 않습니다.",
+  "자동 전환은 TKey의 영어 단어 목록(FrequencyWords, OpenSubtitles, CC BY-SA 4.0)을 사용하며, 베트남어 음절로 읽히는 단어는 베트남어로 유지됩니다."
+ ],
+ "raw-zh": [
+  "新增英语/越南语自动切换（默认关闭）：在越南语模式下输入英文单词时，键盘会切换到英语。关闭时键盘绝不会自行切换。",
+  "自动切换使用来自 TKey 的英语词表（FrequencyWords、OpenSubtitles，CC BY-SA 4.0）；能读成越南语音节的词仍保持越南语。"
+ ],
+ "raw-zh-rTW": [
+  "新增英語/越南語自動切換（預設關閉）：在越南語模式下輸入英文單字時，鍵盤會切換到英語。關閉時鍵盤絕不會自行切換。",
+  "自動切換使用來自 TKey 的英語詞表（FrequencyWords、OpenSubtitles，CC BY-SA 4.0）；能讀成越南語音節的詞仍維持越南語。"
+ ],
+ "raw-th": [
+  "เพิ่มการสลับอัตโนมัติอังกฤษ/เวียดนาม (ปิดเป็นค่าเริ่มต้น): ในโหมดเวียดนาม เมื่อพิมพ์คำภาษาอังกฤษ แป้นพิมพ์จะสลับเป็นอังกฤษ เมื่อปิดไว้ แป้นพิมพ์จะไม่สลับเองเด็ดขาด",
+  "การสลับอัตโนมัติใช้รายการคำภาษาอังกฤษจาก TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); คำที่อ่านได้เป็นพยางค์เวียดนามจะคงเป็นภาษาเวียดนาม"
+ ],
+ "raw-in": [
+  "Ditambahkan alih otomatis Inggris/Vietnam (nonaktif secara bawaan): dalam mode Vietnam, kata Inggris mengalihkan keyboard ke bahasa Inggris. Saat nonaktif, keyboard tidak pernah beralih sendiri.",
+  "Alih otomatis memakai daftar kata Inggris dari TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); kata yang terbaca sebagai suku kata Vietnam tetap dalam bahasa Vietnam."
+ ],
+ "raw-ms": [
+  "Ditambah pertukaran automatik Inggeris/Vietnam (dimatikan secara lalai): dalam mod Vietnam, perkataan Inggeris menukar papan kekunci kepada bahasa Inggeris. Apabila dimatikan, papan kekunci tidak pernah bertukar sendiri.",
+  "Pertukaran automatik menggunakan senarai perkataan Inggeris daripada TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); perkataan yang dibaca sebagai suku kata Vietnam kekal dalam bahasa Vietnam."
+ ],
+ "raw-hi": [
+  "अंग्रेज़ी/वियतनामी स्वचालित स्विच जोड़ा गया (डिफ़ॉल्ट रूप से बंद): वियतनामी मोड में अंग्रेज़ी शब्द टाइप करने पर कीबोर्ड अंग्रेज़ी पर स्विच हो जाता है। बंद होने पर कीबोर्ड कभी अपने आप स्विच नहीं होता।",
+  "स्वचालित स्विच TKey की अंग्रेज़ी शब्द सूची (FrequencyWords, OpenSubtitles, CC BY-SA 4.0) का उपयोग करता है; जो शब्द वियतनामी अक्षरांश की तरह पढ़ा जा सके, वह वियतनामी ही रहता है।"
+ ],
+ "raw-ta": [
+  "ஆங்கிலம்/வியட்நாமிய தானியங்கி மாற்றம் சேர்க்கப்பட்டது (இயல்பாக அணைக்கப்பட்டது): வியட்நாமிய பயன்முறையில் ஆங்கிலச் சொல்லை உள்ளிட்டால் விசைப்பலகை ஆங்கிலத்துக்கு மாறும். அணைத்திருந்தால் விசைப்பலகை தானாக ஒருபோதும் மாறாது.",
+  "தானியங்கி மாற்றம் TKey-இன் ஆங்கிலச் சொற்பட்டியலைப் (FrequencyWords, OpenSubtitles, CC BY-SA 4.0) பயன்படுத்துகிறது; வியட்நாமிய அசையாக வாசிக்கக்கூடிய சொல் வியட்நாமியமாகவே இருக்கும்."
+ ],
+ "raw-km": [
+  "បានបន្ថែមការប្តូរស្វ័យប្រវត្តិអង់គ្លេស/វៀតណាម (បិទតាមលំនាំដើម): ក្នុងរបៀបវៀតណាម ពាក្យអង់គ្លេសនឹងប្តូរក្តារចុចទៅអង់គ្លេស។ ពេលបិទ ក្តារចុចមិនដែលប្តូរដោយខ្លួនឯងឡើយ។",
+  "ការប្តូរស្វ័យប្រវត្តិប្រើបញ្ជីពាក្យអង់គ្លេសពី TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); ពាក្យដែលអានបានជាព្យាង្គវៀតណាមនៅតែជាវៀតណាម។"
+ ],
+ "raw-lo": [
+  "ເພີ່ມການສະຫຼັບອັດຕະໂນມັດອັງກິດ/ຫວຽດນາມ (ປິດເປັນຄ່າເລີ່ມຕົ້ນ): ໃນໂໝດຫວຽດນາມ ເມື່ອພິມຄຳອັງກິດ ແປ້ນພິມຈະສະຫຼັບເປັນອັງກິດ. ເມື່ອປິດໄວ້ ແປ້ນພິມຈະບໍ່ສະຫຼັບເອງເດັດຂາດ.",
+  "ການສະຫຼັບອັດຕະໂນມັດໃຊ້ລາຍການຄຳອັງກິດຈາກ TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); ຄຳທີ່ອ່ານໄດ້ເປັນພະຍາງຫວຽດນາມຈະຍັງເປັນພາສາຫວຽດນາມ."
+ ]
+}
