@@ -29,16 +29,16 @@
 - **🌐 22 idiomas de interface** — As configurações, os painéis do teclado e o registro de alterações seguem o idioma que você escolher para o TGKey.
 - **🎆 Festividades** — Efeitos e fogos de artifício em dias festivos
 
-## 🆕 Novidades da 1.0.2
+## 🆕 Novidades da 1.0.4
 
-- Adicionadas as festividades: neve, pétalas, confete e fogos de artifício em 18 dias festivos (calendário solar e lunar), com saudações em 22 idiomas.
-- As festividades ficam na aba Ferramentas: escolha Por dia festivo, Desativado ou um efeito próprio, o estilo dos fogos e ative cada festividade separadamente.
-- Adicionados votos diários com emoji: aparecem em ordem aleatória quando você escolhe um efeito; o emoji pode ser desativado.
-- Adicionado Desativar hoje: desliga o efeito festivo por um dia apenas.
-- O banner das festividades, a neve e os votos agora combinam com o tema do teclado.
-- Novas opções: Telex melhorado (cc = ch, nn = ng, uu = ươ …), consoantes iniciais rápidas (f = ph, j = gi, w = qu) e finais rápidas (h = nh, k = ch, g = ng).
-- Correção: os acentos agora são aplicados ao ư criado por um w sozinho (twj → tự).
-- Correção: o traço do d é aceito no início da palavra, então duoc e depois d, w, j dá được.
+- Novo: efeitos do botão VI/EN, 6 estilos à escolha (incluindo aleatório e desativado), exibidos ao mudar de idioma ou na troca automática.
+- Ícones planos de traço único na barra de ferramentas, distribuídos de forma uniforme, com novos botões de emoji e colar.
+- Novo interruptor para ocultar a tecla de emoji ao lado da barra de espaço e deixá-la mais larga; os emojis continuam abrindo pela barra de ferramentas.
+- Barra de ferramentas expansível com Notas, Tema e Configurações.
+- Telex: ao tocar de novo numa tecla de marca para desfazê-la, as letras digitadas agora são mantidas (aaa → aa, ddd → dd, keeep → keep).
+- As configurações e todos os textos novos já estão disponíveis em 22 idiomas.
+- Adicionada a troca automática inglês/vietnamita (desativada por padrão): no modo vietnamita, uma palavra em inglês muda o teclado para inglês. Desativada, o teclado nunca troca sozinho.
+- A troca automática usa uma lista de palavras em inglês do TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); uma palavra que se lê como sílaba vietnamita continua em vietnamita.
 
 ## 📸 Capturas de tela
 

@@ -29,16 +29,16 @@
 - **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 - **🎆 Lễ hội** — Hiệu ứng và pháo hoa vào ngày lễ
 
-## 🆕 Có gì mới ở 1.0.2
+## 🆕 Có gì mới ở 1.0.4
 
-- Thêm Lễ hội: tuyết, hoa rơi, pháo giấy và pháo hoa vào 18 ngày lễ (dương lịch và âm lịch), kèm lời chúc bằng 22 ngôn ngữ.
-- Lễ hội nằm ở tab Tiện ích: chọn Theo ngày lễ, Tắt hoặc một hiệu ứng riêng, chọn kiểu pháo hoa và bật tắt từng ngày lễ.
-- Thêm câu chúc thường ngày kèm emoji, hiện ngẫu nhiên khi bạn tự chọn hiệu ứng; có công tắc tắt emoji.
-- Thêm Tắt hôm nay: tắt hiệu ứng lễ hội chỉ trong một ngày.
-- Biểu ngữ Lễ hội, tuyết và câu chúc giờ hợp màu theme bàn phím.
-- Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).
-- Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).
-- Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.
+- Thêm hiệu ứng cho nút VI/EN: chọn 6 kiểu (kể cả ngẫu nhiên hoặc tắt), hiện khi đổi ngôn ngữ hoặc khi tự chuyển.
+- Hàng công cụ dùng icon phẳng một nét, dàn đều, thêm nút Emoji và nút Dán.
+- Thêm công tắc ẩn phím Emoji cạnh phím cách để phím cách rộng hơn; emoji vẫn mở được từ hàng công cụ.
+- Hàng công cụ mở rộng được, gồm Ghi chú, Giao diện và Cài đặt.
+- Telex: bấm lại phím dấu để bỏ dấu giờ giữ lại chữ đã gõ (aaa → aa, ddd → dd, keeep → keep).
+- Cài đặt và các chuỗi mới đã có đủ 22 ngôn ngữ.
+- Thêm Tự chuyển Anh/Việt (mặc định tắt): ở chế độ Việt, gặp từ tiếng Anh bàn phím tự chuyển sang tiếng Anh. Khi tắt, bàn phím tuyệt đối không tự chuyển.
+- Tự chuyển dùng danh sách từ tiếng Anh của TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); từ đọc ra được một âm tiết tiếng Việt vẫn giữ tiếng Việt.
 
 ## 📸 Ảnh chụp màn hình
 

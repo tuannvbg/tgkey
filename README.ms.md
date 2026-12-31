@@ -29,16 +29,16 @@
 - **🌐 22 bahasa antara muka** — Tetapan, panel papan kekunci dan log perubahan mengikut bahasa yang anda pilih untuk TGKey.
 - **🎆 Perayaan** — Kesan dan bunga api pada hari perayaan
 
-## 🆕 Yang baharu dalam 1.0.2
+## 🆕 Yang baharu dalam 1.0.4
 
-- Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.
-- Perayaan berada di tab Alat: pilih Ikut hari perayaan, Mati atau kesan pilihan sendiri, pilih gaya bunga api dan hidupkan setiap perayaan secara berasingan.
-- Ditambah ucapan harian dengan emoji: dipaparkan secara rawak apabila anda memilih kesan sendiri; emoji boleh dimatikan.
-- Ditambah Matikan hari ini: mematikan kesan perayaan untuk sehari sahaja.
-- Sepanduk Perayaan, salji dan ucapan kini sepadan dengan tema papan kekunci.
-- Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).
-- Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).
-- Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.
+- Baharu: kesan butang VI/EN, pilih daripada 6 gaya (termasuk rawak atau mati), dipaparkan apabila bahasa bertukar, secara manual atau automatik.
+- Ikon bar alat rata satu garisan dengan jarak sekata, serta butang Emoji dan Tampal baharu.
+- Suis baharu untuk menyembunyikan kekunci emoji di sebelah bar ruang supaya bar ruang lebih lebar; emoji masih boleh dibuka dari bar alat.
+- Baris bar alat boleh kembang dengan Nota, Tema dan Tetapan.
+- Telex: menekan semula kekunci tanda untuk membatalkannya kini mengekalkan huruf yang ditaip (aaa → aa, ddd → dd, keeep → keep).
+- Tetapan dan semua teks baharu kini tersedia dalam 22 bahasa.
+- Ditambah pertukaran automatik Inggeris/Vietnam (dimatikan secara lalai): dalam mod Vietnam, perkataan Inggeris menukar papan kekunci kepada bahasa Inggeris. Apabila dimatikan, papan kekunci tidak pernah bertukar sendiri.
+- Pertukaran automatik menggunakan senarai perkataan Inggeris daripada TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); perkataan yang dibaca sebagai suku kata Vietnam kekal dalam bahasa Vietnam.
 
 ## 📸 Tangkapan skrin
 

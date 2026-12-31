@@ -29,16 +29,16 @@
 - **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
 - **🎆 Festivals** — Effects and fireworks on festival days
 
-## 🆕 What’s new in 1.0.2
+## 🆕 What’s new in 1.0.4
 
-- Added Festivals: snow, petals, confetti and fireworks on 18 festival days (solar and lunar), with greetings in 22 languages.
-- Festivals are in the Tools tab: choose By festival day, Off or an effect of your own, pick the fireworks style and switch each festival on or off.
-- Added everyday wishes with emoji, shown in random order when you pick an effect yourself; a switch turns the emoji off.
-- Added Off today: turn the festival effect off for one day only.
-- The Festivals banner, the snow and the wishes now follow the keyboard theme.
-- New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).
-- Fix: a tone now lands on the ư made by a lone w (twj → tự).
-- Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
+- Added VI/EN button effects: choose from 6 styles (including random or off), shown when the language changes or switches automatically.
+- Flat single-stroke toolbar icons, evenly spaced, with new Emoji and Paste buttons.
+- New switch to hide the Emoji key next to the space bar so the space bar is wider; emoji still open from the toolbar.
+- Expandable toolbar row with Notes, Theme and Settings.
+- Telex: pressing a mark key again to undo it now keeps the letters you typed (aaa → aa, ddd → dd, keeep → keep).
+- Settings and all new strings are now available in all 22 languages.
+- Added Auto switch English/Vietnamese (off by default): in Vietnamese mode, an English word switches the keyboard to English. When it is off, the keyboard never switches by itself.
+- Auto switch uses an English word list from TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); a word that reads as a Vietnamese syllable stays Vietnamese.
 
 ## 📸 Screenshots
 

@@ -29,16 +29,16 @@
 - **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
 - **🎆 Fêtes** — Effets et feux d’artifice les jours de fête
 
-## 🆕 Nouveautés de la version 1.0.2
+## 🆕 Nouveautés de la version 1.0.4
 
-- Ajout des fêtes : neige, pétales, confettis et feux d’artifice pendant 18 jours de fête (calendriers solaire et lunaire), avec des vœux en 22 langues.
-- Les fêtes sont dans l’onglet Outils : choisissez Selon la fête, Désactivé ou un effet à vous, le style des feux d’artifice et activez chaque fête séparément.
-- Ajout de vœux quotidiens avec emoji : ils s’affichent dans un ordre aléatoire quand vous choisissez vous-même un effet ; l’emoji peut être désactivé.
-- Ajout de « Désactiver aujourd’hui » : coupe l’effet de fête pour un seul jour.
-- La bannière des fêtes, la neige et les vœux s’accordent désormais au thème du clavier.
-- Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).
-- Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).
-- Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.
+- Nouveau : effets du bouton VI/EN, 6 styles au choix (dont aléatoire ou désactivé), affichés lors d’un changement de langue manuel ou automatique.
+- Icônes plates à trait unique dans la barre d’outils, réparties régulièrement, avec de nouveaux boutons Emoji et Coller.
+- Nouveau commutateur pour masquer la touche emoji à côté de la barre d’espace et l’élargir ; les emoji restent accessibles depuis la barre d’outils.
+- Barre d’outils extensible avec Notes, Thème et Réglages.
+- Telex : en réappuyant sur une touche de signe pour l’annuler, les lettres saisies sont désormais conservées (aaa → aa, ddd → dd, keeep → keep).
+- Les réglages et tous les nouveaux textes sont disponibles en 22 langues.
+- Ajout du changement automatique anglais/vietnamien (désactivé par défaut) : en mode vietnamien, un mot anglais fait passer le clavier en anglais. Désactivé, le clavier ne change jamais de lui-même.
+- Le changement automatique utilise une liste de mots anglais de TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0) ; un mot qui se lit comme une syllabe vietnamienne reste en vietnamien.
 
 ## 📸 Captures d’écran
 
