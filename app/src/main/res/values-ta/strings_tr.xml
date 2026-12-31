@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">மிக விரைவாக அழுத்திய தொனி விசை நினைவில் வைக்கப்பட்டு, சொல் முழுமையானதும் இடப்படும்: truongf பின் w → trường.</string>
     <string name="tr_55c979d012de" formatted="false">முழு எழுத்தையும் நீக்கு</string>
     <string name="tr_aca2df50ecbf" formatted="false">இயக்கம்: tô → t. நிறுத்தம்: Telex தட்டச்சின்போது tô → to.</string>
+    <string name="tr_fee6aca5de59" formatted="false">ஆங்கிலம்/வியட்நாமியம் தானியங்கி மாற்றம்</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">ஆங்கிலச் சொற்களை உள்ளிடும்போது தானாக ஆங்கிலத்துக்கும், வியட்நாமியச் சொற்களை உள்ளிடும்போது மீண்டும் வியட்நாமியத்துக்கும் மாறும். முடக்கினால்: விசைப்பலகை தேர்ந்தெடுத்த மொழியிலேயே இருக்கும்; VI/EN ஐத் தட்டும்போது மட்டுமே மாறும்.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">5 வினாடி இடைநிறுத்தம்</string>
+    <string name="tr_77d71648161f" formatted="false">VI/EN ஐத் தட்டிய பிறகு 5 வினாடிகள் தானியங்கி மாற்றம் இடைநிறுத்தப்படும்.</string>
+    <string name="tr_ca5d9e424404" formatted="false">இடைவெளி விசை அருகே எமோஜி விசை</string>
+    <string name="tr_9bf35db3afeb" formatted="false">இடைவெளி விசையை அகலமாக்க முடக்கவும். எமோஜிகளை கருவிப்பட்டி ஐகான் மூலம் இன்னும் திறக்கலாம்.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">VI/EN மாற்ற அனிமேஷன்</string>
+    <string name="tr_2aa13cc1e655" formatted="false">VI/EN பொத்தான் விளைவு</string>
+    <string name="tr_5b277cb56580" formatted="false">மொழி மாறும்போது அல்லது தானாக மாறும்போது காட்டப்படும்.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">கடவுச்சொல் புலம்</string>
+    <string name="tr_0ae46e3eccee" formatted="false">எண் அல்லது தொலைபேசி புலம்</string>
+    <string name="tr_2485cbb46d14" formatted="false">மூல உள்ளீட்டுப் புலம் (வியட்நாமிய குறிகள் இல்லாமல்)</string>
+    <string name="tr_b875000ddb00" formatted="false">மாத்திரை விரிவு</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">சறுக்கும் உரை</string>
+    <string name="tr_465b827715ed" formatted="false">புரட்டு</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">மங்கல்</string>
+    <string name="tr_dd2008a58449" formatted="false">விளைவு இல்லை</string>
+    <string name="tr_bd075cbe715a" formatted="false">சீரற்றது</string>
+    <string name="tr_f63d1e473899" formatted="false">மூடு</string>
+    <string name="tr_dccadeaefc7f" formatted="false">கிளிப்போர்டு காலியாக உள்ளது</string>
 </resources>

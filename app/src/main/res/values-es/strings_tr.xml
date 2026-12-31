@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Guarda la tecla de tono pulsada antes de tiempo y colócala cuando la palabra esté completa: truongf y luego w da trường.</string>
     <string name="tr_55c979d012de" formatted="false">Borrar la letra entera</string>
     <string name="tr_aca2df50ecbf" formatted="false">Activado: tô → t. Desactivado: tô → to al escribir en Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Cambio automático entre inglés y vietnamita</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Cambia automáticamente a inglés cuando escribes palabras en inglés y vuelve a vietnamita cuando escribes palabras en vietnamita. Desactivado: el teclado se queda en el idioma elegido y solo cambia cuando tocas VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Pausa de 5 segundos</string>
+    <string name="tr_77d71648161f" formatted="false">Después de tocar VI/EN, el cambio automático se pausa durante 5 segundos.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Tecla de emoji junto a la barra espaciadora</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Desactívala para que la barra espaciadora sea más ancha. Podrás seguir abriendo los emoji desde el icono de la barra de herramientas.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Animación del cambio VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Efecto del botón VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Se muestra al cambiar de idioma o al cambiar automáticamente.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">campo de contraseña</string>
+    <string name="tr_0ae46e3eccee" formatted="false">campo de número o teléfono</string>
+    <string name="tr_2485cbb46d14" formatted="false">campo de entrada sin procesar (sin marcas vietnamitas)</string>
+    <string name="tr_b875000ddb00" formatted="false">Píldora que se expande</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Texto deslizante</string>
+    <string name="tr_465b827715ed" formatted="false">Giro</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Desvanecer</string>
+    <string name="tr_dd2008a58449" formatted="false">Sin efecto</string>
+    <string name="tr_bd075cbe715a" formatted="false">Aleatorio</string>
+    <string name="tr_f63d1e473899" formatted="false">Cerrar</string>
+    <string name="tr_dccadeaefc7f" formatted="false">El portapapeles está vacío</string>
 </resources>

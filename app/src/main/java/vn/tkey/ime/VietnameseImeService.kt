@@ -86,6 +86,7 @@ class VietnameseImeService : InputMethodService() {
     private var method = Method.TELEX
     private var engine = VietnameseEngine(method)
     private var literal = false
+    private var rawType = 0
     /** O web, email hoac dia chi web: bat dau bang tieng Anh. */
     private var webField = false
     private var webEnglishNow = false
@@ -162,6 +163,9 @@ class VietnameseImeService : InputMethodService() {
     private val pendingKind = ArrayList<Int>()
     private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
     private val recent = ArrayList<String>()
+    private var stripLangPill: TextView? = null
+    private var stripLangAnim: android.animation.ValueAnimator? = null
+    private val collapsePillTask = Runnable { collapseLangPill() }
 
     override fun onCreate() {
         super.onCreate()
@@ -182,8 +186,11 @@ class VietnameseImeService : InputMethodService() {
         autoEnglishWord.setLength(0)
         autoUndoUntil = 0L
         val type = info?.inputType ?: 0
+        rawType = type
         val variation = type and InputType.TYPE_MASK_VARIATION
-        val isText = (type and InputType.TYPE_MASK_CLASS) == InputType.TYPE_CLASS_TEXT
+        val typeClass = type and InputType.TYPE_MASK_CLASS
+        val isText = typeClass == InputType.TYPE_CLASS_TEXT ||
+            (typeClass == 0 && (type and (InputType.TYPE_MASK_VARIATION or InputType.TYPE_MASK_FLAGS)) != 0)
         // Per-app typing language: apply the app's rule when the app changes, restore the user's choice after.
         val appPkg = info?.packageName
         if (appPkg != lastPackage) {
@@ -245,6 +252,21 @@ class VietnameseImeService : InputMethodService() {
         updateSuggestions()
     }
 
+    private fun literalReason(): String {
+        val cls = rawType and InputType.TYPE_MASK_CLASS
+        val variation = rawType and InputType.TYPE_MASK_VARIATION
+        return when {
+            cls == InputType.TYPE_CLASS_TEXT && variation in setOf(
+                InputType.TYPE_TEXT_VARIATION_PASSWORD,
+                InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD,
+                InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD
+            ) -> tr("\u00F4 m\u1EADt kh\u1EA9u")
+            cls == InputType.TYPE_CLASS_NUMBER || cls == InputType.TYPE_CLASS_PHONE || cls == InputType.TYPE_CLASS_DATETIME ->
+                tr("\u00F4 s\u1ED1 ho\u1EB7c \u0111i\u1EC7n tho\u1EA1i")
+            else -> tr("\u00F4 nh\u1EADp th\u00F4 (kh\u00F4ng b\u1ECF d\u1EA5u)")
+        }
+    }
+
     override fun onFinishInput() {
         webField = false
         webEnglishNow = false
@@ -253,8 +275,15 @@ class VietnameseImeService : InputMethodService() {
         super.onFinishInput()
     }
 
+    private var shownBottomEmoji: Boolean? = null
+
     override fun onWindowShown() {
         super.onWindowShown()
+        val bottomEmojiNow = settings.bottomEmoji
+        if (shownBottomEmoji != null && shownBottomEmoji != bottomEmojiNow) {
+            setInputView(onCreateInputView())
+        }
+        shownBottomEmoji = bottomEmojiNow
         captureClip()
         flashStatus()
         if (settings.method != method || engineAuto != settings.autoMarks || engineModern != settings.modernTone ||
@@ -278,6 +307,7 @@ class VietnameseImeService : InputMethodService() {
         candidatesStart: Int, candidatesEnd: Int
     ) {
         super.onUpdateSelection(oldStart, oldEnd, start, end, candidatesStart, candidatesEnd)
+        if (barOpen) ui.post { toggleBar(false) }
         cursor = end.takeIf { it >= 0 }
         selStart = start
         selEnd = end
@@ -395,6 +425,19 @@ class VietnameseImeService : InputMethodService() {
         if (text.isEmpty() || text == lastClip) return
         lastClip = text
         clips.add(text)
+    }
+
+    private fun pasteClip() {
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager ?: return
+        val text = manager.primaryClip?.takeIf { it.itemCount > 0 }
+            ?.getItemAt(0)?.coerceToText(this)?.toString().orEmpty()
+        if (text.isEmpty()) {
+            toast(tr("Bộ nhớ tạm trống"))
+            return
+        }
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        currentInputConnection?.commitText(text, 1)
     }
 
     private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
@@ -939,6 +982,14 @@ class VietnameseImeService : InputMethodService() {
         row.addView(View(this), LinearLayout.LayoutParams(0, 1, weight))
     }
 
+    private val suggestTask = Runnable { updateSuggestions() }
+
+    /** Gop cac lan lam moi goi y khi go nhanh: chu hien truoc, goi y tinh sau cho trang thai moi nhat. */
+    private fun scheduleSuggestions() {
+        ui.removeCallbacks(suggestTask)
+        ui.postDelayed(suggestTask, 40)
+    }
+
     private fun makeKey(label: String, special: Boolean = false, size: Float = 20f, onTap: () -> Unit): TextView {
         val tv = TextView(this)
         tv.text = label
@@ -947,10 +998,27 @@ class VietnameseImeService : InputMethodService() {
         tv.setTextColor(textColor())
         tv.background = keyBackground(special)
         tv.isClickable = true
-        tv.setOnClickListener {
+        var firedDown = false
+        val fire = {
             tap()
             onTap()
-            updateSuggestions()
+            scheduleSuggestions()
+        }
+        tv.setOnTouchListener { v, ev ->
+            when (ev.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    firedDown = false
+                    if (!v.hasOnLongClickListeners()) {
+                        firedDown = true
+                        fire()
+                    }
+                }
+                MotionEvent.ACTION_CANCEL -> firedDown = false
+            }
+            false
+        }
+        tv.setOnClickListener {
+            if (firedDown) firedDown = false else fire()
         }
         return tv
     }
@@ -1070,7 +1138,7 @@ class VietnameseImeService : InputMethodService() {
         // Cho biet vi sao thanh goi y dang tat o o nhap nay.
         val why = when {
             excludedNow -> tr("\u1EE9ng d\u1EE5ng t\u1EA1m t\u1EAFt TGKey")
-            literal -> tr("\u00F4 m\u1EADt kh\u1EA9u, web ho\u1EB7c email")
+            literal -> literalReason()
             noSuggest -> tr("\u00F4 y\u00EAu c\u1EA7u kh\u00F4ng g\u1EE3i \u00FD")
             else -> null
         }
@@ -1144,17 +1212,205 @@ class VietnameseImeService : InputMethodService() {
     }
 
     /** Thanh goi y theo kieu da chon: 0 TGKey, 1 TKey, 2 Laban Key. */
+
+    private var lastLangAnim = -1
+
+    private fun resetPill(pill: TextView) {
+        ui.removeCallbacks(collapsePillTask)
+        stripLangAnim?.cancel()
+        pill.animate().cancel()
+        pill.alpha = 1f
+        pill.translationY = 0f
+        pill.rotationX = 0f
+        val lp = pill.layoutParams
+        lp.width = dp(38)
+        pill.layoutParams = lp
+        pill.background = shape(palette().special)
+    }
+
+    private fun playLangAnim(toEnglish: Boolean) {
+        val pill = stripLangPill ?: return
+        var kind = settings.langAnim
+        if (kind == 5) {
+            kind = (0..3).filter { it != lastLangAnim }.random()
+            lastLangAnim = kind
+        }
+        val label = if (toEnglish) "EN" else "VI"
+        when (kind) {
+            0 -> unfurlLangPill(toEnglish)
+            1 -> {
+                resetPill(pill)
+                val shift = dp(14).toFloat()
+                pill.animate().translationY(-shift).alpha(0f).setDuration(100L).withEndAction {
+                    pill.text = label
+                    pill.translationY = shift
+                    pill.animate().translationY(0f).alpha(1f).setDuration(140L).start()
+                }.start()
+            }
+            2 -> {
+                resetPill(pill)
+                pill.cameraDistance = resources.displayMetrics.density * 8000f
+                pill.animate().rotationX(90f).setDuration(110L).withEndAction {
+                    pill.text = label
+                    pill.rotationX = -90f
+                    pill.animate().rotationX(0f).setDuration(110L).start()
+                }.start()
+            }
+            3 -> {
+                resetPill(pill)
+                pill.animate().alpha(0f).setDuration(90L).withEndAction {
+                    pill.text = label
+                    pill.animate().alpha(1f).setDuration(110L).start()
+                }.start()
+            }
+            else -> {
+                resetPill(pill)
+                pill.text = label
+            }
+        }
+    }
+
+    private fun unfurlLangPill(toEnglish: Boolean) {
+        val pill = stripLangPill ?: return
+        ui.removeCallbacks(collapsePillTask)
+        stripLangAnim?.cancel()
+        val startW = pill.width.takeIf { it > 0 } ?: dp(38)
+        val endW = dp(102)
+        val fullText = if (toEnglish) "English" else "Tiếng Việt"
+        pill.text = fullText
+        pill.background = shape(mix(palette().key, palette().accent, 0.28f))
+
+        val anim = android.animation.ValueAnimator.ofInt(startW, endW).apply {
+            duration = 240L
+            interpolator = android.view.animation.DecelerateInterpolator()
+            addUpdateListener { va ->
+                val lp = pill.layoutParams
+                lp.width = va.animatedValue as Int
+                pill.layoutParams = lp
+            }
+        }
+        stripLangAnim = anim
+        anim.start()
+        ui.postDelayed(collapsePillTask, 1200L)
+    }
+
+    private fun collapseLangPill() {
+        val pill = stripLangPill ?: return
+        stripLangAnim?.cancel()
+        val startW = pill.width
+        val endW = dp(38)
+        val anim = android.animation.ValueAnimator.ofInt(startW, endW).apply {
+            duration = 220L
+            interpolator = android.view.animation.AccelerateDecelerateInterpolator()
+            addUpdateListener { va ->
+                val lp = pill.layoutParams
+                lp.width = va.animatedValue as Int
+                pill.layoutParams = lp
+            }
+            addListener(object : android.animation.AnimatorListenerAdapter() {
+                override fun onAnimationEnd(animation: android.animation.Animator) {
+                    pill.text = if (effectiveEnglish) "EN" else "VI"
+                    pill.background = shape(palette().special)
+                }
+            })
+        }
+        stripLangAnim = anim
+        anim.start()
+    }
+
+    private var barOpen = false
+    private var stripBox: LinearLayout? = null
+
+    private fun openSettingsTab(tab: Int) {
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        lastWord = ""
+        val open = Intent(this, SettingsActivity::class.java)
+        open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        open.putExtra("tab", tab)
+        startActivity(open)
+    }
+
+    private fun toggleBar(open: Boolean) {
+        if (barOpen == open) return
+        barOpen = open
+        val strip = stripBox ?: return
+        stripLangAnim?.cancel()
+        ui.removeCallbacks(collapsePillTask)
+        for (anim in slotAnims) anim?.cancel()
+        slotAnims.fill(null)
+        slots.clear()
+        slotDividers.clear()
+        stripLangPill = null
+        strip.removeAllViews()
+        buildSuggestStrip(strip)
+        if (!open) updateSuggestions()
+        strip.alpha = 0f
+        strip.animate().alpha(1f).setDuration(140L).start()
+    }
+
+    private fun buildToolRow(strip: LinearLayout) {
+        fun item(glyph: String, desc: String, onTap: () -> Unit) {
+            val key = makeKey(glyph, special = true, size = 22f) {
+                toggleBar(false)
+                onTap()
+            }
+            key.contentDescription = desc
+            key.background = null
+            val lp = LinearLayout.LayoutParams(0, dp(44), 1f)
+            strip.addView(key, lp)
+        }
+        strip.minimumHeight = dp(44)
+        item("\u270E", localized(R.string.tools_notes)) { openToolsPanel() }
+        item("\u25D0", tr("Giao diện")) { openSettingsTab(1) }
+        item("\u2699\uFE0E", localized(R.string.settings_title)) { openSettingsTab(0) }
+        item("\u2750", tr("Dán")) { pasteClip() }
+        item("\u263A\uFE0E", "Emoji") { openEmojiPanel() }
+        item("\u2715", tr("Đóng")) { }
+    }
+
     private fun buildSuggestStrip(strip: LinearLayout) {
+        stripBox = strip
+        if (barOpen && settings.barLayout != 2) {
+            buildToolRow(strip)
+            return
+        }
+        val english = effectiveEnglish
+        val langPill = TextView(this).apply {
+            text = if (english) "EN" else "VI"
+            gravity = Gravity.CENTER
+            textSize = 14f
+            setTypeface(typeface, Typeface.BOLD)
+            setTextColor(textColor())
+            background = shape(palette().special)
+            isClickable = true
+            setOnClickListener {
+                tap()
+                val next = !effectiveEnglish
+                effectiveEnglish = next
+                playLangAnim(next)
+                updateSuggestions()
+            }
+            setOnLongClickListener {
+                tap()
+                openToolsPanel()
+                true
+            }
+        }
+        stripLangPill = langPill
+        val pillLp = LinearLayout.LayoutParams(dp(38), dp(36)).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            leftMargin = dp(4)
+            rightMargin = dp(4)
+        }
+        strip.addView(langPill, pillLp)
+
         val layout = settings.barLayout
         if (layout == 2) {
             val menu = makeKey("\u2630", special = true, size = 18f) { openToolsPanel() }
             menu.contentDescription = localized(R.string.tools_notes)
             menu.setOnLongClickListener { openSettingsScreen(); true }
             strip.addView(menu, LinearLayout.LayoutParams(dp(48), dp(44)))
-        } else {
-            val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
-            notesKey.contentDescription = localized(R.string.tools_notes)
-            strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
         for (i in 0 until 3) {
             if (i > 0) {
@@ -1191,7 +1447,8 @@ class VietnameseImeService : InputMethodService() {
             gear.isClickable = true
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
-            gear.setOnClickListener { openSettingsScreen() }
+            gear.text = "\u2630"
+            gear.setOnClickListener { tap(); toggleBar(true) }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
     }
@@ -1310,9 +1567,9 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, languageKey(), 1.3f)
-            addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
+            if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
+            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
@@ -1732,7 +1989,10 @@ class VietnameseImeService : InputMethodService() {
         autoPrevEnglish = effectiveEnglish
         autoUndoUntil = SystemClock.uptimeMillis() + 3000L
         effectiveEnglish = english
-        ui.post { setInputView(onCreateInputView()) }
+        ui.post {
+            playLangAnim(english)
+            updateSuggestions()
+        }
     }
 
     /** Che do VI: mot tu vua xong va da bi giu nguyen vi la tieng Anh thi chuyen sang EN. */
@@ -1859,8 +2119,11 @@ class VietnameseImeService : InputMethodService() {
         var c = c0
         val icForRules = currentInputConnection
         if (icForRules != null && !literal && !webField && engine.text.isEmpty()) {
-            val before = icForRules.getTextBeforeCursor(2, 0)?.toString()
-            if (TypingRules.doubleSpacePeriod(settings.doubleSpace, true, c, before)) {
+            val needBefore = (c == ' ' && settings.doubleSpace) ||
+                (c.isLetter() && c.isLowerCase() && settings.autoCapital)
+            val before = if (needBefore) icForRules.getTextBeforeCursor(2, 0)?.toString() else null
+            val dsBefore = if (before != null && before.length == 2 && before[1] == ' ' && before[0].isLetterOrDigit()) " " else before?.takeIf { it.length == 1 }
+            if (TypingRules.doubleSpacePeriod(settings.doubleSpace, true, c, dsBefore)) {
                 icForRules.deleteSurroundingText(1, 0)
                 icForRules.commitText(". ", 1)
                 resetWord()

@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Клавіша тону, націснутая занадта рана, запамінаецца і ставіцца, калі слова гатовае: truongf, потым w дае trường.</string>
     <string name="tr_55c979d012de" formatted="false">Выдаляць літару цалкам</string>
     <string name="tr_aca2df50ecbf" formatted="false">Укл.: tô → t. Выкл.: tô → to пры наборы Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Аўтаперамыканне англійская/в’етнамская</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Аўтаматычна пераключаецца на англійскую, калі вы ўводзіце англійскія словы, і назад на в’етнамскую, калі ўводзіце в’етнамскія. Выключана: клавіятура застаецца на абранай мове і мяняе яе толькі пасля націску на VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Паўза на 5 секунд</string>
+    <string name="tr_77d71648161f" formatted="false">Пасля націску на VI/EN аўтаперамыканне прыпыняецца на 5 секунд.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Клавіша эмодзі побач з прабелам</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Выключыце, каб прабел стаў шырэйшым. Эмодзі па-ранейшаму адкрываюцца значком на панэлі інструментаў.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Анімацыя пераключэння VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Эфект кнопкі VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Паказваецца пры змене мовы, уручную або аўтаматычна.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">поле пароля</string>
+    <string name="tr_0ae46e3eccee" formatted="false">поле для ліку або тэлефона</string>
+    <string name="tr_2485cbb46d14" formatted="false">поле неапрацаванага ўводу (без в’етнамскіх знакаў)</string>
+    <string name="tr_b875000ddb00" formatted="false">Капсула, што раскрываецца</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Слізганне тэксту</string>
+    <string name="tr_465b827715ed" formatted="false">Пераварот</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Згасанне</string>
+    <string name="tr_dd2008a58449" formatted="false">Без эфекту</string>
+    <string name="tr_bd075cbe715a" formatted="false">Выпадкова</string>
+    <string name="tr_f63d1e473899" formatted="false">Закрыць</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Буфер абмену пусты</string>
 </resources>

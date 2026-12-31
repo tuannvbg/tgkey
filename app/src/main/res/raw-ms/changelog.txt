@@ -1,3 +1,9 @@
+1.0.4 · 31/12/2026 · Baharu: kesan butang VI/EN, pilih daripada 6 gaya (termasuk rawak atau mati), dipaparkan apabila bahasa bertukar, secara manual atau automatik.
+1.0.4 · 31/12/2026 · Ikon bar alat rata satu garisan dengan jarak sekata, serta butang Emoji dan Tampal baharu.
+1.0.4 · 31/12/2026 · Suis baharu untuk menyembunyikan kekunci emoji di sebelah bar ruang supaya bar ruang lebih lebar; emoji masih boleh dibuka dari bar alat.
+1.0.4 · 31/12/2026 · Baris bar alat boleh kembang dengan Nota, Tema dan Tetapan.
+1.0.4 · 31/12/2026 · Telex: menekan semula kekunci tanda untuk membatalkannya kini mengekalkan huruf yang ditaip (aaa → aa, ddd → dd, keeep → keep).
+1.0.4 · 31/12/2026 · Tetapan dan semua teks baharu kini tersedia dalam 22 bahasa.
 1.0.3 · 30/12/2026 · Ditambah pertukaran automatik Inggeris/Vietnam (dimatikan secara lalai): dalam mod Vietnam, perkataan Inggeris menukar papan kekunci kepada bahasa Inggeris. Apabila dimatikan, papan kekunci tidak pernah bertukar sendiri.
 1.0.3 · 30/12/2026 · Pertukaran automatik menggunakan senarai perkataan Inggeris daripada TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); perkataan yang dibaca sebagai suku kata Vietnam kekal dalam bahasa Vietnam.
 1.0.2 · 30/12/2026 · Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.

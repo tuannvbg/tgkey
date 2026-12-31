@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">過早按下的聲調鍵會先記住，等字詞完整後再加上：truongf 再按 w 得到 trường。</string>
     <string name="tr_55c979d012de" formatted="false">整字刪除</string>
     <string name="tr_aca2df50ecbf" formatted="false">開啟：tô → t。關閉：使用 Telex 輸入時 tô → to。</string>
+    <string name="tr_fee6aca5de59" formatted="false">自動切換英語/越南語</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">輸入英文單字時自動切換為英語，輸入越南語單字時切回越南語。關閉後：鍵盤會維持目前選擇的語言，只有在您點按 VI/EN 時才會切換。</string>
+    <string name="tr_1a1003bdaac9" formatted="false">暫停 5 秒</string>
+    <string name="tr_77d71648161f" formatted="false">點按 VI/EN 後，5 秒內不會自動切換。</string>
+    <string name="tr_ca5d9e424404" formatted="false">空白鍵旁的表情符號鍵</string>
+    <string name="tr_9bf35db3afeb" formatted="false">關閉後空白鍵會更寬。仍可從工具列圖示開啟表情符號。</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">VI/EN 切換動畫</string>
+    <string name="tr_2aa13cc1e655" formatted="false">VI/EN 按鈕效果</string>
+    <string name="tr_5b277cb56580" formatted="false">在語言切換或自動切換時顯示。</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">密碼欄位</string>
+    <string name="tr_0ae46e3eccee" formatted="false">數字或電話欄位</string>
+    <string name="tr_2485cbb46d14" formatted="false">原始輸入欄位（不組合越南語聲調符號）</string>
+    <string name="tr_b875000ddb00" formatted="false">藥丸展開</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">文字滑動</string>
+    <string name="tr_465b827715ed" formatted="false">翻轉</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">淡入淡出</string>
+    <string name="tr_dd2008a58449" formatted="false">無效果</string>
+    <string name="tr_bd075cbe715a" formatted="false">隨機</string>
+    <string name="tr_f63d1e473899" formatted="false">關閉</string>
+    <string name="tr_dccadeaefc7f" formatted="false">剪貼簿是空的</string>
 </resources>

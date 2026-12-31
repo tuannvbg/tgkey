@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">ປຸ່ມວັນນະຍຸດທີ່ກົດໄວເກີນໄປຈະຖືກຈື່ໄວ້ ແລ້ວໃສ່ເມື່ອຄຳຄົບ: truongf ແລ້ວ w ໄດ້ trường.</string>
     <string name="tr_55c979d012de" formatted="false">ລຶບຕົວອັກສອນທັງໝົດ</string>
     <string name="tr_aca2df50ecbf" formatted="false">ເປີດ: tô → t. ປິດ: tô → to ເວລາພິມ Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">ປ່ຽນອັງກິດ/ຫວຽດນາມອັດຕະໂນມັດ</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">ປ່ຽນເປັນພາສາອັງກິດອັດຕະໂນມັດເມື່ອທ່ານພິມຄຳອັງກິດ ແລະ ກັບເປັນພາສາຫວຽດນາມເມື່ອພິມຄຳຫວຽດນາມ. ເມື່ອປິດ: ແປ້ນພິມຢູ່ໃນພາສາທີ່ເລືອກ ແລະ ປ່ຽນເມື່ອທ່ານແຕະ VI/EN ເທົ່ານັ້ນ.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">ຢຸດຊົ່ວຄາວ 5 ວິນາທີ</string>
+    <string name="tr_77d71648161f" formatted="false">ຫຼັງຈາກແຕະ VI/EN ການປ່ຽນອັດຕະໂນມັດຈະຢຸດ 5 ວິນາທີ.</string>
+    <string name="tr_ca5d9e424404" formatted="false">ປຸ່ມອີໂມຈິຂ້າງປຸ່ມຍະຫວ່າງ</string>
+    <string name="tr_9bf35db3afeb" formatted="false">ປິດເພື່ອໃຫ້ປຸ່ມຍະຫວ່າງກວ້າງຂຶ້ນ. ຍັງເປີດອີໂມຈິໄດ້ຈາກໄອຄອນໃນແຖບເຄື່ອງມື.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">ອະນິເມຊັນການປ່ຽນ VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">ຜົນຂອງປຸ່ມ VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">ສະແດງເມື່ອປ່ຽນພາສາ ທັງດ້ວຍມືແລະອັດຕະໂນມັດ.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">ຊ່ອງລະຫັດຜ່ານ</string>
+    <string name="tr_0ae46e3eccee" formatted="false">ຊ່ອງຕົວເລກ ຫຼື ເບີໂທ</string>
+    <string name="tr_2485cbb46d14" formatted="false">ຊ່ອງປ້ອນຂໍ້ມູນດິບ (ບໍ່ມີເຄື່ອງໝາຍຫວຽດນາມ)</string>
+    <string name="tr_b875000ddb00" formatted="false">ແຄບຊູນຂະຫຍາຍ</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">ຂໍ້ຄວາມເລື່ອນ</string>
+    <string name="tr_465b827715ed" formatted="false">ພິກ</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">ຄ່ອຍໆຈາງ</string>
+    <string name="tr_dd2008a58449" formatted="false">ບໍ່ມີຜົນ</string>
+    <string name="tr_bd075cbe715a" formatted="false">ສຸ່ມ</string>
+    <string name="tr_f63d1e473899" formatted="false">ປິດ</string>
+    <string name="tr_dccadeaefc7f" formatted="false">ຄລິບບອດວ່າງ</string>
 </resources>

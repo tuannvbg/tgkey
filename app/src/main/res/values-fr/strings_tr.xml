@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Gardez la touche de ton tapée trop tôt et appliquez-la quand le mot est complet : truongf puis w donne trường.</string>
     <string name="tr_55c979d012de" formatted="false">Effacer la lettre entière</string>
     <string name="tr_aca2df50ecbf" formatted="false">Activé : tô → t. Désactivé : tô → to en saisie Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Basculer automatiquement entre anglais et vietnamien</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Passe automatiquement à l’anglais quand vous saisissez des mots anglais, et revient au vietnamien quand vous saisissez des mots vietnamiens. Désactivé : le clavier reste dans la langue choisie et ne change que lorsque vous appuyez sur VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Pause de 5 secondes</string>
+    <string name="tr_77d71648161f" formatted="false">Après un appui sur VI/EN, le basculement automatique est suspendu pendant 5 secondes.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Touche emoji à côté de la barre d’espace</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Désactivez pour élargir la barre d’espace. Vous pouvez toujours ouvrir les emoji depuis l’icône de la barre d’outils.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Animation du changement VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Effet du bouton VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Affiché lors d’un changement de langue, manuel ou automatique.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">champ de mot de passe</string>
+    <string name="tr_0ae46e3eccee" formatted="false">champ numérique ou téléphone</string>
+    <string name="tr_2485cbb46d14" formatted="false">champ de saisie brute (sans signes vietnamiens)</string>
+    <string name="tr_b875000ddb00" formatted="false">Pilule qui s’ouvre</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Texte qui glisse</string>
+    <string name="tr_465b827715ed" formatted="false">Retournement</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Fondu</string>
+    <string name="tr_dd2008a58449" formatted="false">Aucun effet</string>
+    <string name="tr_bd075cbe715a" formatted="false">Aléatoire</string>
+    <string name="tr_f63d1e473899" formatted="false">Fermer</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Le presse-papiers est vide</string>
 </resources>

@@ -29,16 +29,16 @@
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 - **🎆 Feiertage** — Effekte und Feuerwerk an Festtagen
 
-## 🆕 Was ist neu in 1.0.2
+## 🆕 Was ist neu in 1.0.4
 
-- Feiertage hinzugefügt: Schnee, Blütenblätter, Konfetti und Feuerwerk an 18 Festtagen (Sonnen- und Mondkalender) mit Grüßen in 22 Sprachen.
-- Feiertage im Tab Werkzeuge: Nach Feiertag, Aus oder einen eigenen Effekt wählen, den Feuerwerksstil festlegen und jeden Feiertag einzeln ein- oder ausschalten.
-- Alltagswünsche mit Emoji hinzugefügt: Sie erscheinen in zufälliger Reihenfolge, wenn Sie selbst einen Effekt wählen; die Emoji lassen sich abschalten.
-- Heute aus hinzugefügt: Den Festtagseffekt nur für einen Tag ausschalten.
-- Banner, Schnee und Wünsche der Feiertage passen sich jetzt dem Tastaturdesign an.
-- Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
-- Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
-- Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
+- Neu: Effekte für die VI/EN-Taste – 6 Stile zur Auswahl (auch zufällig oder aus), sichtbar beim Sprachwechsel und beim automatischen Wechsel.
+- Flache Einzelstrich-Symbole in der Werkzeugleiste, gleichmäßig verteilt, mit neuen Tasten für Emoji und Einfügen.
+- Neuer Schalter blendet die Emoji-Taste neben der Leertaste aus, damit die Leertaste breiter wird; Emojis öffnen sich weiter über die Werkzeugleiste.
+- Ausklappbare Werkzeugleiste mit Notizen, Design und Einstellungen.
+- Telex: Erneutes Drücken einer Zeichentaste zum Rückgängigmachen behält jetzt die getippten Buchstaben (aaa → aa, ddd → dd, keeep → keep).
+- Einstellungen und alle neuen Texte gibt es jetzt in 22 Sprachen.
+- Automatischer Wechsel Englisch/Vietnamesisch hinzugefügt (standardmäßig aus): Im vietnamesischen Modus schaltet ein englisches Wort die Tastatur auf Englisch. Ist er aus, wechselt die Tastatur nie von selbst.
+- Der automatische Wechsel nutzt eine englische Wortliste von TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); ein Wort, das sich als vietnamesische Silbe lesen lässt, bleibt vietnamesisch.
 
 ## 📸 Screenshots
 

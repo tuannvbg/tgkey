@@ -56,7 +56,7 @@ class SettingsActivity : Activity() {
         settings = KeyboardSettings(this)
         title = getString(R.string.settings_title)
         actionBar?.hide()
-        tab = savedInstanceState?.getInt("tab") ?: 0
+        tab = savedInstanceState?.getInt("tab") ?: intent.getIntExtra("tab", 0)
 
         val root = FrameLayout(this)
         root.setBackgroundColor(bg())
@@ -406,6 +406,9 @@ class SettingsActivity : Activity() {
             addView(EditText(this@SettingsActivity).apply {
                 hint = tr("Chạm vào đây, chọn TGKey bằng nút đổi bàn phím rồi gõ")
                 textSize = 17f
+                inputType = android.text.InputType.TYPE_CLASS_TEXT or
+                    android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES or
+                    android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE
                 minLines = 2
                 gravity = Gravity.TOP
                 setTextColor(ink())
@@ -553,6 +556,9 @@ class SettingsActivity : Activity() {
                 settings.autoMarks = it
             },
             smartMarksNote(),
+            toggleRow(tr("Phím emoji cạnh phím cách"), tr("Tắt để phím cách rộng hơn. Vẫn mở emoji bằng icon trên thanh công cụ"), settings.bottomEmoji) {
+                settings.bottomEmoji = it
+            },
             toggleRow(tr("Gợi ý emoji"), tr("Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn"), settings.emojiHints) {
                 settings.emojiHints = it
             },
@@ -690,7 +696,22 @@ class SettingsActivity : Activity() {
         addCard(sizeBox, handBox)
         content.addView(footnote(tr("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây.")))
 
-        content.addView(footnote(getString(R.string.settings_note)))
+                content.addView(caption(tr("Hiệu ứng chuyển Anh/Việt")))
+        val langAnimNames = arrayOf(tr("Viên thuốc bung"), tr("Trượt chữ"), tr("Lật"), tr("Mờ dần"), tr("Tắt hiệu ứng"), tr("Ngẫu nhiên"))
+        addCard(
+            row(tr("Hiệu ứng nút VI/EN"), tr("Hiện khi đổi ngôn ngữ hoặc khi tự chuyển."),
+                linkText(langAnimNames[settings.langAnim])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Hiệu ứng chuyển Anh/Việt"))
+                    .setSingleChoiceItems(langAnimNames, settings.langAnim) { dlg, which ->
+                        settings.langAnim = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+content.addView(footnote(getString(R.string.settings_note)))
     }
 
     // ---------------------------------------------------------------- tab 2: giao dien

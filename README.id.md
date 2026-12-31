@@ -29,16 +29,16 @@
 - **🌐 22 bahasa antarmuka** — Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey.
 - **🎆 Hari raya** — Efek dan kembang api pada hari raya
 
-## 🆕 Yang baru di 1.0.2
+## 🆕 Yang baru di 1.0.4
 
-- Ditambahkan Perayaan: salju, kelopak, konfeti, dan kembang api pada 18 hari raya (kalender matahari dan bulan), dengan ucapan dalam 22 bahasa.
-- Perayaan ada di tab Alat: pilih Sesuai hari raya, Mati, atau efek pilihan sendiri, pilih gaya kembang api, dan nyalakan tiap perayaan secara terpisah.
-- Ditambahkan ucapan harian dengan emoji: tampil acak saat Anda memilih efek sendiri; emoji bisa dimatikan.
-- Ditambahkan Matikan hari ini: mematikan efek perayaan hanya untuk satu hari.
-- Spanduk Perayaan, salju, dan ucapan kini serasi dengan tema keyboard.
-- Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).
-- Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).
-- Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.
+- Baru: efek tombol VI/EN, pilih dari 6 gaya (termasuk acak atau mati), tampil saat bahasa berganti, manual maupun otomatis.
+- Ikon bilah alat datar satu garis dengan jarak merata, plus tombol Emoji dan Tempel baru.
+- Sakelar baru untuk menyembunyikan tombol emoji di samping spasi agar spasi lebih lebar; emoji tetap bisa dibuka dari bilah alat.
+- Baris bilah alat yang bisa diperluas berisi Catatan, Tema, dan Pengaturan.
+- Telex: menekan lagi tombol tanda untuk membatalkannya kini mempertahankan huruf yang diketik (aaa → aa, ddd → dd, keeep → keep).
+- Pengaturan dan semua teks baru kini tersedia dalam 22 bahasa.
+- Ditambahkan alih otomatis Inggris/Vietnam (nonaktif secara bawaan): dalam mode Vietnam, kata Inggris mengalihkan keyboard ke bahasa Inggris. Saat nonaktif, keyboard tidak pernah beralih sendiri.
+- Alih otomatis memakai daftar kata Inggris dari TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); kata yang terbaca sebagai suku kata Vietnam tetap dalam bahasa Vietnam.
 
 ## 📸 Tangkapan layar
 

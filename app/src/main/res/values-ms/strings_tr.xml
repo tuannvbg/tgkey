@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Kekunci nada yang ditekan terlalu awal disimpan dan dikenakan apabila perkataan lengkap: truongf kemudian w menjadi trường.</string>
     <string name="tr_55c979d012de" formatted="false">Padam seluruh huruf</string>
     <string name="tr_aca2df50ecbf" formatted="false">Hidup: tô → t. Mati: tô → to semasa menaip Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Tukar automatik antara Inggeris dan Vietnam</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Bertukar secara automatik kepada bahasa Inggeris apabila anda menaip perkataan Inggeris, dan kembali kepada bahasa Vietnam apabila anda menaip perkataan Vietnam. Mati: papan kekunci kekal dalam bahasa yang dipilih dan hanya bertukar apabila anda menyentuh VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Jeda 5 saat</string>
+    <string name="tr_77d71648161f" formatted="false">Selepas anda menyentuh VI/EN, penukaran automatik dijeda selama 5 saat.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Kekunci emoji di sebelah bar ruang</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Matikan untuk melebarkan bar ruang. Emoji masih boleh dibuka melalui ikon pada bar alat.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Animasi penukaran VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Kesan butang VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Dipaparkan apabila bahasa bertukar, secara manual atau automatik.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">medan kata laluan</string>
+    <string name="tr_0ae46e3eccee" formatted="false">medan nombor atau telefon</string>
+    <string name="tr_2485cbb46d14" formatted="false">medan input mentah (tanpa tanda Vietnam)</string>
+    <string name="tr_b875000ddb00" formatted="false">Pil mengembang</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Teks menggelongsor</string>
+    <string name="tr_465b827715ed" formatted="false">Terbalik</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Pudar</string>
+    <string name="tr_dd2008a58449" formatted="false">Tiada kesan</string>
+    <string name="tr_bd075cbe715a" formatted="false">Rawak</string>
+    <string name="tr_f63d1e473899" formatted="false">Tutup</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Papan keratan kosong</string>
 </resources>

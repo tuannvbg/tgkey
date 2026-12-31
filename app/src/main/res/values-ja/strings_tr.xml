@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">早く押しすぎた声調キーを覚えておき、語が完成したときに付けます: truongf のあと w で trường。</string>
     <string name="tr_55c979d012de" formatted="false">文字ごと削除</string>
     <string name="tr_aca2df50ecbf" formatted="false">オン: tô → t。オフ: Telex 入力中は tô → to。</string>
+    <string name="tr_fee6aca5de59" formatted="false">英語／ベトナム語の自動切り替え</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">英単語を入力すると自動で英語に、ベトナム語の単語を入力するとベトナム語に切り替わります。オフ：キーボードは選択中の言語のままで、VI/EN をタップしたときだけ切り替わります。</string>
+    <string name="tr_1a1003bdaac9" formatted="false">5 秒間一時停止</string>
+    <string name="tr_77d71648161f" formatted="false">VI/EN をタップした後、5 秒間は自動で切り替わりません。</string>
+    <string name="tr_ca5d9e424404" formatted="false">スペースキー横の絵文字キー</string>
+    <string name="tr_9bf35db3afeb" formatted="false">オフにするとスペースキーが広くなります。絵文字はツールバーのアイコンから開けます。</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">VI/EN 切り替えアニメーション</string>
+    <string name="tr_2aa13cc1e655" formatted="false">VI/EN ボタンの効果</string>
+    <string name="tr_5b277cb56580" formatted="false">言語が切り替わったとき、または自動で切り替わったときに表示されます。</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">パスワード欄</string>
+    <string name="tr_0ae46e3eccee" formatted="false">数字または電話番号の欄</string>
+    <string name="tr_2485cbb46d14" formatted="false">生入力欄（ベトナム語の声調記号なし）</string>
+    <string name="tr_b875000ddb00" formatted="false">ピルが広がる</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">文字スライド</string>
+    <string name="tr_465b827715ed" formatted="false">フリップ</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">フェード</string>
+    <string name="tr_dd2008a58449" formatted="false">効果なし</string>
+    <string name="tr_bd075cbe715a" formatted="false">ランダム</string>
+    <string name="tr_f63d1e473899" formatted="false">閉じる</string>
+    <string name="tr_dccadeaefc7f" formatted="false">クリップボードは空です</string>
 </resources>

@@ -29,16 +29,16 @@
 - **🌐 22 języki interfejsu** — Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey.
 - **🎆 Święta** — Efekty i fajerwerki w dni świąteczne
 
-## 🆕 Nowości w 1.0.2
+## 🆕 Nowości w 1.0.4
 
-- Dodano święta: śnieg, płatki, konfetti i fajerwerki w 18 dniach świątecznych (kalendarz słoneczny i księżycowy) z życzeniami w 22 językach.
-- Święta są na karcie Narzędzia: wybierz Według świąt, Wyłączone lub własny efekt, styl fajerwerków i włączaj każde święto osobno.
-- Dodano codzienne życzenia z emoji: pojawiają się w losowej kolejności, gdy sam wybierzesz efekt; emoji można wyłączyć.
-- Dodano Wyłącz na dziś: wyłącza efekt świąteczny tylko na jeden dzień.
-- Baner Święta, śnieg i życzenia pasują teraz do motywu klawiatury.
-- Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
-- Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
-- Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.
+- Nowość: efekty przycisku VI/EN, do wyboru 6 stylów (w tym losowy i wyłączony), pokazywane przy zmianie języka i przy automatycznym przełączaniu.
+- Płaskie, jednokreskowe ikony paska narzędzi, rozmieszczone równomiernie, z nowymi przyciskami emoji i wklejania.
+- Nowy przełącznik ukrywa klawisz emoji obok spacji, aby spacja była szersza; emoji nadal otworzysz z paska narzędzi.
+- Rozwijany wiersz paska narzędzi z notatkami, motywem i ustawieniami.
+- Telex: ponowne naciśnięcie klawisza znaku, aby go cofnąć, teraz zachowuje wpisane litery (aaa → aa, ddd → dd, keeep → keep).
+- Ustawienia i wszystkie nowe teksty są teraz dostępne w 22 językach.
+- Dodano automatyczne przełączanie angielski/wietnamski (domyślnie wyłączone): w trybie wietnamskim angielskie słowo przełącza klawiaturę na angielski. Gdy jest wyłączone, klawiatura nigdy nie przełącza się sama.
+- Automatyczne przełączanie korzysta z listy angielskich słów z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); słowo czytane jako sylaba wietnamska pozostaje wietnamskie.
 
 ## 📸 Zrzuty ekranu
 

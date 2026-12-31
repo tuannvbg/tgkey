@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Tombol nada yang ditekan terlalu cepat disimpan dan dipasang saat kata sudah lengkap: truongf lalu w menjadi trường.</string>
     <string name="tr_55c979d012de" formatted="false">Hapus seluruh huruf</string>
     <string name="tr_aca2df50ecbf" formatted="false">Aktif: tô → t. Nonaktif: tô → to saat mengetik Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Beralih otomatis antara Inggris dan Vietnam</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Beralih otomatis ke bahasa Inggris saat Anda mengetik kata bahasa Inggris, dan kembali ke bahasa Vietnam saat Anda mengetik kata bahasa Vietnam. Mati: keyboard tetap pada bahasa yang dipilih dan hanya berganti saat Anda mengetuk VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Jeda 5 detik</string>
+    <string name="tr_77d71648161f" formatted="false">Setelah Anda mengetuk VI/EN, peralihan otomatis dijeda selama 5 detik.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Tombol emoji di samping spasi</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Matikan agar tombol spasi lebih lebar. Emoji tetap bisa dibuka lewat ikon di bilah alat.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Animasi peralihan VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Efek tombol VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Ditampilkan saat bahasa berganti, baik manual maupun otomatis.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">kolom kata sandi</string>
+    <string name="tr_0ae46e3eccee" formatted="false">kolom angka atau telepon</string>
+    <string name="tr_2485cbb46d14" formatted="false">kolom input mentah (tanpa tanda Vietnam)</string>
+    <string name="tr_b875000ddb00" formatted="false">Pil membuka</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Teks bergeser</string>
+    <string name="tr_465b827715ed" formatted="false">Balik</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Pudar</string>
+    <string name="tr_dd2008a58449" formatted="false">Tanpa efek</string>
+    <string name="tr_bd075cbe715a" formatted="false">Acak</string>
+    <string name="tr_f63d1e473899" formatted="false">Tutup</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Papan klip kosong</string>
 </resources>

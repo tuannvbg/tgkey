@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">बहुत जल्दी दबाई गई स्वर-चिह्न कुंजी याद रखी जाती है और शब्द पूरा होने पर लगती है: truongf फिर w से trường।</string>
     <string name="tr_55c979d012de" formatted="false">पूरा अक्षर हटाएँ</string>
     <string name="tr_aca2df50ecbf" formatted="false">चालू: tô → t। बंद: Telex टाइप करते समय tô → to।</string>
+    <string name="tr_fee6aca5de59" formatted="false">अंग्रेज़ी/वियतनामी स्वतः बदलें</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">अंग्रेज़ी शब्द टाइप करने पर अपने आप अंग्रेज़ी पर और वियतनामी शब्द टाइप करने पर वापस वियतनामी पर बदल जाता है। बंद होने पर: कीबोर्ड चुनी हुई भाषा में ही रहता है और केवल VI/EN को टैप करने पर बदलता है।</string>
+    <string name="tr_1a1003bdaac9" formatted="false">5 सेकंड रोकें</string>
+    <string name="tr_77d71648161f" formatted="false">VI/EN टैप करने के बाद 5 सेकंड तक स्वतः बदलाव रुका रहता है।</string>
+    <string name="tr_ca5d9e424404" formatted="false">स्पेस बार के पास इमोजी कुंजी</string>
+    <string name="tr_9bf35db3afeb" formatted="false">स्पेस बार को चौड़ा करने के लिए बंद करें। इमोजी अब भी टूलबार के आइकन से खुल सकते हैं।</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">VI/EN बदलाव का एनिमेशन</string>
+    <string name="tr_2aa13cc1e655" formatted="false">VI/EN बटन का प्रभाव</string>
+    <string name="tr_5b277cb56580" formatted="false">भाषा बदलने पर दिखता है, चाहे हाथ से बदली जाए या अपने आप।</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">पासवर्ड फ़ील्ड</string>
+    <string name="tr_0ae46e3eccee" formatted="false">संख्या या फ़ोन फ़ील्ड</string>
+    <string name="tr_2485cbb46d14" formatted="false">कच्चा इनपुट फ़ील्ड (वियतनामी चिह्नों के बिना)</string>
+    <string name="tr_b875000ddb00" formatted="false">कैप्सूल का फैलना</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">फिसलता टेक्स्ट</string>
+    <string name="tr_465b827715ed" formatted="false">पलटना</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">धीरे-धीरे गायब</string>
+    <string name="tr_dd2008a58449" formatted="false">कोई प्रभाव नहीं</string>
+    <string name="tr_bd075cbe715a" formatted="false">यादृच्छिक</string>
+    <string name="tr_f63d1e473899" formatted="false">बंद करें</string>
+    <string name="tr_dccadeaefc7f" formatted="false">क्लिपबोर्ड खाली है</string>
 </resources>

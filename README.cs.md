@@ -29,16 +29,16 @@
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 - **🎆 Svátky** — Efekty a ohňostroj ve svátečních dnech
 
-## 🆕 Co je nového v 1.0.2
+## 🆕 Co je nového v 1.0.4
 
-- Přidány svátky: sníh, okvětní lístky, konfety a ohňostroje v 18 svátečních dnech (podle slunečního i lunárního kalendáře) s přáními v 22 jazycích.
-- Svátky na kartě Nástroje: vyberte Podle svátků, Vypnuto nebo vlastní efekt, zvolte styl ohňostroje a zapínejte svátky jednotlivě.
-- Přidána každodenní přání s emoji: zobrazují se v náhodném pořadí, když si efekt vyberete sami; emoji lze vypnout.
-- Přidáno Dnes vypnout: sváteční efekt vypnete jen na jeden den.
-- Banner Svátky, sníh i přání nyní ladí s motivem klávesnice.
-- Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).
-- Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).
-- Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.
+- Nově: efekty tlačítka VI/EN, na výběr 6 stylů (včetně náhodného a vypnutého), zobrazují se při změně jazyka i při automatickém přepnutí.
+- Ploché jednočárové ikony na panelu nástrojů, rovnoměrně rozmístěné, s novými tlačítky Emoji a Vložit.
+- Nový přepínač skryje klávesu emoji vedle mezerníku, aby byl mezerník širší; emoji lze dál otevřít z panelu nástrojů.
+- Rozbalovací řádek panelu nástrojů s poznámkami, motivem a nastavením.
+- Telex: opětovné stisknutí klávesy znaménka pro zrušení nyní zachová napsaná písmena (aaa → aa, ddd → dd, keeep → keep).
+- Nastavení a všechny nové texty jsou nyní k dispozici ve 22 jazycích.
+- Přidáno automatické přepínání angličtina/vietnamština (ve výchozím stavu vypnuto): ve vietnamském režimu anglické slovo přepne klávesnici do angličtiny. Když je vypnuto, klávesnice se nikdy nepřepne sama.
+- Automatické přepínání používá seznam anglických slov z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); slovo, které lze číst jako vietnamskou slabiku, zůstane vietnamské.
 
 ## 📸 Snímky obrazovky
 
