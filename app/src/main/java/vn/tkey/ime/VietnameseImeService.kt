@@ -1331,18 +1331,19 @@ class VietnameseImeService : InputMethodService() {
 
     private fun buildToolRow(strip: LinearLayout) {
         fun item(glyph: String, desc: String, onTap: () -> Unit) {
-            val key = makeKey(glyph, special = true, size = 20f) {
+            val key = makeKey(glyph, special = true, size = 22f) {
                 toggleBar(false)
                 onTap()
             }
             key.contentDescription = desc
+            key.background = null
             val lp = LinearLayout.LayoutParams(0, dp(44), 1f)
-            lp.setMargins(dp(3), 0, dp(3), 0)
             strip.addView(key, lp)
         }
-        item("\uD83D\uDCDD", localized(R.string.tools_notes)) { openToolsPanel() }
-        item("\uD83C\uDFA8", "Giao di\u1EC7n") { openSettingsTab(1) }
-        item("\u2699", localized(R.string.settings_title)) { openSettingsTab(0) }
+        strip.minimumHeight = dp(44)
+        item("\u270E", localized(R.string.tools_notes)) { openToolsPanel() }
+        item("\u25D0", "Giao di\u1EC7n") { openSettingsTab(1) }
+        item("\u2699\uFE0E", localized(R.string.settings_title)) { openSettingsTab(0) }
         item("\u2715", "\u0110\u00F3ng") { }
     }
 
