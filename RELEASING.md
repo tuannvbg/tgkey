@@ -21,11 +21,9 @@ Mỗi bản phát hành cần:
 
 Cả ba phải sạch:
 
-```sh
-python3 tools/check_strings.py
-python3 tools/check_scripts.py
-git diff --check
-```
+    python3 tools/check_strings.py
+    python3 tools/check_scripts.py
+    git diff --check
 
 `check_strings.py` báo số chuỗi chưa dịch; con số này là thông tin, không phải lỗi chặn.
 `check_scripts.py` là heuristic, có thể báo nhầm ký tự hợp lệ — xem từng trường hợp, đừng sửa mù.
@@ -34,9 +32,7 @@ git diff --check
 
 Đẩy `dev` lên là workflow tự build:
 
-```sh
-git push origin dev
-```
+    git push origin dev
 
 Mở tab Actions, đợi job `build-apk` xanh, tải artifact `TGKey-v<version>`, cài lên máy thật và thử các điểm vừa sửa. Đây là bản ký thật, không phải debug.
 
@@ -46,15 +42,13 @@ Workflow chỉ chạy khi push lên `main`/`dev` hoặc bấm tay. Nó không ch
 
 Chỉ làm sau khi bản build thử chạy đúng:
 
-```sh
-git checkout main
-git pull --ff-only
-git merge --no-ff dev -m "release: TGKey <version>"
-git push origin main
-git tag -a v<version> -m "TGKey <version>"
-git push origin v<version>
-git checkout dev
-```
+    git checkout main
+    git pull --ff-only
+    git merge --no-ff dev -m "release: TGKey <version>"
+    git push origin main
+    git tag -a v<version> -m "TGKey <version>"
+    git push origin v<version>
+    git checkout dev
 
 ## 6. Tạo Release thủ công
 
