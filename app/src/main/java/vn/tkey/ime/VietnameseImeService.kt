@@ -1484,7 +1484,11 @@ class VietnameseImeService : InputMethodService() {
         m.add(0, 42, 1, "✂  " + getString(android.R.string.cut))
         m.add(0, 43, 2, "▣  " + getString(android.R.string.copy))
         m.add(0, 5, 3, "📋  " + tr("Dán"))
-        m.add(0, 3, 6, "🌐  " + tr("Ngôn ngữ"))
+        val langMenu = m.addSubMenu(0, 3, 6, "🌐  " + tr("Ngôn ngữ"))
+        langMenu.add(0, 100, 0, (if (settings.uiLanguage == UiLanguage.SYSTEM) "✓  " else "") + tr("System / Theo m\u00E1y"))
+        UiLanguage.ALL.forEachIndexed { idx, lang ->
+            langMenu.add(0, 101 + idx, idx + 1, (if (settings.uiLanguage == lang.first) "✓  " else "") + lang.second)
+        }
         m.add(0, 4, 7, "📝  " + localized(R.string.tools_notes))
         m.add(0, 6, 9, "😊  Emoji")
         m.add(0, 7, 10, "🎨  " + tr("Giao diện"))
@@ -1499,11 +1503,9 @@ class VietnameseImeService : InputMethodService() {
         m.add(0, 8, 13, "⚙️  " + localized(R.string.settings_title))
         popup.setOnMenuItemClickListener { item ->
             when (item.itemId) {
-                3 -> {
-                    val next = !effectiveEnglish
-                    effectiveEnglish = next
-                    playLangAnim(next)
-                    updateSuggestions()
+                in 100..199 -> {
+                    settings.uiLanguage = if (item.itemId == 100) UiLanguage.SYSTEM else UiLanguage.ALL[item.itemId - 101].first
+                    setInputView(onCreateInputView())
                 }
                 4 -> openToolsPanel()
                 5 -> pasteClip()
