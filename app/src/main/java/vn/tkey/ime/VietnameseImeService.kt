@@ -75,6 +75,13 @@ private enum class ToolsInput { NOTE, SHORTCUT_ABBR, SHORTCUT_VALUE, SEARCH }
 class VietnameseImeService : InputMethodService() {
 
     private val settings by lazy { KeyboardSettings(this) }
+
+    private var spaceLabelWatched = false
+    private val spaceLabelWatcher =
+        android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+            if (key == "space_label") setInputView(onCreateInputView())
+        }
+
     private val provider by lazy { VietnameseSuggestionProvider(this) }
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
@@ -1491,6 +1498,12 @@ class VietnameseImeService : InputMethodService() {
     }
 
     override fun onCreateInputView(): View {
+        if (!spaceLabelWatched) {
+            getSharedPreferences(KeyboardSettings.FILE, MODE_PRIVATE)
+                .registerOnSharedPreferenceChangeListener(spaceLabelWatcher)
+            spaceLabelWatched = true
+        }
+
         renderedTheme = settings.themeId
         renderedNight = systemNight()
         renderedRows = rowsKey()
