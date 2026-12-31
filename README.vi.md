@@ -30,15 +30,81 @@
 - **🎆 Lễ hội** — Hiệu ứng và pháo hoa vào ngày lễ
 
 ## 🆕 Có gì mới ở 1.0.4
-
 - Thêm hiệu ứng cho nút VI/EN: chọn 6 kiểu (kể cả ngẫu nhiên hoặc tắt), hiện khi đổi ngôn ngữ hoặc khi tự chuyển.
 - Hàng công cụ dùng icon phẳng một nét, dàn đều, thêm nút Emoji và nút Dán.
 - Thêm công tắc ẩn phím Emoji cạnh phím cách để phím cách rộng hơn; emoji vẫn mở được từ hàng công cụ.
 - Hàng công cụ mở rộng được, gồm Ghi chú, Giao diện và Cài đặt.
 - Telex: bấm lại phím dấu để bỏ dấu giờ giữ lại chữ đã gõ (aaa → aa, ddd → dd, keeep → keep).
 - Cài đặt và các chuỗi mới đã có đủ 22 ngôn ngữ.
+
+## 🆕 Có gì mới ở 1.0.3
 - Thêm Tự chuyển Anh/Việt (mặc định tắt): ở chế độ Việt, gặp từ tiếng Anh bàn phím tự chuyển sang tiếng Anh. Khi tắt, bàn phím tuyệt đối không tự chuyển.
 - Tự chuyển dùng danh sách từ tiếng Anh của TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); từ đọc ra được một âm tiết tiếng Việt vẫn giữ tiếng Việt.
+
+## 🆕 Có gì mới ở 1.0.2
+- Thêm Lễ hội: tuyết, hoa rơi, pháo giấy và pháo hoa vào 18 ngày lễ (dương lịch và âm lịch), kèm lời chúc bằng 22 ngôn ngữ.
+- Lễ hội nằm ở tab Tiện ích: chọn Theo ngày lễ, Tắt hoặc một hiệu ứng riêng, chọn kiểu pháo hoa và bật tắt từng ngày lễ.
+- Thêm câu chúc thường ngày kèm emoji, hiện ngẫu nhiên khi bạn tự chọn hiệu ứng; có công tắc tắt emoji.
+- Thêm Tắt hôm nay: tắt hiệu ứng lễ hội chỉ trong một ngày.
+- Biểu ngữ Lễ hội, tuyết và câu chúc giờ hợp màu theme bàn phím.
+
+## 🆕 Có gì mới ở 1.0.1
+- Thêm 3 tùy chọn trong cài đặt: Telex cải tiến (cc = ch, nn = ng, uu = ươ …), gõ nhanh phụ âm đầu (f = ph, j = gi, w = qu) và gõ nhanh phụ âm cuối (h = nh, k = ch, g = ng).
+- Sửa: gạch của d được nhận ngay từ đầu từ, nên duoc rồi d, w, j ra được.
+- Sửa: dấu thanh đặt đúng trên ư do phím w đứng một mình tạo ra (twj → tự).
+- Thêm 7 ngôn ngữ giao diện (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): tổng cộng 22 ngôn ngữ.
+- Bối cảnh gợi ý giờ mặc định là Nâng cao: gợi ý từ tiếp theo sau khi gõ dấu cách.
+- Bài học gõ không còn tự viết hoa chữ đầu trong ô luyện tập.
+- Gợi ý cụm từ nhận cả hai kiểu dấu (khoẻ và khỏe là cùng một từ).
+- Thêm vạch ngăn và khoảng đệm hai bên giữa các ô gợi ý ở mọi giao diện.
+- Thêm Bối cảnh gợi ý: Tiêu chuẩn giữ các từ đã gõ trong ô trò chuyện. Nâng cao thêm gợi ý từ tiếp theo.
+- Hộp thoại Ghi chú và Phím tắt giờ theo phong cách TKey.
+- Phím tắt plxt giờ thay từ bằng Perplexity thay vì nối thêm vào sau.
+- Thêm 180 cụm từ du lịch, khách sạn và ăn uống để gợi ý.
+- Thêm 97 cụm từ y tế, nhà thuốc và dịch vụ sức khỏe để gợi ý.
+- Thêm 87 cụm từ năng lượng, môi trường và biến đổi khí hậu để gợi ý.
+- Thêm 187 cụm từ công nghệ thông tin, viễn thông và chuyển đổi số để gợi ý.
+- Thêm 158 cụm từ tài chính, ngân hàng và đầu tư để gợi ý.
+- Thêm 143 cụm từ giáo dục, đào tạo và việc làm để gợi ý.
+- Thêm 159 cụm từ nông nghiệp, nông thôn và thủy sản để gợi ý.
+- Thêm 269 cụm từ y khoa, chăm sóc sức khỏe và sức khỏe để gợi ý.
+- Thêm 149 cụm từ giao thông, vận tải và logistics để gợi ý.
+- Thêm 156 cụm từ năng lượng, điện và nhiên liệu để gợi ý.
+- Thêm 196 cụm từ môi trường, khí hậu và sinh thái để gợi ý.
+- Thêm 211 cụm từ khoa học, công nghệ và kỹ thuật để gợi ý.
+- Thêm 158 cụm từ pháp luật, hành chính và thủ tục để gợi ý.
+- Thêm 211 cụm từ kinh tế, tài chính và chứng khoán để gợi ý.
+- Thêm 324 cụm từ giáo dục, trường học và học tập để gợi ý.
+- Thêm 351 cụm từ sức khỏe, y tế và bệnh tật để gợi ý.
+- Thêm 448 cụm từ ẩm thực, du lịch và mua sắm để gợi ý.
+- Thêm 395 cụm từ thể thao, giải trí và trò chơi để gợi ý.
+- Thêm 318 cụm từ khoa học, công nghệ và AI để gợi ý.
+- Thêm 1.146 cụm từ Việt-Anh xen kẽ để gợi ý.
+- Thêm 472 cụm từ gia đình, nuôi dạy con và làm đẹp để gợi ý.
+- Thêm 336 cụm từ văn hóa, lịch sử, tôn giáo, kinh tế và xã hội để gợi ý.
+- Thêm 413 cụm từ hành chính, chính trị, ngoại giao và quân sự để gợi ý.
+- Thêm 383 cụm từ khoa học tự nhiên để gợi ý.
+- Thêm 827 cụm từ nông nghiệp, thủy sản, môi trường và năng lượng để gợi ý.
+- Thêm 589 cụm từ thể thao để gợi ý.
+- Thêm 739 cụm từ xây dựng, kiến trúc và nội thất để gợi ý.
+- Thêm 832 cụm từ du lịch, khách sạn, nhà hàng và ẩm thực để gợi ý.
+- Thêm 794 cụm từ giáo dục và đào tạo để gợi ý.
+- Thêm 876 cụm từ hành chính và dịch vụ công để gợi ý.
+- Thêm 1.036 cụm từ văn phòng và nhân sự để gợi ý.
+- Thêm 1.300 cụm từ đời sống hằng ngày và nhắn tin để gợi ý.
+- Thêm 916 cụm từ tiếp thị và truyền thông để gợi ý.
+- Thêm 1.106 cụm từ công nghệ thông tin để gợi ý.
+- Thêm 1.904 cụm từ pháp luật và pháp lý để gợi ý.
+- Gợi ý emoji giờ tìm đúng tên emoji (ví dụ "gấu"), cùng 1.708 cụm từ tài chính và kinh tế.
+- Thêm 1.502 cụm từ y tế và sức khỏe để gợi ý.
+- Thêm 2.028 cụm từ kỹ thuật công trình và công nghệ thông tin để gợi ý.
+- Thêm 2.296 cụm từ thông dụng có sẵn để gợi ý.
+- Gợi ý cụm từ giờ ưu tiên cụm từ của bạn, rồi đến thành ngữ có sẵn, rồi đến từ điển; gợi ý dài dùng ô emoji khi ô đó trống.
+- Ưu tiên gợi ý cụm từ đã chọn lọc, cho phép tiếng Việt trong ô địa chỉ web, và làm nổi phím đang nhấn.
+- Gợi ý tôn trọng dấu bạn gõ: "chân" không còn gợi ý "chăng".
+- Tự viết hoa, chấm khi cách hai lần, tiếng Anh cho ô web và email, âm thanh bấm phím.
+- Tùy chọn Kiểu đặt dấu mới: kiểu mới (hoà, thuý) hoặc kiểu cũ (hòa, thúy), như Vikey
+- Tùy chọn Khôi phục phím khi gõ sai; Kiểm tra chính tả được đổi tên
 
 ## 📸 Ảnh chụp màn hình
 

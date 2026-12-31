@@ -30,15 +30,81 @@
 - **🎆 Feiertage** — Effekte und Feuerwerk an Festtagen
 
 ## 🆕 Was ist neu in 1.0.4
-
 - Neu: Effekte für die VI/EN-Taste – 6 Stile zur Auswahl (auch zufällig oder aus), sichtbar beim Sprachwechsel und beim automatischen Wechsel.
 - Flache Einzelstrich-Symbole in der Werkzeugleiste, gleichmäßig verteilt, mit neuen Tasten für Emoji und Einfügen.
 - Neuer Schalter blendet die Emoji-Taste neben der Leertaste aus, damit die Leertaste breiter wird; Emojis öffnen sich weiter über die Werkzeugleiste.
 - Ausklappbare Werkzeugleiste mit Notizen, Design und Einstellungen.
 - Telex: Erneutes Drücken einer Zeichentaste zum Rückgängigmachen behält jetzt die getippten Buchstaben (aaa → aa, ddd → dd, keeep → keep).
 - Einstellungen und alle neuen Texte gibt es jetzt in 22 Sprachen.
+
+## 🆕 Was ist neu in 1.0.3
 - Automatischer Wechsel Englisch/Vietnamesisch hinzugefügt (standardmäßig aus): Im vietnamesischen Modus schaltet ein englisches Wort die Tastatur auf Englisch. Ist er aus, wechselt die Tastatur nie von selbst.
 - Der automatische Wechsel nutzt eine englische Wortliste von TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); ein Wort, das sich als vietnamesische Silbe lesen lässt, bleibt vietnamesisch.
+
+## 🆕 Was ist neu in 1.0.2
+- Feiertage hinzugefügt: Schnee, Blütenblätter, Konfetti und Feuerwerk an 18 Festtagen (Sonnen- und Mondkalender) mit Grüßen in 22 Sprachen.
+- Feiertage im Tab Werkzeuge: Nach Feiertag, Aus oder einen eigenen Effekt wählen, den Feuerwerksstil festlegen und jeden Feiertag einzeln ein- oder ausschalten.
+- Alltagswünsche mit Emoji hinzugefügt: Sie erscheinen in zufälliger Reihenfolge, wenn Sie selbst einen Effekt wählen; die Emoji lassen sich abschalten.
+- Heute aus hinzugefügt: Den Festtagseffekt nur für einen Tag ausschalten.
+- Banner, Schnee und Wünsche der Feiertage passen sich jetzt dem Tastaturdesign an.
+
+## 🆕 Was ist neu in 1.0.1
+- Neue optionale Schalter: verbessertes Telex (cc = ch, nn = ng, uu = ươ …), schnelle Anfangskonsonanten (f = ph, j = gi, w = qu) und schnelle Endkonsonanten (h = nh, k = ch, g = ng).
+- Behoben: Der Strich beim d wird am Wortanfang übernommen, duoc und dann d, w, j ergibt được.
+- Behoben: Tonzeichen werden jetzt auf das ư gesetzt, das ein einzelnes w erzeugt (twj → tự).
+- 7 Oberflächensprachen hinzugefügt (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): insgesamt 22.
+- Der Vorschlagskontext ist jetzt standardmäßig „Erweitert“: Nächste Wörter werden nach einem Leerzeichen vorgeschlagen.
+- Tippübungen schreiben den ersten Buchstaben im Übungsfeld nicht mehr groß.
+- Phrasenvorschläge erkennen beide Tonzeichen-Stile (khoẻ und khỏe sind dasselbe Wort).
+- Trennlinien und seitlicher Abstand zwischen den Vorschlagsfeldern in jedem Design hinzugefügt.
+- Vorschlagskontext hinzugefügt: „Standard“ behält die getippten Wörter in Chatfeldern. „Erweitert“ schlägt zusätzlich das nächste Wort vor.
+- Die Dialoge für Notizen und Kürzel folgen jetzt dem TKey-Stil.
+- Das Kürzel plxt ersetzt das Wort jetzt durch Perplexity, statt es anzuhängen.
+- 180 Phrasen zu Reisen, Hotel und Gastronomie für Vorschläge hinzugefügt.
+- 97 Phrasen zu Gesundheitswesen, Apotheke und Gesundheitsdienste für Vorschläge hinzugefügt.
+- 87 Phrasen zu Energie, Umwelt und Klimawandel für Vorschläge hinzugefügt.
+- 187 Phrasen zu IT, Telekommunikation und Digitalisierung für Vorschläge hinzugefügt.
+- 158 Phrasen zu Finanzen, Bankwesen und Geldanlage für Vorschläge hinzugefügt.
+- 143 Phrasen zu Bildung, Ausbildung und Beschäftigung für Vorschläge hinzugefügt.
+- 159 Phrasen zu Landwirtschaft, ländliche Entwicklung und Fischerei für Vorschläge hinzugefügt.
+- 269 Phrasen zu Medizin, Gesundheitsversorgung und Gesundheit für Vorschläge hinzugefügt.
+- 149 Phrasen zu Verkehr, Fracht und Logistik für Vorschläge hinzugefügt.
+- 156 Phrasen zu Energie, Strom und Kraftstoffe für Vorschläge hinzugefügt.
+- 196 Phrasen zu Umwelt, Klima und Ökologie für Vorschläge hinzugefügt.
+- 211 Phrasen zu Wissenschaft, Technik und Ingenieurwesen für Vorschläge hinzugefügt.
+- 158 Phrasen zu Recht, Verwaltung und Verfahren für Vorschläge hinzugefügt.
+- 211 Phrasen zu Wirtschaft, Finanzen und Börse für Vorschläge hinzugefügt.
+- 324 Phrasen zu Bildung, Schule und Studium für Vorschläge hinzugefügt.
+- 351 Phrasen zu Gesundheit, Medizin und Krankheiten für Vorschläge hinzugefügt.
+- 448 Phrasen zu Essen, Reisen und Einkaufen für Vorschläge hinzugefügt.
+- 395 Phrasen zu Sport, Unterhaltung und Spiele für Vorschläge hinzugefügt.
+- 318 Phrasen zu Wissenschaft, Technologie und KI für Vorschläge hinzugefügt.
+- 1.146 gemischte vietnamesisch-englische Phrasen für Vorschläge hinzugefügt.
+- 472 Phrasen zu Familie, Erziehung und Schönheit für Vorschläge hinzugefügt.
+- 336 Phrasen zu Kultur, Geschichte, Religion, Wirtschaft und Gesellschaft für Vorschläge hinzugefügt.
+- 413 Phrasen zu Verwaltung, Politik, Diplomatie und Militär für Vorschläge hinzugefügt.
+- 383 Phrasen zu Naturwissenschaften für Vorschläge hinzugefügt.
+- 827 Phrasen zu Landwirtschaft, Fischerei, Umwelt und Energie für Vorschläge hinzugefügt.
+- 589 Phrasen zu Sport für Vorschläge hinzugefügt.
+- 739 Phrasen zu Bau, Architektur und Innenausbau für Vorschläge hinzugefügt.
+- 832 Phrasen zu Reisen, Hotel, Restaurant und Küche für Vorschläge hinzugefügt.
+- 794 Phrasen zu Bildung und Ausbildung für Vorschläge hinzugefügt.
+- 876 Phrasen zu Verwaltung und öffentlichen Dienst für Vorschläge hinzugefügt.
+- 1.036 Phrasen zu Büro und Personalwesen für Vorschläge hinzugefügt.
+- 1.300 Phrasen zu Alltag und Nachrichten für Vorschläge hinzugefügt.
+- 916 Phrasen zu Marketing und Kommunikation für Vorschläge hinzugefügt.
+- 1.106 Phrasen zu Informationstechnik für Vorschläge hinzugefügt.
+- 1.904 Phrasen zu Recht und Rechtswesen für Vorschläge hinzugefügt.
+- Der Emoji-Hinweis findet jetzt exakte Emoji-Namen (zum Beispiel „gấu“), dazu 1.708 Phrasen zu Finanzen und Volkswirtschaft.
+- 1.502 Phrasen zu Medizin und Gesundheit für Vorschläge hinzugefügt.
+- 2.028 Phrasen zu Technik, Ingenieurwesen und IT für Vorschläge hinzugefügt.
+- 2.296 weitere gängige integrierte Phrasen für Vorschläge hinzugefügt.
+- Phrasenvorschläge bevorzugen jetzt Ihre eigenen Phrasen, dann integrierte Redewendungen, dann Wörterbuchwörter; lange Vorschläge nutzen das Emoji-Feld, wenn es leer ist.
+- Kuratierte Phrasenvorschläge haben Vorrang, Vietnamesisch ist in Webadressfeldern erlaubt, und gedrückte Tasten werden hervorgehoben.
+- Vorschläge respektieren die getippten Zeichen: „chân“ schlägt nicht mehr „chăng“ vor.
+- Automatische Großschreibung, Punkt per doppeltem Leerzeichen, Englisch für Web- und E-Mail-Felder, Tastenklick-Ton.
+- Neue Option „Position des Tonzeichens“: neuer Stil (hoà, thuý) oder alter Stil (hòa, thúy), wie in Vikey
+- Neue Option „Tasten zurücksetzen, wenn falsch“; „Rechtschreibprüfung“ umbenannt
 
 ## 📸 Screenshots
 

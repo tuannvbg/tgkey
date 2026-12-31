@@ -30,15 +30,81 @@
 - **🎆 Perayaan** — Kesan dan bunga api pada hari perayaan
 
 ## 🆕 Yang baharu dalam 1.0.4
-
 - Baharu: kesan butang VI/EN, pilih daripada 6 gaya (termasuk rawak atau mati), dipaparkan apabila bahasa bertukar, secara manual atau automatik.
 - Ikon bar alat rata satu garisan dengan jarak sekata, serta butang Emoji dan Tampal baharu.
 - Suis baharu untuk menyembunyikan kekunci emoji di sebelah bar ruang supaya bar ruang lebih lebar; emoji masih boleh dibuka dari bar alat.
 - Baris bar alat boleh kembang dengan Nota, Tema dan Tetapan.
 - Telex: menekan semula kekunci tanda untuk membatalkannya kini mengekalkan huruf yang ditaip (aaa → aa, ddd → dd, keeep → keep).
 - Tetapan dan semua teks baharu kini tersedia dalam 22 bahasa.
+
+## 🆕 Yang baharu dalam 1.0.3
 - Ditambah pertukaran automatik Inggeris/Vietnam (dimatikan secara lalai): dalam mod Vietnam, perkataan Inggeris menukar papan kekunci kepada bahasa Inggeris. Apabila dimatikan, papan kekunci tidak pernah bertukar sendiri.
 - Pertukaran automatik menggunakan senarai perkataan Inggeris daripada TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); perkataan yang dibaca sebagai suku kata Vietnam kekal dalam bahasa Vietnam.
+
+## 🆕 Yang baharu dalam 1.0.2
+- Ditambah Perayaan: salji, kelopak, konfeti dan bunga api pada 18 hari perayaan (kalendar suria dan lunar), dengan ucapan dalam 22 bahasa.
+- Perayaan berada di tab Alat: pilih Ikut hari perayaan, Mati atau kesan pilihan sendiri, pilih gaya bunga api dan hidupkan setiap perayaan secara berasingan.
+- Ditambah ucapan harian dengan emoji: dipaparkan secara rawak apabila anda memilih kesan sendiri; emoji boleh dimatikan.
+- Ditambah Matikan hari ini: mematikan kesan perayaan untuk sehari sahaja.
+- Sepanduk Perayaan, salji dan ucapan kini sepadan dengan tema papan kekunci.
+
+## 🆕 Yang baharu dalam 1.0.1
+- Pilihan baharu: Telex dipertingkat (cc = ch, nn = ng, uu = ươ …), konsonan awal pantas (f = ph, j = gi, w = qu) dan konsonan akhir pantas (h = nh, k = ch, g = ng).
+- Pembetulan: sengkang pada d diterima di awal perkataan, jadi duoc kemudian d, w, j menjadi được.
+- Pembetulan: tanda nada kini dikenakan pada ư yang dihasilkan oleh w tunggal (twj → tự).
+- Menambah 7 bahasa antara muka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): jumlah 22.
+- Konteks cadangan kini lalai kepada Lanjutan: perkataan seterusnya dicadangkan selepas ruang.
+- Pelajaran menaip tidak lagi menjadikan huruf pertama huruf besar dalam medan latihan.
+- Cadangan frasa sepadan dengan kedua-dua gaya tanda nada (khoẻ dan khỏe ialah perkataan yang sama).
+- Menambah pembahagi dan pelapik sisi antara sel cadangan dalam setiap tema.
+- Menambah Konteks cadangan: Standard mengekalkan perkataan yang ditaip dalam medan sembang. Lanjutan menambah cadangan perkataan seterusnya.
+- Dialog nota dan pintasan kini mengikut gaya TKey.
+- Pintasan plxt kini menggantikan perkataan dengan Perplexity dan bukannya menambahnya.
+- Menambah 180 frasa pelancongan, hotel dan makan untuk cadangan.
+- Menambah 97 frasa penjagaan kesihatan, farmasi dan perkhidmatan kesihatan untuk cadangan.
+- Menambah 87 frasa tenaga, alam sekitar dan perubahan iklim untuk cadangan.
+- Menambah 187 frasa IT, telekomunikasi dan pendigitalan untuk cadangan.
+- Menambah 158 frasa kewangan, perbankan dan pelaburan untuk cadangan.
+- Menambah 143 frasa pendidikan, latihan dan pekerjaan untuk cadangan.
+- Menambah 159 frasa pertanian, pembangunan luar bandar dan perikanan untuk cadangan.
+- Menambah 269 frasa perubatan, penjagaan kesihatan dan kesihatan untuk cadangan.
+- Menambah 149 frasa pengangkutan, kargo dan logistik untuk cadangan.
+- Menambah 156 frasa tenaga, elektrik dan bahan api untuk cadangan.
+- Menambah 196 frasa alam sekitar, iklim dan ekologi untuk cadangan.
+- Menambah 211 frasa sains, teknologi dan kejuruteraan untuk cadangan.
+- Menambah 158 frasa undang-undang, pentadbiran dan prosedur untuk cadangan.
+- Menambah 211 frasa ekonomi, kewangan dan pasaran saham untuk cadangan.
+- Menambah 324 frasa pendidikan, sekolah dan pengajian untuk cadangan.
+- Menambah 351 frasa kesihatan, perubatan dan penyakit untuk cadangan.
+- Menambah 448 frasa makanan, pelancongan dan membeli-belah untuk cadangan.
+- Menambah 395 frasa sukan, hiburan dan permainan untuk cadangan.
+- Menambah 318 frasa sains, teknologi dan AI untuk cadangan.
+- Menambah 1,146 frasa campuran Vietnam-Inggeris untuk cadangan.
+- Menambah 472 frasa keluarga, keibubapaan dan kecantikan untuk cadangan.
+- Menambah 336 frasa budaya, sejarah, agama, ekonomi dan masyarakat untuk cadangan.
+- Menambah 413 frasa pentadbiran, politik, diplomasi dan ketenteraan untuk cadangan.
+- Menambah 383 frasa sains tabii untuk cadangan.
+- Menambah 827 frasa pertanian, perikanan, alam sekitar dan tenaga untuk cadangan.
+- Menambah 589 frasa sukan untuk cadangan.
+- Menambah 739 frasa pembinaan, seni bina dan hiasan dalaman untuk cadangan.
+- Menambah 832 frasa pelancongan, hotel, restoran dan masakan untuk cadangan.
+- Menambah 794 frasa pendidikan dan latihan untuk cadangan.
+- Menambah 876 frasa pentadbiran dan perkhidmatan awam untuk cadangan.
+- Menambah 1,036 frasa pejabat dan sumber manusia untuk cadangan.
+- Menambah 1,300 frasa kehidupan harian dan pemesejan untuk cadangan.
+- Menambah 916 frasa pemasaran dan komunikasi untuk cadangan.
+- Menambah 1,106 frasa teknologi maklumat untuk cadangan.
+- Menambah 1,904 frasa undang-undang dan perundangan untuk cadangan.
+- Petunjuk emoji kini menemui nama emoji yang tepat (contohnya "gấu"), serta 1,708 frasa kewangan dan ekonomi.
+- Menambah 1,502 frasa perubatan dan kesihatan untuk cadangan.
+- Menambah 2,028 frasa kejuruteraan teknikal dan IT untuk cadangan.
+- Menambah 2,296 lagi frasa terbina dalam yang biasa untuk cadangan.
+- Cadangan frasa kini mengutamakan frasa anda sendiri, kemudian simpulan bahasa terbina dalam, kemudian perkataan kamus; cadangan panjang menggunakan slot emoji apabila kosong.
+- Mengutamakan cadangan frasa pilihan, membenarkan bahasa Vietnam dalam medan alamat web dan menyerlahkan kekunci yang ditekan.
+- Cadangan menghormati tanda yang anda taip: "chân" tidak lagi mencadangkan "chăng".
+- Huruf besar automatik, noktah dengan ruang berganda, bahasa Inggeris untuk medan web dan e-mel, bunyi klik kekunci.
+- Pilihan baharu Kedudukan nada: gaya baharu (hoà, thuý) atau gaya lama (hòa, thúy), seperti dalam Vikey
+- Pilihan baharu Pulihkan kekunci apabila salah; Semakan ejaan dinamakan semula
 
 ## 📸 Tangkapan skrin
 

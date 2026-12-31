@@ -30,15 +30,81 @@
 - **🎆 Festivals** — Effects and fireworks on festival days
 
 ## 🆕 What’s new in 1.0.4
-
 - Added VI/EN button effects: choose from 6 styles (including random or off), shown when the language changes or switches automatically.
 - Flat single-stroke toolbar icons, evenly spaced, with new Emoji and Paste buttons.
 - New switch to hide the Emoji key next to the space bar so the space bar is wider; emoji still open from the toolbar.
 - Expandable toolbar row with Notes, Theme and Settings.
 - Telex: pressing a mark key again to undo it now keeps the letters you typed (aaa → aa, ddd → dd, keeep → keep).
 - Settings and all new strings are now available in all 22 languages.
+
+## 🆕 What’s new in 1.0.3
 - Added Auto switch English/Vietnamese (off by default): in Vietnamese mode, an English word switches the keyboard to English. When it is off, the keyboard never switches by itself.
 - Auto switch uses an English word list from TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); a word that reads as a Vietnamese syllable stays Vietnamese.
+
+## 🆕 What’s new in 1.0.2
+- Added Festivals: snow, petals, confetti and fireworks on 18 festival days (solar and lunar), with greetings in 22 languages.
+- Festivals are in the Tools tab: choose By festival day, Off or an effect of your own, pick the fireworks style and switch each festival on or off.
+- Added everyday wishes with emoji, shown in random order when you pick an effect yourself; a switch turns the emoji off.
+- Added Off today: turn the festival effect off for one day only.
+- The Festivals banner, the snow and the wishes now follow the keyboard theme.
+
+## 🆕 What’s new in 1.0.1
+- New optional switches: improved Telex (cc = ch, nn = ng, uu = ươ …), quick initial consonants (f = ph, j = gi, w = qu) and quick final consonants (h = nh, k = ch, g = ng).
+- Fix: the stroke of d is taken at the start of a word, so duoc then d, w and j gives được.
+- Fix: a tone now lands on the ư made by a lone w (twj → tự).
+- Added 7 interface languages (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 in total.
+- Suggestion context now defaults to Advanced: next words are suggested after a space.
+- Typing lessons no longer capitalize the first letter in the practice field.
+- Phrase suggestions match both tone-mark styles (khoẻ and khỏe are the same word).
+- Added dividers and side padding between suggestion cells in every theme.
+- Added Suggestion context: Standard keeps the typed words in chat fields. Advanced adds next-word suggestions.
+- Notes and shortcut dialogs now follow the TKey style.
+- The plxt shortcut now replaces the word with Perplexity instead of appending it.
+- Added 180 travel, hotel and dining phrases for suggestions.
+- Added 97 healthcare, pharmacy and health service phrases for suggestions.
+- Added 87 energy, environment and climate change phrases for suggestions.
+- Added 187 IT, telecom and digitalization phrases for suggestions.
+- Added 158 finance, banking and investment phrases for suggestions.
+- Added 143 education, training and employment phrases for suggestions.
+- Added 159 agriculture, rural development and fisheries phrases for suggestions.
+- Added 269 medical, healthcare and health phrases for suggestions.
+- Added 149 transport, freight and logistics phrases for suggestions.
+- Added 156 energy, electricity and fuel phrases for suggestions.
+- Added 196 environment, climate and ecology phrases for suggestions.
+- Added 211 science, technology and engineering phrases for suggestions.
+- Added 158 law, administration and procedure phrases for suggestions.
+- Added 211 economy, finance and stock market phrases for suggestions.
+- Added 324 education, school and study phrases for suggestions.
+- Added 351 health, medical and disease phrases for suggestions.
+- Added 448 food, travel and shopping phrases for suggestions.
+- Added 395 sports, entertainment and games phrases for suggestions.
+- Added 318 science, technology and AI phrases for suggestions.
+- Added 1,146 Vietnamese-English mixed phrases for suggestions.
+- Added 472 family, parenting and beauty phrases for suggestions.
+- Added 336 culture, history, religion, economy and society phrases for suggestions.
+- Added 413 administration, politics, diplomacy and military phrases for suggestions.
+- Added 383 natural science phrases for suggestions.
+- Added 827 agriculture, fisheries, environment and energy phrases for suggestions.
+- Added 589 sports phrases for suggestions.
+- Added 739 construction, architecture and interior phrases for suggestions.
+- Added 832 travel, hotel, restaurant and cuisine phrases for suggestions.
+- Added 794 education and training phrases for suggestions.
+- Added 876 administration and public service phrases for suggestions.
+- Added 1,036 office and HR phrases for suggestions.
+- Added 1,300 everyday life and messaging phrases for suggestions.
+- Added 916 marketing and communications phrases for suggestions.
+- Added 1,106 information technology phrases for suggestions.
+- Added 1,904 law and legal phrases for suggestions.
+- Emoji hint now finds exact emoji names (for example "gấu"), plus 1,708 finance and economics phrases.
+- Added 1,502 medical and health phrases for suggestions.
+- Added 2,028 technical engineering and IT phrases for suggestions.
+- Added 2,296 more common built-in phrases for suggestions.
+- Phrase suggestions now prefer your own phrases, then built-in idioms, then dictionary words; long suggestions use the emoji slot when empty.
+- Prioritize curated phrase suggestions, allow Vietnamese in web address fields, and highlight pressed keys.
+- Suggestions respect the marks you typed: "chân" no longer suggests "chăng".
+- Auto-capitalization, double-space period, English for web and email fields, key click sound.
+- New Tone placement option: new style (hoà, thuý) or old style (hòa, thúy), as in Vikey
+- New Restore keys when wrong option; Spell check renamed
 
 ## 📸 Screenshots
 

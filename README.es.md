@@ -30,15 +30,81 @@
 - **🎆 Festividades** — Efectos y fuegos artificiales en días festivos
 
 ## 🆕 Novedades de la 1.0.4
-
 - Nuevo: efectos del botón VI/EN, 6 estilos a elegir (incluidos aleatorio y desactivado), que se muestran al cambiar de idioma o al cambiar automáticamente.
 - Iconos planos de un solo trazo en la barra de herramientas, repartidos de forma uniforme, con nuevos botones de emoji y pegar.
 - Nuevo interruptor para ocultar la tecla de emoji junto a la barra espaciadora y hacerla más ancha; los emoji se siguen abriendo desde la barra de herramientas.
 - Barra de herramientas desplegable con Notas, Tema y Ajustes.
 - Telex: al volver a pulsar una tecla de marca para deshacerla, ahora se conservan las letras escritas (aaa → aa, ddd → dd, keeep → keep).
 - Los ajustes y todos los textos nuevos ya están disponibles en 22 idiomas.
+
+## 🆕 Novedades de la 1.0.3
 - Añadido el cambio automático inglés/vietnamita (desactivado por defecto): en modo vietnamita, una palabra en inglés cambia el teclado a inglés. Si está desactivado, el teclado nunca cambia por sí solo.
 - El cambio automático usa una lista de palabras en inglés de TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); una palabra que se lee como sílaba vietnamita sigue en vietnamita.
+
+## 🆕 Novedades de la 1.0.2
+- Añadidas las fiestas: nieve, pétalos, confeti y fuegos artificiales en 18 días festivos (calendario solar y lunar), con saludos en 22 idiomas.
+- Las fiestas están en la pestaña Herramientas: elige Por día festivo, Desactivado o un efecto propio, el estilo de los fuegos artificiales y activa cada fiesta por separado.
+- Añadidos deseos diarios con emoji: aparecen en orden aleatorio cuando eliges un efecto tú mismo; el emoji se puede desactivar.
+- Añadido Desactivar hoy: apaga el efecto festivo solo por un día.
+- El banner de fiestas, la nieve y los deseos ahora combinan con el tema del teclado.
+
+## 🆕 Novedades de la 1.0.1
+- Nuevos interruptores opcionales: Telex mejorado (cc = ch, nn = ng, uu = ươ …), consonantes iniciales rápidas (f = ph, j = gi, w = qu) y finales rápidas (h = nh, k = ch, g = ng).
+- Corrección: la barra de la d se toma al inicio de la palabra, así duoc y luego d, w, j dan được.
+- Corrección: las tildes ya se aplican a la ư creada por una w sola (twj → tự).
+- Se añadieron 7 idiomas de interfaz (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): 22 en total.
+- El contexto de sugerencias ahora es Avanzado por defecto: las palabras siguientes se sugieren después de un espacio.
+- Las lecciones de escritura ya no ponen en mayúscula la primera letra en el campo de práctica.
+- Las sugerencias de frases reconocen ambos estilos de tono (khoẻ y khỏe son la misma palabra).
+- Se añadieron separadores y margen lateral entre las celdas de sugerencias en todos los temas.
+- Se añadió Contexto de sugerencias: Estándar conserva las palabras escritas en los campos de chat. Avanzado añade sugerencias de la palabra siguiente.
+- Los cuadros de diálogo de notas y atajos ahora siguen el estilo de TKey.
+- El atajo plxt ahora reemplaza la palabra por Perplexity en lugar de añadirla.
+- Se añadieron 180 frases de viajes, hoteles y restauración para las sugerencias.
+- Se añadieron 97 frases de sanidad, farmacia y servicios de salud para las sugerencias.
+- Se añadieron 87 frases de energía, medio ambiente y cambio climático para las sugerencias.
+- Se añadieron 187 frases de informática, telecomunicaciones y digitalización para las sugerencias.
+- Se añadieron 158 frases de finanzas, banca e inversión para las sugerencias.
+- Se añadieron 143 frases de educación, formación y empleo para las sugerencias.
+- Se añadieron 159 frases de agricultura, desarrollo rural y pesca para las sugerencias.
+- Se añadieron 269 frases de medicina, atención sanitaria y salud para las sugerencias.
+- Se añadieron 149 frases de transporte, carga y logística para las sugerencias.
+- Se añadieron 156 frases de energía, electricidad y combustibles para las sugerencias.
+- Se añadieron 196 frases de medio ambiente, clima y ecología para las sugerencias.
+- Se añadieron 211 frases de ciencia, tecnología e ingeniería para las sugerencias.
+- Se añadieron 158 frases de derecho, administración y trámites para las sugerencias.
+- Se añadieron 211 frases de economía, finanzas y bolsa para las sugerencias.
+- Se añadieron 324 frases de educación, escuela y estudios para las sugerencias.
+- Se añadieron 351 frases de salud, medicina y enfermedades para las sugerencias.
+- Se añadieron 448 frases de comida, viajes y compras para las sugerencias.
+- Se añadieron 395 frases de deportes, entretenimiento y juegos para las sugerencias.
+- Se añadieron 318 frases de ciencia, tecnología e IA para las sugerencias.
+- Se añadieron 1146 frases mixtas vietnamita-inglés para las sugerencias.
+- Se añadieron 472 frases de familia, crianza y belleza para las sugerencias.
+- Se añadieron 336 frases de cultura, historia, religión, economía y sociedad para las sugerencias.
+- Se añadieron 413 frases de administración, política, diplomacia y ejército para las sugerencias.
+- Se añadieron 383 frases de ciencias naturales para las sugerencias.
+- Se añadieron 827 frases de agricultura, pesca, medio ambiente y energía para las sugerencias.
+- Se añadieron 589 frases de deportes para las sugerencias.
+- Se añadieron 739 frases de construcción, arquitectura e interiorismo para las sugerencias.
+- Se añadieron 832 frases de viajes, hoteles, restaurantes y gastronomía para las sugerencias.
+- Se añadieron 794 frases de educación y formación para las sugerencias.
+- Se añadieron 876 frases de administración y servicio público para las sugerencias.
+- Se añadieron 1036 frases de oficina y recursos humanos para las sugerencias.
+- Se añadieron 1300 frases de vida cotidiana y mensajería para las sugerencias.
+- Se añadieron 916 frases de marketing y comunicación para las sugerencias.
+- Se añadieron 1106 frases de tecnologías de la información para las sugerencias.
+- Se añadieron 1904 frases de derecho y asuntos jurídicos para las sugerencias.
+- La pista de emoji ahora encuentra nombres exactos de emoji (por ejemplo "gấu"), además de 1708 frases de finanzas y economía.
+- Se añadieron 1502 frases médicas y de salud para las sugerencias.
+- Se añadieron 2028 frases de ingeniería técnica e informática para las sugerencias.
+- Se añadieron 2296 frases integradas más comunes para las sugerencias.
+- Las sugerencias de frases ahora prefieren tus propias frases, luego los modismos integrados y después las palabras del diccionario; las sugerencias largas usan el espacio del emoji cuando está vacío.
+- Se priorizan las sugerencias de frases seleccionadas, se permite el vietnamita en los campos de dirección web y se resaltan las teclas pulsadas.
+- Las sugerencias respetan las marcas que escribiste: "chân" ya no sugiere "chăng".
+- Mayúsculas automáticas, punto con doble espacio, inglés para campos web y de correo, sonido al pulsar teclas.
+- Nueva opción Colocación del tono: estilo nuevo (hoà, thuý) o estilo antiguo (hòa, thúy), como en Vikey
+- Nueva opción Restaurar las teclas si es incorrecto; el corrector ortográfico cambia de nombre
 
 ## 📸 Capturas de pantalla
 

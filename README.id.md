@@ -30,15 +30,81 @@
 - **🎆 Hari raya** — Efek dan kembang api pada hari raya
 
 ## 🆕 Yang baru di 1.0.4
-
 - Baru: efek tombol VI/EN, pilih dari 6 gaya (termasuk acak atau mati), tampil saat bahasa berganti, manual maupun otomatis.
 - Ikon bilah alat datar satu garis dengan jarak merata, plus tombol Emoji dan Tempel baru.
 - Sakelar baru untuk menyembunyikan tombol emoji di samping spasi agar spasi lebih lebar; emoji tetap bisa dibuka dari bilah alat.
 - Baris bilah alat yang bisa diperluas berisi Catatan, Tema, dan Pengaturan.
 - Telex: menekan lagi tombol tanda untuk membatalkannya kini mempertahankan huruf yang diketik (aaa → aa, ddd → dd, keeep → keep).
 - Pengaturan dan semua teks baru kini tersedia dalam 22 bahasa.
+
+## 🆕 Yang baru di 1.0.3
 - Ditambahkan alih otomatis Inggris/Vietnam (nonaktif secara bawaan): dalam mode Vietnam, kata Inggris mengalihkan keyboard ke bahasa Inggris. Saat nonaktif, keyboard tidak pernah beralih sendiri.
 - Alih otomatis memakai daftar kata Inggris dari TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); kata yang terbaca sebagai suku kata Vietnam tetap dalam bahasa Vietnam.
+
+## 🆕 Yang baru di 1.0.2
+- Ditambahkan Perayaan: salju, kelopak, konfeti, dan kembang api pada 18 hari raya (kalender matahari dan bulan), dengan ucapan dalam 22 bahasa.
+- Perayaan ada di tab Alat: pilih Sesuai hari raya, Mati, atau efek pilihan sendiri, pilih gaya kembang api, dan nyalakan tiap perayaan secara terpisah.
+- Ditambahkan ucapan harian dengan emoji: tampil acak saat Anda memilih efek sendiri; emoji bisa dimatikan.
+- Ditambahkan Matikan hari ini: mematikan efek perayaan hanya untuk satu hari.
+- Spanduk Perayaan, salju, dan ucapan kini serasi dengan tema keyboard.
+
+## 🆕 Yang baru di 1.0.1
+- Opsi baru: Telex yang ditingkatkan (cc = ch, nn = ng, uu = ươ …), konsonan awal cepat (f = ph, j = gi, w = qu) dan konsonan akhir cepat (h = nh, k = ch, g = ng).
+- Perbaikan: garis pada d diterima di awal kata, jadi duoc lalu d, w, j menghasilkan được.
+- Perbaikan: tanda nada kini berlaku pada ư yang dibuat oleh w tunggal (twj → tự).
+- Menambahkan 7 bahasa antarmuka (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): total 22.
+- Konteks saran kini default ke Lanjutan: kata berikutnya disarankan setelah spasi.
+- Pelajaran mengetik tidak lagi mengkapitalkan huruf pertama di kolom latihan.
+- Saran frasa cocok dengan kedua gaya tanda nada (khoẻ dan khỏe adalah kata yang sama).
+- Menambahkan pembatas dan jarak samping antar sel saran di setiap tema.
+- Menambahkan Konteks saran: Standar mempertahankan kata yang diketik di kolom obrolan. Lanjutan menambahkan saran kata berikutnya.
+- Dialog catatan dan pintasan kini mengikuti gaya TKey.
+- Pintasan plxt kini mengganti kata dengan Perplexity, bukan menambahkannya.
+- Menambahkan 180 frasa perjalanan, hotel, dan kuliner untuk saran.
+- Menambahkan 97 frasa layanan kesehatan, farmasi, dan kesehatan untuk saran.
+- Menambahkan 87 frasa energi, lingkungan, dan perubahan iklim untuk saran.
+- Menambahkan 187 frasa TI, telekomunikasi, dan digitalisasi untuk saran.
+- Menambahkan 158 frasa keuangan, perbankan, dan investasi untuk saran.
+- Menambahkan 143 frasa pendidikan, pelatihan, dan ketenagakerjaan untuk saran.
+- Menambahkan 159 frasa pertanian, pembangunan pedesaan, dan perikanan untuk saran.
+- Menambahkan 269 frasa kedokteran, layanan kesehatan, dan kesehatan untuk saran.
+- Menambahkan 149 frasa transportasi, angkutan barang, dan logistik untuk saran.
+- Menambahkan 156 frasa energi, listrik, dan bahan bakar untuk saran.
+- Menambahkan 196 frasa lingkungan, iklim, dan ekologi untuk saran.
+- Menambahkan 211 frasa sains, teknologi, dan rekayasa untuk saran.
+- Menambahkan 158 frasa hukum, administrasi, dan prosedur untuk saran.
+- Menambahkan 211 frasa ekonomi, keuangan, dan pasar saham untuk saran.
+- Menambahkan 324 frasa pendidikan, sekolah, dan belajar untuk saran.
+- Menambahkan 351 frasa kesehatan, medis, dan penyakit untuk saran.
+- Menambahkan 448 frasa makanan, perjalanan, dan belanja untuk saran.
+- Menambahkan 395 frasa olahraga, hiburan, dan permainan untuk saran.
+- Menambahkan 318 frasa sains, teknologi, dan AI untuk saran.
+- Menambahkan 1.146 frasa campuran Vietnam-Inggris untuk saran.
+- Menambahkan 472 frasa keluarga, pengasuhan anak, dan kecantikan untuk saran.
+- Menambahkan 336 frasa budaya, sejarah, agama, ekonomi, dan masyarakat untuk saran.
+- Menambahkan 413 frasa administrasi, politik, diplomasi, dan militer untuk saran.
+- Menambahkan 383 frasa ilmu alam untuk saran.
+- Menambahkan 827 frasa pertanian, perikanan, lingkungan, dan energi untuk saran.
+- Menambahkan 589 frasa olahraga untuk saran.
+- Menambahkan 739 frasa konstruksi, arsitektur, dan interior untuk saran.
+- Menambahkan 832 frasa perjalanan, hotel, restoran, dan kuliner untuk saran.
+- Menambahkan 794 frasa pendidikan dan pelatihan untuk saran.
+- Menambahkan 876 frasa administrasi dan pelayanan publik untuk saran.
+- Menambahkan 1.036 frasa perkantoran dan SDM untuk saran.
+- Menambahkan 1.300 frasa kehidupan sehari-hari dan pesan untuk saran.
+- Menambahkan 916 frasa pemasaran dan komunikasi untuk saran.
+- Menambahkan 1.106 frasa teknologi informasi untuk saran.
+- Menambahkan 1.904 frasa hukum dan legal untuk saran.
+- Petunjuk emoji kini menemukan nama emoji yang persis (misalnya "gấu"), ditambah 1.708 frasa keuangan dan ekonomi.
+- Menambahkan 1.502 frasa medis dan kesehatan untuk saran.
+- Menambahkan 2.028 frasa teknik rekayasa dan TI untuk saran.
+- Menambahkan 2.296 frasa bawaan umum lagi untuk saran.
+- Saran frasa kini memprioritaskan frasamu sendiri, lalu idiom bawaan, lalu kata kamus; saran panjang memakai slot emoji saat kosong.
+- Memprioritaskan saran frasa pilihan, mengizinkan bahasa Vietnam di kolom alamat web, dan menyorot tombol yang ditekan.
+- Saran menghormati tanda yang kamu ketik: "chân" tidak lagi menyarankan "chăng".
+- Huruf kapital otomatis, titik dengan spasi ganda, bahasa Inggris untuk kolom web dan email, suara ketukan tombol.
+- Opsi baru Penempatan nada: gaya baru (hoà, thuý) atau gaya lama (hòa, thúy), seperti di Vikey
+- Opsi baru Pulihkan tombol jika salah; Pemeriksa ejaan diganti nama
 
 ## 📸 Tangkapan layar
 

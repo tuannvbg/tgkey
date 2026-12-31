@@ -30,15 +30,81 @@
 - **🎆 Svátky** — Efekty a ohňostroj ve svátečních dnech
 
 ## 🆕 Co je nového v 1.0.4
-
 - Nově: efekty tlačítka VI/EN, na výběr 6 stylů (včetně náhodného a vypnutého), zobrazují se při změně jazyka i při automatickém přepnutí.
 - Ploché jednočárové ikony na panelu nástrojů, rovnoměrně rozmístěné, s novými tlačítky Emoji a Vložit.
 - Nový přepínač skryje klávesu emoji vedle mezerníku, aby byl mezerník širší; emoji lze dál otevřít z panelu nástrojů.
 - Rozbalovací řádek panelu nástrojů s poznámkami, motivem a nastavením.
 - Telex: opětovné stisknutí klávesy znaménka pro zrušení nyní zachová napsaná písmena (aaa → aa, ddd → dd, keeep → keep).
 - Nastavení a všechny nové texty jsou nyní k dispozici ve 22 jazycích.
+
+## 🆕 Co je nového v 1.0.3
 - Přidáno automatické přepínání angličtina/vietnamština (ve výchozím stavu vypnuto): ve vietnamském režimu anglické slovo přepne klávesnici do angličtiny. Když je vypnuto, klávesnice se nikdy nepřepne sama.
 - Automatické přepínání používá seznam anglických slov z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); slovo, které lze číst jako vietnamskou slabiku, zůstane vietnamské.
+
+## 🆕 Co je nového v 1.0.2
+- Přidány svátky: sníh, okvětní lístky, konfety a ohňostroje v 18 svátečních dnech (podle slunečního i lunárního kalendáře) s přáními v 22 jazycích.
+- Svátky na kartě Nástroje: vyberte Podle svátků, Vypnuto nebo vlastní efekt, zvolte styl ohňostroje a zapínejte svátky jednotlivě.
+- Přidána každodenní přání s emoji: zobrazují se v náhodném pořadí, když si efekt vyberete sami; emoji lze vypnout.
+- Přidáno Dnes vypnout: sváteční efekt vypnete jen na jeden den.
+- Banner Svátky, sníh i přání nyní ladí s motivem klávesnice.
+
+## 🆕 Co je nového v 1.0.1
+- Nové volitelné přepínače: vylepšený Telex (cc = ch, nn = ng, uu = ươ …), rychlé počáteční souhlásky (f = ph, j = gi, w = qu) a koncové (h = nh, k = ch, g = ng).
+- Oprava: čárka u d se převezme na začátku slova, takže duoc a pak d, w, j dá được.
+- Oprava: diakritika se nyní aplikuje na ư vytvořené samostatným w (twj → tự).
+- Přidáno 7 jazyků rozhraní (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): celkem 22.
+- Kontext návrhů je nyní ve výchozím nastavení Rozšířený: další slova se navrhují po mezeře.
+- Lekce psaní už v cvičném poli nezačínají velkým písmenem.
+- Návrhy frází rozpoznají oba styly tónových znaků (khoẻ a khỏe jsou stejné slovo).
+- Přidány dělicí čáry a boční odsazení mezi buňky návrhů ve všech motivech.
+- Přidán Kontext návrhů: Standardní ponechá napsaná slova v chatovacích polích. Rozšířený přidává návrhy dalšího slova.
+- Dialogy poznámek a zkratek nyní sledují styl TKey.
+- Zkratka plxt nyní nahradí slovo textem Perplexity místo připojení za ně.
+- Přidáno 180 frází z oblasti cestování, hotelnictví a stravování pro návrhy.
+- Přidáno 97 frází z oblasti zdravotní péče, lékárenství a zdravotních služeb pro návrhy.
+- Přidáno 87 frází z oblasti energetiky, životního prostředí a změny klimatu pro návrhy.
+- Přidáno 187 frází z oblasti IT, telekomunikací a digitalizace pro návrhy.
+- Přidáno 158 frází z oblasti financí, bankovnictví a investic pro návrhy.
+- Přidáno 143 frází z oblasti vzdělávání, odborné přípravy a zaměstnanosti pro návrhy.
+- Přidáno 159 frází z oblasti zemědělství, rozvoje venkova a rybářství pro návrhy.
+- Přidáno 269 frází z oblasti medicíny, zdravotní péče a zdraví pro návrhy.
+- Přidáno 149 frází z oblasti dopravy, nákladní dopravy a logistiky pro návrhy.
+- Přidáno 156 frází z oblasti energie, elektřiny a paliv pro návrhy.
+- Přidáno 196 frází z oblasti životního prostředí, klimatu a ekologie pro návrhy.
+- Přidáno 211 frází z oblasti vědy, techniky a inženýrství pro návrhy.
+- Přidáno 158 frází z oblasti práva, správy a řízení pro návrhy.
+- Přidáno 211 frází z oblasti ekonomiky, financí a burzy pro návrhy.
+- Přidáno 324 frází z oblasti vzdělávání, školy a studia pro návrhy.
+- Přidáno 351 frází z oblasti zdraví, medicíny a nemocí pro návrhy.
+- Přidáno 448 frází z oblasti jídla, cestování a nakupování pro návrhy.
+- Přidáno 395 frází z oblasti sportu, zábavy a her pro návrhy.
+- Přidáno 318 frází z oblasti vědy, technologií a umělé inteligence pro návrhy.
+- Přidáno 1 146 smíšených vietnamsko-anglických frází pro návrhy.
+- Přidáno 472 frází z oblasti rodiny, výchovy dětí a krásy pro návrhy.
+- Přidáno 336 frází z oblasti kultury, historie, náboženství, ekonomiky a společnosti pro návrhy.
+- Přidáno 413 frází z oblasti správy, politiky, diplomacie a armády pro návrhy.
+- Přidáno 383 frází z oblasti přírodních věd pro návrhy.
+- Přidáno 827 frází z oblasti zemědělství, rybářství, životního prostředí a energetiky pro návrhy.
+- Přidáno 589 frází z oblasti sportu pro návrhy.
+- Přidáno 739 frází z oblasti stavebnictví, architektury a interiérů pro návrhy.
+- Přidáno 832 frází z oblasti cestování, hotelů, restaurací a kuchyně pro návrhy.
+- Přidáno 794 frází z oblasti vzdělávání a odborné přípravy pro návrhy.
+- Přidáno 876 frází z oblasti správy a veřejných služeb pro návrhy.
+- Přidáno 1 036 frází z oblasti kancelářské práce a lidských zdrojů pro návrhy.
+- Přidáno 1 300 frází z oblasti každodenního života a zpráv pro návrhy.
+- Přidáno 916 frází z oblasti marketingu a komunikace pro návrhy.
+- Přidáno 1 106 frází z oblasti informačních technologií pro návrhy.
+- Přidáno 1 904 frází z oblasti práva a právních věcí pro návrhy.
+- Nápověda emoji nyní najde přesné názvy emoji (například „gấu“) a navíc 1 708 frází z oblasti financí a ekonomie.
+- Přidáno 1 502 frází z oblasti medicíny a zdraví pro návrhy.
+- Přidáno 2 028 frází z oblasti technického inženýrství a IT pro návrhy.
+- Přidáno 2 296 dalších běžných vestavěných frází pro návrhy.
+- Návrhy frází nyní upřednostňují vaše vlastní fráze, poté vestavěná rčení a nakonec slova ze slovníku; dlouhé návrhy využijí pole emoji, když je prázdné.
+- Upřednostněny vybrané návrhy frází, ve webových adresách je povolena vietnamština a stisknuté klávesy se zvýrazňují.
+- Návrhy respektují znaky, které jste napsali: „chân“ už nenavrhuje „chăng“.
+- Automatická velká písmena, tečka dvojitou mezerou, angličtina pro webová a e-mailová pole, zvuk kliknutí kláves.
+- Nová volba Umístění tónového znaku: nový styl (hoà, thuý) nebo starý styl (hòa, thúy), jako ve Vikey
+- Nová volba Vrátit klávesy při chybě; Kontrola pravopisu přejmenována
 
 ## 📸 Snímky obrazovky
 
