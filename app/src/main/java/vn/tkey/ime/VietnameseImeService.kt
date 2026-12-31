@@ -1471,28 +1471,15 @@ class VietnameseImeService : InputMethodService() {
             gear.isClickable = true
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
-            gear.text = if (layout == 3) "\u22EF" else "\u2630"
+            gear.text = if (layout == 3) "🧰" else "\u2630"
             gear.setOnClickListener { tap(); if (layout == 3) showMoreMenu(gear) else toggleBar(true) }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
     }
 
-    private fun sendCtrlShortcut(code: Int, shift: Boolean) {
-        val ic = currentInputConnection ?: return
-        ic.finishComposingText()
-        resetWord()
-        val now = SystemClock.uptimeMillis()
-        var meta = KeyEvent.META_CTRL_ON or KeyEvent.META_CTRL_LEFT_ON
-        if (shift) meta = meta or KeyEvent.META_SHIFT_ON or KeyEvent.META_SHIFT_LEFT_ON
-        ic.sendKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_DOWN, code, 0, meta))
-        ic.sendKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_UP, code, 0, meta))
-    }
-
     private fun showMoreMenu(anchor: View) {
         val popup = android.widget.PopupMenu(this, anchor)
         val m = popup.menu
-        m.add(0, 1, 0, "↩️  " + tr("Hoàn tác"))
-        m.add(0, 2, 1, "↪️  " + tr("Làm lại"))
         m.add(0, 3, 2, "🌐  " + tr("Ngôn ngữ"))
         m.add(0, 4, 3, "📝  " + localized(R.string.tools_notes))
         m.add(0, 5, 4, "📋  " + tr("Dán"))
@@ -1509,8 +1496,6 @@ class VietnameseImeService : InputMethodService() {
         m.add(0, 8, 9, "⚙️  " + localized(R.string.settings_title))
         popup.setOnMenuItemClickListener { item ->
             when (item.itemId) {
-                1 -> sendCtrlShortcut(KeyEvent.KEYCODE_Z, false)
-                2 -> sendCtrlShortcut(KeyEvent.KEYCODE_Z, true)
                 3 -> {
                     val next = !effectiveEnglish
                     effectiveEnglish = next
