@@ -6,3 +6,9 @@ local.properties
 .DS_Store
 __pycache__/
 *.pyc
+
+# Cong cu phat hanh
+/release-1.0.4.sh
+/release-notes-1.0.4.md
+/update-readme.py
+/generate-notes.py
