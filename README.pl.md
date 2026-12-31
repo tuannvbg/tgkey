@@ -30,15 +30,81 @@
 - **🎆 Święta** — Efekty i fajerwerki w dni świąteczne
 
 ## 🆕 Nowości w 1.0.4
-
 - Nowość: efekty przycisku VI/EN, do wyboru 6 stylów (w tym losowy i wyłączony), pokazywane przy zmianie języka i przy automatycznym przełączaniu.
 - Płaskie, jednokreskowe ikony paska narzędzi, rozmieszczone równomiernie, z nowymi przyciskami emoji i wklejania.
 - Nowy przełącznik ukrywa klawisz emoji obok spacji, aby spacja była szersza; emoji nadal otworzysz z paska narzędzi.
 - Rozwijany wiersz paska narzędzi z notatkami, motywem i ustawieniami.
 - Telex: ponowne naciśnięcie klawisza znaku, aby go cofnąć, teraz zachowuje wpisane litery (aaa → aa, ddd → dd, keeep → keep).
 - Ustawienia i wszystkie nowe teksty są teraz dostępne w 22 językach.
+
+## 🆕 Nowości w 1.0.3
 - Dodano automatyczne przełączanie angielski/wietnamski (domyślnie wyłączone): w trybie wietnamskim angielskie słowo przełącza klawiaturę na angielski. Gdy jest wyłączone, klawiatura nigdy nie przełącza się sama.
 - Automatyczne przełączanie korzysta z listy angielskich słów z TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); słowo czytane jako sylaba wietnamska pozostaje wietnamskie.
+
+## 🆕 Nowości w 1.0.2
+- Dodano święta: śnieg, płatki, konfetti i fajerwerki w 18 dniach świątecznych (kalendarz słoneczny i księżycowy) z życzeniami w 22 językach.
+- Święta są na karcie Narzędzia: wybierz Według świąt, Wyłączone lub własny efekt, styl fajerwerków i włączaj każde święto osobno.
+- Dodano codzienne życzenia z emoji: pojawiają się w losowej kolejności, gdy sam wybierzesz efekt; emoji można wyłączyć.
+- Dodano Wyłącz na dziś: wyłącza efekt świąteczny tylko na jeden dzień.
+- Baner Święta, śnieg i życzenia pasują teraz do motywu klawiatury.
+
+## 🆕 Nowości w 1.0.1
+- Nowe opcjonalne przełączniki: ulepszony Telex (cc = ch, nn = ng, uu = ươ …), szybkie spółgłoski początkowe (f = ph, j = gi, w = qu) i końcowe (h = nh, k = ch, g = ng).
+- Poprawka: kreska przy d jest przyjmowana na początku słowa, więc duoc, potem d, w, j daje được.
+- Poprawka: znaki tonalne działają teraz na ư utworzone przez pojedyncze w (twj → tự).
+- Dodano 7 języków interfejsu (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português): łącznie 22.
+- Kontekst podpowiedzi jest teraz domyślnie Zaawansowany: następne słowa są podpowiadane po spacji.
+- Lekcje pisania nie zamieniają już pierwszej litery na wielką w polu ćwiczeń.
+- Podpowiedzi fraz rozpoznają oba style znaków tonów (khoẻ i khỏe to to samo słowo).
+- Dodano separatory i odstępy boczne między komórkami podpowiedzi we wszystkich motywach.
+- Dodano Kontekst podpowiedzi: Standardowy zachowuje wpisane słowa w polach czatu. Zaawansowany dodaje podpowiedzi następnego słowa.
+- Okna notatek i skrótów mają teraz styl TKey.
+- Skrót plxt zastępuje teraz słowo wyrazem Perplexity zamiast go dopisywać.
+- Dodano 180 fraz o podróżach, hotelach i gastronomii do podpowiedzi.
+- Dodano 97 fraz o opiece zdrowotnej, aptekach i usługach zdrowotnych do podpowiedzi.
+- Dodano 87 fraz o energii, środowisku i zmianach klimatu do podpowiedzi.
+- Dodano 187 fraz o IT, telekomunikacji i cyfryzacji do podpowiedzi.
+- Dodano 158 fraz o finansach, bankowości i inwestycjach do podpowiedzi.
+- Dodano 143 fraz o edukacji, szkoleniach i zatrudnieniu do podpowiedzi.
+- Dodano 159 fraz o rolnictwie, rozwoju wsi i rybołówstwie do podpowiedzi.
+- Dodano 269 fraz o medycynie, opiece zdrowotnej i zdrowiu do podpowiedzi.
+- Dodano 149 fraz o transporcie, przewozie towarów i logistyce do podpowiedzi.
+- Dodano 156 fraz o energii, elektryczności i paliwach do podpowiedzi.
+- Dodano 196 fraz o środowisku, klimacie i ekologii do podpowiedzi.
+- Dodano 211 fraz o nauce, technologii i inżynierii do podpowiedzi.
+- Dodano 158 fraz o prawie, administracji i procedurach do podpowiedzi.
+- Dodano 211 fraz o gospodarce, finansach i giełdzie do podpowiedzi.
+- Dodano 324 fraz o edukacji, szkole i nauce do podpowiedzi.
+- Dodano 351 fraz o zdrowiu, medycynie i chorobach do podpowiedzi.
+- Dodano 448 fraz o jedzeniu, podróżach i zakupach do podpowiedzi.
+- Dodano 395 fraz o sporcie, rozrywce i grach do podpowiedzi.
+- Dodano 318 fraz o nauce, technologii i AI do podpowiedzi.
+- Dodano 1146 mieszanych fraz wietnamsko-angielskich do podpowiedzi.
+- Dodano 472 fraz o rodzinie, wychowaniu dzieci i urodzie do podpowiedzi.
+- Dodano 336 fraz o kulturze, historii, religii, gospodarce i społeczeństwie do podpowiedzi.
+- Dodano 413 fraz o administracji, polityce, dyplomacji i wojsku do podpowiedzi.
+- Dodano 383 fraz o naukach przyrodniczych do podpowiedzi.
+- Dodano 827 fraz o rolnictwie, rybołówstwie, środowisku i energii do podpowiedzi.
+- Dodano 589 fraz o sporcie do podpowiedzi.
+- Dodano 739 fraz o budownictwie, architekturze i wnętrzach do podpowiedzi.
+- Dodano 832 fraz o podróżach, hotelach, restauracjach i kuchni do podpowiedzi.
+- Dodano 794 fraz o edukacji i szkoleniach do podpowiedzi.
+- Dodano 876 fraz o administracji i służbie publicznej do podpowiedzi.
+- Dodano 1036 fraz o pracy biurowej i HR do podpowiedzi.
+- Dodano 1300 fraz o życiu codziennym i komunikatorach do podpowiedzi.
+- Dodano 916 fraz o marketingu i komunikacji do podpowiedzi.
+- Dodano 1106 fraz o technologiach informatycznych do podpowiedzi.
+- Dodano 1904 fraz o prawie i kwestiach prawnych do podpowiedzi.
+- Podpowiedź emoji znajduje teraz dokładne nazwy emoji (na przykład „gấu”), a także 1708 fraz o finansach i ekonomii.
+- Dodano 1502 fraz medycznych i zdrowotnych do podpowiedzi.
+- Dodano 2028 fraz o inżynierii technicznej i IT do podpowiedzi.
+- Dodano 2296 kolejnych popularnych wbudowanych fraz do podpowiedzi.
+- Podpowiedzi fraz najpierw wybierają twoje własne frazy, potem wbudowane idiomy, a na końcu słowa ze słownika; długie podpowiedzi zajmują miejsce emoji, gdy jest puste.
+- Wyróżniono wyselekcjonowane podpowiedzi fraz, dopuszczono wietnamski w polach adresu internetowego i podświetlono naciśnięte klawisze.
+- Podpowiedzi uwzględniają wpisane znaki: „chân” nie podpowiada już „chăng”.
+- Automatyczne wielkie litery, kropka po podwójnej spacji, angielski w polach internetowych i e-mail, dźwięk klawiszy.
+- Nowa opcja Położenie tonu: nowy styl (hoà, thuý) lub stary styl (hòa, thúy), jak w Vikey
+- Nowa opcja Przywracaj klawisze przy błędzie; Sprawdzanie pisowni zmieniło nazwę
 
 ## 📸 Zrzuty ekranu
 

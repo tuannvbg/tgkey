@@ -30,15 +30,81 @@
 - **🎆 Fêtes** — Effets et feux d’artifice les jours de fête
 
 ## 🆕 Nouveautés de la version 1.0.4
-
 - Nouveau : effets du bouton VI/EN, 6 styles au choix (dont aléatoire ou désactivé), affichés lors d’un changement de langue manuel ou automatique.
 - Icônes plates à trait unique dans la barre d’outils, réparties régulièrement, avec de nouveaux boutons Emoji et Coller.
 - Nouveau commutateur pour masquer la touche emoji à côté de la barre d’espace et l’élargir ; les emoji restent accessibles depuis la barre d’outils.
 - Barre d’outils extensible avec Notes, Thème et Réglages.
 - Telex : en réappuyant sur une touche de signe pour l’annuler, les lettres saisies sont désormais conservées (aaa → aa, ddd → dd, keeep → keep).
 - Les réglages et tous les nouveaux textes sont disponibles en 22 langues.
+
+## 🆕 Nouveautés de la version 1.0.3
 - Ajout du changement automatique anglais/vietnamien (désactivé par défaut) : en mode vietnamien, un mot anglais fait passer le clavier en anglais. Désactivé, le clavier ne change jamais de lui-même.
 - Le changement automatique utilise une liste de mots anglais de TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0) ; un mot qui se lit comme une syllabe vietnamienne reste en vietnamien.
+
+## 🆕 Nouveautés de la version 1.0.2
+- Ajout des fêtes : neige, pétales, confettis et feux d’artifice pendant 18 jours de fête (calendriers solaire et lunaire), avec des vœux en 22 langues.
+- Les fêtes sont dans l’onglet Outils : choisissez Selon la fête, Désactivé ou un effet à vous, le style des feux d’artifice et activez chaque fête séparément.
+- Ajout de vœux quotidiens avec emoji : ils s’affichent dans un ordre aléatoire quand vous choisissez vous-même un effet ; l’emoji peut être désactivé.
+- Ajout de « Désactiver aujourd’hui » : coupe l’effet de fête pour un seul jour.
+- La bannière des fêtes, la neige et les vœux s’accordent désormais au thème du clavier.
+
+## 🆕 Nouveautés de la version 1.0.1
+- Nouvelles options : Telex amélioré (cc = ch, nn = ng, uu = ươ …), consonnes initiales rapides (f = ph, j = gi, w = qu) et finales rapides (h = nh, k = ch, g = ng).
+- Correction : la barre du d est prise en début de mot, donc duoc puis d, w, j donne được.
+- Correction : les tons s'appliquent désormais au ư créé par un w seul (twj → tự).
+- 7 langues d’interface ajoutées (español, Bahasa Indonesia, ไทย, 繁體中文, polski, Bahasa Melayu, português) : 22 au total.
+- Le contexte des suggestions est désormais « Avancé » par défaut : les mots suivants sont suggérés après un espace.
+- Les leçons de frappe ne mettent plus la première lettre en majuscule dans le champ d’exercice.
+- Les suggestions d’expressions reconnaissent les deux styles de signes de ton (khoẻ et khỏe sont le même mot).
+- Ajout de séparateurs et de marges latérales entre les cases de suggestion dans tous les thèmes.
+- Ajout du contexte des suggestions : « Standard » garde les mots saisis dans les champs de discussion. « Avancé » ajoute des suggestions de mot suivant.
+- Les boîtes de dialogue des notes et des raccourcis suivent désormais le style TKey.
+- Le raccourci plxt remplace désormais le mot par Perplexity au lieu de l’ajouter à la suite.
+- 180 expressions sur les voyages, l’hôtellerie et la restauration ajoutées aux suggestions.
+- 97 expressions sur la santé, la pharmacie et les services de santé ajoutées aux suggestions.
+- 87 expressions sur l’énergie, l’environnement et le changement climatique ajoutées aux suggestions.
+- 187 expressions sur l’informatique, les télécoms et la numérisation ajoutées aux suggestions.
+- 158 expressions sur la finance, la banque et l’investissement ajoutées aux suggestions.
+- 143 expressions sur l’éducation, la formation et l’emploi ajoutées aux suggestions.
+- 159 expressions sur l’agriculture, le développement rural et la pêche ajoutées aux suggestions.
+- 269 expressions sur la médecine, les soins et la santé ajoutées aux suggestions.
+- 149 expressions sur le transport, le fret et la logistique ajoutées aux suggestions.
+- 156 expressions sur l’énergie, l’électricité et les carburants ajoutées aux suggestions.
+- 196 expressions sur l’environnement, le climat et l’écologie ajoutées aux suggestions.
+- 211 expressions sur la science, la technologie et l’ingénierie ajoutées aux suggestions.
+- 158 expressions sur le droit, l’administration et les procédures ajoutées aux suggestions.
+- 211 expressions sur l’économie, la finance et la bourse ajoutées aux suggestions.
+- 324 expressions sur l’éducation, l’école et les études ajoutées aux suggestions.
+- 351 expressions sur la santé, la médecine et les maladies ajoutées aux suggestions.
+- 448 expressions sur la cuisine, les voyages et les achats ajoutées aux suggestions.
+- 395 expressions sur le sport, les loisirs et les jeux ajoutées aux suggestions.
+- 318 expressions sur la science, la technologie et l’IA ajoutées aux suggestions.
+- 1 146 expressions mixtes vietnamien-anglais ajoutées aux suggestions.
+- 472 expressions sur la famille, l’éducation des enfants et la beauté ajoutées aux suggestions.
+- 336 expressions sur la culture, l’histoire, la religion, l’économie et la société ajoutées aux suggestions.
+- 413 expressions sur l’administration, la politique, la diplomatie et l’armée ajoutées aux suggestions.
+- 383 expressions sur les sciences naturelles ajoutées aux suggestions.
+- 827 expressions sur l’agriculture, la pêche, l’environnement et l’énergie ajoutées aux suggestions.
+- 589 expressions sur le sport ajoutées aux suggestions.
+- 739 expressions sur la construction, l’architecture et l’aménagement intérieur ajoutées aux suggestions.
+- 832 expressions sur les voyages, l’hôtellerie, la restauration et la cuisine ajoutées aux suggestions.
+- 794 expressions sur l’éducation et la formation ajoutées aux suggestions.
+- 876 expressions sur l’administration et le service public ajoutées aux suggestions.
+- 1 036 expressions sur le bureau et les ressources humaines ajoutées aux suggestions.
+- 1 300 expressions sur la vie quotidienne et la messagerie ajoutées aux suggestions.
+- 916 expressions sur le marketing et la communication ajoutées aux suggestions.
+- 1 106 expressions sur les technologies de l’information ajoutées aux suggestions.
+- 1 904 expressions sur le droit et le juridique ajoutées aux suggestions.
+- L’indice emoji trouve désormais les noms d’emoji exacts (par exemple « gấu »), avec en plus 1 708 expressions de finance et d’économie.
+- 1 502 expressions sur la médecine et la santé ajoutées aux suggestions.
+- 2 028 expressions sur l’ingénierie technique et l’informatique ajoutées aux suggestions.
+- 2 296 expressions intégrées courantes supplémentaires ajoutées aux suggestions.
+- Les suggestions d’expressions privilégient désormais vos propres expressions, puis les idiomes intégrés, puis les mots du dictionnaire ; les longues suggestions utilisent la case emoji quand elle est vide.
+- Priorité aux suggestions d’expressions sélectionnées, vietnamien autorisé dans les champs d’adresse web et mise en évidence des touches pressées.
+- Les suggestions respectent les signes saisis : « chân » ne suggère plus « chăng ».
+- Majuscule automatique, point par double espace, anglais pour les champs web et e-mail, son de clic des touches.
+- Nouvelle option Placement du ton : nouveau style (hoà, thuý) ou ancien style (hòa, thúy), comme dans Vikey
+- Nouvelle option Rétablir les touches en cas d’erreur ; Vérification orthographique renommée
 
 ## 📸 Captures d’écran
 
