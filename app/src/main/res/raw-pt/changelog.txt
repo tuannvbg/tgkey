@@ -1,3 +1,9 @@
+1.0.4 · 31/12/2026 · Novo: efeitos do botão VI/EN, 6 estilos à escolha (incluindo aleatório e desativado), exibidos ao mudar de idioma ou na troca automática.
+1.0.4 · 31/12/2026 · Ícones planos de traço único na barra de ferramentas, distribuídos de forma uniforme, com novos botões de emoji e colar.
+1.0.4 · 31/12/2026 · Novo interruptor para ocultar a tecla de emoji ao lado da barra de espaço e deixá-la mais larga; os emojis continuam abrindo pela barra de ferramentas.
+1.0.4 · 31/12/2026 · Barra de ferramentas expansível com Notas, Tema e Configurações.
+1.0.4 · 31/12/2026 · Telex: ao tocar de novo numa tecla de marca para desfazê-la, as letras digitadas agora são mantidas (aaa → aa, ddd → dd, keeep → keep).
+1.0.4 · 31/12/2026 · As configurações e todos os textos novos já estão disponíveis em 22 idiomas.
 1.0.3 · 30/12/2026 · Adicionada a troca automática inglês/vietnamita (desativada por padrão): no modo vietnamita, uma palavra em inglês muda o teclado para inglês. Desativada, o teclado nunca troca sozinho.
 1.0.3 · 30/12/2026 · A troca automática usa uma lista de palavras em inglês do TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); uma palavra que se lê como sílaba vietnamita continua em vietnamita.
 1.0.2 · 30/12/2026 · Adicionadas as festividades: neve, pétalas, confete e fogos de artifício em 18 dias festivos (calendário solar e lunar), com saudações em 22 idiomas.

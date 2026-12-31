@@ -1,3 +1,9 @@
+1.0.4 · 31/12/2026 · Neu: Effekte für die VI/EN-Taste – 6 Stile zur Auswahl (auch zufällig oder aus), sichtbar beim Sprachwechsel und beim automatischen Wechsel.
+1.0.4 · 31/12/2026 · Flache Einzelstrich-Symbole in der Werkzeugleiste, gleichmäßig verteilt, mit neuen Tasten für Emoji und Einfügen.
+1.0.4 · 31/12/2026 · Neuer Schalter blendet die Emoji-Taste neben der Leertaste aus, damit die Leertaste breiter wird; Emojis öffnen sich weiter über die Werkzeugleiste.
+1.0.4 · 31/12/2026 · Ausklappbare Werkzeugleiste mit Notizen, Design und Einstellungen.
+1.0.4 · 31/12/2026 · Telex: Erneutes Drücken einer Zeichentaste zum Rückgängigmachen behält jetzt die getippten Buchstaben (aaa → aa, ddd → dd, keeep → keep).
+1.0.4 · 31/12/2026 · Einstellungen und alle neuen Texte gibt es jetzt in 22 Sprachen.
 1.0.3 · 30/12/2026 · Automatischer Wechsel Englisch/Vietnamesisch hinzugefügt (standardmäßig aus): Im vietnamesischen Modus schaltet ein englisches Wort die Tastatur auf Englisch. Ist er aus, wechselt die Tastatur nie von selbst.
 1.0.3 · 30/12/2026 · Der automatische Wechsel nutzt eine englische Wortliste von TKey (FrequencyWords, OpenSubtitles, CC BY-SA 4.0); ein Wort, das sich als vietnamesische Silbe lesen lässt, bleibt vietnamesisch.
 1.0.2 · 30/12/2026 · Feiertage hinzugefügt: Schnee, Blütenblätter, Konfetti und Feuerwerk an 18 Festtagen (Sonnen- und Mondkalender) mit Grüßen in 22 Sprachen.
