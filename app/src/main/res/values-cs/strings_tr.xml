@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Klávesa tónu stisknutá příliš brzy se zapamatuje a použije, až je slovo úplné: truongf a pak w dá trường.</string>
     <string name="tr_55c979d012de" formatted="false">Mazat celé písmeno</string>
     <string name="tr_aca2df50ecbf" formatted="false">Zap.: tô → t. Vyp.: tô → to při psaní v Telexu.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Automatické přepínání angličtina/vietnamština</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Automaticky přepne na angličtinu, když píšete anglická slova, a zpět na vietnamštinu, když píšete vietnamská slova. Vypnuto: klávesnice zůstane ve zvoleném jazyce a změní ho jen po klepnutí na VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Pauza na 5 sekund</string>
+    <string name="tr_77d71648161f" formatted="false">Po klepnutí na VI/EN se automatické přepínání na 5 sekund pozastaví.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Klávesa emoji vedle mezerníku</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Vypněte, aby byl mezerník širší. Emoji lze dál otevřít ikonou na panelu nástrojů.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Animace přepnutí VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Efekt tlačítka VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Zobrazí se při změně jazyka, ruční i automatické.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">pole pro heslo</string>
+    <string name="tr_0ae46e3eccee" formatted="false">pole pro číslo nebo telefon</string>
+    <string name="tr_2485cbb46d14" formatted="false">pole pro surový vstup (bez vietnamských znamének)</string>
+    <string name="tr_b875000ddb00" formatted="false">Rozevírací pilulka</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Posouvání textu</string>
+    <string name="tr_465b827715ed" formatted="false">Převrácení</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Prolnutí</string>
+    <string name="tr_dd2008a58449" formatted="false">Bez efektu</string>
+    <string name="tr_bd075cbe715a" formatted="false">Náhodně</string>
+    <string name="tr_f63d1e473899" formatted="false">Zavřít</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Schránka je prázdná</string>
 </resources>

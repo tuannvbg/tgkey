@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">គ្រាប់ចុចសញ្ញាសំឡេងដែលចុចលឿនពេកនឹងត្រូវចងចាំ ហើយដាក់នៅពេលពាក្យពេញលេញ៖ truongf រួច w ទទួលបាន trường។</string>
     <string name="tr_55c979d012de" formatted="false">លុបអក្សរទាំងមូល</string>
     <string name="tr_aca2df50ecbf" formatted="false">បើក៖ tô → t។ បិទ៖ tô → to ពេលវាយ Telex។</string>
+    <string name="tr_fee6aca5de59" formatted="false">ប្តូរអង់គ្លេស/វៀតណាមដោយស្វ័យប្រវត្តិ</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">ប្តូរទៅភាសាអង់គ្លេសដោយស្វ័យប្រវត្តិពេលអ្នកវាយពាក្យអង់គ្លេស ហើយប្តូរមកភាសាវៀតណាមវិញពេលអ្នកវាយពាក្យវៀតណាម។ នៅពេលបិទ៖ ក្ដារចុចនៅតែប្រើភាសាដែលបានជ្រើស ហើយប្តូរតែពេលអ្នកចុច VI/EN ប៉ុណ្ណោះ។</string>
+    <string name="tr_1a1003bdaac9" formatted="false">ផ្អាក 5 វិនាទី</string>
+    <string name="tr_77d71648161f" formatted="false">បន្ទាប់ពីអ្នកចុច VI/EN ការប្តូរដោយស្វ័យប្រវត្តិនឹងផ្អាក 5 វិនាទី។</string>
+    <string name="tr_ca5d9e424404" formatted="false">គ្រាប់ចុចអ៊ីម៉ូជីក្បែរគ្រាប់ចុចដកឃ្លា</string>
+    <string name="tr_9bf35db3afeb" formatted="false">បិទដើម្បីឱ្យគ្រាប់ចុចដកឃ្លាធំជាងមុន។ នៅតែអាចបើកអ៊ីម៉ូជីបានពីរូបតំណាងលើរបារឧបករណ៍។</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">ចលនាប្តូរ VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">បែបផែនប៊ូតុង VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">បង្ហាញពេលប្តូរភាសា ទោះដោយដៃ ឬដោយស្វ័យប្រវត្តិ។</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">ប្រអប់ពាក្យសម្ងាត់</string>
+    <string name="tr_0ae46e3eccee" formatted="false">ប្រអប់លេខ ឬទូរស័ព្ទ</string>
+    <string name="tr_2485cbb46d14" formatted="false">ប្រអប់បញ្ចូលដើម (គ្មានសញ្ញាវៀតណាម)</string>
+    <string name="tr_b875000ddb00" formatted="false">គ្រាប់ថ្នាំរីក</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">អត្ថបទរអិល</string>
+    <string name="tr_465b827715ed" formatted="false">ត្រឡប់</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">ស្រអាប់</string>
+    <string name="tr_dd2008a58449" formatted="false">គ្មានបែបផែន</string>
+    <string name="tr_bd075cbe715a" formatted="false">ចៃដន្យ</string>
+    <string name="tr_f63d1e473899" formatted="false">បិទ</string>
+    <string name="tr_dccadeaefc7f" formatted="false">ក្ដារតម្បៀតខ្ទាស់ទទេ</string>
 </resources>

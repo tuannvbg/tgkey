@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">เก็บคีย์วรรณยุกต์ที่กดเร็วเกินไป แล้วใส่เมื่อคำสมบูรณ์: truongf แล้ว w ได้ trường</string>
     <string name="tr_55c979d012de" formatted="false">ลบทั้งตัวอักษร</string>
     <string name="tr_aca2df50ecbf" formatted="false">เปิด: tô → t ปิด: tô → to เมื่อพิมพ์ Telex</string>
+    <string name="tr_fee6aca5de59" formatted="false">สลับอังกฤษ/เวียดนามอัตโนมัติ</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">สลับเป็นภาษาอังกฤษอัตโนมัติเมื่อคุณพิมพ์คำภาษาอังกฤษ และกลับเป็นภาษาเวียดนามเมื่อพิมพ์คำภาษาเวียดนาม เมื่อปิด: แป้นพิมพ์จะอยู่ในภาษาที่เลือกไว้ และเปลี่ยนเมื่อคุณแตะ VI/EN เท่านั้น</string>
+    <string name="tr_1a1003bdaac9" formatted="false">หยุดชั่วคราว 5 วินาที</string>
+    <string name="tr_77d71648161f" formatted="false">หลังจากแตะ VI/EN จะไม่สลับอัตโนมัติเป็นเวลา 5 วินาที</string>
+    <string name="tr_ca5d9e424404" formatted="false">ปุ่มอีโมจิข้างปุ่มเว้นวรรค</string>
+    <string name="tr_9bf35db3afeb" formatted="false">ปิดเพื่อให้ปุ่มเว้นวรรคกว้างขึ้น ยังเปิดอีโมจิได้จากไอคอนบนแถบเครื่องมือ</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">แอนิเมชันการสลับ VI/EN</string>
+    <string name="tr_2aa13cc1e655" formatted="false">เอฟเฟกต์ปุ่ม VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">แสดงเมื่อเปลี่ยนภาษา ทั้งแบบแมนนวลและอัตโนมัติ</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">ช่องรหัสผ่าน</string>
+    <string name="tr_0ae46e3eccee" formatted="false">ช่องตัวเลขหรือเบอร์โทรศัพท์</string>
+    <string name="tr_2485cbb46d14" formatted="false">ช่องป้อนข้อมูลดิบ (ไม่ใส่เครื่องหมายภาษาเวียดนาม)</string>
+    <string name="tr_b875000ddb00" formatted="false">แคปซูลขยาย</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">ข้อความเลื่อน</string>
+    <string name="tr_465b827715ed" formatted="false">พลิก</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">ค่อยๆ จาง</string>
+    <string name="tr_dd2008a58449" formatted="false">ไม่มีเอฟเฟกต์</string>
+    <string name="tr_bd075cbe715a" formatted="false">สุ่ม</string>
+    <string name="tr_f63d1e473899" formatted="false">ปิด</string>
+    <string name="tr_dccadeaefc7f" formatted="false">คลิปบอร์ดว่างเปล่า</string>
 </resources>

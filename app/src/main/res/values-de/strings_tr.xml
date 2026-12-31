@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Eine zu früh getippte Tontaste wird gemerkt und gesetzt, sobald das Wort vollständig ist: truongf, dann w ergibt trường.</string>
     <string name="tr_55c979d012de" formatted="false">Ganzen Buchstaben löschen</string>
     <string name="tr_aca2df50ecbf" formatted="false">Ein: tô → t. Aus: tô → to bei der Telex-Eingabe.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Automatisch zwischen Englisch und Vietnamesisch wechseln</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Wechselt automatisch zu Englisch, wenn Sie englische Wörter tippen, und zurück zu Vietnamesisch, wenn Sie vietnamesische Wörter tippen. Aus: Die Tastatur bleibt in der gewählten Sprache und wechselt nur, wenn Sie VI/EN antippen.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">5 Sekunden pausieren</string>
+    <string name="tr_77d71648161f" formatted="false">Nach dem Antippen von VI/EN wird der automatische Wechsel 5 Sekunden lang pausiert.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Emoji-Taste neben der Leertaste</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Ausschalten, damit die Leertaste breiter wird. Emojis lassen sich weiterhin über das Symbol in der Werkzeugleiste öffnen.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Animation beim VI/EN-Wechsel</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Effekt der VI/EN-Taste</string>
+    <string name="tr_5b277cb56580" formatted="false">Wird beim Sprachwechsel und beim automatischen Wechsel angezeigt.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">Passwortfeld</string>
+    <string name="tr_0ae46e3eccee" formatted="false">Zahlen- oder Telefonfeld</string>
+    <string name="tr_2485cbb46d14" formatted="false">Roheingabefeld (ohne vietnamesische Akzente)</string>
+    <string name="tr_b875000ddb00" formatted="false">Pille aufklappen</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Text gleitet</string>
+    <string name="tr_465b827715ed" formatted="false">Umdrehen</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Ausblenden</string>
+    <string name="tr_dd2008a58449" formatted="false">Kein Effekt</string>
+    <string name="tr_bd075cbe715a" formatted="false">Zufällig</string>
+    <string name="tr_f63d1e473899" formatted="false">Schließen</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Zwischenablage ist leer</string>
 </resources>
