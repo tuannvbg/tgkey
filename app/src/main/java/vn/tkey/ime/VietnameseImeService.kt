@@ -1193,6 +1193,63 @@ class VietnameseImeService : InputMethodService() {
 
     /** Thanh goi y theo kieu da chon: 0 TGKey, 1 TKey, 2 Laban Key. */
 
+    private var lastLangAnim = -1
+
+    private fun resetPill(pill: TextView) {
+        ui.removeCallbacks(collapsePillTask)
+        stripLangAnim?.cancel()
+        pill.animate().cancel()
+        pill.alpha = 1f
+        pill.translationY = 0f
+        pill.rotationX = 0f
+        val lp = pill.layoutParams
+        lp.width = dp(38)
+        pill.layoutParams = lp
+        pill.background = shape(palette().special)
+    }
+
+    private fun playLangAnim(toEnglish: Boolean) {
+        val pill = stripLangPill ?: return
+        var kind = settings.langAnim
+        if (kind == 5) {
+            kind = (0..3).filter { it != lastLangAnim }.random()
+            lastLangAnim = kind
+        }
+        val label = if (toEnglish) "EN" else "VI"
+        when (kind) {
+            0 -> unfurlLangPill(toEnglish)
+            1 -> {
+                resetPill(pill)
+                val shift = dp(14).toFloat()
+                pill.animate().translationY(-shift).alpha(0f).setDuration(100L).withEndAction {
+                    pill.text = label
+                    pill.translationY = shift
+                    pill.animate().translationY(0f).alpha(1f).setDuration(140L).start()
+                }.start()
+            }
+            2 -> {
+                resetPill(pill)
+                pill.cameraDistance = resources.displayMetrics.density * 8000f
+                pill.animate().rotationX(90f).setDuration(110L).withEndAction {
+                    pill.text = label
+                    pill.rotationX = -90f
+                    pill.animate().rotationX(0f).setDuration(110L).start()
+                }.start()
+            }
+            3 -> {
+                resetPill(pill)
+                pill.animate().alpha(0f).setDuration(90L).withEndAction {
+                    pill.text = label
+                    pill.animate().alpha(1f).setDuration(110L).start()
+                }.start()
+            }
+            else -> {
+                resetPill(pill)
+                pill.text = label
+            }
+        }
+    }
+
     private fun unfurlLangPill(toEnglish: Boolean) {
         val pill = stripLangPill ?: return
         ui.removeCallbacks(collapsePillTask)
@@ -1308,7 +1365,7 @@ class VietnameseImeService : InputMethodService() {
                 tap()
                 val next = !effectiveEnglish
                 effectiveEnglish = next
-                unfurlLangPill(next)
+                playLangAnim(next)
                 updateSuggestions()
             }
             setOnLongClickListener {
@@ -1910,7 +1967,7 @@ class VietnameseImeService : InputMethodService() {
         autoUndoUntil = SystemClock.uptimeMillis() + 3000L
         effectiveEnglish = english
         ui.post {
-            unfurlLangPill(english)
+            playLangAnim(english)
             updateSuggestions()
         }
     }

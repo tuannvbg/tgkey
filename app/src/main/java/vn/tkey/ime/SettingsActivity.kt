@@ -693,7 +693,22 @@ class SettingsActivity : Activity() {
         addCard(sizeBox, handBox)
         content.addView(footnote(tr("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây.")))
 
-        content.addView(footnote(getString(R.string.settings_note)))
+                content.addView(caption(tr("Hiệu ứng chuyển Anh/Việt")))
+        val langAnimNames = arrayOf("Viên thuốc bung", "Trượt chữ", "Lật", "Mờ dần", "Tắt hiệu ứng", "Ngẫu nhiên")
+        addCard(
+            row(tr("Hiệu ứng nút VI/EN"), tr("Hiện khi đổi ngôn ngữ hoặc khi tự chuyển."),
+                linkText(langAnimNames[settings.langAnim])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Hiệu ứng chuyển Anh/Việt"))
+                    .setSingleChoiceItems(langAnimNames, settings.langAnim) { dlg, which ->
+                        settings.langAnim = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+content.addView(footnote(getString(R.string.settings_note)))
     }
 
     // ---------------------------------------------------------------- tab 2: giao dien

@@ -212,6 +212,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getInt("bar_layout", 0).coerceIn(0, 2)
         set(value) = prefs.edit().putInt("bar_layout", value.coerceIn(0, 2)).apply()
 
+    /** Hieu ung nut VI/EN: 0 vien thuoc bung, 1 truot chu, 2 lat, 3 mo dan, 4 tat, 5 ngau nhien. */
+    var langAnim: Int
+        get() = prefs.getInt("lang_anim", 0).coerceIn(0, 5)
+        set(value) = prefs.edit().putInt("lang_anim", value.coerceIn(0, 5)).apply()
+
     companion object {
         const val FILE = "tkey_settings"
         const val KEY_METHOD = "method"
