@@ -610,11 +610,11 @@ class SettingsActivity : Activity() {
             row(
                 tr("Giao diện thanh gợi ý"),
                 tr("TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt)."),
-                linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.barLayout])
+                linkText(arrayOf("TGKey", "TKey", "Laban Key", "CleverType")[settings.barLayout])
             ) {
                 AlertDialog.Builder(this)
                     .setTitle(tr("Giao diện thanh gợi ý"))
-                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("TKey: có vạch ngăn"), tr("Laban Key: menu và emoji")), settings.barLayout) { d, which ->
+                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("TKey: có vạch ngăn"), tr("Laban Key: menu và emoji"), "CleverType"), settings.barLayout) { d, which ->
                         settings.barLayout = which
                         d.dismiss()
                         render()

@@ -1471,10 +1471,68 @@ class VietnameseImeService : InputMethodService() {
             gear.isClickable = true
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
-            gear.text = "\u2630"
-            gear.setOnClickListener { tap(); toggleBar(true) }
+            gear.text = if (layout == 3) "\u22EF" else "\u2630"
+            gear.setOnClickListener { tap(); if (layout == 3) showMoreMenu(gear) else toggleBar(true) }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
+    }
+
+    private fun sendCtrlShortcut(code: Int, shift: Boolean) {
+        val ic = currentInputConnection ?: return
+        ic.finishComposingText()
+        resetWord()
+        val now = SystemClock.uptimeMillis()
+        var meta = KeyEvent.META_CTRL_ON or KeyEvent.META_CTRL_LEFT_ON
+        if (shift) meta = meta or KeyEvent.META_SHIFT_ON or KeyEvent.META_SHIFT_LEFT_ON
+        ic.sendKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_DOWN, code, 0, meta))
+        ic.sendKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_UP, code, 0, meta))
+    }
+
+    private fun showMoreMenu(anchor: View) {
+        val popup = android.widget.PopupMenu(this, anchor)
+        val m = popup.menu
+        m.add(0, 1, 0, tr("Hoàn tác"))
+        m.add(0, 2, 1, tr("Làm lại"))
+        m.add(0, 3, 2, tr("Ngôn ngữ"))
+        m.add(0, 4, 3, localized(R.string.tools_notes))
+        m.add(0, 5, 4, tr("Dán"))
+        m.add(0, 6, 5, "Emoji")
+        m.add(0, 7, 6, tr("Giao diện"))
+        val size = m.addSubMenu(0, 20, 7, tr("Cỡ phím"))
+        size.add(0, 21, 0, tr("Nhỏ"))
+        size.add(0, 22, 1, tr("Mặc định"))
+        size.add(0, 23, 2, tr("Lớn"))
+        val hand = m.addSubMenu(0, 30, 8, tr("Chế độ một tay"))
+        hand.add(0, 31, 0, tr("Tắt"))
+        hand.add(0, 32, 1, tr("Bên trái"))
+        hand.add(0, 33, 2, tr("Bên phải"))
+        m.add(0, 8, 9, localized(R.string.settings_title))
+        popup.setOnMenuItemClickListener { item ->
+            when (item.itemId) {
+                1 -> sendCtrlShortcut(KeyEvent.KEYCODE_Z, false)
+                2 -> sendCtrlShortcut(KeyEvent.KEYCODE_Z, true)
+                3 -> {
+                    val next = !effectiveEnglish
+                    effectiveEnglish = next
+                    playLangAnim(next)
+                    updateSuggestions()
+                }
+                4 -> openToolsPanel()
+                5 -> pasteClip()
+                6 -> openEmojiPanel()
+                7 -> openSettingsTab(1)
+                8 -> openSettingsTab(0)
+                21 -> settings.keyScale = 88
+                22 -> settings.keyScale = 100
+                23 -> settings.keyScale = 115
+                31, 32, 33 -> {
+                    settings.oneHand = item.itemId - 31
+                    setInputView(onCreateInputView())
+                }
+            }
+            true
+        }
+        popup.show()
     }
 
     private fun methodLabel(value: Method = method): String = when (value) {
