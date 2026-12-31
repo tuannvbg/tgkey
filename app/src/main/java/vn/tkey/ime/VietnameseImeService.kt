@@ -275,8 +275,15 @@ class VietnameseImeService : InputMethodService() {
         super.onFinishInput()
     }
 
+    private var shownBottomEmoji: Boolean? = null
+
     override fun onWindowShown() {
         super.onWindowShown()
+        val bottomEmojiNow = settings.bottomEmoji
+        if (shownBottomEmoji != null && shownBottomEmoji != bottomEmojiNow) {
+            setInputView(onCreateInputView())
+        }
+        shownBottomEmoji = bottomEmojiNow
         captureClip()
         flashStatus()
         if (settings.method != method || engineAuto != settings.autoMarks || engineModern != settings.modernTone ||
