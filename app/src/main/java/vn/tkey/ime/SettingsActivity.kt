@@ -692,6 +692,19 @@ class SettingsActivity : Activity() {
             setPadding(dp(16), dp(12), dp(16), dp(12))
             addView(sizeLabel)
             addView(slider, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+
+        // keyboard_size_patch: ba co ban phim, ap dung ngay
+        val sizePreset = when {
+            settings.keyScale <= 92 -> 0
+            settings.keyScale >= 112 -> 2
+            else -> 1
+        }
+        addView(segmented(listOf(tr("Nhỏ"), tr("Mặc định"), tr("Lớn")), sizePreset) { index ->
+            settings.keyScale = when (index) { 0 -> 88; 2 -> 115; else -> 100 }
+            sizeLabel.text = tr("Cỡ phím {0}", settings.keyScale)
+            slider.progress = settings.keyScale - 80
+            render()
+        }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
         }
         val handBox = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL

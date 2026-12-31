@@ -79,7 +79,7 @@ class VietnameseImeService : InputMethodService() {
     private var spaceLabelWatched = false
     private val spaceLabelWatcher =
         android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
-            if (key == "space_label") setInputView(onCreateInputView())
+            if ((key == "space_label" || key == "key_scale")) setInputView(onCreateInputView())
         }
 
     private val provider by lazy { VietnameseSuggestionProvider(this) }
