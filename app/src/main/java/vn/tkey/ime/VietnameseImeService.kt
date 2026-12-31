@@ -300,6 +300,7 @@ class VietnameseImeService : InputMethodService() {
         candidatesStart: Int, candidatesEnd: Int
     ) {
         super.onUpdateSelection(oldStart, oldEnd, start, end, candidatesStart, candidatesEnd)
+        if (barOpen) ui.post { toggleBar(false) }
         cursor = end.takeIf { it >= 0 }
         selStart = start
         selEnd = end
@@ -1240,7 +1241,60 @@ class VietnameseImeService : InputMethodService() {
         anim.start()
     }
 
+    private var barOpen = false
+    private var stripBox: LinearLayout? = null
+
+    private fun openSettingsTab(tab: Int) {
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        lastWord = ""
+        val open = Intent(this, SettingsActivity::class.java)
+        open.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        open.putExtra("tab", tab)
+        startActivity(open)
+    }
+
+    private fun toggleBar(open: Boolean) {
+        if (barOpen == open) return
+        barOpen = open
+        val strip = stripBox ?: return
+        stripLangAnim?.cancel()
+        ui.removeCallbacks(collapsePillTask)
+        for (anim in slotAnims) anim?.cancel()
+        slotAnims.fill(null)
+        slots.clear()
+        slotDividers.clear()
+        stripLangPill = null
+        strip.removeAllViews()
+        buildSuggestStrip(strip)
+        if (!open) updateSuggestions()
+        strip.alpha = 0f
+        strip.animate().alpha(1f).setDuration(140L).start()
+    }
+
+    private fun buildToolRow(strip: LinearLayout) {
+        fun item(glyph: String, desc: String, onTap: () -> Unit) {
+            val key = makeKey(glyph, special = true, size = 20f) {
+                toggleBar(false)
+                onTap()
+            }
+            key.contentDescription = desc
+            val lp = LinearLayout.LayoutParams(0, dp(44), 1f)
+            lp.setMargins(dp(3), 0, dp(3), 0)
+            strip.addView(key, lp)
+        }
+        item("\uD83D\uDCDD", localized(R.string.tools_notes)) { openToolsPanel() }
+        item("\uD83C\uDFA8", "Giao di\u1EC7n") { openSettingsTab(1) }
+        item("\u2699", localized(R.string.settings_title)) { openSettingsTab(0) }
+        item("\u2715", "\u0110\u00F3ng") { }
+    }
+
     private fun buildSuggestStrip(strip: LinearLayout) {
+        stripBox = strip
+        if (barOpen && settings.barLayout != 2) {
+            buildToolRow(strip)
+            return
+        }
         val english = effectiveEnglish
         val langPill = TextView(this).apply {
             text = if (english) "EN" else "VI"
@@ -1313,18 +1367,8 @@ class VietnameseImeService : InputMethodService() {
             gear.isClickable = true
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
-            gear.setOnClickListener { openSettingsScreen() }
-            gear.setOnLongClickListener {
-                android.widget.PopupMenu(this, gear).apply {
-                    menu.add(localized(R.string.tools_notes))
-                    setOnMenuItemClickListener {
-                        openToolsPanel()
-                        true
-                    }
-                    show()
-                }
-                true
-            }
+            gear.text = "\u2630"
+            gear.setOnClickListener { tap(); toggleBar(true) }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
     }

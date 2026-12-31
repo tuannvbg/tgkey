@@ -56,7 +56,7 @@ class SettingsActivity : Activity() {
         settings = KeyboardSettings(this)
         title = getString(R.string.settings_title)
         actionBar?.hide()
-        tab = savedInstanceState?.getInt("tab") ?: 0
+        tab = savedInstanceState?.getInt("tab") ?: intent.getIntExtra("tab", 0)
 
         val root = FrameLayout(this)
         root.setBackgroundColor(bg())
