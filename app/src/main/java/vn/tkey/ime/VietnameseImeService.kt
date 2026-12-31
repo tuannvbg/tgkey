@@ -1200,7 +1200,7 @@ class VietnameseImeService : InputMethodService() {
         val endW = dp(102)
         val fullText = if (toEnglish) "English" else "Tiếng Việt"
         pill.text = fullText
-        pill.background = shape(mix(palette.key, palette.accent, 0.28f))
+        pill.background = shape(mix(palette().key, palette().accent, 0.28f))
 
         val anim = android.animation.ValueAnimator.ofInt(startW, endW).apply {
             duration = 240L
@@ -1232,7 +1232,7 @@ class VietnameseImeService : InputMethodService() {
             addListener(object : android.animation.AnimatorListenerAdapter() {
                 override fun onAnimationEnd(animation: android.animation.Animator) {
                     pill.text = if (effectiveEnglish) "EN" else "VI"
-                    pill.background = shape(palette.special)
+                    pill.background = shape(palette().special)
                 }
             })
         }
@@ -1247,8 +1247,8 @@ class VietnameseImeService : InputMethodService() {
             gravity = Gravity.CENTER
             textSize = 14f
             setTypeface(typeface, Typeface.BOLD)
-            setTextColor(textColor)
-            background = shape(palette.special)
+            setTextColor(textColor())
+            background = shape(palette().special)
             isClickable = true
             setOnClickListener {
                 tap()
