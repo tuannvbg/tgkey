@@ -1203,10 +1203,22 @@ class VietnameseImeService : InputMethodService() {
         return candidate
     }
 
-    /** Nhan phim cach: luon TGKey, hoac doi TGKey/English theo ngon ngu dang go. */
-    private fun spaceKeyLabel(): String =
-        if (settings.spaceLabel == 0) "TGKey"
-        else if (effectiveEnglish) "English" else "TGKey"
+    /** Nhan phim cach theo 3 kieu: TGKey/English, Vietnamese/English, dau cach/English. */
+    private fun spaceKeyLabel(): String = when (settings.spaceLabel) {
+        1 -> if (effectiveEnglish) "English" else "Vietnamese"
+        2 -> if (effectiveEnglish) "English" else localized(R.string.key_space)
+        else -> if (effectiveEnglish) "English" else "TGKey"
+    }
+
+    /** Co chu tu thu nho khi nhan dai de khong bi cat. */
+    private fun spaceLabelSize(): Float {
+        val n = spaceKeyLabel().length
+        return when {
+            n > 10 -> 11f
+            n > 7 -> 12f
+            else -> 15f
+        }
+    }
 
     private fun openSettingsScreen() {
         currentInputConnection?.finishComposingText()
@@ -1574,7 +1586,7 @@ class VietnameseImeService : InputMethodService() {
             addKey(bottom, languageKey(), 1.3f)
             if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(spaceKeyLabel(), size = 15f) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
+            addKey(bottom, makeKey(spaceKeyLabel(), size = spaceLabelSize()) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {

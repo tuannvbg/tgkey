@@ -595,12 +595,12 @@ class SettingsActivity : Activity() {
             },
             row(
                 tr("Nhãn phím cách"),
-                tr("TGKey: phím cách luôn ghi TGKey. Theo ngôn ngữ: ghi TGKey khi gõ tiếng Việt và English khi gõ tiếng Anh."),
-                linkText(if (settings.spaceLabel == 1) tr("Theo ngôn ngữ") else "TGKey")
+                tr("TGKey: phím cách ghi TGKey khi gõ tiếng Việt, English khi gõ tiếng Anh. Vietnamese: ghi Vietnamese/English. Dấu cách: ghi chữ dấu cách theo ngôn ngữ giao diện."),
+                linkText(arrayOf("TGKey", "Vietnamese", "Dấu cách")[settings.spaceLabel])
             ) {
                 AlertDialog.Builder(this)
                     .setTitle(tr("Nhãn phím cách"))
-                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("Theo ngôn ngữ: TGKey và English")), settings.spaceLabel) { d, which ->
+                    .setSingleChoiceItems(arrayOf(tr("TGKey và English (mặc định)"), tr("Vietnamese và English"), tr("Dấu cách và English")), settings.spaceLabel) { d, which ->
                         settings.spaceLabel = which
                         d.dismiss()
                         render()

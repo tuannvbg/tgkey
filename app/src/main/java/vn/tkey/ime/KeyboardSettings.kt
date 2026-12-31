@@ -222,10 +222,10 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean("bottom_emoji", true)
         set(value) = prefs.edit().putBoolean("bottom_emoji", value).apply()
 
-    /** Nhan phim cach: 0 TGKey (mac dinh), 1 TGKey va English theo ngon ngu. */
+    /** Nhan phim cach: 0 TGKey/English (mac dinh), 1 Vietnamese/English, 2 dau cach/English. */
     var spaceLabel: Int
-        get() = prefs.getInt("space_label", 0).coerceIn(0, 1)
-        set(value) = prefs.edit().putInt("space_label", value.coerceIn(0, 1)).apply()
+        get() = prefs.getInt("space_label", 0).coerceIn(0, 2)
+        set(value) = prefs.edit().putInt("space_label", value.coerceIn(0, 2)).apply()
 
     companion object {
         const val FILE = "tkey_settings"
