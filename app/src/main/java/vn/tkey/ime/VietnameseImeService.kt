@@ -1277,10 +1277,6 @@ class VietnameseImeService : InputMethodService() {
             menu.contentDescription = localized(R.string.tools_notes)
             menu.setOnLongClickListener { openSettingsScreen(); true }
             strip.addView(menu, LinearLayout.LayoutParams(dp(48), dp(44)))
-        } else {
-            val notesKey = makeKey("\uD83D\uDCCB", special = true, size = 18f) { openToolsPanel() }
-            notesKey.contentDescription = localized(R.string.tools_notes)
-            strip.addView(notesKey, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
         for (i in 0 until 3) {
             if (i > 0) {
@@ -1318,6 +1314,17 @@ class VietnameseImeService : InputMethodService() {
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
             gear.setOnClickListener { openSettingsScreen() }
+            gear.setOnLongClickListener {
+                android.widget.PopupMenu(this, gear).apply {
+                    menu.add(localized(R.string.tools_notes))
+                    setOnMenuItemClickListener {
+                        openToolsPanel()
+                        true
+                    }
+                    show()
+                }
+                true
+            }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
     }
