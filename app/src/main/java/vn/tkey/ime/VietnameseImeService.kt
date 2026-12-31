@@ -1480,20 +1480,23 @@ class VietnameseImeService : InputMethodService() {
     private fun showMoreMenu(anchor: View) {
         val popup = android.widget.PopupMenu(this, anchor)
         val m = popup.menu
-        m.add(0, 3, 2, "🌐  " + tr("Ngôn ngữ"))
-        m.add(0, 4, 3, "📝  " + localized(R.string.tools_notes))
-        m.add(0, 5, 4, "📋  " + tr("Dán"))
-        m.add(0, 6, 5, "😊  Emoji")
-        m.add(0, 7, 6, "🎨  " + tr("Giao diện"))
-        val size = m.addSubMenu(0, 20, 7, "📏  " + tr("Cỡ phím"))
+        m.add(0, 41, 0, "☑  " + getString(android.R.string.selectAll))
+        m.add(0, 42, 1, "✂  " + getString(android.R.string.cut))
+        m.add(0, 43, 2, "▣  " + getString(android.R.string.copy))
+        m.add(0, 5, 3, "📋  " + tr("Dán"))
+        m.add(0, 3, 6, "🌐  " + tr("Ngôn ngữ"))
+        m.add(0, 4, 7, "📝  " + localized(R.string.tools_notes))
+        m.add(0, 6, 9, "😊  Emoji")
+        m.add(0, 7, 10, "🎨  " + tr("Giao diện"))
+        val size = m.addSubMenu(0, 20, 11, "📏  " + tr("Cỡ phím"))
         size.add(0, 21, 0, "▪️  " + tr("Nhỏ"))
         size.add(0, 22, 1, "◼️  " + tr("Mặc định"))
         size.add(0, 23, 2, "⬛  " + tr("Lớn"))
-        val hand = m.addSubMenu(0, 30, 8, "✋  " + tr("Chế độ một tay"))
+        val hand = m.addSubMenu(0, 30, 12, "✋  " + tr("Chế độ một tay"))
         hand.add(0, 31, 0, "🚫  " + tr("Tắt"))
         hand.add(0, 32, 1, "👈  " + tr("Bên trái"))
         hand.add(0, 33, 2, "👉  " + tr("Bên phải"))
-        m.add(0, 8, 9, "⚙️  " + localized(R.string.settings_title))
+        m.add(0, 8, 13, "⚙️  " + localized(R.string.settings_title))
         popup.setOnMenuItemClickListener { item ->
             when (item.itemId) {
                 3 -> {
@@ -1504,6 +1507,9 @@ class VietnameseImeService : InputMethodService() {
                 }
                 4 -> openToolsPanel()
                 5 -> pasteClip()
+                41 -> currentInputConnection?.performContextMenuAction(android.R.id.selectAll)
+                42 -> currentInputConnection?.performContextMenuAction(android.R.id.cut)
+                43 -> currentInputConnection?.performContextMenuAction(android.R.id.copy)
                 6 -> openEmojiPanel()
                 7 -> openSettingsTab(1)
                 8 -> openSettingsTab(0)
