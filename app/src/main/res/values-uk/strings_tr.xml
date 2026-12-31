@@ -251,4 +251,10 @@
     <string name="tr_bd075cbe715a" formatted="false">Випадково</string>
     <string name="tr_f63d1e473899" formatted="false">Закрити</string>
     <string name="tr_dccadeaefc7f" formatted="false">Буфер обміну порожній</string>
+    <string name="tr_96ce272ee05e" formatted="false">Скасувати</string>
+    <string name="tr_4bf239867967" formatted="false">Повторити</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Мова</string>
+    <string name="tr_511e5d33250b" formatted="false">Розмір клавіш</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Малий</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Великий</string>
 </resources>

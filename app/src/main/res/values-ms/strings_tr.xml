@@ -251,4 +251,10 @@
     <string name="tr_bd075cbe715a" formatted="false">Rawak</string>
     <string name="tr_f63d1e473899" formatted="false">Tutup</string>
     <string name="tr_dccadeaefc7f" formatted="false">Papan keratan kosong</string>
+    <string name="tr_96ce272ee05e" formatted="false">Buat asal</string>
+    <string name="tr_4bf239867967" formatted="false">Buat semula</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Bahasa</string>
+    <string name="tr_511e5d33250b" formatted="false">Saiz kekunci</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Kecil</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Besar</string>
 </resources>

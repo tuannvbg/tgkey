@@ -251,4 +251,10 @@
     <string name="tr_bd075cbe715a" formatted="false">Случайно</string>
     <string name="tr_f63d1e473899" formatted="false">Закрыть</string>
     <string name="tr_dccadeaefc7f" formatted="false">Буфер обмена пуст</string>
+    <string name="tr_96ce272ee05e" formatted="false">Отменить</string>
+    <string name="tr_4bf239867967" formatted="false">Повторить</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Язык</string>
+    <string name="tr_511e5d33250b" formatted="false">Размер клавиш</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Маленький</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Большой</string>
 </resources>

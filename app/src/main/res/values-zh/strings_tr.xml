@@ -251,4 +251,10 @@
     <string name="tr_bd075cbe715a" formatted="false">随机</string>
     <string name="tr_f63d1e473899" formatted="false">关闭</string>
     <string name="tr_dccadeaefc7f" formatted="false">剪贴板为空</string>
+    <string name="tr_96ce272ee05e" formatted="false">撤销</string>
+    <string name="tr_4bf239867967" formatted="false">重做</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">语言</string>
+    <string name="tr_511e5d33250b" formatted="false">按键大小</string>
+    <string name="tr_4c0e810dfb67" formatted="false">小</string>
+    <string name="tr_41d05f9b6f16" formatted="false">大</string>
 </resources>

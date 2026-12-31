@@ -251,4 +251,10 @@
     <string name="tr_bd075cbe715a" formatted="false">Náhodně</string>
     <string name="tr_f63d1e473899" formatted="false">Zavřít</string>
     <string name="tr_dccadeaefc7f" formatted="false">Schránka je prázdná</string>
+    <string name="tr_96ce272ee05e" formatted="false">Zpět</string>
+    <string name="tr_4bf239867967" formatted="false">Znovu</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Jazyk</string>
+    <string name="tr_511e5d33250b" formatted="false">Velikost kláves</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Malé</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Velké</string>
 </resources>

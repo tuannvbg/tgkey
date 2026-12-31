@@ -251,4 +251,10 @@
     <string name="tr_bd075cbe715a" formatted="false">Losowo</string>
     <string name="tr_f63d1e473899" formatted="false">Zamknij</string>
     <string name="tr_dccadeaefc7f" formatted="false">Schowek jest pusty</string>
+    <string name="tr_96ce272ee05e" formatted="false">Cofnij</string>
+    <string name="tr_4bf239867967" formatted="false">Ponów</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Język</string>
+    <string name="tr_511e5d33250b" formatted="false">Rozmiar klawiszy</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Mały</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Duży</string>
 </resources>
