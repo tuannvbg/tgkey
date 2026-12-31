@@ -163,6 +163,9 @@ class VietnameseImeService : InputMethodService() {
     private val pendingKind = ArrayList<Int>()
     private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
     private val recent = ArrayList<String>()
+    private var stripLangPill: TextView? = null
+    private var stripLangAnim: android.animation.ValueAnimator? = null
+    private val collapsePillTask = Runnable { collapseLangPill() }
 
     override fun onCreate() {
         super.onCreate()
@@ -1188,7 +1191,86 @@ class VietnameseImeService : InputMethodService() {
     }
 
     /** Thanh goi y theo kieu da chon: 0 TGKey, 1 TKey, 2 Laban Key. */
+
+    private fun unfurlLangPill(toEnglish: Boolean) {
+        val pill = stripLangPill ?: return
+        ui.removeCallbacks(collapsePillTask)
+        stripLangAnim?.cancel()
+        val startW = pill.width.takeIf { it > 0 } ?: dp(38)
+        val endW = dp(102)
+        val fullText = if (toEnglish) "English" else "Tiếng Việt"
+        pill.text = fullText
+        pill.background = shape(mix(palette.key, palette.accent, 0.28f))
+
+        val anim = android.animation.ValueAnimator.ofInt(startW, endW).apply {
+            duration = 240L
+            interpolator = android.view.animation.DecelerateInterpolator()
+            addUpdateListener { va ->
+                val lp = pill.layoutParams
+                lp.width = va.animatedValue as Int
+                pill.layoutParams = lp
+            }
+        }
+        stripLangAnim = anim
+        anim.start()
+        ui.postDelayed(collapsePillTask, 1200L)
+    }
+
+    private fun collapseLangPill() {
+        val pill = stripLangPill ?: return
+        stripLangAnim?.cancel()
+        val startW = pill.width
+        val endW = dp(38)
+        val anim = android.animation.ValueAnimator.ofInt(startW, endW).apply {
+            duration = 220L
+            interpolator = android.view.animation.AccelerateDecelerateInterpolator()
+            addUpdateListener { va ->
+                val lp = pill.layoutParams
+                lp.width = va.animatedValue as Int
+                pill.layoutParams = lp
+            }
+            addListener(object : android.animation.AnimatorListenerAdapter() {
+                override fun onAnimationEnd(animation: android.animation.Animator) {
+                    pill.text = if (effectiveEnglish) "EN" else "VI"
+                    pill.background = shape(palette.special)
+                }
+            })
+        }
+        stripLangAnim = anim
+        anim.start()
+    }
+
     private fun buildSuggestStrip(strip: LinearLayout) {
+        val english = effectiveEnglish
+        val langPill = TextView(this).apply {
+            text = if (english) "EN" else "VI"
+            gravity = Gravity.CENTER
+            textSize = 14f
+            setTypeface(typeface, Typeface.BOLD)
+            setTextColor(textColor)
+            background = shape(palette.special)
+            isClickable = true
+            setOnClickListener {
+                tap()
+                val next = !effectiveEnglish
+                effectiveEnglish = next
+                unfurlLangPill(next)
+                updateSuggestions()
+            }
+            setOnLongClickListener {
+                tap()
+                openToolsPanel()
+                true
+            }
+        }
+        stripLangPill = langPill
+        val pillLp = LinearLayout.LayoutParams(dp(38), dp(36)).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            leftMargin = dp(4)
+            rightMargin = dp(4)
+        }
+        strip.addView(langPill, pillLp)
+
         val layout = settings.barLayout
         if (layout == 2) {
             val menu = makeKey("\u2630", special = true, size = 18f) { openToolsPanel() }
@@ -1776,7 +1858,10 @@ class VietnameseImeService : InputMethodService() {
         autoPrevEnglish = effectiveEnglish
         autoUndoUntil = SystemClock.uptimeMillis() + 3000L
         effectiveEnglish = english
-        ui.post { setInputView(onCreateInputView()) }
+        ui.post {
+            unfurlLangPill(english)
+            updateSuggestions()
+        }
     }
 
     /** Che do VI: mot tu vua xong va da bi giu nguyen vi la tieng Anh thi chuyen sang EN. */
