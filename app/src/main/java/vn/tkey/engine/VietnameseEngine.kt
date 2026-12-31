@@ -658,7 +658,14 @@ class VietnameseEngine(
         if (mods[idx] == rule.modifier) {
             // Dau do bo may tu dong: phim nay la dau chinh nguoi go, giu nguyen, khong chen them chu.
             if (auto.remove(idx)) return true
+            // Pressing the same key a third time (e e e): the mark comes off and ONE plain
+            // letter stays (kee), like Unikey. The extra key is not part of the intended text.
+            mods.remove(idx)
+            if (low == 'w' && last == 'o' && idx > 0 && bases[idx - 1] == 'u') mods.remove(idx - 1)
             append(low, isUpper)
+            if (rawKeys.isNotEmpty()) rawKeys.setLength(rawKeys.length - 1)
+            forceAccept = true
+            undoUsed = true
             return true
         }
         mods[idx] = rule.modifier
