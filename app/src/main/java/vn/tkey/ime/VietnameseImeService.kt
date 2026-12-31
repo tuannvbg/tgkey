@@ -1203,6 +1203,11 @@ class VietnameseImeService : InputMethodService() {
         return candidate
     }
 
+    /** Nhan phim cach: luon TGKey, hoac doi TGKey/English theo ngon ngu dang go. */
+    private fun spaceKeyLabel(): String =
+        if (settings.spaceLabel == 0) "TGKey"
+        else if (effectiveEnglish) "English" else "TGKey"
+
     private fun openSettingsScreen() {
         currentInputConnection?.finishComposingText()
         resetWord()
@@ -1569,7 +1574,7 @@ class VietnameseImeService : InputMethodService() {
             addKey(bottom, languageKey(), 1.3f)
             if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
+            addKey(bottom, makeKey(spaceKeyLabel(), size = 15f) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {

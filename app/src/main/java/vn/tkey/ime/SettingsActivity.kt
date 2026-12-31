@@ -594,6 +594,20 @@ class SettingsActivity : Activity() {
                     .show()
             },
             row(
+                tr("Nhãn phím cách"),
+                tr("TGKey: phím cách luôn ghi TGKey. Theo ngôn ngữ: ghi TGKey khi gõ tiếng Việt và English khi gõ tiếng Anh."),
+                linkText(if (settings.spaceLabel == 1) tr("Theo ngôn ngữ") else "TGKey")
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Nhãn phím cách"))
+                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("Theo ngôn ngữ: TGKey và English")), settings.spaceLabel) { d, which ->
+                        settings.spaceLabel = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(
                 tr("Giao diện thanh gợi ý"),
                 tr("TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt)."),
                 linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.barLayout])
