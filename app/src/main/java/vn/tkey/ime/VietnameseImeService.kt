@@ -432,7 +432,7 @@ class VietnameseImeService : InputMethodService() {
         val text = manager.primaryClip?.takeIf { it.itemCount > 0 }
             ?.getItemAt(0)?.coerceToText(this)?.toString().orEmpty()
         if (text.isEmpty()) {
-            toast("Bộ nhớ tạm trống")
+            toast(tr("Bộ nhớ tạm trống"))
             return
         }
         currentInputConnection?.finishComposingText()
@@ -1362,11 +1362,11 @@ class VietnameseImeService : InputMethodService() {
         }
         strip.minimumHeight = dp(44)
         item("\u270E", localized(R.string.tools_notes)) { openToolsPanel() }
-        item("\u25D0", "Giao di\u1EC7n") { openSettingsTab(1) }
+        item("\u25D0", tr("Giao diện")) { openSettingsTab(1) }
         item("\u2699\uFE0E", localized(R.string.settings_title)) { openSettingsTab(0) }
-        item("\u2750", "Dán") { pasteClip() }
+        item("\u2750", tr("Dán")) { pasteClip() }
         item("\u263A\uFE0E", "Emoji") { openEmojiPanel() }
-        item("\u2715", "\u0110\u00F3ng") { }
+        item("\u2715", tr("Đóng")) { }
     }
 
     private fun buildSuggestStrip(strip: LinearLayout) {

@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Giữ phím dấu gõ sớm và đặt dấu khi từ đã đủ: truongf rồi w thành trường.</string>
     <string name="tr_55c979d012de" formatted="false">Xóa trọn chữ cái</string>
     <string name="tr_aca2df50ecbf" formatted="false">Bật: tô → t. Tắt: tô → to khi đang gõ Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Tự chuyển Anh/Việt</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Tự chuyển sang tiếng Anh khi gõ từ tiếng Anh, và về tiếng Việt khi gõ từ tiếng Việt. Tắt: bàn phím luôn ở yên ngôn ngữ đang chọn, chỉ đổi khi bạn chạm VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Tạm dừng 5 giây</string>
+    <string name="tr_77d71648161f" formatted="false">Sau khi bạn chạm VI/EN, không tự chuyển trong 5 giây.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Phím emoji cạnh phím cách</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Tắt để phím cách rộng hơn. Vẫn mở emoji bằng icon trên thanh công cụ</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">Hiệu ứng chuyển Anh/Việt</string>
+    <string name="tr_2aa13cc1e655" formatted="false">Hiệu ứng nút VI/EN</string>
+    <string name="tr_5b277cb56580" formatted="false">Hiện khi đổi ngôn ngữ hoặc khi tự chuyển.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">ô mật khẩu</string>
+    <string name="tr_0ae46e3eccee" formatted="false">ô số hoặc điện thoại</string>
+    <string name="tr_2485cbb46d14" formatted="false">ô nhập thô (không bỏ dấu)</string>
+    <string name="tr_b875000ddb00" formatted="false">Viên thuốc bung</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Trượt chữ</string>
+    <string name="tr_465b827715ed" formatted="false">Lật</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Mờ dần</string>
+    <string name="tr_dd2008a58449" formatted="false">Tắt hiệu ứng</string>
+    <string name="tr_bd075cbe715a" formatted="false">Ngẫu nhiên</string>
+    <string name="tr_f63d1e473899" formatted="false">Đóng</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Bộ nhớ tạm trống</string>
 </resources>

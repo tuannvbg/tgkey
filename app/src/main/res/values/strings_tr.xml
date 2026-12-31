@@ -231,4 +231,24 @@
     <string name="tr_e2ba1e2611ff" formatted="false">Keep a tone key pressed too early and apply it once the word is complete: truongf then w gives trường.</string>
     <string name="tr_55c979d012de" formatted="false">Delete whole letter</string>
     <string name="tr_aca2df50ecbf" formatted="false">On: tô → t. Off: tô → to when typing Telex.</string>
+    <string name="tr_fee6aca5de59" formatted="false">Auto-switch English/Vietnamese</string>
+    <string name="tr_caeb0b3ede6d" formatted="false">Switch to English automatically when you type English words, and back to Vietnamese when you type Vietnamese words. Off: the keyboard stays in the selected language and changes only when you tap VI/EN.</string>
+    <string name="tr_1a1003bdaac9" formatted="false">Pause for 5 seconds</string>
+    <string name="tr_77d71648161f" formatted="false">After you tap VI/EN, auto-switching pauses for 5 seconds.</string>
+    <string name="tr_ca5d9e424404" formatted="false">Emoji key next to the space bar</string>
+    <string name="tr_9bf35db3afeb" formatted="false">Turn off to make the space bar wider. You can still open emoji from the toolbar icon.</string>
+    <string name="tr_d9e4aa1b774a" formatted="false">VI/EN switch animation</string>
+    <string name="tr_2aa13cc1e655" formatted="false">VI/EN button effect</string>
+    <string name="tr_5b277cb56580" formatted="false">Shown when the language changes or switches automatically.</string>
+    <string name="tr_65b1b8ae16aa" formatted="false">password field</string>
+    <string name="tr_0ae46e3eccee" formatted="false">number or phone field</string>
+    <string name="tr_2485cbb46d14" formatted="false">raw input field (no Vietnamese marks)</string>
+    <string name="tr_b875000ddb00" formatted="false">Pill expand</string>
+    <string name="tr_e3db0acd2ed5" formatted="false">Sliding text</string>
+    <string name="tr_465b827715ed" formatted="false">Flip</string>
+    <string name="tr_4d10e39a2c8b" formatted="false">Fade</string>
+    <string name="tr_dd2008a58449" formatted="false">No effect</string>
+    <string name="tr_bd075cbe715a" formatted="false">Random</string>
+    <string name="tr_f63d1e473899" formatted="false">Close</string>
+    <string name="tr_dccadeaefc7f" formatted="false">Clipboard is empty</string>
 </resources>

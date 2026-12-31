@@ -697,7 +697,7 @@ class SettingsActivity : Activity() {
         content.addView(footnote(tr("Cỡ phím và chế độ một tay áp dụng ở lần mở bàn phím kế tiếp. Trong chế độ một tay, nút ↔ cạnh bàn phím về toàn chiều rộng; bật lại ở đây.")))
 
                 content.addView(caption(tr("Hiệu ứng chuyển Anh/Việt")))
-        val langAnimNames = arrayOf("Viên thuốc bung", "Trượt chữ", "Lật", "Mờ dần", "Tắt hiệu ứng", "Ngẫu nhiên")
+        val langAnimNames = arrayOf(tr("Viên thuốc bung"), tr("Trượt chữ"), tr("Lật"), tr("Mờ dần"), tr("Tắt hiệu ứng"), tr("Ngẫu nhiên"))
         addCard(
             row(tr("Hiệu ứng nút VI/EN"), tr("Hiện khi đổi ngôn ngữ hoặc khi tự chuyển."),
                 linkText(langAnimNames[settings.langAnim])) {
