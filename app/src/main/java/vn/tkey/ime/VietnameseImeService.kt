@@ -420,6 +420,19 @@ class VietnameseImeService : InputMethodService() {
         clips.add(text)
     }
 
+    private fun pasteClip() {
+        val manager = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager ?: return
+        val text = manager.primaryClip?.takeIf { it.itemCount > 0 }
+            ?.getItemAt(0)?.coerceToText(this)?.toString().orEmpty()
+        if (text.isEmpty()) {
+            toast("Bộ nhớ tạm trống")
+            return
+        }
+        currentInputConnection?.finishComposingText()
+        resetWord()
+        currentInputConnection?.commitText(text, 1)
+    }
+
     private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
 
     private fun refreshTools() = setInputView(onCreateInputView())
@@ -1344,6 +1357,8 @@ class VietnameseImeService : InputMethodService() {
         item("\u270E", localized(R.string.tools_notes)) { openToolsPanel() }
         item("\u25D0", "Giao di\u1EC7n") { openSettingsTab(1) }
         item("\u2699\uFE0E", localized(R.string.settings_title)) { openSettingsTab(0) }
+        item("\u2750", "Dán") { pasteClip() }
+        item("\u263A\uFE0E", "Emoji") { openEmojiPanel() }
         item("\u2715", "\u0110\u00F3ng") { }
     }
 
@@ -1545,9 +1560,9 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, languageKey(), 1.3f)
-            addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
+            if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, 3.2f)
+            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {

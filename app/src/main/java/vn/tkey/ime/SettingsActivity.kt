@@ -556,6 +556,9 @@ class SettingsActivity : Activity() {
                 settings.autoMarks = it
             },
             smartMarksNote(),
+            toggleRow(tr("Phím emoji cạnh phím cách"), tr("Tắt để phím cách rộng hơn. Vẫn mở emoji bằng icon trên thanh công cụ"), settings.bottomEmoji) {
+                settings.bottomEmoji = it
+            }
             toggleRow(tr("Gợi ý emoji"), tr("Hiện emoji trên thanh gợi ý khi gõ từ như mưa, ok, cảm ơn"), settings.emojiHints) {
                 settings.emojiHints = it
             },
