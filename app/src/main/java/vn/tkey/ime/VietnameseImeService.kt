@@ -304,7 +304,7 @@ class VietnameseImeService : InputMethodService() {
             currentInputConnection?.finishComposingText()
             rebuildEngine()
             setInputView(onCreateInputView())
-        } else if (renderedTheme != settings.themeId || renderedNight != systemNight() ||
+        } else if (renderedTheme != settings.activeThemeId() || renderedNight != systemNight() ||
             renderedRows != rowsKey() || renderedFest != FestPrefs.signature(this)
         ) {
             setInputView(onCreateInputView())
@@ -938,7 +938,7 @@ class VietnameseImeService : InputMethodService() {
         (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
 
-    private fun palette(): Palette = Themes.resolve(settings.themeId, systemNight())
+    private fun palette(): Palette = Themes.resolve(settings.activeThemeId(), systemNight())
 
     private fun boardColor(): Int = palette().bg
 
@@ -1688,7 +1688,7 @@ class VietnameseImeService : InputMethodService() {
             spaceLabelWatched = true
         }
 
-        renderedTheme = settings.themeId
+        renderedTheme = settings.activeThemeId()
         renderedNight = systemNight()
         renderedRows = rowsKey()
         renderedFest = FestPrefs.signature(this)

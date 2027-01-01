@@ -129,7 +129,7 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [x] Vuốt trái trên phím xóa để xóa cả từ (1.0.7, chờ build và thử)
 - [x] Từ ẩn khỏi gợi ý: danh sách do người dùng tự nhập (`HiddenWords.kt`, có kiểm thử; 1.0.7, chờ build và thử)
 - [ ] Hoàn tác và làm lại ở mức văn bản: phím Undo/Redo trên bàn phím (đã có hoàn tác trong bộ gõ, chưa có Redo)
-- [ ] Tự đổi theme theo giờ (hiện chỉ theo chế độ sáng/tối của máy)
+- [x] Tự đổi theme theo giờ: giao diện đã chọn ban ngày, giao diện ban đêm theo khoảng giờ tự đặt (`ThemeSchedule.kt`, có kiểm thử; 1.0.7, chờ build và thử)
 - [ ] Theme tự tạo: chọn màu nền, phím, nhấn
 - [ ] Thống kê gõ cục bộ: tổng số chữ, tốc độ, từ hay gõ nhầm
 - [ ] Lịch sử clipboard có ghim, thư viện mẫu văn bản (đã có ghi chú và gõ tắt, xem có gộp được không)

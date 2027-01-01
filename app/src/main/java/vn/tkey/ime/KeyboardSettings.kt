@@ -41,6 +41,32 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Tu doi giao dien theo gio: ban ngay dung giao dien da chon, ban dem dung [nightThemeId]. */
+    var autoTheme: Boolean
+        get() = prefs.getBoolean(KEY_AUTO_THEME, false)
+        set(value) = prefs.edit().putBoolean(KEY_AUTO_THEME, value).apply()
+
+    /** Gio bat dau ban dem, tinh bang phut tu 0 gio (mac dinh 19:00). */
+    var autoThemeFrom: Int
+        get() = prefs.getInt(KEY_AUTO_THEME_FROM, ThemeSchedule.DEFAULT_FROM).coerceIn(0, 1439)
+        set(value) = prefs.edit().putInt(KEY_AUTO_THEME_FROM, value.coerceIn(0, 1439)).apply()
+
+    /** Gio ket thuc ban dem (mac dinh 06:00). */
+    var autoThemeTo: Int
+        get() = prefs.getInt(KEY_AUTO_THEME_TO, ThemeSchedule.DEFAULT_TO).coerceIn(0, 1439)
+        set(value) = prefs.edit().putInt(KEY_AUTO_THEME_TO, value.coerceIn(0, 1439)).apply()
+
+    var nightThemeId: String
+        get() = prefs.getString(KEY_NIGHT_THEME, "dark") ?: "dark"
+        set(value) = prefs.edit().putString(KEY_NIGHT_THEME, value).apply()
+
+    /** Giao dien dang dung luc nay: giao dien da chon, hoac giao dien ban dem khi den gio hen. */
+    fun activeThemeId(now: java.util.Calendar = java.util.Calendar.getInstance()): String {
+        if (!autoTheme) return themeId
+        val minute = now.get(java.util.Calendar.HOUR_OF_DAY) * 60 + now.get(java.util.Calendar.MINUTE)
+        return if (ThemeSchedule.isNight(minute, autoThemeFrom, autoThemeTo)) nightThemeId else themeId
+    }
+
     /** Goi y ngay thang khi go "hom nay", "ngay mai"... */
     var dateHints: Boolean
         get() = prefs.getBoolean(KEY_DATE_HINTS, true)
@@ -290,6 +316,10 @@ class KeyboardSettings(context: Context) {
         const val KEY_SPACE_SOUND_EN = "space_sound_en"
         const val KEY_SPACE_CURSOR = "space_cursor"
         const val KEY_DATE_HINTS = "date_hints"
+        const val KEY_AUTO_THEME = "auto_theme"
+        const val KEY_AUTO_THEME_FROM = "auto_theme_from"
+        const val KEY_AUTO_THEME_TO = "auto_theme_to"
+        const val KEY_NIGHT_THEME = "night_theme"
         const val KEY_SWIPE_DELETE = "swipe_delete"
         const val KEY_HIDDEN_WORDS = "hidden_words"
         const val KEY_TYPING_FX_THEME = "typing_fx_theme"

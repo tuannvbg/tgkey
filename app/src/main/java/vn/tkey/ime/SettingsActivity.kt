@@ -992,6 +992,42 @@ content.addView(footnote(getString(R.string.settings_note)))
             }
         }
         addCard(*rows.toTypedArray())
+
+        content.addView(caption(tr("Tự đổi theo giờ")))
+        val nightThemes = Themes.ALL
+        addCard(
+            toggleRow(tr("Đổi giao diện theo giờ"),
+                tr("Ban ngày dùng giao diện đã chọn ở trên, ban đêm tự chuyển sang giao diện ban đêm."), settings.autoTheme) {
+                settings.autoTheme = it
+                render()
+            },
+            row(tr("Bắt đầu ban đêm"), null, linkText(ThemeSchedule.clock(settings.autoThemeFrom))) {
+                val from = settings.autoThemeFrom
+                android.app.TimePickerDialog(this, { _, h, m ->
+                    settings.autoThemeFrom = h * 60 + m
+                    render()
+                }, from / 60, from % 60, true).show()
+            },
+            row(tr("Kết thúc ban đêm"), null, linkText(ThemeSchedule.clock(settings.autoThemeTo))) {
+                val to = settings.autoThemeTo
+                android.app.TimePickerDialog(this, { _, h, m ->
+                    settings.autoThemeTo = h * 60 + m
+                    render()
+                }, to / 60, to % 60, true).show()
+            },
+            row(tr("Giao diện ban đêm"), null, linkText(tr(Themes.byId(settings.nightThemeId).name))) {
+                val names = nightThemes.map { tr(it.name) }.toTypedArray()
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Giao diện ban đêm"))
+                    .setSingleChoiceItems(names, nightThemes.indexOfFirst { it.id == settings.nightThemeId }) { dlg, which ->
+                        settings.nightThemeId = nightThemes[which].id
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Giao diện đổi ở lần mở bàn phím kế tiếp sau khi đến giờ.")))
     }
 
     // ---------------------------------------------------------------- tab 3: go tat va ghi chu
