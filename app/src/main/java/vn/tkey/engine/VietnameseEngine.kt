@@ -694,7 +694,9 @@ class VietnameseEngine(
      * moved on (dang + d -> đang). Pressing d once more takes the stroke off again.
      */
     private fun applyFreeD(low: Char): Boolean {
-        if (low != 'd') return false
+        // VNI and Telex + VNI: the free stroke key is 9 (duoc + 9 -> \u0111uoc).
+        val strokeKey = low == 'd' || (low == '9' && (spec.method == Method.VNI || spec.method == Method.HYBRID))
+        if (!strokeKey) return false
         val idx = bases.indexOfFirst { it == 'd' || it == '\u0111' }
         if (idx < 0) return false
         if (bases[idx] == '\u0111') {
@@ -720,12 +722,13 @@ class VietnameseEngine(
      */
     private fun applyFreeModifier(low: Char, isUpper: Boolean): Boolean {
         if (freeMarkUndone) return false
-        val rule = spec.letterRules.firstOrNull { it.key == low && it.onBase != null } ?: return false
+        if (spec.letterRules.none { it.key == low && it.onBase != null }) return false
         for (idx in bases.indices.reversed()) {
             if (idx == bases.lastIndex) continue
             val base = bases[idx]
-            if (base != rule.onBase) continue
-            val paired = low == 'w' && base == 'o' && idx > 0 && bases[idx - 1] == 'u'
+            // VNI keys 6, 7, 8 belong to several vowels, so the rule is chosen by the vowel found.
+            val rule = spec.letterRules.firstOrNull { it.key == low && it.onBase == base } ?: continue
+            val paired = (low == 'w' || low == '7') && base == 'o' && idx > 0 && bases[idx - 1] == 'u'
             if (mods[idx] == rule.modifier) {
                 // The same key again: the mark comes off and the key stays as a plain letter
                 // (them + e = them with a circumflex, press e again = theme). Later keys of

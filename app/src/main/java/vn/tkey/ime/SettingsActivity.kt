@@ -364,6 +364,34 @@ class SettingsActivity : Activity() {
             }
         }
 
+    /** Like [segmented] but wraps onto several rows, for labels that do not fit on one line. */
+    private fun segmentedRows(options: List<String>, selected: Int, perRow: Int, onSelect: (Int) -> Unit): LinearLayout =
+        LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(3), dp(3), dp(3), dp(3))
+            background = rounded(segmentBg(), dp(13))
+            options.chunked(perRow).forEachIndexed { row, chunk ->
+                addView(LinearLayout(this@SettingsActivity).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    chunk.forEachIndexed { col, label ->
+                        val index = row * perRow + col
+                        addView(TextView(this@SettingsActivity).apply {
+                            text = label
+                            textSize = 14f
+                            gravity = Gravity.CENTER
+                            minHeight = dp(44)
+                            maxLines = 1
+                            setTypeface(typeface, if (index == selected) Typeface.BOLD else Typeface.NORMAL)
+                            setTextColor(if (index == selected) Color.WHITE else ink())
+                            if (index == selected) background = rounded(accent(), dp(10))
+                            isClickable = true
+                            setOnClickListener { onSelect(index) }
+                        }, LinearLayout.LayoutParams(0, -2, 1f))
+                    }
+                }, LinearLayout.LayoutParams(-1, -2))
+            }
+        }
+
     private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
 
     // ---------------------------------------------------------------- tab 1: kieu go
@@ -428,7 +456,7 @@ class SettingsActivity : Activity() {
 
         content.addView(caption(tr("Kiểu gõ")))
         val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT, Method.HYBRID)
-        val labels = listOf("Telex", "Smart", "VNI", "Microsoft", "T+V")
+        val labels = listOf("Telex", "Smart", "VNI", "Microsoft", "Telex + VNI")
         val descriptions = listOf(
             tr("Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey."),
             tr("Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới."),
@@ -440,7 +468,7 @@ class SettingsActivity : Activity() {
         val box = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(12), dp(12), dp(12), dp(12))
-            addView(segmented(labels, current) { index ->
+            addView(segmentedRows(labels, current, 3) { index ->
                 settings.method = methods[index]
                 if (settings.pickSwitchesToVi) settings.englishMode = false
                 render()
