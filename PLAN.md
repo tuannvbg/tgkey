@@ -138,3 +138,18 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] Kéo tự do chiều cao bàn phím (hiện có 5 mức cỡ phím)
 - [ ] Bộ lọc tự động thêm dấu câu thông minh (cân nhắc: dễ gây phiền, nếu làm thì tắt mặc định)
 - [ ] Nhập chữ viết tay (nặng: cần mô hình nhận dạng, để sau)
+
+## Ý tưởng từ Dola AI (02/01/2027)
+
+Ưu tiên theo độ hợp lý: làm trước những ý chạy hoàn toàn trên máy, không cần dữ liệu ngoài.
+
+- [ ] Lịch sử gõ tìm kiếm được: chỉ lưu cụm đã gõ, tắt mặc định, bỏ qua ô mật khẩu, có nút xóa hết (nên làm trước; gần với tính năng tự học từ đang có)
+- [ ] Hoàn thành nửa câu từ cụm đã gõ: mở rộng từ cặp từ (`learnPair`, `nextWord`) sang cụm ba đến bốn từ, chỉ học trên máy
+- [ ] Đọc to từ vừa gõ bằng `TextToSpeech` của Android (giọng tiếng Việt tùy máy; nhỏ, làm được nhanh)
+- [ ] Công thức toán trên dải gợi ý: đổi `a^2` thành `a²` bằng bảng ký tự mũ và chỉ số (làm dạng chữ Unicode, không vẽ công thức)
+- [ ] Gợi ý thiếu dấu nghiêm trọng: mở rộng `VietnameseSpellCorrector`, chỉ gợi ý, không tự sửa
+- [ ] Gợi ý hashtag: lấy từ các từ khóa đã gõ, biến thành `#tukhoa` không dấu
+- [ ] Flashcard học từ trong bàn phím (cần bộ từ vựng riêng; cân nhắc sau)
+- [ ] Gõ song ngữ, dịch ngay trên dải gợi ý (cần từ điển dịch ngoại tuyến; nặng)
+- [ ] Từ điển đồng nghĩa, trái nghĩa khi nhấn giữ từ (cần dữ liệu từ điển có giấy phép phù hợp)
+- [ ] Mini-game luyện gõ (mở rộng `TypingLessonActivity`)
