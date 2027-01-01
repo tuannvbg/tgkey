@@ -29,6 +29,15 @@
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 - **🎆 Svátky** — Efekty a ohňostroj ve svátečních dnech
 
+## 🆕 Co je nového v 1.0.5
+- Přidán CleverType, nový styl lišty návrhů: tlačítko nabídky se změnilo na tlačítko s přihrádkou na nářadí a otevírá nabídku s ikonou pro každou akci.
+- Nabídka CleverType nabízí Vybrat vše, Vyjmout, Kopírovat a Vložit v poli, do kterého píšete.
+- Jazyk rozhraní lze změnit přímo z klávesnice: nabídka uvádí všechny jazyky a aktuální je označen zaškrtnutím.
+- Velikost klávesnice (Malé, Výchozí nebo Velké) vyberete v nabídce a použije se okamžitě.
+- Opraveno: d na začátku anglických slov (dropdown) se už nemění na đ, vietnamská slova jako đang, trường a đi se píší jako dřív.
+- Popisek mezerníku: vyberte TGKey, Vietnamese nebo Mezerník (spolu s English); popisek se změní ihned po změně nastavení.
+- Opraveno automatické velké písmeno v běžných chatových polích, například v Dola AI: věty jako „Em ơi“ teď začínají velkým písmenem.
+
 ## 🆕 Co je nového v 1.0.4
 - Nově: efekty tlačítka VI/EN, na výběr 6 stylů (včetně náhodného a vypnutého), zobrazují se při změně jazyka i při automatickém přepnutí.
 - Ploché jednočárové ikony na panelu nástrojů, rovnoměrně rozmístěné, s novými tlačítky Emoji a Vložit.

@@ -1,8 +1,10 @@
-1.0.5 · Ajout de CleverType, un nouveau style de barre de suggestions : le bouton de menu devient un bouton boîte à outils qui ouvre un menu avec une icône pour chaque action.
-1.0.5 · Le menu CleverType propose Tout sélectionner, Couper, Copier et Coller pour le champ où vous saisissez.
-1.0.5 · Changez la langue de l’interface directement depuis le clavier : le menu liste toutes les langues et coche celle en cours.
-1.0.5 · Choisissez la taille du clavier (Petit, Par défaut ou Grand) depuis le menu ; elle s’applique immédiatement.
-1.0.5 · Correction : un d au début d’un mot anglais (dropdown) ne devient plus đ, et les mots vietnamiens comme đang, trường et đi se saisissent toujours normalement.
+1.0.5 · 01/01/2027 · Ajout de CleverType, un nouveau style de barre de suggestions : le bouton de menu devient un bouton boîte à outils qui ouvre un menu avec une icône pour chaque action.
+1.0.5 · 01/01/2027 · Le menu CleverType propose Tout sélectionner, Couper, Copier et Coller pour le champ où vous saisissez.
+1.0.5 · 01/01/2027 · Changez la langue de l’interface directement depuis le clavier : le menu liste toutes les langues et coche celle en cours.
+1.0.5 · 01/01/2027 · Choisissez la taille du clavier (Petit, Par défaut ou Grand) depuis le menu ; elle s’applique immédiatement.
+1.0.5 · 01/01/2027 · Correction : un d au début d’un mot anglais (dropdown) ne devient plus đ, et les mots vietnamiens comme đang, trường et đi se saisissent toujours normalement.
+1.0.5 · 01/01/2027 · Libellé de la barre d’espace : choisissez TGKey, Vietnamese ou Espace (avec English) ; le libellé change dès que vous modifiez le réglage.
+1.0.5 · 01/01/2027 · Correction des majuscules automatiques dans les champs de discussion ordinaires comme Dola AI : les phrases comme « Em ơi » commencent désormais par une majuscule.
 1.0.4 · 31/12/2026 · Nouveau : effets du bouton VI/EN, 6 styles au choix (dont aléatoire ou désactivé), affichés lors d’un changement de langue manuel ou automatique.
 1.0.4 · 31/12/2026 · Icônes plates à trait unique dans la barre d’outils, réparties régulièrement, avec de nouveaux boutons Emoji et Coller.
 1.0.4 · 31/12/2026 · Nouveau commutateur pour masquer la touche emoji à côté de la barre d’espace et l’élargir ; les emoji restent accessibles depuis la barre d’outils.

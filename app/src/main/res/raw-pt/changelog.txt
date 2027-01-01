@@ -1,8 +1,10 @@
-1.0.5 · Adicionado o CleverType, um novo estilo de barra de sugestões: o botão de menu passa a ser um botão de caixa de ferramentas que abre um menu com um ícone para cada ação.
-1.0.5 · O menu do CleverType inclui Selecionar tudo, Recortar, Copiar e Colar para o campo de texto em que você está digitando.
-1.0.5 · Mude o idioma da interface direto do teclado: o menu lista todos os idiomas e marca o atual com um visto.
-1.0.5 · Escolha o tamanho do teclado (Pequeno, Padrão ou Grande) no menu; a mudança é imediata.
-1.0.5 · Corrigido: o d no início de palavras em inglês (dropdown) não vira mais đ, e palavras vietnamitas como đang, trường e đi continuam sendo digitadas normalmente.
+1.0.5 · 01/01/2027 · Adicionado o CleverType, um novo estilo de barra de sugestões: o botão de menu passa a ser um botão de caixa de ferramentas que abre um menu com um ícone para cada ação.
+1.0.5 · 01/01/2027 · O menu do CleverType inclui Selecionar tudo, Recortar, Copiar e Colar para o campo de texto em que você está digitando.
+1.0.5 · 01/01/2027 · Mude o idioma da interface direto do teclado: o menu lista todos os idiomas e marca o atual com um visto.
+1.0.5 · 01/01/2027 · Escolha o tamanho do teclado (Pequeno, Padrão ou Grande) no menu; a mudança é imediata.
+1.0.5 · 01/01/2027 · Corrigido: o d no início de palavras em inglês (dropdown) não vira mais đ, e palavras vietnamitas como đang, trường e đi continuam sendo digitadas normalmente.
+1.0.5 · 01/01/2027 · Rótulo da barra de espaço: escolha TGKey, Vietnamese ou Espaço (junto com English); o rótulo muda assim que você altera a configuração.
+1.0.5 · 01/01/2027 · Corrigidas as maiúsculas automáticas em campos de chat comuns, como o Dola AI, então frases como “Em ơi” agora começam com letra maiúscula.
 1.0.4 · 31/12/2026 · Novo: efeitos do botão VI/EN, 6 estilos à escolha (incluindo aleatório e desativado), exibidos ao mudar de idioma ou na troca automática.
 1.0.4 · 31/12/2026 · Ícones planos de traço único na barra de ferramentas, distribuídos de forma uniforme, com novos botões de emoji e colar.
 1.0.4 · 31/12/2026 · Novo interruptor para ocultar a tecla de emoji ao lado da barra de espaço e deixá-la mais larga; os emojis continuam abrindo pela barra de ferramentas.

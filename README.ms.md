@@ -29,6 +29,15 @@
 - **🌐 22 bahasa antara muka** — Tetapan, panel papan kekunci dan log perubahan mengikut bahasa yang anda pilih untuk TGKey.
 - **🎆 Perayaan** — Kesan dan bunga api pada hari perayaan
 
+## 🆕 Yang baharu dalam 1.0.5
+- Ditambah CleverType, gaya bar cadangan baharu: butang menu bertukar menjadi butang kotak alat yang membuka menu dengan ikon untuk setiap tindakan.
+- Menu CleverType menyediakan Pilih semua, Potong, Salin dan Tampal untuk medan teks yang sedang anda taip.
+- Tukar bahasa antara muka terus dari papan kekunci: menu menyenaraikan semua bahasa dan bahasa semasa ditandakan dengan tanda semak.
+- Pilih saiz papan kekunci (Kecil, Lalai atau Besar) daripada menu; ia berkuat kuasa serta-merta.
+- Dibetulkan: huruf d di awal perkataan Inggeris (dropdown) tidak lagi bertukar menjadi đ, manakala perkataan Vietnam seperti đang, trường dan đi masih ditaip seperti biasa.
+- Label bar ruang: pilih TGKey, Vietnamese atau Ruang (bersama English); label berubah serta-merta apabila tetapan ditukar.
+- Dibetulkan huruf besar automatik dalam ruang sembang biasa seperti Dola AI, jadi ayat seperti “Em ơi” kini bermula dengan huruf besar.
+
 ## 🆕 Yang baharu dalam 1.0.4
 - Baharu: kesan butang VI/EN, pilih daripada 6 gaya (termasuk rawak atau mati), dipaparkan apabila bahasa bertukar, secara manual atau automatik.
 - Ikon bar alat rata satu garisan dengan jarak sekata, serta butang Emoji dan Tampal baharu.

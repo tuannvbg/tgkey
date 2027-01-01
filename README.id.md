@@ -29,6 +29,15 @@
 - **🌐 22 bahasa antarmuka** — Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey.
 - **🎆 Hari raya** — Efek dan kembang api pada hari raya
 
+## 🆕 Yang baru di 1.0.5
+- Ditambahkan CleverType, gaya bilah saran baru: tombol menu berubah menjadi tombol kotak peralatan yang membuka menu dengan ikon untuk setiap aksi.
+- Menu CleverType menyediakan Pilih semua, Potong, Salin, dan Tempel untuk kolom teks yang sedang Anda ketik.
+- Ganti bahasa antarmuka langsung dari keyboard: menu menampilkan semua bahasa dan bahasa yang dipakai diberi tanda centang.
+- Pilih ukuran keyboard (Kecil, Bawaan, atau Besar) dari menu; langsung berlaku.
+- Diperbaiki: huruf d di awal kata Inggris (dropdown) tidak lagi menjadi đ, sedangkan kata Vietnam seperti đang, trường, dan đi tetap diketik seperti biasa.
+- Label bilah spasi: pilih TGKey, Vietnamese, atau Spasi (bersama English); label langsung berubah saat pengaturan diganti.
+- Diperbaiki kapitalisasi otomatis di kolom obrolan biasa seperti Dola AI, sehingga kalimat seperti “Em ơi” kini diawali huruf kapital.
+
 ## 🆕 Yang baru di 1.0.4
 - Baru: efek tombol VI/EN, pilih dari 6 gaya (termasuk acak atau mati), tampil saat bahasa berganti, manual maupun otomatis.
 - Ikon bilah alat datar satu garis dengan jarak merata, plus tombol Emoji dan Tempel baru.

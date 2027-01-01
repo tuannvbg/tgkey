@@ -29,6 +29,15 @@
 - **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
 - **🎆 Festivals** — Effects and fireworks on festival days
 
+## 🆕 What’s new in 1.0.5
+- Added CleverType, a new suggestion bar style: the menu button becomes a toolbox button that opens a menu with an icon for every action.
+- The CleverType menu has Select all, Cut, Copy and Paste for the text field you are typing in.
+- Switch the interface language right from the keyboard: the menu lists every language, with a check mark on the current one.
+- Choose the keyboard size (Small, Default or Large) from the menu; it applies immediately.
+- Fixed: a d at the start of English words (dropdown) no longer turns into đ, while Vietnamese words like đang, trường and đi still type normally.
+- Space bar label: choose TGKey, Vietnamese or Space (shown with English), and the label updates as soon as you change the setting.
+- Fixed automatic capital letters in plain chat boxes such as Dola AI, so sentences like “Em ơi” now start with a capital.
+
 ## 🆕 What’s new in 1.0.4
 - Added VI/EN button effects: choose from 6 styles (including random or off), shown when the language changes or switches automatically.
 - Flat single-stroke toolbar icons, evenly spaced, with new Emoji and Paste buttons.
