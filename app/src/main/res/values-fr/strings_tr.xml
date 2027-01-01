@@ -251,4 +251,13 @@
     <string name="tr_bd075cbe715a" formatted="false">Aléatoire</string>
     <string name="tr_f63d1e473899" formatted="false">Fermer</string>
     <string name="tr_dccadeaefc7f" formatted="false">Le presse-papiers est vide</string>
+    <string name="tr_96ce272ee05e" formatted="false">Annuler</string>
+    <string name="tr_4bf239867967" formatted="false">Rétablir</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Langue</string>
+    <string name="tr_511e5d33250b" formatted="false">Taille des touches</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Petit</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Grand</string>
+    <string name="tr_2969f7d5fae0" formatted="false">Tout sélectionner</string>
+    <string name="tr_c614572b01ae" formatted="false">Couper</string>
+    <string name="tr_cbfba9fa5758" formatted="false">Copier</string>
 </resources>

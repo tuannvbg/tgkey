@@ -29,6 +29,15 @@
 - **🌐 22 idiomas de interfaz** — Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey.
 - **🎆 Festividades** — Efectos y fuegos artificiales en días festivos
 
+## 🆕 Novedades de la 1.0.5
+- Añadido CleverType, un nuevo estilo de barra de sugerencias: el botón de menú pasa a ser un botón de caja de herramientas que abre un menú con un icono para cada acción.
+- El menú de CleverType incluye Seleccionar todo, Cortar, Copiar y Pegar para el campo en el que escribes.
+- Cambia el idioma de la interfaz directamente desde el teclado: el menú lista todos los idiomas y marca el actual con una marca de verificación.
+- Elige el tamaño del teclado (Pequeño, Predeterminado o Grande) desde el menú; se aplica al instante.
+- Corregido: la d al inicio de palabras en inglés (dropdown) ya no se convierte en đ, y las palabras vietnamitas como đang, trường y đi se siguen escribiendo con normalidad.
+- Etiqueta de la barra espaciadora: elige TGKey, Vietnamese o Espacio (junto con English); la etiqueta cambia en cuanto modificas el ajuste.
+- Corregidas las mayúsculas automáticas en campos de chat normales como Dola AI: frases como «Em ơi» ahora empiezan con mayúscula.
+
 ## 🆕 Novedades de la 1.0.4
 - Nuevo: efectos del botón VI/EN, 6 estilos a elegir (incluidos aleatorio y desactivado), que se muestran al cambiar de idioma o al cambiar automáticamente.
 - Iconos planos de un solo trazo en la barra de herramientas, repartidos de forma uniforme, con nuevos botones de emoji y pegar.

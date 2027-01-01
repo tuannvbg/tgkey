@@ -12,3 +12,5 @@ __pycache__/
 /release-notes-1.0.4.md
 /update-readme.py
 /generate-notes.py
+apply_*.py
+push_all.sh

@@ -1,3 +1,10 @@
+1.0.5 · 01/01/2027 · Ditambahkan CleverType, gaya bilah saran baru: tombol menu berubah menjadi tombol kotak peralatan yang membuka menu dengan ikon untuk setiap aksi.
+1.0.5 · 01/01/2027 · Menu CleverType menyediakan Pilih semua, Potong, Salin, dan Tempel untuk kolom teks yang sedang Anda ketik.
+1.0.5 · 01/01/2027 · Ganti bahasa antarmuka langsung dari keyboard: menu menampilkan semua bahasa dan bahasa yang dipakai diberi tanda centang.
+1.0.5 · 01/01/2027 · Pilih ukuran keyboard (Kecil, Bawaan, atau Besar) dari menu; langsung berlaku.
+1.0.5 · 01/01/2027 · Diperbaiki: huruf d di awal kata Inggris (dropdown) tidak lagi menjadi đ, sedangkan kata Vietnam seperti đang, trường, dan đi tetap diketik seperti biasa.
+1.0.5 · 01/01/2027 · Label bilah spasi: pilih TGKey, Vietnamese, atau Spasi (bersama English); label langsung berubah saat pengaturan diganti.
+1.0.5 · 01/01/2027 · Diperbaiki kapitalisasi otomatis di kolom obrolan biasa seperti Dola AI, sehingga kalimat seperti “Em ơi” kini diawali huruf kapital.
 1.0.4 · 31/12/2026 · Baru: efek tombol VI/EN, pilih dari 6 gaya (termasuk acak atau mati), tampil saat bahasa berganti, manual maupun otomatis.
 1.0.4 · 31/12/2026 · Ikon bilah alat datar satu garis dengan jarak merata, plus tombol Emoji dan Tempel baru.
 1.0.4 · 31/12/2026 · Sakelar baru untuk menyembunyikan tombol emoji di samping spasi agar spasi lebih lebar; emoji tetap bisa dibuka dari bilah alat.

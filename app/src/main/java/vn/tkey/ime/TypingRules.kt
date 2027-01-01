@@ -16,7 +16,12 @@ object TypingRules {
     }
 
     /** True when the field asks for capital letters (any of the CAP_CHARACTERS, CAP_WORDS, CAP_SENTENCES flags). */
-    fun fieldAllowsCaps(inputType: Int): Boolean = (inputType and 0x7000) != 0
+    fun fieldAllowsCaps(inputType: Int): Boolean {
+        if ((inputType and 0x7000) != 0) return true
+        // Chat boxes that declare no cap flag: plain text, short or long message.
+        if ((inputType and 0xF) != 1) return false
+        return when (inputType and 0xFF0) { 0x00, 0x40, 0x50 -> true else -> false }
+    }
 
     /** True when this letter must be typed in upper case. */
     fun capitalize(enabled: Boolean, wordEmpty: Boolean, letter: Char, before: String?): Boolean =

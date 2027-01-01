@@ -1,3 +1,10 @@
+1.0.5 · 01/01/2027 · Thêm CleverType, một kiểu thanh gợi ý mới: nút menu thành nút hộp công cụ, mở menu có biểu tượng cho từng chức năng.
+1.0.5 · 01/01/2027 · Menu CleverType có Chọn tất cả, Cắt, Sao chép và Dán cho ô đang gõ.
+1.0.5 · 01/01/2027 · Đổi ngôn ngữ giao diện ngay trên bàn phím: menu liệt kê mọi ngôn ngữ, ngôn ngữ đang dùng có dấu ✓.
+1.0.5 · 01/01/2027 · Chọn cỡ bàn phím (Nhỏ, Mặc định hoặc Lớn) từ menu, áp dụng ngay.
+1.0.5 · 01/01/2027 · Sửa lỗi: chữ d đầu từ tiếng Anh (dropdown) không còn thành đ, còn từ tiếng Việt như đang, trường, đi vẫn gõ bình thường.
+1.0.5 · 01/01/2027 · Nhãn phím cách: chọn TGKey, Vietnamese hoặc Dấu cách (kèm English), nhãn đổi ngay khi bạn đổi cài đặt.
+1.0.5 · 01/01/2027 · Sửa lỗi tự viết hoa trong ô chat thường như Dola AI, nên câu như “Em ơi” giờ bắt đầu bằng chữ hoa.
 1.0.4 · 31/12/2026 · Thêm hiệu ứng cho nút VI/EN: chọn 6 kiểu (kể cả ngẫu nhiên hoặc tắt), hiện khi đổi ngôn ngữ hoặc khi tự chuyển.
 1.0.4 · 31/12/2026 · Hàng công cụ dùng icon phẳng một nét, dàn đều, thêm nút Emoji và nút Dán.
 1.0.4 · 31/12/2026 · Thêm công tắc ẩn phím Emoji cạnh phím cách để phím cách rộng hơn; emoji vẫn mở được từ hàng công cụ.

@@ -251,4 +251,13 @@
     <string name="tr_bd075cbe715a" formatted="false">Выпадкова</string>
     <string name="tr_f63d1e473899" formatted="false">Закрыць</string>
     <string name="tr_dccadeaefc7f" formatted="false">Буфер абмену пусты</string>
+    <string name="tr_96ce272ee05e" formatted="false">Адмяніць</string>
+    <string name="tr_4bf239867967" formatted="false">Паўтарыць</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Мова</string>
+    <string name="tr_511e5d33250b" formatted="false">Памер клавіш</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Малы</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Вялікі</string>
+    <string name="tr_2969f7d5fae0" formatted="false">Выбраць усё</string>
+    <string name="tr_c614572b01ae" formatted="false">Выразаць</string>
+    <string name="tr_cbfba9fa5758" formatted="false">Капіяваць</string>
 </resources>

@@ -29,6 +29,15 @@
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 - **🎆 Feiertage** — Effekte und Feuerwerk an Festtagen
 
+## 🆕 Was ist neu in 1.0.5
+- CleverType hinzugefügt, ein neuer Stil der Vorschlagsleiste: Die Menütaste wird zur Werkzeugkasten-Taste und öffnet ein Menü mit einem Symbol für jede Aktion.
+- Das CleverType-Menü bietet Alles auswählen, Ausschneiden, Kopieren und Einfügen für das Textfeld, in dem Sie tippen.
+- Die Oberflächensprache lässt sich direkt auf der Tastatur wechseln: Das Menü listet alle Sprachen auf, die aktuelle ist mit einem Häkchen markiert.
+- Die Tastaturgröße (Klein, Standard oder Groß) wählen Sie im Menü; sie gilt sofort.
+- Behoben: Ein d am Anfang englischer Wörter (dropdown) wird nicht mehr zu đ, vietnamesische Wörter wie đang, trường und đi lassen sich weiter normal tippen.
+- Leertasten-Beschriftung: Wählen Sie TGKey, Vietnamese oder Leertaste (jeweils mit English); die Beschriftung ändert sich sofort nach der Umstellung.
+- Behoben: Die automatische Großschreibung funktioniert jetzt in normalen Chatfeldern wie Dola AI, Sätze wie „Em ơi“ beginnen also mit Großbuchstaben.
+
 ## 🆕 Was ist neu in 1.0.4
 - Neu: Effekte für die VI/EN-Taste – 6 Stile zur Auswahl (auch zufällig oder aus), sichtbar beim Sprachwechsel und beim automatischen Wechsel.
 - Flache Einzelstrich-Symbole in der Werkzeugleiste, gleichmäßig verteilt, mit neuen Tasten für Emoji und Einfügen.

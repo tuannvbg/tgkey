@@ -251,4 +251,13 @@
     <string name="tr_bd075cbe715a" formatted="false">Aleatório</string>
     <string name="tr_f63d1e473899" formatted="false">Fechar</string>
     <string name="tr_dccadeaefc7f" formatted="false">A área de transferência está vazia</string>
+    <string name="tr_96ce272ee05e" formatted="false">Desfazer</string>
+    <string name="tr_4bf239867967" formatted="false">Refazer</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Idioma</string>
+    <string name="tr_511e5d33250b" formatted="false">Tamanho das teclas</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Pequeno</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Grande</string>
+    <string name="tr_2969f7d5fae0" formatted="false">Selecionar tudo</string>
+    <string name="tr_c614572b01ae" formatted="false">Recortar</string>
+    <string name="tr_cbfba9fa5758" formatted="false">Copiar</string>
 </resources>

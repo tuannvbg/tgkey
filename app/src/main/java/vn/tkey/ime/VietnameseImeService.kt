@@ -75,6 +75,13 @@ private enum class ToolsInput { NOTE, SHORTCUT_ABBR, SHORTCUT_VALUE, SEARCH }
 class VietnameseImeService : InputMethodService() {
 
     private val settings by lazy { KeyboardSettings(this) }
+
+    private var spaceLabelWatched = false
+    private val spaceLabelWatcher =
+        android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+            if ((key == "space_label" || key == "key_scale")) setInputView(onCreateInputView())
+        }
+
     private val provider by lazy { VietnameseSuggestionProvider(this) }
     private val shortcuts by lazy { Shortcuts(this) }
     private val notes by lazy { Notes(this) }
@@ -1203,6 +1210,23 @@ class VietnameseImeService : InputMethodService() {
         return candidate
     }
 
+    /** Nhan phim cach theo 3 kieu: TGKey/English, Vietnamese/English, dau cach/English. */
+    private fun spaceKeyLabel(): String = when (settings.spaceLabel) {
+        1 -> if (effectiveEnglish) "English" else "Vietnamese"
+        2 -> if (effectiveEnglish) "English" else localized(R.string.key_space)
+        else -> if (effectiveEnglish) "English" else "TGKey"
+    }
+
+    /** Co chu tu thu nho khi nhan dai de khong bi cat. */
+    private fun spaceLabelSize(): Float {
+        val n = spaceKeyLabel().length
+        return when {
+            n > 10 -> 11f
+            n > 7 -> 12f
+            else -> 15f
+        }
+    }
+
     private fun openSettingsScreen() {
         currentInputConnection?.finishComposingText()
         resetWord()
@@ -1447,10 +1471,61 @@ class VietnameseImeService : InputMethodService() {
             gear.isClickable = true
             gear.isFocusable = true
             gear.contentDescription = localized(R.string.settings_title)
-            gear.text = "\u2630"
-            gear.setOnClickListener { tap(); toggleBar(true) }
+            gear.text = if (layout == 3) "🧰" else "\u2630"
+            gear.setOnClickListener { tap(); if (layout == 3) showMoreMenu(gear) else toggleBar(true) }
             strip.addView(gear, LinearLayout.LayoutParams(dp(48), dp(44)))
         }
+    }
+
+    private fun showMoreMenu(anchor: View) {
+        val popup = android.widget.PopupMenu(this, anchor)
+        val m = popup.menu
+        m.add(0, 41, 0, "☑  " + tr("Chọn tất cả"))
+        m.add(0, 42, 1, "✂  " + tr("Cắt"))
+        m.add(0, 43, 2, "▣  " + tr("Sao chép"))
+        m.add(0, 5, 3, "📋  " + tr("Dán"))
+        val langMenu = m.addSubMenu(0, 3, 6, "🌐  " + tr("Ngôn ngữ"))
+        langMenu.add(0, 100, 0, (if (settings.uiLanguage == UiLanguage.SYSTEM) "✓  " else "") + tr("System / Theo m\u00E1y"))
+        UiLanguage.ALL.forEachIndexed { idx, lang ->
+            langMenu.add(0, 101 + idx, idx + 1, (if (settings.uiLanguage == lang.first) "✓  " else "") + lang.second)
+        }
+        m.add(0, 4, 7, "📝  " + localized(R.string.tools_notes))
+        m.add(0, 6, 9, "😊  Emoji")
+        m.add(0, 7, 10, "🎨  " + tr("Giao diện"))
+        val size = m.addSubMenu(0, 20, 11, "📏  " + tr("Cỡ phím"))
+        size.add(0, 21, 0, "▪️  " + tr("Nhỏ"))
+        size.add(0, 22, 1, "◼️  " + tr("Mặc định"))
+        size.add(0, 23, 2, "⬛  " + tr("Lớn"))
+        val hand = m.addSubMenu(0, 30, 12, "✋  " + tr("Chế độ một tay"))
+        hand.add(0, 31, 0, "🚫  " + tr("Tắt"))
+        hand.add(0, 32, 1, "👈  " + tr("Bên trái"))
+        hand.add(0, 33, 2, "👉  " + tr("Bên phải"))
+        m.add(0, 8, 13, "⚙️  " + localized(R.string.settings_title))
+        popup.setOnMenuItemClickListener { item ->
+            when (item.itemId) {
+                in 100..199 -> {
+                    settings.uiLanguage = if (item.itemId == 100) UiLanguage.SYSTEM else UiLanguage.ALL[item.itemId - 101].first
+                    setInputView(onCreateInputView())
+                }
+                4 -> openToolsPanel()
+                5 -> pasteClip()
+                41 -> currentInputConnection?.performContextMenuAction(android.R.id.selectAll)
+                42 -> currentInputConnection?.performContextMenuAction(android.R.id.cut)
+                43 -> currentInputConnection?.performContextMenuAction(android.R.id.copy)
+                6 -> openEmojiPanel()
+                7 -> openSettingsTab(1)
+                8 -> openSettingsTab(0)
+                21 -> settings.keyScale = 88
+                22 -> settings.keyScale = 100
+                23 -> settings.keyScale = 115
+                31, 32, 33 -> {
+                    settings.oneHand = item.itemId - 31
+                    setInputView(onCreateInputView())
+                }
+            }
+            true
+        }
+        popup.show()
     }
 
     private fun methodLabel(value: Method = method): String = when (value) {
@@ -1474,6 +1549,12 @@ class VietnameseImeService : InputMethodService() {
     }
 
     override fun onCreateInputView(): View {
+        if (!spaceLabelWatched) {
+            getSharedPreferences(KeyboardSettings.FILE, MODE_PRIVATE)
+                .registerOnSharedPreferenceChangeListener(spaceLabelWatcher)
+            spaceLabelWatched = true
+        }
+
         renderedTheme = settings.themeId
         renderedNight = systemNight()
         renderedRows = rowsKey()
@@ -1569,7 +1650,7 @@ class VietnameseImeService : InputMethodService() {
             addKey(bottom, languageKey(), 1.3f)
             if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
+            addKey(bottom, makeKey(spaceKeyLabel(), size = spaceLabelSize()) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {

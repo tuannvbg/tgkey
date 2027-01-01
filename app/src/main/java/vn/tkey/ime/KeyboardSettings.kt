@@ -209,8 +209,8 @@ class KeyboardSettings(context: Context) {
 
     /** Giao dien thanh goi y: 0 TGKey (mac dinh), 1 TKey, 2 Laban Key. */
     var barLayout: Int
-        get() = prefs.getInt("bar_layout", 0).coerceIn(0, 2)
-        set(value) = prefs.edit().putInt("bar_layout", value.coerceIn(0, 2)).apply()
+        get() = prefs.getInt("bar_layout", 0).coerceIn(0, 3)
+        set(value) = prefs.edit().putInt("bar_layout", value.coerceIn(0, 3)).apply()
 
     /** Hieu ung nut VI/EN: 0 vien thuoc bung, 1 truot chu, 2 lat, 3 mo dan, 4 tat, 5 ngau nhien. */
     var langAnim: Int
@@ -221,6 +221,11 @@ class KeyboardSettings(context: Context) {
     var bottomEmoji: Boolean
         get() = prefs.getBoolean("bottom_emoji", true)
         set(value) = prefs.edit().putBoolean("bottom_emoji", value).apply()
+
+    /** Nhan phim cach: 0 TGKey/English (mac dinh), 1 Vietnamese/English, 2 dau cach/English. */
+    var spaceLabel: Int
+        get() = prefs.getInt("space_label", 0).coerceIn(0, 2)
+        set(value) = prefs.edit().putInt("space_label", value.coerceIn(0, 2)).apply()
 
     companion object {
         const val FILE = "tkey_settings"

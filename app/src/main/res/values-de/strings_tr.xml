@@ -251,4 +251,13 @@
     <string name="tr_bd075cbe715a" formatted="false">Zufällig</string>
     <string name="tr_f63d1e473899" formatted="false">Schließen</string>
     <string name="tr_dccadeaefc7f" formatted="false">Zwischenablage ist leer</string>
+    <string name="tr_96ce272ee05e" formatted="false">Rückgängig</string>
+    <string name="tr_4bf239867967" formatted="false">Wiederholen</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">Sprache</string>
+    <string name="tr_511e5d33250b" formatted="false">Tastengröße</string>
+    <string name="tr_4c0e810dfb67" formatted="false">Klein</string>
+    <string name="tr_41d05f9b6f16" formatted="false">Groß</string>
+    <string name="tr_2969f7d5fae0" formatted="false">Alles auswählen</string>
+    <string name="tr_c614572b01ae" formatted="false">Ausschneiden</string>
+    <string name="tr_cbfba9fa5758" formatted="false">Kopieren</string>
 </resources>

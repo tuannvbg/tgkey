@@ -29,6 +29,15 @@
 - **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 - **🎆 Lễ hội** — Hiệu ứng và pháo hoa vào ngày lễ
 
+## 🆕 Có gì mới ở 1.0.5
+- Thêm CleverType, một kiểu thanh gợi ý mới: nút menu thành nút hộp công cụ, mở menu có biểu tượng cho từng chức năng.
+- Menu CleverType có Chọn tất cả, Cắt, Sao chép và Dán cho ô đang gõ.
+- Đổi ngôn ngữ giao diện ngay trên bàn phím: menu liệt kê mọi ngôn ngữ, ngôn ngữ đang dùng có dấu ✓.
+- Chọn cỡ bàn phím (Nhỏ, Mặc định hoặc Lớn) từ menu, áp dụng ngay.
+- Sửa lỗi: chữ d đầu từ tiếng Anh (dropdown) không còn thành đ, còn từ tiếng Việt như đang, trường, đi vẫn gõ bình thường.
+- Nhãn phím cách: chọn TGKey, Vietnamese hoặc Dấu cách (kèm English), nhãn đổi ngay khi bạn đổi cài đặt.
+- Sửa lỗi tự viết hoa trong ô chat thường như Dola AI, nên câu như “Em ơi” giờ bắt đầu bằng chữ hoa.
+
 ## 🆕 Có gì mới ở 1.0.4
 - Thêm hiệu ứng cho nút VI/EN: chọn 6 kiểu (kể cả ngẫu nhiên hoặc tắt), hiện khi đổi ngôn ngữ hoặc khi tự chuyển.
 - Hàng công cụ dùng icon phẳng một nét, dàn đều, thêm nút Emoji và nút Dán.

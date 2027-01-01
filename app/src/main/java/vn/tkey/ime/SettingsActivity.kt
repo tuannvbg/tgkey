@@ -34,7 +34,10 @@ import vn.tkey.engine.Method
 @Suppress("DEPRECATION")
 class SettingsActivity : Activity() {
 
+    private var createdLang: String? = null
+
     override fun attachBaseContext(newBase: android.content.Context) {
+        createdLang = KeyboardSettings(newBase).uiLanguage
         super.attachBaseContext(UiLanguage.wrap(newBase))
     }
 
@@ -99,6 +102,11 @@ class SettingsActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        val langNow = KeyboardSettings(this).uiLanguage
+        if (createdLang != null && createdLang != langNow) {
+            recreate()
+            return
+        }
         render()
     }
 
@@ -594,13 +602,27 @@ class SettingsActivity : Activity() {
                     .show()
             },
             row(
+                tr("Nhãn phím cách"),
+                tr("TGKey: phím cách ghi TGKey khi gõ tiếng Việt, English khi gõ tiếng Anh. Vietnamese: ghi Vietnamese/English. Dấu cách: ghi chữ dấu cách theo ngôn ngữ giao diện."),
+                linkText(arrayOf("TGKey", "Vietnamese", "Dấu cách")[settings.spaceLabel])
+            ) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Nhãn phím cách"))
+                    .setSingleChoiceItems(arrayOf(tr("TGKey và English (mặc định)"), tr("Vietnamese và English"), tr("Dấu cách và English")), settings.spaceLabel) { d, which ->
+                        settings.spaceLabel = which
+                        d.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(
                 tr("Giao diện thanh gợi ý"),
                 tr("TGKey: ghi chú bên trái, cài đặt bên phải. TKey: thêm vạch ngăn giữa các ô. Laban Key: nút menu bên trái, nút emoji bên phải (giữ để vào cài đặt)."),
-                linkText(arrayOf("TGKey", "TKey", "Laban Key")[settings.barLayout])
+                linkText(arrayOf("TGKey", "TKey", "Laban Key", "CleverType")[settings.barLayout])
             ) {
                 AlertDialog.Builder(this)
                     .setTitle(tr("Giao diện thanh gợi ý"))
-                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("TKey: có vạch ngăn"), tr("Laban Key: menu và emoji")), settings.barLayout) { d, which ->
+                    .setSingleChoiceItems(arrayOf(tr("TGKey (mặc định)"), tr("TKey: có vạch ngăn"), tr("Laban Key: menu và emoji"), "CleverType"), settings.barLayout) { d, which ->
                         settings.barLayout = which
                         d.dismiss()
                         render()
@@ -678,6 +700,19 @@ class SettingsActivity : Activity() {
             setPadding(dp(16), dp(12), dp(16), dp(12))
             addView(sizeLabel)
             addView(slider, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+
+        // keyboard_size_patch: ba co ban phim, ap dung ngay
+        val sizePreset = when {
+            settings.keyScale <= 92 -> 0
+            settings.keyScale >= 112 -> 2
+            else -> 1
+        }
+        addView(segmented(listOf(tr("Nhỏ"), tr("Mặc định"), tr("Lớn")), sizePreset) { index ->
+            settings.keyScale = when (index) { 0 -> 88; 2 -> 115; else -> 100 }
+            sizeLabel.text = tr("Cỡ phím {0}", settings.keyScale)
+            slider.progress = settings.keyScale - 80
+            render()
+        }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
         }
         val handBox = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL

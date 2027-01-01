@@ -251,4 +251,13 @@
     <string name="tr_bd075cbe715a" formatted="false">무작위</string>
     <string name="tr_f63d1e473899" formatted="false">닫기</string>
     <string name="tr_dccadeaefc7f" formatted="false">클립보드가 비어 있습니다</string>
+    <string name="tr_96ce272ee05e" formatted="false">실행 취소</string>
+    <string name="tr_4bf239867967" formatted="false">다시 실행</string>
+    <string name="tr_be82fbf6d7c5" formatted="false">언어</string>
+    <string name="tr_511e5d33250b" formatted="false">키 크기</string>
+    <string name="tr_4c0e810dfb67" formatted="false">작게</string>
+    <string name="tr_41d05f9b6f16" formatted="false">크게</string>
+    <string name="tr_2969f7d5fae0" formatted="false">모두 선택</string>
+    <string name="tr_c614572b01ae" formatted="false">잘라내기</string>
+    <string name="tr_cbfba9fa5758" formatted="false">복사</string>
 </resources>

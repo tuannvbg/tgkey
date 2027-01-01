@@ -1,3 +1,10 @@
+1.0.5 · 01/01/2027 · Añadido CleverType, un nuevo estilo de barra de sugerencias: el botón de menú pasa a ser un botón de caja de herramientas que abre un menú con un icono para cada acción.
+1.0.5 · 01/01/2027 · El menú de CleverType incluye Seleccionar todo, Cortar, Copiar y Pegar para el campo en el que escribes.
+1.0.5 · 01/01/2027 · Cambia el idioma de la interfaz directamente desde el teclado: el menú lista todos los idiomas y marca el actual con una marca de verificación.
+1.0.5 · 01/01/2027 · Elige el tamaño del teclado (Pequeño, Predeterminado o Grande) desde el menú; se aplica al instante.
+1.0.5 · 01/01/2027 · Corregido: la d al inicio de palabras en inglés (dropdown) ya no se convierte en đ, y las palabras vietnamitas como đang, trường y đi se siguen escribiendo con normalidad.
+1.0.5 · 01/01/2027 · Etiqueta de la barra espaciadora: elige TGKey, Vietnamese o Espacio (junto con English); la etiqueta cambia en cuanto modificas el ajuste.
+1.0.5 · 01/01/2027 · Corregidas las mayúsculas automáticas en campos de chat normales como Dola AI: frases como «Em ơi» ahora empiezan con mayúscula.
 1.0.4 · 31/12/2026 · Nuevo: efectos del botón VI/EN, 6 estilos a elegir (incluidos aleatorio y desactivado), que se muestran al cambiar de idioma o al cambiar automáticamente.
 1.0.4 · 31/12/2026 · Iconos planos de un solo trazo en la barra de herramientas, repartidos de forma uniforme, con nuevos botones de emoji y pegar.
 1.0.4 · 31/12/2026 · Nuevo interruptor para ocultar la tecla de emoji junto a la barra espaciadora y hacerla más ancha; los emoji se siguen abriendo desde la barra de herramientas.

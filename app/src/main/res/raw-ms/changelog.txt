@@ -1,3 +1,10 @@
+1.0.5 · 01/01/2027 · Ditambah CleverType, gaya bar cadangan baharu: butang menu bertukar menjadi butang kotak alat yang membuka menu dengan ikon untuk setiap tindakan.
+1.0.5 · 01/01/2027 · Menu CleverType menyediakan Pilih semua, Potong, Salin dan Tampal untuk medan teks yang sedang anda taip.
+1.0.5 · 01/01/2027 · Tukar bahasa antara muka terus dari papan kekunci: menu menyenaraikan semua bahasa dan bahasa semasa ditandakan dengan tanda semak.
+1.0.5 · 01/01/2027 · Pilih saiz papan kekunci (Kecil, Lalai atau Besar) daripada menu; ia berkuat kuasa serta-merta.
+1.0.5 · 01/01/2027 · Dibetulkan: huruf d di awal perkataan Inggeris (dropdown) tidak lagi bertukar menjadi đ, manakala perkataan Vietnam seperti đang, trường dan đi masih ditaip seperti biasa.
+1.0.5 · 01/01/2027 · Label bar ruang: pilih TGKey, Vietnamese atau Ruang (bersama English); label berubah serta-merta apabila tetapan ditukar.
+1.0.5 · 01/01/2027 · Dibetulkan huruf besar automatik dalam ruang sembang biasa seperti Dola AI, jadi ayat seperti “Em ơi” kini bermula dengan huruf besar.
 1.0.4 · 31/12/2026 · Baharu: kesan butang VI/EN, pilih daripada 6 gaya (termasuk rawak atau mati), dipaparkan apabila bahasa bertukar, secara manual atau automatik.
 1.0.4 · 31/12/2026 · Ikon bar alat rata satu garisan dengan jarak sekata, serta butang Emoji dan Tampal baharu.
 1.0.4 · 31/12/2026 · Suis baharu untuk menyembunyikan kekunci emoji di sebelah bar ruang supaya bar ruang lebih lebar; emoji masih boleh dibuka dari bar alat.
