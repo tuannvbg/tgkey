@@ -109,12 +109,14 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 
 - [x] Biến `{date}`, `{time}`, `{clip}` trong gõ tắt (1.0.7, đã viết, chờ build và thử; TKey: `Macros.kt`)
 - [x] Độ rung khi gõ 5 mức, có thanh kéo và rung thử (1.0.7, đã viết, chờ build và thử; TKey: `TypingFeel.kt`)
+- [x] Hiệu ứng khi gõ phím: cột nhạc, sóng, gương, chấm sáng, 4 bảng màu (1.0.7, đã viết, chờ build và thử; TKey: `VisualizerView.kt`, chế độ Default, vùng dải gợi ý)
+- [ ] Hiệu ứng khi gõ: vùng "toàn bàn phím" và "tràn lên trên"; kiểu hiển thị viên thuốc nổi của TKey
 - [ ] Phản hồi riêng cho phím cách: tắt, rung, âm thanh, cả hai; 12 âm sinh trong mã, không cần tệp âm (TKey: `SpaceFeedback.kt`)
 - [ ] Con trỏ lên xuống giữa các dòng khi giữ phím cách (TKey: `bn_trackpad_v`)
 - [ ] Simple Telex 1 và Simple Telex 2 (TKey: lõi C++ `Engine/`, cần định nghĩa lại luật ở Kotlin)
 - [ ] Khoá ngôn ngữ theo ứng dụng có hộp thoại quản lý (TKey: `AppLangLock.kt`, `AppLangLockDialog.kt`)
 - [ ] Đặt tên trên phím cách: TKey hoặc ngôn ngữ đang gõ (TKey: `SPACE_LABEL`)
-- [ ] Trình hiển thị âm thanh và kiểu pháo hoa (TKey: `VisualizerView.kt`, `FireworksStyles.kt`; nặng)
+- [ ] Kiểu pháo hoa của TKey (`FireworksStyles.kt`; phần pháo hoa trong `VisualizerView.kt` TGKey đã có ở `FestiveView`)
 - [ ] Màn sửa gõ tắt: dòng gợi ý các biến `{date}`, `{time}`, `{clip}`
 - [ ] Gợi ý bằng mô hình học máy và bigram (TKey: `SuggestLM.kt`, `SuggestNN.kt`, `Engine/BigramData.h`; cần dữ liệu lớn)
 - Không làm: nhắc đánh giá (`Nudges`), vì TKey đã bỏ nhắc lỗi do người dùng thấy phiền.

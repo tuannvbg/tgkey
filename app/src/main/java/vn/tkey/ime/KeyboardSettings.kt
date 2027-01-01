@@ -41,6 +41,16 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Hieu ung khi go phim: 0 tat, 1 cot nhac, 2 song, 3 guong, 4 cham sang. */
+    var typingFx: Int
+        get() = prefs.getInt(KEY_TYPING_FX, 0).coerceIn(0, 4)
+        set(value) = prefs.edit().putInt(KEY_TYPING_FX, value.coerceIn(0, 4)).apply()
+
+    /** Bang mau cua hieu ung khi go phim, 0 den 3. */
+    var typingFxTheme: Int
+        get() = prefs.getInt(KEY_TYPING_FX_THEME, 0).coerceIn(0, TypingFxView.THEME_COUNT - 1)
+        set(value) = prefs.edit().putInt(KEY_TYPING_FX_THEME, value.coerceIn(0, TypingFxView.THEME_COUNT - 1)).apply()
+
     /** Do rung khi cham phim, 0 (nhe) den 4 (manh); 2 la mac dinh. */
     var typingFeel: Int
         get() = prefs.getInt(KEY_TYPING_FEEL, TypingFeel.DEFAULT).coerceIn(0, TypingFeel.LEVELS - 1)
@@ -239,6 +249,8 @@ class KeyboardSettings(context: Context) {
         const val KEY_VALIDATE = "validate"
         const val KEY_VIBRATE = "vibrate"
         const val KEY_TYPING_FEEL = "typing_feel"
+        const val KEY_TYPING_FX = "typing_fx"
+        const val KEY_TYPING_FX_THEME = "typing_fx_theme"
         const val KEY_UPPER = "upper"
         const val KEY_NUMBER_ROW = "number_row"
         const val KEY_DEV_ROW = "dev_row"

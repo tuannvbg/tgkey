@@ -165,6 +165,7 @@ class VietnameseImeService : InputMethodService() {
     private val slots = ArrayList<TextView>()
     private val slotDividers = ArrayList<View>()
     private var festive: FestiveView? = null
+    private var typingFx: TypingFxView? = null
     private var renderedFest = ""
     private val pending = ArrayList<String>()
     private val pendingKind = ArrayList<Int>()
@@ -371,7 +372,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}${settings.typingFx}${settings.typingFxTheme}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -1592,6 +1593,16 @@ class VietnameseImeService : InputMethodService() {
             }
         }
 
+        // Hieu ung khi go phim (cot nhac, song, guong, cham sang), hoc tu TKey.
+        typingFx = null
+        if (settings.typingFx != TypingFxView.OFF && toolsInput == null && !emojiSearch) {
+            val fx = TypingFxView(this)
+            fx.themeIndex = settings.typingFxTheme
+            fx.style = settings.typingFx
+            box.addView(fx, LinearLayout.LayoutParams(-1, dp(32)))
+            typingFx = fx
+        }
+
         statusView = null
         if (settings.typingStatus && toolsInput == null && !emojiSearch) {
             val status = TextView(this)
@@ -2195,6 +2206,7 @@ class VietnameseImeService : InputMethodService() {
 
     private fun put(c0: Char) {
         festive?.kick()
+        typingFx?.kick()
         var c = c0
         val icForRules = currentInputConnection
         if (icForRules != null && !literal && !webField && engine.text.isEmpty()) {

@@ -808,6 +808,33 @@ class SettingsActivity : Activity() {
                     .show()
             }
         )
+        content.addView(caption(tr("Hiệu ứng khi gõ")))
+        val fxNames = arrayOf(tr("Tắt"), tr("Cột nhạc"), tr("Sóng"), tr("Gương"), tr("Chấm sáng"))
+        val fxThemes = arrayOf(tr("Neon"), tr("Hoàng hôn"), tr("Đại dương"), tr("Cầu vồng"))
+        addCard(
+            row(tr("Hiệu ứng gõ phím"), tr("Dải màu nhảy theo nhịp gõ, hiện phía trên dải gợi ý."),
+                linkText(fxNames[settings.typingFx])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Hiệu ứng gõ phím"))
+                    .setSingleChoiceItems(fxNames, settings.typingFx) { dlg, which ->
+                        settings.typingFx = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(tr("Màu hiệu ứng"), null, linkText(fxThemes[settings.typingFxTheme])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Màu hiệu ứng"))
+                    .setSingleChoiceItems(fxThemes, settings.typingFxTheme) { dlg, which ->
+                        settings.typingFxTheme = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Áp dụng ở lần mở bàn phím kế tiếp.")))
 content.addView(footnote(getString(R.string.settings_note)))
     }
 
