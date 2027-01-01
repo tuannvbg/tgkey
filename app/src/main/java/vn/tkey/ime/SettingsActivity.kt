@@ -808,6 +808,38 @@ class SettingsActivity : Activity() {
                     .show()
             }
         )
+        content.addView(caption(tr("Tiện ích gõ")))
+        addCard(
+            toggleRow(tr("Gợi ý ngày tháng"),
+                tr("Gõ \"hôm nay\", \"ngày mai\", \"hôm qua\"... thì dải gợi ý đưa ra ngày đầy đủ."), settings.dateHints) {
+                settings.dateHints = it
+            },
+            toggleRow(tr("Vuốt trái để xóa cả từ"),
+                tr("Vuốt sang trái trên phím xóa để xóa cả từ trước con trỏ."), settings.swipeDelete) {
+                settings.swipeDelete = it
+            },
+            row(tr("Từ ẩn khỏi gợi ý"), tr("Những từ không muốn thấy trong dải gợi ý. Chữ bạn đang gõ vẫn hiện bình thường."),
+                linkText(HiddenWords.parse(settings.hiddenWords).size.toString())) {
+                val input = EditText(this).apply {
+                    setText(settings.hiddenWords)
+                    hint = tr("Các từ cách nhau bằng dấu phẩy")
+                    minLines = 3
+                    gravity = Gravity.TOP or Gravity.START
+                    setPadding(dp(20), dp(12), dp(20), dp(12))
+                }
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Từ ẩn khỏi gợi ý"))
+                    .setView(input)
+                    .setPositiveButton(tr("Lưu")) { _, _ ->
+                        settings.hiddenWords = input.text.toString().trim()
+                        render()
+                    }
+                    .setNegativeButton(tr("Hủy"), null)
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Gợi ý ngày tháng, vuốt xóa từ và từ ẩn có hiệu lực ngay ở lần gõ kế tiếp.")))
+
         content.addView(caption(tr("Phím cách")))
         val spaceFbNames = arrayOf(tr("Tắt"), tr("Rung"), tr("Tiếng"), tr("Rung + tiếng"))
         val spaceSoundNames = arrayOf(

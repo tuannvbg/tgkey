@@ -41,6 +41,21 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Goi y ngay thang khi go "hom nay", "ngay mai"... */
+    var dateHints: Boolean
+        get() = prefs.getBoolean(KEY_DATE_HINTS, true)
+        set(value) = prefs.edit().putBoolean(KEY_DATE_HINTS, value).apply()
+
+    /** Vuot trai tren phim xoa de xoa ca tu. */
+    var swipeDelete: Boolean
+        get() = prefs.getBoolean(KEY_SWIPE_DELETE, true)
+        set(value) = prefs.edit().putBoolean(KEY_SWIPE_DELETE, value).apply()
+
+    /** Cac tu nguoi dung khong muon thay trong goi y, cach nhau dau phay. */
+    var hiddenWords: String
+        get() = prefs.getString(KEY_HIDDEN_WORDS, "").orEmpty()
+        set(value) = prefs.edit().putString(KEY_HIDDEN_WORDS, value).apply()
+
     /** Phan hoi rieng cho phim cach: 0 tat, 1 rung, 2 tieng, 3 ca hai. */
     var spaceFeedback: Int
         get() = prefs.getInt(KEY_SPACE_FEEDBACK, 0).coerceIn(0, 3)
@@ -274,6 +289,9 @@ class KeyboardSettings(context: Context) {
         const val KEY_SPACE_SOUND = "space_sound"
         const val KEY_SPACE_SOUND_EN = "space_sound_en"
         const val KEY_SPACE_CURSOR = "space_cursor"
+        const val KEY_DATE_HINTS = "date_hints"
+        const val KEY_SWIPE_DELETE = "swipe_delete"
+        const val KEY_HIDDEN_WORDS = "hidden_words"
         const val KEY_TYPING_FX_THEME = "typing_fx_theme"
         const val KEY_UPPER = "upper"
         const val KEY_NUMBER_ROW = "number_row"

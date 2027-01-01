@@ -171,6 +171,8 @@ class VietnameseImeService : InputMethodService() {
     private val pendingKind = ArrayList<Int>()
     private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
     private val recent = ArrayList<String>()
+    private var hiddenRaw: String? = null
+    private var hiddenSet: Set<String> = emptySet()
     private var stripLangPill: TextView? = null
     private var stripLangAnim: android.animation.ValueAnimator? = null
     private val collapsePillTask = Runnable { collapseLangPill() }
@@ -1091,9 +1093,19 @@ class VietnameseImeService : InputMethodService() {
     private fun backspaceKey(): TextView {
         val key = makeKey("\u232B", special = true, size = 18f) { }
         key.setOnClickListener(null)
+        var downX = 0f
         key.setOnTouchListener { v, ev ->
             when (ev.action) {
+                MotionEvent.ACTION_MOVE -> {
+                    // Vuot trai tren phim xoa: xoa ca tu truoc con tro (vuot tiep thi xoa tiep).
+                    if (settings.swipeDelete && ev.x < downX - dp(48)) {
+                        stopRepeat()
+                        deleteWordBefore()
+                        downX = ev.x
+                    }
+                }
                 MotionEvent.ACTION_DOWN -> {
+                    downX = ev.x
                     v.isPressed = true
                     tap()
                     backspace()
@@ -1214,6 +1226,23 @@ class VietnameseImeService : InputMethodService() {
             true
         }
         return key
+    }
+
+    /** Xoa tu truoc con tro (kem khoang trang dang sau no). */
+    private fun deleteWordBefore() {
+        val ic = currentInputConnection ?: return
+        ic.finishComposingText()
+        resetWord()
+        recent.clear()
+        lastWord = ""
+        val before = ic.getTextBeforeCursor(200, 0)?.toString().orEmpty()
+        if (before.isEmpty()) return
+        var i = before.length
+        while (i > 0 && before[i - 1].isWhitespace()) i--
+        while (i > 0 && !before[i - 1].isWhitespace()) i--
+        val count = before.length - i
+        if (literal) repeat(count) { sendDownUpKeyEvents(KeyEvent.KEYCODE_DEL) } else ic.deleteSurroundingText(count, 0)
+        updateSuggestions()
     }
 
     private fun stopRepeat() {
@@ -1812,7 +1841,18 @@ class VietnameseImeService : InputMethodService() {
         pendingKind.clear()
     }
 
+    private fun hiddenWords(): Set<String> {
+        val raw = settings.hiddenWords
+        if (raw != hiddenRaw) {
+            hiddenRaw = raw
+            hiddenSet = HiddenWords.parse(raw)
+        }
+        return hiddenSet
+    }
+
     private fun addPending(text: String, kind: Int) {
+        // Tu an khoi goi y: bo qua goi y chua tu do, nhung luon giu chu nguoi dung dang go.
+        if (kind != KIND_EMOJI && text != engine.text && HiddenWords.hides(hiddenWords(), text)) return
         pending.add(text)
         pendingKind.add(kind)
     }
@@ -1908,6 +1948,7 @@ class VietnameseImeService : InputMethodService() {
                 val phrases = if (settings.phraseHints) midWordPhrases(word) else emptyList()
                 for (phrase in phrases) addPending(phrase, KIND_PHRASE_MID)
                 if (phrases.isEmpty()) addPending(word, KIND_WORD)
+                if (settings.dateHints) DateWords.offer(recent.lastOrNull(), word)?.let { addPending(it, KIND_PHRASE_MID) }
                 if (textCount() < 2) {
                     for (candidate in provider.suggest(word)) {
                         if (textCount() >= 2) break

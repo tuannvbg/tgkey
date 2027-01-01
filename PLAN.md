@@ -120,3 +120,21 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] Màn sửa gõ tắt: dòng gợi ý các biến `{date}`, `{time}`, `{clip}`
 - [ ] Gợi ý bằng mô hình học máy và bigram (TKey: `SuggestLM.kt`, `SuggestNN.kt`, `Engine/BigramData.h`; cần dữ liệu lớn)
 - Không làm: nhắc đánh giá (`Nudges`), vì TKey đã bỏ nhắc lỗi do người dùng thấy phiền.
+
+## Từ danh sách ý tưởng (02/01/2027)
+
+Đã có sẵn từ trước: Telex, VNI, Microsoft, gõ tự do dấu, Telex + VNI; tự viết hoa; kiểm tra chính tả; gợi ý thành ngữ và emoji; tự học từ; gõ tắt; ghi chú; máy tính nhỏ (gõ `=`); sao lưu JSON; bài luyện gõ; theme sáng, tối, OLED, tương phản cao; hàng số, một tay, cỡ phím; 22 ngôn ngữ.
+
+- [x] Gợi ý ngày tháng: gõ "hôm nay", "ngày mai", "hôm qua", "hôm kia", "ngày kia" thì gợi ý thêm thứ và ngày (`DateWords.kt`, có kiểm thử; 1.0.7, chờ build và thử)
+- [x] Vuốt trái trên phím xóa để xóa cả từ (1.0.7, chờ build và thử)
+- [x] Từ ẩn khỏi gợi ý: danh sách do người dùng tự nhập (`HiddenWords.kt`, có kiểm thử; 1.0.7, chờ build và thử)
+- [ ] Hoàn tác và làm lại ở mức văn bản: phím Undo/Redo trên bàn phím (đã có hoàn tác trong bộ gõ, chưa có Redo)
+- [ ] Tự đổi theme theo giờ (hiện chỉ theo chế độ sáng/tối của máy)
+- [ ] Theme tự tạo: chọn màu nền, phím, nhấn
+- [ ] Thống kê gõ cục bộ: tổng số chữ, tốc độ, từ hay gõ nhầm
+- [ ] Lịch sử clipboard có ghim, thư viện mẫu văn bản (đã có ghi chú và gõ tắt, xem có gộp được không)
+- [ ] Profile bàn phím (công việc, cá nhân, trẻ em)
+- [ ] Chế độ game: thu nhỏ, tắt gợi ý và hiệu ứng (đã có danh sách ứng dụng tắt TGKey)
+- [ ] Kéo tự do chiều cao bàn phím (hiện có 5 mức cỡ phím)
+- [ ] Bộ lọc tự động thêm dấu câu thông minh (cân nhắc: dễ gây phiền, nếu làm thì tắt mặc định)
+- [ ] Nhập chữ viết tay (nặng: cần mô hình nhận dạng, để sau)
