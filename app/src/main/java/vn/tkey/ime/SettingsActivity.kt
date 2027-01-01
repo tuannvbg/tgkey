@@ -427,13 +427,14 @@ class SettingsActivity : Activity() {
         })
 
         content.addView(caption(tr("Kiểu gõ")))
-        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT)
-        val labels = listOf("Telex", "Smart", "VNI", "Microsoft")
+        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT, Method.HYBRID)
+        val labels = listOf("Telex", "Smart", "VNI", "Microsoft", "T+V")
         val descriptions = listOf(
             tr("Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey."),
             tr("Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới."),
             tr("VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ."),
-            tr("Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh.")
+            tr("Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh."),
+            tr("Telex + VNI: gõ được cả hai kiểu, dấu thanh bằng chữ như Telex và bằng số như VNI.")
         )
         val current = methods.indexOf(settings.method).coerceAtLeast(0)
         val box = LinearLayout(this).apply {

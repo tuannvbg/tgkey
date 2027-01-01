@@ -12,7 +12,7 @@ enum class Modifier(val mark: String) {
     CIRCUMFLEX("\u0302"), BREVE("\u0306"), HORN("\u031B")
 }
 
-enum class Method { TELEX, TELEX_SMART, VNI, MICROSOFT }
+enum class Method { TELEX, TELEX_SMART, VNI, MICROSOFT, HYBRID }
 
 /**
  * Mot luat chu: bam [key] khi chu truoc co goc [onBase] thi gan [modifier].
@@ -110,7 +110,16 @@ object RuleTables {
         )
     )
 
-    val ALL = listOf(TELEX, TELEX_SMART, VNI, MICROSOFT)
+    /** Lai Telex + VNI: hop ca hai bang phim, khong trung phim nao. */
+    val HYBRID = MethodSpec(
+        method = Method.HYBRID,
+        displayName = "Telex + VNI",
+        toneKeys = TELEX.toneKeys + VNI.toneKeys,
+        letterRules = TELEX.letterRules + VNI.letterRules,
+        standaloneW = true
+    )
+
+    val ALL = listOf(TELEX, TELEX_SMART, VNI, MICROSOFT, HYBRID)
 
     fun of(method: Method): MethodSpec = ALL.first { it.method == method }
 }
@@ -385,7 +394,7 @@ class VietnameseEngine(
 
     /** Laban-style shortcuts; undone when the result would not be a Vietnamese syllable. */
     private fun applyQuickKey(low: Char, isUpper: Boolean): Boolean {
-        val telex = spec.method == Method.TELEX || spec.method == Method.TELEX_SMART
+        val telex = spec.method == Method.TELEX || spec.method == Method.TELEX_SMART || spec.method == Method.HYBRID
         val saved = snapshot()
         var done = false
         if (quickStart && telex && bases.isEmpty()) {

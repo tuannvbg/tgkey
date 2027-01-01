@@ -1139,6 +1139,7 @@ class VietnameseImeService : InputMethodService() {
             Method.TELEX_SMART -> "Telex Smart"
             Method.VNI -> "VNI"
             Method.MICROSOFT -> "Microsoft"
+            Method.HYBRID -> "Telex + VNI"
         }
         val label = if (settings.autoMarks) localized(R.string.kb_status_smart, name) else name
         val base = localized(R.string.kb_status, label)
@@ -1533,6 +1534,7 @@ class VietnameseImeService : InputMethodService() {
         Method.TELEX_SMART -> "Smart"
         Method.VNI -> "VNI"
         Method.MICROSOFT -> "MS"
+        Method.HYBRID -> "T+V"
     }
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
         if (toolsInput != null) {
