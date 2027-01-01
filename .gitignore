@@ -14,3 +14,6 @@ __pycache__/
 /generate-notes.py
 apply_*.py
 push_all.sh
+
+# Local build output
+*.apk

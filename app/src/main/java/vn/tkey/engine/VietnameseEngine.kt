@@ -473,6 +473,9 @@ class VietnameseEngine(
             bases.add('w')
             upper.add(isUpper)
             forceAccept = true; undoUsed = true
+            // The w that was just cancelled as a mark is not part of the raw keys:
+            // howw keeps one w for the rebuild, not two.
+            toneUndone = true
             replaceTone()
             return render()
         }
@@ -694,7 +697,8 @@ class VietnameseEngine(
         mods.remove(idx)
         // The stroke of d at the start of a word is taken even when the rest is not a
         // word yet: duoc + d -> \u0111uoc, then w and j finish \u0111\u01b0\u1ee3c.
-        if (idx == 0 && bases.getOrNull(1)?.let { it in "aeiouy\u01B0" } == true) { forceAccept = true; return true }
+        val foreign = bases.any { it == 'w' || it == 'z' || it == 'f' || it == 'j' }
+        if (idx == 0 && !foreign && bases.getOrNull(1)?.let { it in "aeiouy\u01B0" } == true) { forceAccept = true; return true }
         bases[idx] = 'd'
         return false
     }
