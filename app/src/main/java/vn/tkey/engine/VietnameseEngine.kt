@@ -473,6 +473,9 @@ class VietnameseEngine(
             bases.add('w')
             upper.add(isUpper)
             forceAccept = true; undoUsed = true
+            // The w that was just cancelled as a mark is not part of the raw keys:
+            // howw keeps one w for the rebuild, not two.
+            toneUndone = true
             replaceTone()
             return render()
         }
