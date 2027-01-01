@@ -257,4 +257,7 @@
     <string name="tr_511e5d33250b" formatted="false">키 크기</string>
     <string name="tr_4c0e810dfb67" formatted="false">작게</string>
     <string name="tr_41d05f9b6f16" formatted="false">크게</string>
+    <string name="tr_2969f7d5fae0" formatted="false">모두 선택</string>
+    <string name="tr_c614572b01ae" formatted="false">잘라내기</string>
+    <string name="tr_cbfba9fa5758" formatted="false">복사</string>
 </resources>

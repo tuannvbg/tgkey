@@ -257,4 +257,7 @@
     <string name="tr_511e5d33250b" formatted="false">Key size</string>
     <string name="tr_4c0e810dfb67" formatted="false">Small</string>
     <string name="tr_41d05f9b6f16" formatted="false">Large</string>
+    <string name="tr_2969f7d5fae0" formatted="false">Select all</string>
+    <string name="tr_c614572b01ae" formatted="false">Cut</string>
+    <string name="tr_cbfba9fa5758" formatted="false">Copy</string>
 </resources>

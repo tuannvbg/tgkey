@@ -257,4 +257,7 @@
     <string name="tr_511e5d33250b" formatted="false">Tamaño de teclas</string>
     <string name="tr_4c0e810dfb67" formatted="false">Pequeño</string>
     <string name="tr_41d05f9b6f16" formatted="false">Grande</string>
+    <string name="tr_2969f7d5fae0" formatted="false">Seleccionar todo</string>
+    <string name="tr_c614572b01ae" formatted="false">Cortar</string>
+    <string name="tr_cbfba9fa5758" formatted="false">Copiar</string>
 </resources>

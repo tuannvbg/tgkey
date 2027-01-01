@@ -1480,9 +1480,9 @@ class VietnameseImeService : InputMethodService() {
     private fun showMoreMenu(anchor: View) {
         val popup = android.widget.PopupMenu(this, anchor)
         val m = popup.menu
-        m.add(0, 41, 0, "☑  " + getString(android.R.string.selectAll))
-        m.add(0, 42, 1, "✂  " + getString(android.R.string.cut))
-        m.add(0, 43, 2, "▣  " + getString(android.R.string.copy))
+        m.add(0, 41, 0, "☑  " + tr("Chọn tất cả"))
+        m.add(0, 42, 1, "✂  " + tr("Cắt"))
+        m.add(0, 43, 2, "▣  " + tr("Sao chép"))
         m.add(0, 5, 3, "📋  " + tr("Dán"))
         val langMenu = m.addSubMenu(0, 3, 6, "🌐  " + tr("Ngôn ngữ"))
         langMenu.add(0, 100, 0, (if (settings.uiLanguage == UiLanguage.SYSTEM) "✓  " else "") + tr("System / Theo m\u00E1y"))
