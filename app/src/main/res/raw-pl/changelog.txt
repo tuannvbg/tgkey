@@ -1,3 +1,8 @@
+1.0.5 · Dodano CleverType, nowy styl paska podpowiedzi: przycisk menu zmienia się w przycisk skrzynki z narzędziami i otwiera menu z ikoną dla każdej czynności.
+1.0.5 · Menu CleverType zawiera Zaznacz wszystko, Wytnij, Kopiuj i Wklej dla pola tekstowego, w którym piszesz.
+1.0.5 · Język interfejsu można zmienić prosto z klawiatury: menu wyświetla wszystkie języki, a bieżący jest oznaczony znacznikiem wyboru.
+1.0.5 · Rozmiar klawiatury (Mały, Domyślny lub Duży) wybierzesz w menu; zmiana działa od razu.
+1.0.5 · Naprawiono: litera d na początku angielskich słów (dropdown) nie zamienia się już w đ, a wietnamskie słowa, takie jak đang, trường i đi, wpisuje się jak dotąd.
 1.0.4 · 31/12/2026 · Nowość: efekty przycisku VI/EN, do wyboru 6 stylów (w tym losowy i wyłączony), pokazywane przy zmianie języka i przy automatycznym przełączaniu.
 1.0.4 · 31/12/2026 · Płaskie, jednokreskowe ikony paska narzędzi, rozmieszczone równomiernie, z nowymi przyciskami emoji i wklejania.
 1.0.4 · 31/12/2026 · Nowy przełącznik ukrywa klawisz emoji obok spacji, aby spacja była szersza; emoji nadal otworzysz z paska narzędzi.

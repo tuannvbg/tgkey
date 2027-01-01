@@ -1,3 +1,8 @@
+1.0.5 · CleverType hinzugefügt, ein neuer Stil der Vorschlagsleiste: Die Menütaste wird zur Werkzeugkasten-Taste und öffnet ein Menü mit einem Symbol für jede Aktion.
+1.0.5 · Das CleverType-Menü bietet Alles auswählen, Ausschneiden, Kopieren und Einfügen für das Textfeld, in dem Sie tippen.
+1.0.5 · Die Oberflächensprache lässt sich direkt auf der Tastatur wechseln: Das Menü listet alle Sprachen auf, die aktuelle ist mit einem Häkchen markiert.
+1.0.5 · Die Tastaturgröße (Klein, Standard oder Groß) wählen Sie im Menü; sie gilt sofort.
+1.0.5 · Behoben: Ein d am Anfang englischer Wörter (dropdown) wird nicht mehr zu đ, vietnamesische Wörter wie đang, trường und đi lassen sich weiter normal tippen.
 1.0.4 · 31/12/2026 · Neu: Effekte für die VI/EN-Taste – 6 Stile zur Auswahl (auch zufällig oder aus), sichtbar beim Sprachwechsel und beim automatischen Wechsel.
 1.0.4 · 31/12/2026 · Flache Einzelstrich-Symbole in der Werkzeugleiste, gleichmäßig verteilt, mit neuen Tasten für Emoji und Einfügen.
 1.0.4 · 31/12/2026 · Neuer Schalter blendet die Emoji-Taste neben der Leertaste aus, damit die Leertaste breiter wird; Emojis öffnen sich weiter über die Werkzeugleiste.
