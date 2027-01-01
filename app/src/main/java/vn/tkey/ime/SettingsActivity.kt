@@ -34,7 +34,10 @@ import vn.tkey.engine.Method
 @Suppress("DEPRECATION")
 class SettingsActivity : Activity() {
 
+    private var createdLang: String? = null
+
     override fun attachBaseContext(newBase: android.content.Context) {
+        createdLang = KeyboardSettings(newBase).uiLanguage
         super.attachBaseContext(UiLanguage.wrap(newBase))
     }
 
@@ -99,6 +102,11 @@ class SettingsActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        val langNow = KeyboardSettings(this).uiLanguage
+        if (createdLang != null && createdLang != langNow) {
+            recreate()
+            return
+        }
         render()
     }
 
