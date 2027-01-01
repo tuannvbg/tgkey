@@ -808,6 +808,53 @@ class SettingsActivity : Activity() {
                     .show()
             }
         )
+        content.addView(caption(tr("Phím cách")))
+        val spaceFbNames = arrayOf(tr("Tắt"), tr("Rung"), tr("Tiếng"), tr("Rung + tiếng"))
+        val spaceSoundNames = arrayOf(
+            tr("Bíp"), tr("Gõ nhẹ"), tr("Mõ gỗ"), tr("Giọt nước"), tr("Chuông nhỏ"), tr("Bốp"),
+            tr("Chim"), tr("Gió"), tr("Sóng"), tr("Sấm chớp"), tr("Mưa"), tr("Dế")
+        )
+        addCard(
+            toggleRow(tr("Giữ phím cách để di chuyển con trỏ"),
+                tr("Giữ phím cách rồi trượt ngang để dời con trỏ, trượt dọc để lên xuống dòng (ô nhiều dòng)."), settings.spaceCursor) {
+                settings.spaceCursor = it
+            },
+            row(tr("Phản hồi phím cách"), tr("Rung hoặc phát tiếng khi nhấn phím cách, để biết khi bấm nhầm. Mặc định tắt."),
+                linkText(spaceFbNames[settings.spaceFeedback])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Phản hồi phím cách"))
+                    .setSingleChoiceItems(spaceFbNames, settings.spaceFeedback) { dlg, which ->
+                        settings.spaceFeedback = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(tr("Khi gõ tiếng Việt"), null, linkText(spaceSoundNames[settings.spaceSound])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Khi gõ tiếng Việt"))
+                    .setSingleChoiceItems(spaceSoundNames, settings.spaceSound) { dlg, which ->
+                        settings.spaceSound = which
+                        SpaceFeedback.play(this, 2, which)
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(tr("Khi gõ tiếng Anh"), null, linkText(spaceSoundNames[settings.spaceSoundEn])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Khi gõ tiếng Anh"))
+                    .setSingleChoiceItems(spaceSoundNames, settings.spaceSoundEn) { dlg, which ->
+                        settings.spaceSoundEn = which
+                        SpaceFeedback.play(this, 2, which)
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Tiếng phím cách chỉ phát khi phản hồi có chọn tiếng.")))
+
         content.addView(caption(tr("Hiệu ứng khi gõ")))
         val fxNames = arrayOf(tr("Tắt"), tr("Cột nhạc"), tr("Sóng"), tr("Gương"), tr("Chấm sáng"))
         val fxThemes = arrayOf(tr("Neon"), tr("Hoàng hôn"), tr("Đại dương"), tr("Cầu vồng"))

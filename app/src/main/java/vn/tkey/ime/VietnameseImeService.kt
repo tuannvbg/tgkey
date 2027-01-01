@@ -287,6 +287,7 @@ class VietnameseImeService : InputMethodService() {
 
     override fun onWindowShown() {
         super.onWindowShown()
+        if (settings.spaceFeedback >= 2) SpaceFeedback.prepare(this)
         val bottomEmojiNow = settings.bottomEmoji
         if (shownBottomEmoji != null && shownBottomEmoji != bottomEmojiNow) {
             setInputView(onCreateInputView())
@@ -1117,6 +1118,104 @@ class VietnameseImeService : InputMethodService() {
         return key
     }
 
+    /**
+     * Phim cach: cham ra dau cach (kem phan hoi rung/tieng neu bat); giu 0,4 giay de vao che do con tro,
+     * truot ngang de di chuyen con tro, truot doc de len xuong dong (chi o o nhieu dong). Hoc tu TKey.
+     * Con tro di chuyen bang phim mui ten, nen dung o moi ung dung.
+     */
+    private fun spaceKey(labelOf: () -> String, size: Float): TextView {
+        val key = makeKey(labelOf(), size = size) { }
+        key.setOnClickListener(null)
+        val slop = dp(16)
+        val stepX = dp(12)
+        val stepY = dp(28)
+        var downX = 0f
+        var downY = 0f
+        var lastX = 0f
+        var lastY = 0f
+        var anchorX = 0f
+        var anchorY = 0f
+        var cursorMode = false
+        var moved = false
+        var hold: Runnable? = null
+        fun cancelHold() {
+            hold?.let { ui.removeCallbacks(it) }
+            hold = null
+        }
+        fun press() {
+            tap()
+            SpaceFeedback.play(this, settings.spaceFeedback, if (effectiveEnglish) settings.spaceSoundEn else settings.spaceSound)
+            put(' ')
+            scheduleSuggestions()
+        }
+        key.setOnTouchListener { v, ev ->
+            when (ev.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    v.isPressed = true
+                    downX = ev.x; downY = ev.y; lastX = ev.x; lastY = ev.y
+                    cursorMode = false
+                    moved = false
+                    if (settings.spaceCursor) {
+                        val task = Runnable {
+                            cursorMode = true
+                            anchorX = lastX
+                            anchorY = lastY
+                            currentInputConnection?.finishComposingText()
+                            resetWord()
+                            key.text = "\u2194"
+                            v.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS)
+                        }
+                        hold = task
+                        ui.postDelayed(task, 400)
+                    }
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    lastX = ev.x; lastY = ev.y
+                    if (cursorMode) {
+                        val cols = ((ev.x - anchorX) / stepX).toInt().coerceIn(-8, 8)
+                        if (cols != 0) {
+                            val code = if (cols > 0) KeyEvent.KEYCODE_DPAD_RIGHT else KeyEvent.KEYCODE_DPAD_LEFT
+                            repeat(Math.abs(cols)) { sendKeyCode(code) }
+                            anchorX += cols * stepX
+                        }
+                        val multiLine = ((currentInputEditorInfo?.inputType ?: 0) and InputType.TYPE_TEXT_FLAG_MULTI_LINE) != 0
+                        val rows = ((ev.y - anchorY) / stepY).toInt().coerceIn(-3, 3)
+                        if (rows != 0) {
+                            if (multiLine) {
+                                val code = if (rows > 0) KeyEvent.KEYCODE_DPAD_DOWN else KeyEvent.KEYCODE_DPAD_UP
+                                repeat(Math.abs(rows)) { sendKeyCode(code) }
+                            }
+                            anchorY += rows * stepY
+                        }
+                    } else if (!moved && (Math.abs(ev.x - downX) > slop || Math.abs(ev.y - downY) > slop)) {
+                        moved = true
+                        cancelHold()
+                    }
+                }
+                MotionEvent.ACTION_UP -> {
+                    v.isPressed = false
+                    cancelHold()
+                    if (cursorMode) {
+                        cursorMode = false
+                        key.text = labelOf()
+                    } else if (!moved) {
+                        press()
+                    }
+                }
+                MotionEvent.ACTION_CANCEL -> {
+                    v.isPressed = false
+                    cancelHold()
+                    if (cursorMode) {
+                        cursorMode = false
+                        key.text = labelOf()
+                    }
+                }
+            }
+            true
+        }
+        return key
+    }
+
     private fun stopRepeat() {
         repeatTask?.let { ui.removeCallbacks(it) }
         repeatTask = null
@@ -1665,7 +1764,7 @@ class VietnameseImeService : InputMethodService() {
             addKey(bottom, languageKey(), 1.3f)
             if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(spaceKeyLabel(), size = spaceLabelSize()) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
+            addKey(bottom, spaceKey({ spaceKeyLabel() }, spaceLabelSize()), if (settings.bottomEmoji) 3.2f else 4.2f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
@@ -1696,7 +1795,7 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, 3.6f)
+            addKey(bottom, spaceKey({ localized(R.string.key_space) }, 15f), 3.6f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         }

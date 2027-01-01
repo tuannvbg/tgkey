@@ -41,6 +41,26 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Phan hoi rieng cho phim cach: 0 tat, 1 rung, 2 tieng, 3 ca hai. */
+    var spaceFeedback: Int
+        get() = prefs.getInt(KEY_SPACE_FEEDBACK, 0).coerceIn(0, 3)
+        set(value) = prefs.edit().putInt(KEY_SPACE_FEEDBACK, value.coerceIn(0, 3)).apply()
+
+    /** Tieng phim cach khi go tieng Viet, 0 den 11. */
+    var spaceSound: Int
+        get() = prefs.getInt(KEY_SPACE_SOUND, 0).coerceIn(0, SpaceFeedback.COUNT - 1)
+        set(value) = prefs.edit().putInt(KEY_SPACE_SOUND, value.coerceIn(0, SpaceFeedback.COUNT - 1)).apply()
+
+    /** Tieng phim cach khi go tieng Anh, 0 den 11. */
+    var spaceSoundEn: Int
+        get() = prefs.getInt(KEY_SPACE_SOUND_EN, 0).coerceIn(0, SpaceFeedback.COUNT - 1)
+        set(value) = prefs.edit().putInt(KEY_SPACE_SOUND_EN, value.coerceIn(0, SpaceFeedback.COUNT - 1)).apply()
+
+    /** Giu phim cach de di chuyen con tro (truot ngang va doc). */
+    var spaceCursor: Boolean
+        get() = prefs.getBoolean(KEY_SPACE_CURSOR, true)
+        set(value) = prefs.edit().putBoolean(KEY_SPACE_CURSOR, value).apply()
+
     /** Hieu ung khi go phim: 0 tat, 1 cot nhac, 2 song, 3 guong, 4 cham sang. */
     var typingFx: Int
         get() = prefs.getInt(KEY_TYPING_FX, 0).coerceIn(0, 4)
@@ -250,6 +270,10 @@ class KeyboardSettings(context: Context) {
         const val KEY_VIBRATE = "vibrate"
         const val KEY_TYPING_FEEL = "typing_feel"
         const val KEY_TYPING_FX = "typing_fx"
+        const val KEY_SPACE_FEEDBACK = "space_feedback"
+        const val KEY_SPACE_SOUND = "space_sound"
+        const val KEY_SPACE_SOUND_EN = "space_sound_en"
+        const val KEY_SPACE_CURSOR = "space_cursor"
         const val KEY_TYPING_FX_THEME = "typing_fx_theme"
         const val KEY_UPPER = "upper"
         const val KEY_NUMBER_ROW = "number_row"
