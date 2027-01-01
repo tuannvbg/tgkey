@@ -102,3 +102,19 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [x] Nền đa ngôn ngữ 15 ngôn ngữ: mặc định tiếng Anh, values-vi tiếng Việt, 13 ngôn ngữ còn lại lấy bản dịch của TKey cho phần bài học, phòng gõ thử, cảnh báo Tự đóng mũ, dòng báo kiểu gõ; chọn ngôn ngữ ở Giới thiệu
 - [ ] Dịch phần còn lại sang 15 ngôn ngữ: chuyển khoảng 330 chuỗi tiếng Việt viết thẳng trong mã (Cài đặt, hộp thoại quản lý, bàn phím) sang tài nguyên, tái dùng bản dịch của TKey nếu có
 - [ ] Nút "Bàn phím Microsoft": thêm ơ/ư tiện hơn trên điện thoại (hiện ư ơ ở phím [ và ])
+
+## Học từ TKey, làm sau
+
+Đã so mã TKey (`~/Vikey`, thư mục `Android/` và `Engine/`) với TGKey ngày 01/01/2027. TGKey đã có phần lớn; còn thiếu:
+
+- [x] Biến `{date}`, `{time}`, `{clip}` trong gõ tắt (1.0.7, đã viết, chờ build và thử; TKey: `Macros.kt`)
+- [x] Độ rung khi gõ 5 mức, có thanh kéo và rung thử (1.0.7, đã viết, chờ build và thử; TKey: `TypingFeel.kt`)
+- [ ] Phản hồi riêng cho phím cách: tắt, rung, âm thanh, cả hai; 12 âm sinh trong mã, không cần tệp âm (TKey: `SpaceFeedback.kt`)
+- [ ] Con trỏ lên xuống giữa các dòng khi giữ phím cách (TKey: `bn_trackpad_v`)
+- [ ] Simple Telex 1 và Simple Telex 2 (TKey: lõi C++ `Engine/`, cần định nghĩa lại luật ở Kotlin)
+- [ ] Khoá ngôn ngữ theo ứng dụng có hộp thoại quản lý (TKey: `AppLangLock.kt`, `AppLangLockDialog.kt`)
+- [ ] Đặt tên trên phím cách: TKey hoặc ngôn ngữ đang gõ (TKey: `SPACE_LABEL`)
+- [ ] Trình hiển thị âm thanh và kiểu pháo hoa (TKey: `VisualizerView.kt`, `FireworksStyles.kt`; nặng)
+- [ ] Màn sửa gõ tắt: dòng gợi ý các biến `{date}`, `{time}`, `{clip}`
+- [ ] Gợi ý bằng mô hình học máy và bigram (TKey: `SuggestLM.kt`, `SuggestNN.kt`, `Engine/BigramData.h`; cần dữ liệu lớn)
+- Không làm: nhắc đánh giá (`Nudges`), vì TKey đã bỏ nhắc lỗi do người dùng thấy phiền.

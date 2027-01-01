@@ -502,7 +502,9 @@ class VietnameseImeService : InputMethodService() {
     private fun insertItem(item: ToolItem) {
         val ic = currentInputConnection ?: return
         tap()
-        ic.commitText(item.insert, 1)
+        // Go tat (tab 3) hieu {date}, {time}, {clip}; ghi chu va clipboard giu nguyen.
+        val text = if (toolsTab >= 2) Macros.expand(this, item.insert, !effectiveEnglish) else item.insert
+        ic.commitText(text, 1)
         lastWord = ""
         closeToolsPanel()
     }
@@ -2152,13 +2154,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun tap() {
-        if (settings.vibrate) {
-            getSystemService(Vibrator::class.java)?.let { vibrator ->
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                    vibrator.vibrate(VibrationEffect.createOneShot(12, VibrationEffect.DEFAULT_AMPLITUDE))
-                }
-            }
-        }
+        if (settings.vibrate) TypingFeel.buzz(this, settings.typingFeel)
         if (settings.keySound) playClick()
     }
 
@@ -2245,7 +2241,7 @@ class VietnameseImeService : InputMethodService() {
             if (!literal && word.isNotEmpty()) {
                 shortcuts.get(word)?.let { value ->
                     // Commit while the shortcut is still composing so it is replaced.
-                    if (!ic.commitText(value + c, 1)) return
+                    if (!ic.commitText(Macros.expand(this, value, !effectiveEnglish) + c, 1)) return
                     resetWord()
                     lastWord = word
                     setInputView(onCreateInputView())

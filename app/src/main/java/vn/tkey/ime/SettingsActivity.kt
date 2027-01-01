@@ -392,6 +392,38 @@ class SettingsActivity : Activity() {
             }
         }
 
+    /** Thanh chon do rung khi cham phim, rung thu ngay khi keo. */
+    private fun feelRow(): LinearLayout {
+        val names = listOf(tr("Rất nhẹ"), tr("Nhẹ"), tr("Vừa"), tr("Mạnh"), tr("Rất mạnh"))
+        val label = TextView(this).apply {
+            text = tr("Độ rung: {0}", names[settings.typingFeel])
+            textSize = 16f
+            setTextColor(ink())
+        }
+        val bar = SeekBar(this).apply {
+            max = TypingFeel.LEVELS - 1
+            progress = settings.typingFeel
+            setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+                override fun onProgressChanged(bar: SeekBar?, value: Int, fromUser: Boolean) {
+                    if (!fromUser) return
+                    settings.typingFeel = value
+                    label.text = tr("Độ rung: {0}", names[value])
+                    TypingFeel.buzz(this@SettingsActivity, value)
+                }
+
+                override fun onStartTrackingTouch(bar: SeekBar?) {}
+
+                override fun onStopTrackingTouch(bar: SeekBar?) {}
+            })
+        }
+        return LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(12), dp(16), dp(12))
+            addView(label)
+            addView(bar, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+        }
+    }
+
     private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
 
     // ---------------------------------------------------------------- tab 1: kieu go
@@ -543,6 +575,7 @@ class SettingsActivity : Activity() {
             toggleRow(tr("Rung khi bấm phím"), tr("Rung nhẹ mỗi lần chạm phím"), settings.vibrate) {
                 settings.vibrate = it
             },
+            feelRow(),
             toggleRow(getString(R.string.key_sound), getString(R.string.key_sound_tip), settings.keySound) {
                 settings.keySound = it
             },

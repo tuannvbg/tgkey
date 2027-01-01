@@ -41,6 +41,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Do rung khi cham phim, 0 (nhe) den 4 (manh); 2 la mac dinh. */
+    var typingFeel: Int
+        get() = prefs.getInt(KEY_TYPING_FEEL, TypingFeel.DEFAULT).coerceIn(0, TypingFeel.LEVELS - 1)
+        set(value) = prefs.edit().putInt(KEY_TYPING_FEEL, value.coerceIn(0, TypingFeel.LEVELS - 1)).apply()
+
     /** Hang so phia tren cac chu cai. */
     var numberRow: Boolean
         get() = prefs.getBoolean(KEY_NUMBER_ROW, true)
@@ -233,6 +238,7 @@ class KeyboardSettings(context: Context) {
         const val KEY_ENGLISH = "english"
         const val KEY_VALIDATE = "validate"
         const val KEY_VIBRATE = "vibrate"
+        const val KEY_TYPING_FEEL = "typing_feel"
         const val KEY_UPPER = "upper"
         const val KEY_NUMBER_ROW = "number_row"
         const val KEY_DEV_ROW = "dev_row"
