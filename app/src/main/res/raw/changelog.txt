@@ -4,7 +4,7 @@
 1.0.7 · 02/01/2027 · Free mark placement now works in VNI and the hybrid methods too.
 1.0.7 · 02/01/2027 · The typing method list shows full names (Telex + VNI, Telex + Microsoft) instead of short codes. When the keyboard switches to Vietnamese, the VI button says Tiếng Việt; a new option shows the typing method name instead.
 1.0.7 · 02/01/2027 · New typing effects on the suggestion bar: music bars, wave, mirror and glowing dots, with 4 color palettes. Off by default.
-1.0.7 · 02/01/2027 · Typing feel: 5 vibration levels.
+1.0.7 · 02/01/2027 · Typing feel: choose one of 5 vibration levels for lighter or stronger key feedback.
 1.0.7 · 02/01/2027 · Space bar feedback: vibrate, sound or both, with 12 built-in sounds, chosen separately for Vietnamese and English. Off by default.
 1.0.7 · 02/01/2027 · Hold the space bar, then slide sideways to move the cursor, or up and down to change line in multi-line fields. It can be switched off.
 1.0.7 · 02/01/2027 · Swipe left on the delete key to delete a whole word.

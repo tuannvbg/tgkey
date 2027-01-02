@@ -4,7 +4,7 @@
 1.0.7 · 02/01/2027 · Gõ dấu tự do dùng được cả ở VNI và các kiểu gõ lai.
 1.0.7 · 02/01/2027 · Danh sách kiểu gõ ghi tên đầy đủ (Telex + VNI, Telex + Microsoft) thay cho mã viết tắt. Khi bàn phím chuyển sang tiếng Việt, nút VI báo Tiếng Việt; có thêm tùy chọn báo tên kiểu gõ.
 1.0.7 · 02/01/2027 · Thêm hiệu ứng khi gõ phím trên dải gợi ý: cột nhạc, sóng, gương, chấm sáng, với 4 bảng màu. Mặc định tắt.
-1.0.7 · 02/01/2027 · Cảm giác gõ: rung 5 mức.
+1.0.7 · 02/01/2027 · Cảm giác gõ: chọn 1 trong 5 mức rung để phím phản hồi nhẹ hay mạnh theo ý bạn.
 1.0.7 · 02/01/2027 · Phản hồi phím cách: rung, tiếng hoặc cả hai, có 12 âm thanh dựng sẵn, chọn riêng cho tiếng Việt và tiếng Anh. Mặc định tắt.
 1.0.7 · 02/01/2027 · Giữ phím cách rồi trượt ngang để dời con trỏ, trượt dọc để lên xuống dòng ở ô nhiều dòng. Có thể tắt.
 1.0.7 · 02/01/2027 · Vuốt trái trên phím xóa để xóa cả từ.

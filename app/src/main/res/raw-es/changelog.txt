@@ -1,3 +1,17 @@
+1.0.7 · 02/01/2027 · Dos nuevos métodos híbridos: Telex + VNI y Telex + Microsoft. Escribe las marcas con letras o con números en la misma palabra, sin cambiar de modo.
+1.0.7 · 02/01/2027 · Aprende un método de escritura mirando las teclas: con «Mostrar marcas pequeñas en las teclas», cada tecla muestra su marca en la esquina (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: la fila de números aparece sola con la marca en cada número).
+1.0.7 · 02/01/2027 · Microsoft y Telex + Microsoft: las teclas de coma y punto pasan a ser [ (ư) y ] (ơ) con una pista pequeña; mantén pulsada una tecla para escribir la coma o el punto.
+1.0.7 · 02/01/2027 · La colocación libre de marcas ya funciona también en VNI y en los métodos híbridos.
+1.0.7 · 02/01/2027 · La lista de métodos muestra los nombres completos (Telex + VNI, Telex + Microsoft) en lugar de códigos cortos. Al pasar a vietnamita, el botón VI dice Tiếng Việt; una nueva opción muestra en su lugar el nombre del método.
+1.0.7 · 02/01/2027 · Nuevos efectos al escribir en la barra de sugerencias: barras musicales, onda, espejo y puntos brillantes, con 4 paletas de color. Desactivados por defecto.
+1.0.7 · 02/01/2027 · Tacto al escribir: elige uno de 5 niveles de vibración para una respuesta de teclas más suave o más fuerte.
+1.0.7 · 02/01/2027 · Respuesta de la barra espaciadora: vibración, sonido o ambos, con 12 sonidos integrados, elegidos por separado para vietnamita e inglés. Desactivada por defecto.
+1.0.7 · 02/01/2027 · Mantén la barra espaciadora y desliza a los lados para mover el cursor, o arriba y abajo para cambiar de línea en campos de varias líneas. Se puede desactivar.
+1.0.7 · 02/01/2027 · Desliza a la izquierda sobre la tecla de borrar para eliminar una palabra entera.
+1.0.7 · 02/01/2027 · Los atajos pueden usar {date}, {time} y {clip}, que se rellenan con la fecha de hoy, la hora y tu portapapeles al expandirse.
+1.0.7 · 02/01/2027 · Sugerencias de fecha: escribe hôm nay, ngày mai o hôm qua y la barra ofrece la fecha completa con el día de la semana.
+1.0.7 · 02/01/2027 · Palabras ocultas: anota las palabras que nunca quieres ver entre las sugerencias.
+1.0.7 · 02/01/2027 · Cambio de tema por hora: elige un tema nocturno y las horas, y el teclado cambia solo.
 1.0.6 · 01/01/2027 · Corrección al escribir: download y doww ahora salen bien, y la d en palabras con letras extranjeras ya no se convierte en đ.
 1.0.5 · 01/01/2027 · Añadido CleverType, un nuevo estilo de barra de sugerencias: el botón de menú pasa a ser un botón de caja de herramientas que abre un menú con un icono para cada acción.
 1.0.5 · 01/01/2027 · El menú de CleverType incluye Seleccionar todo, Cortar, Copiar y Pegar para el campo en el que escribes.

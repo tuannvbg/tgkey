@@ -1,3 +1,17 @@
+1.0.7 · 02/01/2027 · Dua kaedah taip hibrid baharu: Telex + VNI dan Telex + Microsoft. Dalam satu perkataan, tanda boleh ditaip dengan huruf atau nombor, tanpa menukar mod.
+1.0.7 · 02/01/2027 · Belajar kaedah taip terus pada kekunci: dengan “Tunjuk tanda kecil pada kekunci”, setiap kekunci memaparkan tandanya di sudut (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: baris nombor muncul sendiri dengan tanda pada setiap nombor).
+1.0.7 · 02/01/2027 · Microsoft dan Telex + Microsoft: kekunci koma dan titik menjadi [ (ư) dan ] (ơ) dengan petunjuk kecil; tahan kekunci untuk menaip koma atau titik.
+1.0.7 · 02/01/2027 · Penempatan tanda bebas kini turut berfungsi dalam VNI dan kaedah hibrid.
+1.0.7 · 02/01/2027 · Senarai kaedah taip memaparkan nama penuh (Telex + VNI, Telex + Microsoft) dan bukan kod pendek. Apabila bertukar ke bahasa Vietnam, butang VI memaparkan Tiếng Việt; pilihan baharu memaparkan nama kaedah taip sebaliknya.
+1.0.7 · 02/01/2027 · Kesan menaip baharu pada bar cadangan: bar muzik, ombak, cermin dan titik bercahaya, dengan 4 palet warna. Dimatikan secara lalai.
+1.0.7 · 02/01/2027 · Rasa menaip: pilih satu daripada 5 tahap getaran untuk maklum balas kekunci yang lebih ringan atau lebih kuat.
+1.0.7 · 02/01/2027 · Maklum balas bar ruang: getaran, bunyi atau kedua-duanya, dengan 12 bunyi terbina dalam, dipilih berasingan untuk bahasa Vietnam dan Inggeris. Dimatikan secara lalai.
+1.0.7 · 02/01/2027 · Tahan bar ruang lalu seret ke tepi untuk menggerakkan kursor, atau ke atas dan bawah untuk menukar baris dalam medan berbilang baris. Boleh dimatikan.
+1.0.7 · 02/01/2027 · Leret ke kiri pada kekunci padam untuk memadam satu perkataan penuh.
+1.0.7 · 02/01/2027 · Pintasan boleh menggunakan {date}, {time} dan {clip}, yang diisi dengan tarikh hari ini, masa dan papan keratan anda apabila dikembangkan.
+1.0.7 · 02/01/2027 · Petua tarikh: taip hôm nay, ngày mai atau hôm qua dan bar cadangan menawarkan tarikh penuh beserta hari.
+1.0.7 · 02/01/2027 · Perkataan tersembunyi: senaraikan perkataan yang anda tidak mahu lihat dalam cadangan.
+1.0.7 · 02/01/2027 · Tukar tema mengikut masa: pilih tema malam dan waktunya, papan kekunci bertukar sendiri.
 1.0.6 · 01/01/2027 · Pembetulan menaip: download dan doww kini keluar dengan betul, dan d dalam perkataan berhuruf asing tidak lagi bertukar menjadi đ.
 1.0.5 · 01/01/2027 · Ditambah CleverType, gaya bar cadangan baharu: butang menu bertukar menjadi butang kotak alat yang membuka menu dengan ikon untuk setiap tindakan.
 1.0.5 · 01/01/2027 · Menu CleverType menyediakan Pilih semua, Potong, Salin dan Tampal untuk medan teks yang sedang anda taip.

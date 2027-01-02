@@ -1,3 +1,17 @@
+1.0.7 · 02/01/2027 · Dwie nowe metody hybrydowe: Telex + VNI i Telex + Microsoft. W jednym słowie znaki można wpisywać literami lub cyframi, bez przełączania trybu.
+1.0.7 · 02/01/2027 · Ucz się metody wpisywania na samych klawiszach: po włączeniu „Pokaż małe znaki na klawiszach” każdy klawisz pokazuje swój znak w rogu (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: rząd cyfr pojawia się sam ze znakiem na każdej cyfrze).
+1.0.7 · 02/01/2027 · Microsoft i Telex + Microsoft: klawisze przecinka i kropki stają się [ (ư) i ] (ơ) z małą podpowiedzią; przytrzymaj klawisz, aby wpisać przecinek lub kropkę.
+1.0.7 · 02/01/2027 · Swobodne stawianie znaków działa teraz także w VNI i metodach hybrydowych.
+1.0.7 · 02/01/2027 · Lista metod wpisywania pokazuje pełne nazwy (Telex + VNI, Telex + Microsoft) zamiast krótkich kodów. Po przełączeniu na wietnamski przycisk VI pokazuje Tiếng Việt; nowa opcja pokazuje zamiast tego nazwę metody.
+1.0.7 · 02/01/2027 · Nowe efekty pisania na pasku podpowiedzi: słupki muzyczne, fala, lustro i świecące kropki, 4 palety kolorów. Domyślnie wyłączone.
+1.0.7 · 02/01/2027 · Odczucie pisania: wybierz jeden z 5 poziomów wibracji, by reakcja klawiszy była lżejsza lub mocniejsza.
+1.0.7 · 02/01/2027 · Reakcja spacji: wibracja, dźwięk lub oba, 12 wbudowanych dźwięków, osobno dla wietnamskiego i angielskiego. Domyślnie wyłączona.
+1.0.7 · 02/01/2027 · Przytrzymaj spację i przesuń w bok, aby przesunąć kursor, albo w górę i w dół, aby zmienić wiersz w polach wielowierszowych. Można wyłączyć.
+1.0.7 · 02/01/2027 · Przesuń w lewo po klawiszu usuwania, aby usunąć całe słowo.
+1.0.7 · 02/01/2027 · Skróty mogą używać {date}, {time} i {clip}, które po rozwinięciu zamieniają się w dzisiejszą datę, godzinę i zawartość schowka.
+1.0.7 · 02/01/2027 · Podpowiedzi daty: wpisz hôm nay, ngày mai lub hôm qua, a pasek zaproponuje pełną datę z dniem tygodnia.
+1.0.7 · 02/01/2027 · Ukryte słowa: wypisz słowa, których nigdy nie chcesz widzieć w podpowiedziach.
+1.0.7 · 02/01/2027 · Zmiana motywu według godziny: wybierz motyw nocny i godziny, a klawiatura zmieni się sama.
 1.0.6 · 01/01/2027 · Poprawka pisania: download i doww wychodzą teraz poprawnie, a d w słowach z obcymi literami nie zamienia się już w đ.
 1.0.5 · 01/01/2027 · Dodano CleverType, nowy styl paska podpowiedzi: przycisk menu zmienia się w przycisk skrzynki z narzędziami i otwiera menu z ikoną dla każdej czynności.
 1.0.5 · 01/01/2027 · Menu CleverType zawiera Zaznacz wszystko, Wytnij, Kopiuj i Wklej dla pola tekstowego, w którym piszesz.

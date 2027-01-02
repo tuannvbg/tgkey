@@ -1,3 +1,17 @@
+1.0.7 · 02/01/2027 · Dua metode ketik hibrida baru: Telex + VNI dan Telex + Microsoft. Dalam satu kata, tanda bisa diketik dengan huruf atau angka, tanpa berganti mode.
+1.0.7 · 02/01/2027 · Pelajari metode ketik langsung di tombol: dengan “Tampilkan tanda kecil di tombol”, setiap tombol menampilkan tandanya di sudut (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: baris angka muncul sendiri dengan tanda di setiap angka).
+1.0.7 · 02/01/2027 · Microsoft dan Telex + Microsoft: tombol koma dan titik menjadi [ (ư) dan ] (ơ) dengan petunjuk kecil; tahan tombol untuk mengetik koma atau titik.
+1.0.7 · 02/01/2027 · Penempatan tanda bebas kini juga berfungsi di VNI dan metode hibrida.
+1.0.7 · 02/01/2027 · Daftar metode ketik menampilkan nama lengkap (Telex + VNI, Telex + Microsoft), bukan kode singkat. Saat beralih ke bahasa Vietnam, tombol VI menampilkan Tiếng Việt; opsi baru menampilkan nama metode ketik sebagai gantinya.
+1.0.7 · 02/01/2027 · Efek mengetik baru di bilah saran: batang musik, gelombang, cermin, dan titik bercahaya, dengan 4 palet warna. Mati secara default.
+1.0.7 · 02/01/2027 · Rasa mengetik: pilih satu dari 5 tingkat getaran untuk respons tombol yang lebih ringan atau lebih kuat.
+1.0.7 · 02/01/2027 · Respons bilah spasi: getar, suara, atau keduanya, dengan 12 suara bawaan, dipilih terpisah untuk bahasa Vietnam dan Inggris. Mati secara default.
+1.0.7 · 02/01/2027 · Tahan bilah spasi lalu geser ke samping untuk memindahkan kursor, atau ke atas dan bawah untuk pindah baris di kolom multibaris. Bisa dimatikan.
+1.0.7 · 02/01/2027 · Geser ke kiri pada tombol hapus untuk menghapus satu kata utuh.
+1.0.7 · 02/01/2027 · Pintasan bisa memakai {date}, {time}, dan {clip}, yang terisi tanggal hari ini, jam, dan isi papan klip saat diperluas.
+1.0.7 · 02/01/2027 · Petunjuk tanggal: ketik hôm nay, ngày mai, atau hôm qua dan bilah saran menawarkan tanggal lengkap beserta harinya.
+1.0.7 · 02/01/2027 · Kata tersembunyi: daftarkan kata yang tidak ingin Anda lihat di saran.
+1.0.7 · 02/01/2027 · Ganti tema menurut jam: pilih tema malam dan jamnya, papan ketik berganti sendiri.
 1.0.6 · 01/01/2027 · Perbaikan pengetikan: download dan doww kini muncul dengan benar, dan huruf d pada kata dengan huruf asing tidak lagi berubah menjadi đ.
 1.0.5 · 01/01/2027 · Ditambahkan CleverType, gaya bilah saran baru: tombol menu berubah menjadi tombol kotak peralatan yang membuka menu dengan ikon untuk setiap aksi.
 1.0.5 · 01/01/2027 · Menu CleverType menyediakan Pilih semua, Potong, Salin, dan Tempel untuk kolom teks yang sedang Anda ketik.
