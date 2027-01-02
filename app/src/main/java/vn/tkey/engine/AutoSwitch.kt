@@ -13,6 +13,8 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
 
     /** Cong tac "Tu chuyen Anh/Viet" trong Cai dat. */
     var enabled = false
+    var shortVietnameseOnSpace = false
+
 
     /** Sau khi nguoi dung cham VI/EN, tam dung tu chuyen [pauseMs] mili giay. */
     var pauseAfterManual = true
@@ -41,7 +43,12 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
      * go ra mot am tiet hop le co dau va khong phai tu tieng Anh thong dung; nguoc lai tra ve null.
      */
     fun vietnameseFor(now: Long, raw: String, method: Method): String? {
-        if (!active(now) || raw.length < MIN_VIETNAMESE_KEYS) return null
+        val minimum = if (shortVietnameseOnSpace) 3 else MIN_VIETNAMESE_KEYS
+        if (!active(now) || raw.length < minimum) return null
+        if (shortVietnameseOnSpace) {
+            if (EnglishWords.size == 0) return null
+            if (raw.equals("sex", ignoreCase = true) || EnglishWords.containsEnglish(raw)) return null
+        }
         if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
         if (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw)) return null
         val engine = VietnameseEngine(method)

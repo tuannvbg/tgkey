@@ -531,6 +531,11 @@ class SettingsActivity : Activity() {
                 render()
             },
             *(if (settings.autoSwitch) arrayOf<View>(
+                toggleRow("EN → VI khi nhấn Space (thử nghiệm)",
+                    "Thử maf → mà sau Space. Ưu tiên từ tiếng Anh trong từ điển; mặc định tắt.",
+                    settings.autoSwitchShortOnSpace) {
+                    settings.autoSwitchShortOnSpace = it
+                },
                 toggleRow(tr("Tạm dừng 5 giây"), tr("Sau khi bạn chạm VI/EN, không tự chuyển trong 5 giây."), settings.autoSwitchPause) {
                     settings.autoSwitchPause = it
                 }

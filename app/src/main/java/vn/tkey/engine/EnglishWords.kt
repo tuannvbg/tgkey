@@ -33,6 +33,10 @@ object EnglishWords {
 
     fun loadVn(lines: Sequence<String>) { vn = parse(lines) }
 
+    /** Experimental English evidence without Vietnamese frequency bias. */
+    fun containsEnglish(word: String): Boolean =
+        en[word.lowercase()]?.let { it >= MIN_EN_SCORE } ?: false
+
     fun contains(word: String): Boolean {
         val w = word.lowercase()
         val e = en[w] ?: return false

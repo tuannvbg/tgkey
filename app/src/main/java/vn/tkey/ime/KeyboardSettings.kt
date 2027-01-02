@@ -162,6 +162,10 @@ class KeyboardSettings(context: Context) {
         set(value) = prefs.edit().putBoolean("auto_switch", value).apply()
 
     /** Sau khi cham VI/EN, tam dung tu chuyen 5 giay. */
+    var autoSwitchShortOnSpace: Boolean
+        get() = prefs.getBoolean("auto_switch_short_on_space", false)
+        set(value) = prefs.edit().putBoolean("auto_switch_short_on_space", value).apply()
+
     var autoSwitchPause: Boolean
         get() = prefs.getBoolean("auto_switch_pause", true)
         set(value) = prefs.edit().putBoolean("auto_switch_pause", value).apply()
