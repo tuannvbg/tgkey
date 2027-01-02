@@ -585,6 +585,9 @@ class VietnameseEngine(
     private fun canWaitForVowel(): Boolean {
         val before = bases.dropLast(1).joinToString("")
         if (before.any { it in "aeiouy\u01B0" }) return true
+        // Before the first vowel, keep English clusters literal: pr + i is pri,
+        // not p + a deferred r tone. Do not restrict marks after a vowel.
+        if (EnglishDetector.hasImpossibleOnset(bases.joinToString(""))) return false
         return before in setOf(
             "b", "c", "d", "g", "h", "k", "l", "m", "n", "p", "q", "r", "s", "t", "v", "x", "\u0111",
             "ch", "gh", "gi", "kh", "ng", "nh", "ph", "qu", "th", "tr", "ngh"
