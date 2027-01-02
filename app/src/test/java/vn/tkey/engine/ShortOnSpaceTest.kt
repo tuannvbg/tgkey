@@ -1,4 +1,5 @@
 package vn.tkey.engine
+
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -13,36 +14,51 @@ class ShortOnSpaceTest {
         EnglishWords.load(emptySequence())
         EnglishWords.loadVn(emptySequence())
     }
-    private fun switcher(experiment: Boolean = true) = AutoSwitch().apply {
+    private fun switcher(mode: Int) = AutoSwitch().apply {
         enabled = true
-        shortVietnameseOnSpace = experiment
+        vietnameseOnSpaceMode = mode
     }
-    @Test fun legacyRejectsThreeKeys() {
-        assertNull(switcher(false).vietnameseFor(10000L, "maf", Method.TELEX))
+    @Test fun defaultsToLegacy() {
+        val s = AutoSwitch().apply { enabled = true }
+        assertEquals(0, s.vietnameseOnSpaceMode)
+        assertNull(s.vietnameseFor(10000L, "maf", Method.TELEX))
     }
-    @Test fun experimentAllowsThreeKeys() {
-        assertEquals("mà", switcher().vietnameseFor(10000L, "maf", Method.TELEX))
-        assertEquals("Mà", switcher().vietnameseFor(10000L, "Maf", Method.TELEX))
+    @Test fun shortVietnameseInBothExperimentalModes() {
+        for (mode in 1..2) {
+            assertEquals("mà", switcher(mode).vietnameseFor(10000L, "maf", Method.TELEX))
+            assertEquals("Mà", switcher(mode).vietnameseFor(10000L, "Maf", Method.TELEX))
+        }
     }
-    @Test fun englishWinsDespiteVietnameseBias() {
+    @Test fun englishPriorityIgnoresVietnameseFrequencyBias() {
         assertFalse(EnglishWords.contains("sex"))
         assertTrue(EnglishWords.containsEnglish("sex"))
         for (w in listOf("sex", "SEX", "see", "how", "test"))
-            assertNull(switcher().vietnameseFor(10000L, w, Method.TELEX))
+            assertNull(switcher(1).vietnameseFor(10000L, w, Method.TELEX))
+    }
+    @Test fun vietnamesePriorityUsesSelectedMethod() {
+        assertEquals("sẽ", switcher(2).vietnameseFor(10000L, "sex", Method.TELEX))
+        assertEquals("SẼ", switcher(2).vietnameseFor(10000L, "SEX", Method.TELEX))
+        assertEquals("sẽ", switcher(2).vietnameseFor(10000L, "se4", Method.VNI))
+        assertNull(switcher(2).vietnameseFor(10000L, "sex", Method.VNI))
     }
     @Test fun disabledAndPauseStillApply() {
-        val s = switcher()
-        s.enabled = false
-        assertNull(s.vietnameseFor(10000L, "maf", Method.TELEX))
-        s.enabled = true
-        s.manual(10000L)
-        assertNull(s.vietnameseFor(10001L, "maf", Method.TELEX))
-        assertEquals("mà", s.vietnameseFor(15000L, "maf", Method.TELEX))
+        for (mode in 1..2) {
+            val s = switcher(mode)
+            s.enabled = false
+            assertNull(s.vietnameseFor(10000L, "maf", Method.TELEX))
+            s.enabled = true
+            s.manual(10000L)
+            assertNull(s.vietnameseFor(10001L, "maf", Method.TELEX))
+            assertEquals("mà", s.vietnameseFor(15000L, "maf", Method.TELEX))
+        }
     }
-    @Test fun invalidOrUnloadedStaysEnglish() {
-        for (w in listOf("a", "xyz", "ma.f"))
-            assertNull(switcher().vietnameseFor(10000L, w, Method.TELEX))
+    @Test fun rejectsInvalidInput() {
+        for (mode in 0..2) for (w in listOf("a", "xyz", "ma.f"))
+            assertNull(switcher(mode).vietnameseFor(10000L, w, Method.TELEX))
+    }
+    @Test fun unloadedEnglishDictionaryFailsClosedOnlyForEnglishPriority() {
         EnglishWords.load(emptySequence())
-        assertNull(switcher().vietnameseFor(10000L, "maf", Method.TELEX))
+        assertNull(switcher(1).vietnameseFor(10000L, "maf", Method.TELEX))
+        assertEquals("mà", switcher(2).vietnameseFor(10000L, "maf", Method.TELEX))
     }
 }

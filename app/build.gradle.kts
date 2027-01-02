@@ -16,8 +16,8 @@ android {
         minSdk = 21
         targetSdk = 35
         // Cach danh so nhu TKey: 1.0.N co versionCode 100000 + N * 10 (1.0.42 -> 100420).
-        versionName = "1.0.7"
-        versionCode = 100070
+        versionName = "1.0.8"
+        versionCode = 100080
         buildConfigField("String", "SOURCE_REVISION", "\"$sourceRevision\"")
     }
 

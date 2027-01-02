@@ -13,7 +13,8 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
 
     /** Cong tac "Tu chuyen Anh/Viet" trong Cai dat. */
     var enabled = false
-    var shortVietnameseOnSpace = false
+    /** 0: legacy; 1: prefer English; 2: prefer Vietnamese. Space gating is in the IME. */
+    var vietnameseOnSpaceMode = 0
 
 
     /** Sau khi nguoi dung cham VI/EN, tam dung tu chuyen [pauseMs] mili giay. */
@@ -43,15 +44,16 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
      * go ra mot am tiet hop le co dau va khong phai tu tieng Anh thong dung; nguoc lai tra ve null.
      */
     fun vietnameseFor(now: Long, raw: String, method: Method): String? {
-        val minimum = if (shortVietnameseOnSpace) 3 else MIN_VIETNAMESE_KEYS
+        val mode = vietnameseOnSpaceMode.takeIf { it in 0..2 } ?: 0
+        val minimum = if (mode != 0) 3 else MIN_VIETNAMESE_KEYS
         if (!active(now) || raw.length < minimum) return null
-        if (shortVietnameseOnSpace) {
+        if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
+        if (mode == 1) {
             if (EnglishWords.size == 0) return null
             if (raw.equals("sex", ignoreCase = true) || EnglishWords.containsEnglish(raw)) return null
         }
-        if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
-        if (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw)) return null
-        val engine = VietnameseEngine(method)
+        if (mode != 2 && (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw))) return null
+        val engine = VietnameseEngine(method, englishDetection = mode != 2)
         for (c in raw) engine.feed(c)
         val text = engine.text
         if (engine.englishHeld || text.isEmpty() || text.equals(raw, ignoreCase = true)) return null

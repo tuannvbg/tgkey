@@ -2295,7 +2295,7 @@ class VietnameseImeService : InputMethodService() {
 
     private fun autoSwitchActive(): Boolean {
         autoSwitch.enabled = settings.autoSwitch
-        autoSwitch.shortVietnameseOnSpace = settings.autoSwitchShortOnSpace
+        autoSwitch.vietnameseOnSpaceMode = settings.autoSwitchOnSpaceMode
         autoSwitch.pauseAfterManual = settings.autoSwitchPause
         if (!autoSwitch.enabled || literal || webField || excludedNow) return false
         val pkg = lastPackage
@@ -2333,7 +2333,7 @@ class VietnameseImeService : InputMethodService() {
         val raw = autoEnglishWord.toString()
         autoEnglishWord.setLength(0)
         if (raw.isEmpty()) return
-        if (settings.autoSwitchShortOnSpace && c != ' ') return
+        if (settings.autoSwitchOnSpaceMode != 0 && c != ' ') return
         val vi = autoSwitch.vietnameseFor(SystemClock.uptimeMillis(), raw, method) ?: return
         val ic = currentInputConnection ?: return
         if (ic.getTextBeforeCursor(raw.length, 0)?.toString() != raw) return
