@@ -18,6 +18,52 @@ class ShortOnSpaceTest {
         enabled = true
         vietnameseOnSpaceMode = mode
     }
+    @Test fun twoKeyVietnameseInBothExperimentalModes() {
+        for (mode in 1..2) {
+            for (method in listOf(Method.TELEX, Method.TELEX_SMART, Method.HYBRID, Method.TELEX_MS)) {
+                assertEquals("à", switcher(mode).vietnameseFor(10000L, "af", method))
+                assertEquals("À", switcher(mode).vietnameseFor(10000L, "Af", method))
+            }
+            for (method in listOf(Method.VNI, Method.HYBRID)) {
+                assertEquals("à", switcher(mode).vietnameseFor(10000L, "a2", method))
+                assertEquals("À", switcher(mode).vietnameseFor(10000L, "A2", method))
+            }
+        }
+    }
+    @Test fun legacyStillRejectsTwoKeys() {
+        assertNull(switcher(0).vietnameseFor(10000L, "af", Method.TELEX))
+        assertNull(switcher(0).vietnameseFor(10000L, "a2", Method.VNI))
+    }
+    @Test fun twoKeysMustTransformIntoValidVietnamese() {
+        for (mode in 1..2) {
+            for (w in listOf("a", "ab", "12", "a!"))
+                assertNull(switcher(mode).vietnameseFor(10000L, w, Method.TELEX))
+            assertNull(switcher(mode).vietnameseFor(10000L, "af", Method.VNI))
+            assertNull(switcher(mode).vietnameseFor(10000L, "a2", Method.TELEX))
+        }
+    }
+    @Test fun twoKeyEnglishPriorityRemainsDictionaryBased() {
+        EnglishWords.load(sequenceOf("af\t10", "as\t10", "or\t10"))
+        assertNull(switcher(1).vietnameseFor(10000L, "af", Method.TELEX))
+        assertEquals("à", switcher(2).vietnameseFor(10000L, "af", Method.TELEX))
+        for (w in listOf("as", "or"))
+            assertNull(switcher(1).vietnameseFor(10000L, w, Method.TELEX))
+    }
+    @Test fun twoKeysRespectParentPauseAndDictionaryLoading() {
+        for (mode in 1..2) {
+            val s = switcher(mode)
+            s.enabled = false
+            assertNull(s.vietnameseFor(10000L, "af", Method.TELEX))
+            s.enabled = true
+            s.manual(10000L)
+            assertNull(s.vietnameseFor(10001L, "af", Method.TELEX))
+            assertEquals("à", s.vietnameseFor(15000L, "af", Method.TELEX))
+        }
+        EnglishWords.load(emptySequence())
+        assertNull(switcher(1).vietnameseFor(10000L, "a2", Method.VNI))
+        assertEquals("à", switcher(2).vietnameseFor(10000L, "a2", Method.VNI))
+    }
+
     @Test fun defaultsToLegacy() {
         val s = AutoSwitch().apply { enabled = true }
         assertEquals(0, s.vietnameseOnSpaceMode)

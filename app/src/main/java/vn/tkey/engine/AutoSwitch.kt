@@ -45,7 +45,7 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
      */
     fun vietnameseFor(now: Long, raw: String, method: Method): String? {
         val mode = vietnameseOnSpaceMode.takeIf { it in 0..2 } ?: 0
-        val minimum = if (mode != 0) 3 else MIN_VIETNAMESE_KEYS
+        val minimum = if (mode != 0) 2 else MIN_VIETNAMESE_KEYS
         if (!active(now) || raw.length < minimum) return null
         if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
         if (mode == 1) {
