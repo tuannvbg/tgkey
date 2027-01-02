@@ -1,3 +1,4 @@
+1.0.6 · 01/01/2027 · Poprawka pisania: download i doww wychodzą teraz poprawnie, a d w słowach z obcymi literami nie zamienia się już w đ.
 1.0.5 · 01/01/2027 · Dodano CleverType, nowy styl paska podpowiedzi: przycisk menu zmienia się w przycisk skrzynki z narzędziami i otwiera menu z ikoną dla każdej czynności.
 1.0.5 · 01/01/2027 · Menu CleverType zawiera Zaznacz wszystko, Wytnij, Kopiuj i Wklej dla pola tekstowego, w którym piszesz.
 1.0.5 · 01/01/2027 · Język interfejsu można zmienić prosto z klawiatury: menu wyświetla wszystkie języki, a bieżący jest oznaczony znacznikiem wyboru.

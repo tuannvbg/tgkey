@@ -1,3 +1,4 @@
+1.0.6 · 01/01/2027 · Oprava psaní: download a doww se nyní píší správně a d ve slovech s cizími písmeny se už nemění na đ.
 1.0.5 · 01/01/2027 · Přidán CleverType, nový styl lišty návrhů: tlačítko nabídky se změnilo na tlačítko s přihrádkou na nářadí a otevírá nabídku s ikonou pro každou akci.
 1.0.5 · 01/01/2027 · Nabídka CleverType nabízí Vybrat vše, Vyjmout, Kopírovat a Vložit v poli, do kterého píšete.
 1.0.5 · 01/01/2027 · Jazyk rozhraní lze změnit přímo z klávesnice: nabídka uvádí všechny jazyky a aktuální je označen zaškrtnutím.

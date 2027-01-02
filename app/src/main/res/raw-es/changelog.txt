@@ -1,3 +1,4 @@
+1.0.6 · 01/01/2027 · Corrección al escribir: download y doww ahora salen bien, y la d en palabras con letras extranjeras ya no se convierte en đ.
 1.0.5 · 01/01/2027 · Añadido CleverType, un nuevo estilo de barra de sugerencias: el botón de menú pasa a ser un botón de caja de herramientas que abre un menú con un icono para cada acción.
 1.0.5 · 01/01/2027 · El menú de CleverType incluye Seleccionar todo, Cortar, Copiar y Pegar para el campo en el que escribes.
 1.0.5 · 01/01/2027 · Cambia el idioma de la interfaz directamente desde el teclado: el menú lista todos los idiomas y marca el actual con una marca de verificación.

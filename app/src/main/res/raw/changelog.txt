@@ -12,6 +12,7 @@
 1.0.7 · 02/01/2027 · Date hints: type hôm nay, ngày mai or hôm qua and the suggestion bar offers the full date with the weekday.
 1.0.7 · 02/01/2027 · Hidden words: list the words you never want to see among the suggestions.
 1.0.7 · 02/01/2027 · Change theme by time of day: pick a night theme and the hours, and the keyboard switches by itself.
+1.0.6 · 01/01/2027 · Typing fix: download and doww now come out right, and d in words with foreign letters no longer turns into đ.
 1.0.5 · 01/01/2027 · Added CleverType, a new suggestion bar style: the menu button becomes a toolbox button that opens a menu with an icon for every action.
 1.0.5 · 01/01/2027 · The CleverType menu has Select all, Cut, Copy and Paste for the text field you are typing in.
 1.0.5 · 01/01/2027 · Switch the interface language right from the keyboard: the menu lists every language, with a check mark on the current one.

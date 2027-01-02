@@ -1,3 +1,4 @@
+1.0.6 · 01/01/2027 · Perbaikan pengetikan: download dan doww kini muncul dengan benar, dan huruf d pada kata dengan huruf asing tidak lagi berubah menjadi đ.
 1.0.5 · 01/01/2027 · Ditambahkan CleverType, gaya bilah saran baru: tombol menu berubah menjadi tombol kotak peralatan yang membuka menu dengan ikon untuk setiap aksi.
 1.0.5 · 01/01/2027 · Menu CleverType menyediakan Pilih semua, Potong, Salin, dan Tempel untuk kolom teks yang sedang Anda ketik.
 1.0.5 · 01/01/2027 · Ganti bahasa antarmuka langsung dari keyboard: menu menampilkan semua bahasa dan bahasa yang dipakai diberi tanda centang.

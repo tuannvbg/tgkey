@@ -1,3 +1,4 @@
+1.0.6 · 01/01/2027 · Tippfehler behoben: download und doww werden jetzt richtig geschrieben, und ein d in Wörtern mit fremden Buchstaben wird nicht mehr zu đ.
 1.0.5 · 01/01/2027 · CleverType hinzugefügt, ein neuer Stil der Vorschlagsleiste: Die Menütaste wird zur Werkzeugkasten-Taste und öffnet ein Menü mit einem Symbol für jede Aktion.
 1.0.5 · 01/01/2027 · Das CleverType-Menü bietet Alles auswählen, Ausschneiden, Kopieren und Einfügen für das Textfeld, in dem Sie tippen.
 1.0.5 · 01/01/2027 · Die Oberflächensprache lässt sich direkt auf der Tastatur wechseln: Das Menü listet alle Sprachen auf, die aktuelle ist mit einem Häkchen markiert.

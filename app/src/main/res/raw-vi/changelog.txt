@@ -12,6 +12,7 @@
 1.0.7 · 02/01/2027 · Gợi ý ngày tháng: gõ hôm nay, ngày mai hoặc hôm qua thì dải gợi ý đưa ra ngày đầy đủ kèm thứ.
 1.0.7 · 02/01/2027 · Từ ẩn: liệt kê những từ bạn không muốn thấy trong gợi ý.
 1.0.7 · 02/01/2027 · Tự đổi giao diện theo giờ: chọn giao diện ban đêm và khung giờ, bàn phím tự chuyển.
+1.0.6 · 01/01/2027 · Sửa lỗi gõ: download và doww ra đúng, chữ d trong từ có chữ ngoại lai không còn thành đ.
 1.0.5 · 01/01/2027 · Thêm CleverType, một kiểu thanh gợi ý mới: nút menu thành nút hộp công cụ, mở menu có biểu tượng cho từng chức năng.
 1.0.5 · 01/01/2027 · Menu CleverType có Chọn tất cả, Cắt, Sao chép và Dán cho ô đang gõ.
 1.0.5 · 01/01/2027 · Đổi ngôn ngữ giao diện ngay trên bàn phím: menu liệt kê mọi ngôn ngữ, ngôn ngữ đang dùng có dấu ✓.

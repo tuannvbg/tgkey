@@ -1,3 +1,4 @@
+1.0.6 · 01/01/2027 · Pembetulan menaip: download dan doww kini keluar dengan betul, dan d dalam perkataan berhuruf asing tidak lagi bertukar menjadi đ.
 1.0.5 · 01/01/2027 · Ditambah CleverType, gaya bar cadangan baharu: butang menu bertukar menjadi butang kotak alat yang membuka menu dengan ikon untuk setiap tindakan.
 1.0.5 · 01/01/2027 · Menu CleverType menyediakan Pilih semua, Potong, Salin dan Tampal untuk medan teks yang sedang anda taip.
 1.0.5 · 01/01/2027 · Tukar bahasa antara muka terus dari papan kekunci: menu menyenaraikan semua bahasa dan bahasa semasa ditandakan dengan tanda semak.
