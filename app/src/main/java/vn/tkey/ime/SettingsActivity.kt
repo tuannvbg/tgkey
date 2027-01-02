@@ -487,14 +487,15 @@ class SettingsActivity : Activity() {
         })
 
         content.addView(caption(tr("Kiểu gõ")))
-        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT, Method.HYBRID)
-        val labels = listOf("Telex", "Smart", "VNI", "Microsoft", "Telex + VNI")
+        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT, Method.HYBRID, Method.TELEX_MS)
+        val labels = listOf("Telex", "Smart", "VNI", "Microsoft", "Telex + VNI", "Telex + MS")
         val descriptions = listOf(
             tr("Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey."),
             tr("Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới."),
             tr("VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ."),
             tr("Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh."),
-            tr("Telex + VNI: gõ được cả hai kiểu, dấu thanh bằng chữ như Telex và bằng số như VNI.")
+            tr("Telex + VNI: gõ được cả hai kiểu, dấu thanh bằng chữ như Telex và bằng số như VNI."),
+            tr("Telex + Microsoft: dấu thanh bằng chữ như Telex hoặc bằng số 5–9 như Microsoft; 1 ă, 2 â, 3 ê, 4 ô; [ ư, ] ơ.")
         )
         val current = methods.indexOf(settings.method).coerceAtLeast(0)
         val box = LinearLayout(this).apply {
@@ -819,7 +820,7 @@ class SettingsActivity : Activity() {
                 settings.swipeDelete = it
             },
             toggleRow(tr("Hiện dấu nhỏ trên phím"),
-                tr("Telex: ghi dấu ở góc phím s, f, r, x, j; z xóa dấu. VNI, Telex + VNI và Microsoft: tự hiện hàng số với ký hiệu ở góc (VNI: 1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu; Microsoft: 1 đến 4 ă â ê ô, 5 đến 9 dấu thanh, 0 đ)."), settings.toneHints) {
+                tr("Telex: ghi dấu ở góc phím s, f, r, x, j; z xóa dấu. VNI, Telex + VNI, Microsoft và Telex + Microsoft: tự hiện hàng số với ký hiệu ở góc (VNI: 1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu; Microsoft: 1 đến 4 ă â ê ô, 5 đến 9 dấu thanh, 0 đ)."), settings.toneHints) {
                 settings.toneHints = it
                 render()
             },

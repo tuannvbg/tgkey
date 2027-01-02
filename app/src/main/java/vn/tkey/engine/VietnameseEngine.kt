@@ -12,7 +12,7 @@ enum class Modifier(val mark: String) {
     CIRCUMFLEX("\u0302"), BREVE("\u0306"), HORN("\u031B")
 }
 
-enum class Method { TELEX, TELEX_SMART, VNI, MICROSOFT, HYBRID }
+enum class Method { TELEX, TELEX_SMART, VNI, MICROSOFT, HYBRID, TELEX_MS }
 
 /**
  * Mot luat chu: bam [key] khi chu truoc co goc [onBase] thi gan [modifier].
@@ -119,7 +119,17 @@ object RuleTables {
         standaloneW = true
     )
 
-    val ALL = listOf(TELEX, TELEX_SMART, VNI, MICROSOFT, HYBRID)
+    /** Lai Telex + Microsoft: dau thanh bang chu nhu Telex hoac bang so 5-9 nhu Microsoft; 1-4, [ va ] cua Microsoft. */
+    val TELEX_MS = MethodSpec(
+        method = Method.TELEX_MS,
+        displayName = "Telex + Microsoft",
+        toneKeys = TELEX.toneKeys + MICROSOFT.toneKeys,
+        letterRules = TELEX.letterRules + MICROSOFT.letterRules,
+        standaloneW = true,
+        directKeys = MICROSOFT.directKeys
+    )
+
+    val ALL = listOf(TELEX, TELEX_SMART, VNI, MICROSOFT, HYBRID, TELEX_MS)
 
     fun of(method: Method): MethodSpec = ALL.first { it.method == method }
 }
@@ -394,7 +404,8 @@ class VietnameseEngine(
 
     /** Laban-style shortcuts; undone when the result would not be a Vietnamese syllable. */
     private fun applyQuickKey(low: Char, isUpper: Boolean): Boolean {
-        val telex = spec.method == Method.TELEX || spec.method == Method.TELEX_SMART || spec.method == Method.HYBRID
+        val telex = spec.method == Method.TELEX || spec.method == Method.TELEX_SMART || spec.method == Method.HYBRID ||
+            spec.method == Method.TELEX_MS
         val saved = snapshot()
         var done = false
         if (quickStart && telex && bases.isEmpty()) {
@@ -658,7 +669,7 @@ class VietnameseEngine(
             mods.remove(idx)
             return true
         }
-        if ((low == '9' || (low == '0' && spec.method == Method.MICROSOFT)) && last == 'd') {
+        if ((low == '9' || (low == '0' && (spec.method == Method.MICROSOFT || spec.method == Method.TELEX_MS))) && last == 'd') {
             bases[idx] = '\u0111'
             mods.remove(idx)
             return true

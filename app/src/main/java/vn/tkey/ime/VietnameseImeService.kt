@@ -1045,7 +1045,7 @@ class VietnameseImeService : InputMethodService() {
     /** Ky hieu dau nho tren phim (Telex: s f r x j z), chi khi bat tuy chon va dang go tieng Viet. */
     private fun toneHint(c: Char): String? {
         if (!settings.toneHints || effectiveEnglish) return null
-        return if (method == Method.TELEX || method == Method.TELEX_SMART || method == Method.HYBRID) {
+        return if (method == Method.TELEX || method == Method.TELEX_SMART || method == Method.HYBRID || method == Method.TELEX_MS) {
             when (c.lowercaseChar()) {
                 's' -> "\u00B4"
                 'f' -> "`"
@@ -1059,7 +1059,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     /** Kieu Microsoft (tieng Viet): phim dau phay thanh "[" (ra u co rau), phim dau cham thanh "]" (ra o co rau); giu phim de go dau cau. */
-    private fun msBrackets(): Boolean = settings.msBrackets && method == Method.MICROSOFT && !effectiveEnglish
+    private fun msBrackets(): Boolean = settings.msBrackets && (method == Method.MICROSOFT || method == Method.TELEX_MS) && !effectiveEnglish
 
     private fun punctKey(punct: Char, bracket: Char): TextView {
         if (!msBrackets()) return makeKey(punct.toString()) { putLiteral(punct) }
@@ -1079,7 +1079,7 @@ class VietnameseImeService : InputMethodService() {
     /** Hang so hien khi bat tuy chon o cai dat, hoac tu hien khi bat dau nho tren phim va dang go VNI, Telex + VNI hoac Microsoft. */
     private fun numberRowShown(): Boolean =
         settings.numberRow ||
-            (settings.toneHints && !effectiveEnglish && (method == Method.VNI || method == Method.HYBRID || method == Method.MICROSOFT))
+            (settings.toneHints && !effectiveEnglish && (method == Method.VNI || method == Method.HYBRID || method == Method.MICROSOFT || method == Method.TELEX_MS))
 
     /** Ky hieu dau nho tren hang so: VNI, Telex + VNI (dau thanh, mu, rau, trang) va Microsoft (chu co dau, dau thanh). */
     private fun digitHint(c: Char): String? {
@@ -1098,7 +1098,7 @@ class VietnameseImeService : InputMethodService() {
                 '0' -> "\u00D7"
                 else -> null
             }
-            Method.MICROSOFT -> when (c) {
+            Method.MICROSOFT, Method.TELEX_MS -> when (c) {
                 '1' -> "\u0103"
                 '2' -> "\u00E2"
                 '3' -> "\u00EA"
@@ -1344,6 +1344,7 @@ class VietnameseImeService : InputMethodService() {
         Method.VNI -> "VNI"
         Method.MICROSOFT -> "Microsoft"
         Method.HYBRID -> "Telex + VNI"
+        Method.TELEX_MS -> "Telex + Microsoft"
     }
 
     private fun statusText(): String {
@@ -1745,6 +1746,7 @@ class VietnameseImeService : InputMethodService() {
         Method.VNI -> "VNI"
         Method.MICROSOFT -> "MS"
         Method.HYBRID -> "T+V"
+        Method.TELEX_MS -> "T+MS"
     }
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
         if (toolsInput != null) {
@@ -2467,7 +2469,7 @@ class VietnameseImeService : InputMethodService() {
             ic.commitText(c.toString(), 1)
             return
         }
-        val letterLike = c.isLetterOrDigit() || (method == Method.MICROSOFT && (c == '[' || c == ']'))
+        val letterLike = c.isLetterOrDigit() || ((method == Method.MICROSOFT || method == Method.TELEX_MS) && (c == '[' || c == ']'))
         if (literal || !letterLike) {
             var word = engine.text
             // Go tat: go tu khoa roi bam dau cach hoac dau cau.
