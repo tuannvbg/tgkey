@@ -819,7 +819,7 @@ class SettingsActivity : Activity() {
                 settings.swipeDelete = it
             },
             toggleRow(tr("Hiện dấu nhỏ trên phím"),
-                tr("Telex: ghi dấu ở góc phím s, f, r, x, j; z xóa dấu. VNI và Telex + VNI: tự hiện hàng số với dấu ở góc (1 đến 5 là dấu thanh, 6 đến 9 là mũ, râu, trăng, đ; 0 xóa dấu)."), settings.toneHints) {
+                tr("Telex: ghi dấu ở góc phím s, f, r, x, j; z xóa dấu. VNI, Telex + VNI và Microsoft: tự hiện hàng số với ký hiệu ở góc (VNI: 1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu; Microsoft: 1 đến 4 ă â ê ô, 5 đến 9 dấu thanh, 0 đ)."), settings.toneHints) {
                 settings.toneHints = it
                 render()
             },

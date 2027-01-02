@@ -156,4 +156,5 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 
 ## Học từ FunInput (02/01/2027)
 
-- [x] Hiện dấu nhỏ ở góc phím s, f, r, x, j, z (Telex); VNI và Telex + VNI tự hiện hàng số có dấu ở góc (1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu); tắt mặc định (`HintKeyView.kt`; 1.0.7, chờ build và thử)
+- [x] Hiện dấu nhỏ ở góc phím s, f, r, x, j, z (Telex); VNI, Telex + VNI và Microsoft tự hiện hàng số có ký hiệu ở góc (VNI: 1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu; Microsoft: 1 đến 4 ă â ê ô, 5 đến 9 dấu thanh, 0 đ); tắt mặc định (`HintKeyView.kt`; 1.0.7, chờ build và thử)
+- [ ] Kiểu Microsoft: thêm hai phím `[` (ư) và `]` (ơ) cho người dùng quen bố cục Windows (hiện phải vào trang ký hiệu)

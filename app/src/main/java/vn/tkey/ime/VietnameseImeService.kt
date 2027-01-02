@@ -1058,26 +1058,41 @@ class VietnameseImeService : InputMethodService() {
         } else null
     }
 
-    /** Hang so hien khi bat tuy chon o cai dat, hoac tu hien khi bat dau nho tren phim va dang go VNI hoac Telex + VNI. */
+    /** Hang so hien khi bat tuy chon o cai dat, hoac tu hien khi bat dau nho tren phim va dang go VNI, Telex + VNI hoac Microsoft. */
     private fun numberRowShown(): Boolean =
         settings.numberRow ||
-            (settings.toneHints && !effectiveEnglish && (method == Method.VNI || method == Method.HYBRID))
+            (settings.toneHints && !effectiveEnglish && (method == Method.VNI || method == Method.HYBRID || method == Method.MICROSOFT))
 
-    /** Ky hieu dau nho tren hang so khi go VNI hoac Telex + VNI. */
+    /** Ky hieu dau nho tren hang so: VNI, Telex + VNI (dau thanh, mu, rau, trang) va Microsoft (chu co dau, dau thanh). */
     private fun digitHint(c: Char): String? {
         if (!settings.toneHints || effectiveEnglish) return null
-        if (method != Method.VNI && method != Method.HYBRID) return null
-        return when (c) {
-            '1' -> "\u00B4"
-            '2' -> "`"
-            '3' -> "\u02C0"
-            '4' -> "~"
-            '5' -> "."
-            '6' -> "^"
-            '7' -> "\u02BC"
-            '8' -> "\u02D8"
-            '9' -> "\u0111"
-            '0' -> "\u00D7"
+        return when (method) {
+            Method.VNI, Method.HYBRID -> when (c) {
+                '1' -> "\u00B4"
+                '2' -> "`"
+                '3' -> "\u02C0"
+                '4' -> "~"
+                '5' -> "."
+                '6' -> "^"
+                '7' -> "\u02BC"
+                '8' -> "\u02D8"
+                '9' -> "\u0111"
+                '0' -> "\u00D7"
+                else -> null
+            }
+            Method.MICROSOFT -> when (c) {
+                '1' -> "\u0103"
+                '2' -> "\u00E2"
+                '3' -> "\u00EA"
+                '4' -> "\u00F4"
+                '5' -> "`"
+                '6' -> "\u02C0"
+                '7' -> "~"
+                '8' -> "\u00B4"
+                '9' -> "."
+                '0' -> "\u0111"
+                else -> null
+            }
             else -> null
         }
     }
@@ -1304,15 +1319,18 @@ class VietnameseImeService : InputMethodService() {
     /** Chuoi theo ngon ngu giao dien da chon (khong doi ngu canh cua dich vu ban phim). */
     private fun localized(id: Int, vararg args: Any): String = UiLanguage.wrap(this).getString(id, *args)
 
+    /** Ten kieu go dang dung, de bao tren dong trang thai va tren nut ngon ngu. */
+    private fun methodName(): String = when (method) {
+        Method.TELEX -> "Telex"
+        Method.TELEX_SMART -> "Telex Smart"
+        Method.VNI -> "VNI"
+        Method.MICROSOFT -> "Microsoft"
+        Method.HYBRID -> "Telex + VNI"
+    }
+
     private fun statusText(): String {
         if (effectiveEnglish && !literal) return "EN"
-        val name = when (method) {
-            Method.TELEX -> "Telex"
-            Method.TELEX_SMART -> "Telex Smart"
-            Method.VNI -> "VNI"
-            Method.MICROSOFT -> "Microsoft"
-            Method.HYBRID -> "Telex + VNI"
-        }
+        val name = methodName()
         val label = if (settings.autoMarks) localized(R.string.kb_status_smart, name) else name
         val base = localized(R.string.kb_status, label)
         // Cho biet vi sao thanh goi y dang tat o o nhap nay.
@@ -1472,8 +1490,9 @@ class VietnameseImeService : InputMethodService() {
         ui.removeCallbacks(collapsePillTask)
         stripLangAnim?.cancel()
         val startW = pill.width.takeIf { it > 0 } ?: dp(38)
-        val endW = dp(102)
-        val fullText = if (toEnglish) "English" else "Tiếng Việt"
+        // Sang tieng Viet thi bao kieu go (Telex, VNI...): chinh VI moi quyet dinh go duoc tieng Viet hay khong.
+        val fullText = if (toEnglish) "English" else methodName()
+        val endW = minOf(maxOf(dp(102), pill.paint.measureText(fullText).toInt() + dp(24)), dp(150))
         pill.text = fullText
         pill.background = shape(mix(palette().key, palette().accent, 0.28f))
 
@@ -1587,6 +1606,7 @@ class VietnameseImeService : InputMethodService() {
                 effectiveEnglish = next
                 playLangAnim(next)
                 updateSuggestions()
+                flashStatus()
             }
             setOnLongClickListener {
                 tap()
@@ -2270,6 +2290,7 @@ class VietnameseImeService : InputMethodService() {
         ui.post {
             playLangAnim(english)
             updateSuggestions()
+            flashStatus()
         }
     }
 
