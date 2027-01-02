@@ -1,3 +1,17 @@
+1.0.7 · 02/01/2027 · Thêm hai kiểu gõ lai: Telex + VNI và Telex + Microsoft. Trong cùng một từ, gõ dấu bằng chữ hay bằng số đều được, không phải đổi chế độ.
+1.0.7 · 02/01/2027 · Học kiểu gõ ngay trên phím: bật Hiện dấu nhỏ trên phím thì mỗi phím ghi dấu của nó ở góc (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: hàng số tự hiện, mỗi số có ký hiệu riêng).
+1.0.7 · 02/01/2027 · Microsoft và Telex + Microsoft: phím dấu phẩy và dấu chấm thành [ (ư) và ] (ơ) kèm chữ gợi ý; giữ phím để gõ dấu phẩy hoặc dấu chấm.
+1.0.7 · 02/01/2027 · Gõ dấu tự do dùng được cả ở VNI và các kiểu gõ lai.
+1.0.7 · 02/01/2027 · Danh sách kiểu gõ ghi tên đầy đủ (Telex + VNI, Telex + Microsoft) thay cho mã viết tắt. Khi bàn phím chuyển sang tiếng Việt, nút VI báo Tiếng Việt; có thêm tùy chọn báo tên kiểu gõ.
+1.0.7 · 02/01/2027 · Thêm hiệu ứng khi gõ phím trên dải gợi ý: cột nhạc, sóng, gương, chấm sáng, với 4 bảng màu. Mặc định tắt.
+1.0.7 · 02/01/2027 · Cảm giác gõ: rung 5 mức.
+1.0.7 · 02/01/2027 · Phản hồi phím cách: rung, tiếng hoặc cả hai, có 12 âm thanh dựng sẵn, chọn riêng cho tiếng Việt và tiếng Anh. Mặc định tắt.
+1.0.7 · 02/01/2027 · Giữ phím cách rồi trượt ngang để dời con trỏ, trượt dọc để lên xuống dòng ở ô nhiều dòng. Có thể tắt.
+1.0.7 · 02/01/2027 · Vuốt trái trên phím xóa để xóa cả từ.
+1.0.7 · 02/01/2027 · Gõ tắt dùng được {date}, {time} và {clip}, tự điền ngày hôm nay, giờ hiện tại và nội dung clipboard khi mở rộng.
+1.0.7 · 02/01/2027 · Gợi ý ngày tháng: gõ hôm nay, ngày mai hoặc hôm qua thì dải gợi ý đưa ra ngày đầy đủ kèm thứ.
+1.0.7 · 02/01/2027 · Từ ẩn: liệt kê những từ bạn không muốn thấy trong gợi ý.
+1.0.7 · 02/01/2027 · Tự đổi giao diện theo giờ: chọn giao diện ban đêm và khung giờ, bàn phím tự chuyển.
 1.0.5 · 01/01/2027 · Thêm CleverType, một kiểu thanh gợi ý mới: nút menu thành nút hộp công cụ, mở menu có biểu tượng cho từng chức năng.
 1.0.5 · 01/01/2027 · Menu CleverType có Chọn tất cả, Cắt, Sao chép và Dán cho ô đang gõ.
 1.0.5 · 01/01/2027 · Đổi ngôn ngữ giao diện ngay trên bàn phím: menu liệt kê mọi ngôn ngữ, ngôn ngữ đang dùng có dấu ✓.
