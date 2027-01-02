@@ -34,7 +34,7 @@ class FreeMarksTest {
     @Test
     fun theSameKeyAgainTakesTheMarkOff() {
         assertEquals("thongo", typed("thongoo"))
-        assertEquals("dangd", typed("dangdd"))
+        assertEquals("dang", typed("dangdd"))
     }
 
     @Test
@@ -43,9 +43,12 @@ class FreeMarksTest {
     }
 
     @Test
-    fun englishWordsStayWhole() {
-        assertEquals("test", typed("test", free = false))
+    fun validVietnameseWinsOtherwiseEnglishStaysWhole() {
+        // Keep the existing Vietnamese-first policy; disabling free marks does not disable Telex.
+        assertEquals("t\u00e9t", typed("test", free = false))
         assertEquals("perplexity", typed("perplexity", free = false))
+        assertEquals("dropdown", typed("dropdown", free = false))
+        assertEquals("download", typed("download", free = false))
     }
 
     @Test

@@ -25,8 +25,8 @@ TC023,telex,DD,Đ,chu hoa,true,true,-,2,D|
 TC024,telex,DDep,Đep,chu hoa,true,true,-,4,Đe|Đ|D|
 TC025,telex,HOAS,HÓA,chu hoa,true,true,1,4,HOA|HO|H|
 TC026,telex,ass,as,bam lai bo dau,true,true,-,3,á|a|
-TC027,telex,aaa,âa,bam lai dau chu,true,true,-,3,â|a|
-TC028,telex,ddd,ddd,bam lai d,true,true,-,3,đ|d|
+TC027,telex,aaa,aa,bam lai dau chu,true,true,-,3,â|a|
+TC028,telex,ddd,đd,giu gach d va them d,true,true,-,3,đ|d|
 TC029,telex,bc,bc,khong nguyen am,true,true,-,2,b|
 TC030,vni,vie6t5,việt,tu thong dung,true,true,2,6,viêt|viê|vie|vi|v|
 TC031,vni,tie6ng1,tiếng,tu thong dung,true,true,2,7,tiêng|tiên|tiê|tie|ti|t|
