@@ -65,11 +65,12 @@ class AutoSwitch(private val pauseMs: Long = 5000L) {
      * Chi tra ve khi cong tac Tu chuyen dang bat; tat thi luon null.
      */
     fun suggestionFor(raw: String, method: Method): String? {
-        val minimum = if (vietnameseOnSpaceMode == 0) 2 else MIN_SUGGEST_KEYS
+        val legacy = vietnameseOnSpaceMode == 0
+        val minimum = if (legacy) 2 else MIN_SUGGEST_KEYS
         if (!enabled || raw.length < minimum) return null
         if (raw.any { it.code >= 128 || !it.isLetterOrDigit() }) return null
-        if (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw)) return null
-        val engine = VietnameseEngine(method)
+        if (!legacy && (EnglishDetector.isCommonEnglish(raw) || EnglishWords.contains(raw))) return null
+        val engine = VietnameseEngine(method, englishDetection = !legacy)
         for (c in raw) engine.feed(c)
         val text = engine.text
         if (engine.englishHeld || text.isEmpty() || text.equals(raw, ignoreCase = true)) return null
