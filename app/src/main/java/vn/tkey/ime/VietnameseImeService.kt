@@ -1464,6 +1464,11 @@ class VietnameseImeService : InputMethodService() {
         pill.background = shape(palette().special)
     }
 
+    private fun refreshLanguageLayout() {
+        setInputView(onCreateInputView())
+        playLangAnim(effectiveEnglish)
+    }
+
     private fun playLangAnim(toEnglish: Boolean) {
         val pill = stripLangPill ?: return
         var kind = settings.langAnim
@@ -1625,9 +1630,7 @@ class VietnameseImeService : InputMethodService() {
                 tap()
                 val next = !effectiveEnglish
                 effectiveEnglish = next
-                playLangAnim(next)
-                updateSuggestions()
-                flashStatus()
+                refreshLanguageLayout()
             }
             setOnLongClickListener {
                 tap()
@@ -2303,9 +2306,7 @@ class VietnameseImeService : InputMethodService() {
         autoUndoUntil = SystemClock.uptimeMillis() + 3000L
         effectiveEnglish = english
         ui.post {
-            playLangAnim(english)
-            updateSuggestions()
-            flashStatus()
+            if (effectiveEnglish == english && isInputViewShown) refreshLanguageLayout()
         }
     }
 
