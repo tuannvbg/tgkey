@@ -375,7 +375,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}${settings.typingFx}${settings.typingFxTheme}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}${settings.typingFx}${settings.typingFxTheme}${settings.toneHints}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -1004,7 +1004,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun makeKey(label: String, special: Boolean = false, size: Float = 20f, onTap: () -> Unit): TextView {
-        val tv = TextView(this)
+        val tv = HintKeyView(this)
         tv.text = label
         tv.gravity = Gravity.CENTER
         tv.textSize = size
@@ -1040,6 +1040,46 @@ class VietnameseImeService : InputMethodService() {
         val lp = LinearLayout.LayoutParams(0, dp((heightDp * settings.keyScale / 100f).toInt()), weight)
         lp.setMargins(dp(2), dp(3), dp(2), dp(3))
         row.addView(key, lp)
+    }
+
+    /** Ky hieu dau nho tren phim (Telex: s f r x j z), chi khi bat tuy chon va dang go tieng Viet. */
+    private fun toneHint(c: Char): String? {
+        if (!settings.toneHints || effectiveEnglish) return null
+        return if (method == Method.TELEX || method == Method.TELEX_SMART || method == Method.HYBRID) {
+            when (c.lowercaseChar()) {
+                's' -> "\u00B4"
+                'f' -> "`"
+                'r' -> "\u02C0"
+                'x' -> "~"
+                'j' -> "."
+                'z' -> "\u00D7"
+                else -> null
+            }
+        } else null
+    }
+
+    /** Hang so hien khi bat tuy chon o cai dat, hoac tu hien khi bat dau nho tren phim va dang go VNI hoac Telex + VNI. */
+    private fun numberRowShown(): Boolean =
+        settings.numberRow ||
+            (settings.toneHints && !effectiveEnglish && (method == Method.VNI || method == Method.HYBRID))
+
+    /** Ky hieu dau nho tren hang so khi go VNI hoac Telex + VNI. */
+    private fun digitHint(c: Char): String? {
+        if (!settings.toneHints || effectiveEnglish) return null
+        if (method != Method.VNI && method != Method.HYBRID) return null
+        return when (c) {
+            '1' -> "\u00B4"
+            '2' -> "`"
+            '3' -> "\u02C0"
+            '4' -> "~"
+            '5' -> "."
+            '6' -> "^"
+            '7' -> "\u02BC"
+            '8' -> "\u02D8"
+            '9' -> "\u0111"
+            '0' -> "\u00D7"
+            else -> null
+        }
     }
 
     private fun caseOf(c: Char): Char = if (upper) c.uppercaseChar() else c
@@ -1080,6 +1120,7 @@ class VietnameseImeService : InputMethodService() {
                 }
             }
             letterKeys.add(Pair(key, c))
+            (key as? HintKeyView)?.corner = toneHint(c)
             addKey(row, key, 1f)
         }
         if (indent > 0f) spacer(row, indent)
@@ -1754,10 +1795,10 @@ class VietnameseImeService : InputMethodService() {
         }
 
         if (settings.devRow && toolsInput == null && !emojiSearch) buildDevRow(box)
-        if (settings.numberRow) {
+        if (numberRowShown()) {
             val digits = newRow(box)
             for (c in "1234567890") {
-                addKey(digits, makeKey(c.toString(), size = 16f) { put(c) }, 1f, 40)
+                addKey(digits, makeKey(c.toString(), size = 16f) { put(c) }.also { (it as? HintKeyView)?.corner = digitHint(c) }, 1f, 40)
             }
         }
 
@@ -1778,6 +1819,7 @@ class VietnameseImeService : InputMethodService() {
                     }
                 }
                 letterKeys.add(Pair(key, c))
+            (key as? HintKeyView)?.corner = toneHint(c)
                 addKey(r3, key, 1f)
             }
             addKey(r3, backspaceKey(), 1.4f)

@@ -153,3 +153,7 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [ ] Gõ song ngữ, dịch ngay trên dải gợi ý (cần từ điển dịch ngoại tuyến; nặng)
 - [ ] Từ điển đồng nghĩa, trái nghĩa khi nhấn giữ từ (cần dữ liệu từ điển có giấy phép phù hợp)
 - [ ] Mini-game luyện gõ (mở rộng `TypingLessonActivity`)
+
+## Học từ FunInput (02/01/2027)
+
+- [x] Hiện dấu nhỏ ở góc phím s, f, r, x, j, z (Telex); VNI và Telex + VNI tự hiện hàng số có dấu ở góc (1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu); tắt mặc định (`HintKeyView.kt`; 1.0.7, chờ build và thử)

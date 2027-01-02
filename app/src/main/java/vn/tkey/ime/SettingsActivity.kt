@@ -818,6 +818,11 @@ class SettingsActivity : Activity() {
                 tr("Vuốt sang trái trên phím xóa để xóa cả từ trước con trỏ."), settings.swipeDelete) {
                 settings.swipeDelete = it
             },
+            toggleRow(tr("Hiện dấu nhỏ trên phím"),
+                tr("Telex: ghi dấu ở góc phím s, f, r, x, j; z xóa dấu. VNI và Telex + VNI: tự hiện hàng số với dấu ở góc (1 đến 5 là dấu thanh, 6 đến 9 là mũ, râu, trăng, đ; 0 xóa dấu)."), settings.toneHints) {
+                settings.toneHints = it
+                render()
+            },
             row(tr("Từ ẩn khỏi gợi ý"), tr("Những từ không muốn thấy trong dải gợi ý. Chữ bạn đang gõ vẫn hiện bình thường."),
                 linkText(HiddenWords.parse(settings.hiddenWords).size.toString())) {
                 val input = EditText(this).apply {

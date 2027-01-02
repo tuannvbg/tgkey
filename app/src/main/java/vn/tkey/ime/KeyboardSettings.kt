@@ -67,6 +67,11 @@ class KeyboardSettings(context: Context) {
         return if (ThemeSchedule.isNight(minute, autoThemeFrom, autoThemeTo)) nightThemeId else themeId
     }
 
+    /** Hien ky hieu dau nho (sac, huyen, hoi, nga, nang, xoa dau) tren cac phim Telex va VNI. */
+    var toneHints: Boolean
+        get() = prefs.getBoolean(KEY_TONE_HINTS, false)
+        set(value) = prefs.edit().putBoolean(KEY_TONE_HINTS, value).apply()
+
     /** Goi y ngay thang khi go "hom nay", "ngay mai"... */
     var dateHints: Boolean
         get() = prefs.getBoolean(KEY_DATE_HINTS, true)
@@ -316,6 +321,7 @@ class KeyboardSettings(context: Context) {
         const val KEY_SPACE_SOUND_EN = "space_sound_en"
         const val KEY_SPACE_CURSOR = "space_cursor"
         const val KEY_DATE_HINTS = "date_hints"
+        const val KEY_TONE_HINTS = "tone_hints"
         const val KEY_AUTO_THEME = "auto_theme"
         const val KEY_AUTO_THEME_FROM = "auto_theme_from"
         const val KEY_AUTO_THEME_TO = "auto_theme_to"
