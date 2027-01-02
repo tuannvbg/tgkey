@@ -13,6 +13,7 @@
 ## ✨ Neue Funktionen
 
 - **⌨️ Eingabestile** — Telex, Smart Telex, VNI und Microsoft. Wechsle in den Einstellungen; die Zeile über der Tastatur zeigt den aktiven Stil. Eine Silbenprüfung lehnt Buchstabenfolgen ab, die kein Vietnamesisch sein können, damit du weniger korrigierst.
+- **🔀 Mischmethoden und Lernen auf den Tasten** — Telex + VNI und Telex + Microsoft erlauben Töne mit Buchstaben oder Zahlen im selben Wort, ohne Moduswechsel. Mit kleinen Zeichen auf den Tasten lernst du eine Tippmethode direkt auf der Tastatur.
 - **✍️ Freie Zeichen** — Tonzeichen kommen nach den Buchstaben: `thong` dann `o` ergibt „thông“, `dang` dann `d` ergibt „đang“, und ein ganzer Buchstabe lässt sich löschen, um schneller zu tippen. `duoc` + `d` → `đuoc`.
 - **🔤 Schnelltasten** — Verbessertes Telex: Doppelte Tasten am Wortanfang: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Schnelle Anfangskonsonanten: Am Wortanfang: f = ph, j = gi, w = qu. Beispiel: was = quá. Nur mit Telex. Schnelle Endkonsonanten: Nach einem Vokal: h = nh, k = ch, g = ng. Beispiel: arh = ảnh.
 - **😀 Emoji** — Emoji-Vorschläge in der Leiste beim Tippen eines Wortes ("mưa" ergibt 🌧, "xe hơi" ergibt 🚗), ein vollständiges Emoji-Panel mit Suche und Kategorien und „Meine Emoji“ für eigene Wort-Emoji-Paare. Wahlweise Vikeys Original-Raster oder große Emoji.
@@ -28,6 +29,25 @@
 - **💾 Export und Import** — Sichere Notizen, Kürzel, gelernte Wörter, deine Emoji und Redewendungen in einer JSON-Datei; der Import führt zusammen und überspringt Duplikate.
 - **🌐 22 Oberflächensprachen** — Einstellungen, Tastatur-Panels und Build-Notizen folgen der Sprache, die du für TGKey wählst.
 - **🎆 Feiertage** — Effekte und Feuerwerk an Festtagen
+
+## 🆕 Was ist neu in 1.0.7
+- Zwei neue Mischmethoden: Telex + VNI und Telex + Microsoft. Töne lassen sich im selben Wort mit Buchstaben oder Zahlen tippen, ohne den Modus zu wechseln.
+- Eine Tippmethode an den Tasten lernen: Mit „Kleine Zeichen auf Tasten zeigen“ zeigt jede Taste ihr Zeichen in der Ecke (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: Die Zahlenreihe erscheint automatisch mit dem Zeichen auf jeder Zahl).
+- Microsoft und Telex + Microsoft: Die Tasten für Komma und Punkt werden zu [ (ư) und ] (ơ) mit kleinem Hinweis; Taste gedrückt halten für Komma oder Punkt.
+- Freie Zeichenplatzierung funktioniert jetzt auch bei VNI und den Mischmethoden.
+- Die Liste der Tippmethoden zeigt volle Namen (Telex + VNI, Telex + Microsoft) statt Kürzel. Beim Wechsel zu Vietnamesisch zeigt die VI-Taste „Tiếng Việt“; eine neue Option zeigt stattdessen den Namen der Tippmethode.
+- Neue Tippeffekte in der Vorschlagsleiste: Musikbalken, Welle, Spiegel und leuchtende Punkte mit 4 Farbpaletten. Standardmäßig aus.
+- Tippgefühl: Wähle eine von 5 Vibrationsstufen für leichteres oder stärkeres Tastenfeedback.
+- Leertasten-Feedback: Vibration, Ton oder beides, mit 12 eingebauten Tönen, getrennt für Vietnamesisch und Englisch wählbar. Standardmäßig aus.
+- Leertaste gedrückt halten und seitlich wischen bewegt den Cursor, nach oben oder unten wechselt die Zeile in mehrzeiligen Feldern. Abschaltbar.
+- Auf der Löschtaste nach links wischen löscht ein ganzes Wort.
+- Kürzel können {date}, {time} und {clip} nutzen; beim Erweitern werden das heutige Datum, die Uhrzeit und deine Zwischenablage eingesetzt.
+- Datumshinweise: Tippe hôm nay, ngày mai oder hôm qua, und die Vorschlagsleiste bietet das volle Datum mit Wochentag an.
+- Ausgeblendete Wörter: Liste Wörter auf, die du nie in den Vorschlägen sehen willst.
+- Design nach Tageszeit wechseln: Wähle ein Nachtdesign und die Uhrzeiten, die Tastatur wechselt von selbst.
+
+## 🆕 Was ist neu in 1.0.6
+- Tippfehler behoben: download und doww werden jetzt richtig geschrieben, und ein d in Wörtern mit fremden Buchstaben wird nicht mehr zu đ.
 
 ## 🆕 Was ist neu in 1.0.5
 - CleverType hinzugefügt, ein neuer Stil der Vorschlagsleiste: Die Menütaste wird zur Werkzeugkasten-Taste und öffnet ein Menü mit einem Symbol für jede Aktion.

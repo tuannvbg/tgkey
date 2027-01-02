@@ -13,6 +13,7 @@
 ## ✨ Dodane funkcje
 
 - **⌨️ Style pisania** — Telex, Telex Smart, VNI i Microsoft. Zmieniaj w ustawieniach; linia nad klawiaturą pokazuje włączony styl. Sprawdzanie sylab odrzuca kombinacje liter, które nie mogą być wietnamskie, więc poprawiasz mniej.
+- **🔀 Pisanie hybrydowe i nauka na klawiszach** — Telex + VNI i Telex + Microsoft pozwalają wpisywać znaki literami lub cyframi w jednym słowie, bez przełączania trybu. Włącz małe znaki na klawiszach, by uczyć się metody wpisywania prosto na klawiaturze.
 - **✍️ Wolne znaki** — Wpisuj znaki po literach: `thong`, potem `o` daje „thông“, `dang`, potem `d` daje „đang“, a całą literę można usunąć, aby pisać szybciej. `duoc` + `d` → `đuoc`.
 - **🔤 Szybkie klawisze** — Ulepszony Telex: Podwójne klawisze na początku słowa: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Szybkie spółgłoski początkowe: Na początku słowa: f = ph, j = gi, w = qu. Przykład: was = quá. Tylko dla Telex. Szybkie spółgłoski końcowe: Po samogłosce: h = nh, k = ch, g = ng. Przykład: arh = ảnh.
 - **😀 Emoji** — Emoji podpowiadane na pasku podczas pisania słowa („mưa” daje 🌧, „xe hơi” daje 🚗), pełny panel emoji z wyszukiwaniem i kategoriami oraz „Moje emoji” na własne pary słowo-emoji. Wybierz oryginalną siatkę Vikey lub duże emoji.
@@ -28,6 +29,25 @@
 - **💾 Eksport i import** — Kopia zapasowa notatek, skrótów, zapamiętanych słów, twoich emoji i idiomów w pliku JSON; import łączy dane i pomija duplikaty.
 - **🌐 22 języki interfejsu** — Ustawienia, panele klawiatury i lista zmian zależą od języka wybranego dla TGKey.
 - **🎆 Święta** — Efekty i fajerwerki w dni świąteczne
+
+## 🆕 Nowości w 1.0.7
+- Dwie nowe metody hybrydowe: Telex + VNI i Telex + Microsoft. W jednym słowie znaki można wpisywać literami lub cyframi, bez przełączania trybu.
+- Ucz się metody wpisywania na samych klawiszach: po włączeniu „Pokaż małe znaki na klawiszach” każdy klawisz pokazuje swój znak w rogu (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: rząd cyfr pojawia się sam ze znakiem na każdej cyfrze).
+- Microsoft i Telex + Microsoft: klawisze przecinka i kropki stają się [ (ư) i ] (ơ) z małą podpowiedzią; przytrzymaj klawisz, aby wpisać przecinek lub kropkę.
+- Swobodne stawianie znaków działa teraz także w VNI i metodach hybrydowych.
+- Lista metod wpisywania pokazuje pełne nazwy (Telex + VNI, Telex + Microsoft) zamiast krótkich kodów. Po przełączeniu na wietnamski przycisk VI pokazuje Tiếng Việt; nowa opcja pokazuje zamiast tego nazwę metody.
+- Nowe efekty pisania na pasku podpowiedzi: słupki muzyczne, fala, lustro i świecące kropki, 4 palety kolorów. Domyślnie wyłączone.
+- Odczucie pisania: wybierz jeden z 5 poziomów wibracji, by reakcja klawiszy była lżejsza lub mocniejsza.
+- Reakcja spacji: wibracja, dźwięk lub oba, 12 wbudowanych dźwięków, osobno dla wietnamskiego i angielskiego. Domyślnie wyłączona.
+- Przytrzymaj spację i przesuń w bok, aby przesunąć kursor, albo w górę i w dół, aby zmienić wiersz w polach wielowierszowych. Można wyłączyć.
+- Przesuń w lewo po klawiszu usuwania, aby usunąć całe słowo.
+- Skróty mogą używać {date}, {time} i {clip}, które po rozwinięciu zamieniają się w dzisiejszą datę, godzinę i zawartość schowka.
+- Podpowiedzi daty: wpisz hôm nay, ngày mai lub hôm qua, a pasek zaproponuje pełną datę z dniem tygodnia.
+- Ukryte słowa: wypisz słowa, których nigdy nie chcesz widzieć w podpowiedziach.
+- Zmiana motywu według godziny: wybierz motyw nocny i godziny, a klawiatura zmieni się sama.
+
+## 🆕 Nowości w 1.0.6
+- Poprawka pisania: download i doww wychodzą teraz poprawnie, a d w słowach z obcymi literami nie zamienia się już w đ.
 
 ## 🆕 Nowości w 1.0.5
 - Dodano CleverType, nowy styl paska podpowiedzi: przycisk menu zmienia się w przycisk skrzynki z narzędziami i otwiera menu z ikoną dla każdej czynności.

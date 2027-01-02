@@ -13,6 +13,7 @@
 ## ✨ Added features
 
 - **⌨️ Typing styles** — Telex, Smart Telex, VNI and Microsoft. Switch in settings; the line above the keyboard shows which style is on. A syllable check rejects letter combinations that cannot be Vietnamese, so you correct less.
+- **🔀 Hybrid typing and learning on the keys** — Telex + VNI and Telex + Microsoft let you type marks with letters or numbers in the same word, no mode switch. Turn on small marks on keys to learn a typing method right on the keyboard.
 - **✍️ Free marks** — Type marks after the letters: `thong` then `o` gives “thông”, `dang` then `d` gives “đang”, and a whole letter can be deleted to type faster. `duoc` + `d` → `đuoc`.
 - **🔤 Quick keys** — Improved Telex: Doubled keys at the start of a word: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Quick initial consonants: At the start of a word: f = ph, j = gi, w = qu. Example: was = quá. Telex only. Quick final consonants: After a vowel: h = nh, k = ch, g = ng. Example: arh = ảnh.
 - **😀 Emoji** — Emoji suggested in the strip as you type a word ("mưa" gives 🌧, "xe hơi" gives 🚗), a full emoji panel with search and categories, and "My emoji" for your own word-to-emoji pairs. Choose Vikey’s original grid or big emoji.
@@ -28,6 +29,25 @@
 - **💾 Export and import** — Back up notes, shortcuts, learned words, your emoji and your idioms to a JSON file; import merges and skips duplicates.
 - **🌐 22 interface languages** — The settings, keyboard panels and build notes follow the language you pick for TGKey.
 - **🎆 Festivals** — Effects and fireworks on festival days
+
+## 🆕 What’s new in 1.0.7
+- Two new hybrid typing methods: Telex + VNI and Telex + Microsoft. Type marks with letters or with numbers in the same word, no need to switch modes.
+- Learn a typing method by looking at the keys: turn on Show small marks on keys and each key shows its mark in the corner (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: the number row appears by itself with the mark on every number).
+- Microsoft and Telex + Microsoft: the comma and period keys become [ (ư) and ] (ơ) with a small hint; hold a key to type the comma or period.
+- Free mark placement now works in VNI and the hybrid methods too.
+- The typing method list shows full names (Telex + VNI, Telex + Microsoft) instead of short codes. When the keyboard switches to Vietnamese, the VI button says Tiếng Việt; a new option shows the typing method name instead.
+- New typing effects on the suggestion bar: music bars, wave, mirror and glowing dots, with 4 color palettes. Off by default.
+- Typing feel: choose one of 5 vibration levels for lighter or stronger key feedback.
+- Space bar feedback: vibrate, sound or both, with 12 built-in sounds, chosen separately for Vietnamese and English. Off by default.
+- Hold the space bar, then slide sideways to move the cursor, or up and down to change line in multi-line fields. It can be switched off.
+- Swipe left on the delete key to delete a whole word.
+- Shortcuts can use {date}, {time} and {clip}, filled in with today's date, the time and your clipboard when they expand.
+- Date hints: type hôm nay, ngày mai or hôm qua and the suggestion bar offers the full date with the weekday.
+- Hidden words: list the words you never want to see among the suggestions.
+- Change theme by time of day: pick a night theme and the hours, and the keyboard switches by itself.
+
+## 🆕 What’s new in 1.0.6
+- Typing fix: download and doww now come out right, and d in words with foreign letters no longer turns into đ.
 
 ## 🆕 What’s new in 1.0.5
 - Added CleverType, a new suggestion bar style: the menu button becomes a toolbox button that opens a menu with an icon for every action.

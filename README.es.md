@@ -13,6 +13,7 @@
 ## ✨ Funciones añadidas
 
 - **⌨️ Estilos de escritura** — Telex, Telex inteligente, VNI y Microsoft. Cámbialo en los ajustes; la línea sobre el teclado muestra qué estilo está activo. Una comprobación de sílabas rechaza combinaciones de letras que no pueden ser vietnamitas, para que corrijas menos.
+- **🔀 Escritura híbrida y aprendizaje en las teclas** — Telex + VNI y Telex + Microsoft permiten escribir las marcas con letras o números en la misma palabra, sin cambiar de modo. Activa las marcas pequeñas en las teclas para aprender un método directamente en el teclado.
 - **✍️ Tildes libres** — Escribe las tildes después de las letras: `thong` y luego `o` da “thông”, `dang` y luego `d` da “đang”, y puedes borrar una letra entera para escribir más rápido. `duoc` + `d` → `đuoc`.
 - **🔤 Teclas rápidas** — Telex mejorado: Teclas dobles al inicio de la palabra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consonantes iniciales rápidas: Al inicio de la palabra: f = ph, j = gi, w = qu. Ejemplo: was = quá. Solo con Telex. Consonantes finales rápidas: Después de una vocal: h = nh, k = ch, g = ng. Ejemplo: arh = ảnh.
 - **😀 Emoji** — Emoji sugeridos en la barra al escribir una palabra ("mưa" da 🌧, "xe hơi" da 🚗), un panel de emoji completo con búsqueda y categorías, y "Mis emoji" para tus propias parejas palabra-emoji. Elige la cuadrícula original de Vikey o emoji grandes.
@@ -28,6 +29,25 @@
 - **💾 Exportar e importar** — Copia de seguridad de notas, atajos, palabras aprendidas, tus emoji y tus modismos en un archivo JSON; al importar se combinan y se omiten los duplicados.
 - **🌐 22 idiomas de interfaz** — Los ajustes, los paneles del teclado y el registro de cambios siguen el idioma que elijas para TGKey.
 - **🎆 Festividades** — Efectos y fuegos artificiales en días festivos
+
+## 🆕 Novedades de la 1.0.7
+- Dos nuevos métodos híbridos: Telex + VNI y Telex + Microsoft. Escribe las marcas con letras o con números en la misma palabra, sin cambiar de modo.
+- Aprende un método de escritura mirando las teclas: con «Mostrar marcas pequeñas en las teclas», cada tecla muestra su marca en la esquina (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: la fila de números aparece sola con la marca en cada número).
+- Microsoft y Telex + Microsoft: las teclas de coma y punto pasan a ser [ (ư) y ] (ơ) con una pista pequeña; mantén pulsada una tecla para escribir la coma o el punto.
+- La colocación libre de marcas ya funciona también en VNI y en los métodos híbridos.
+- La lista de métodos muestra los nombres completos (Telex + VNI, Telex + Microsoft) en lugar de códigos cortos. Al pasar a vietnamita, el botón VI dice Tiếng Việt; una nueva opción muestra en su lugar el nombre del método.
+- Nuevos efectos al escribir en la barra de sugerencias: barras musicales, onda, espejo y puntos brillantes, con 4 paletas de color. Desactivados por defecto.
+- Tacto al escribir: elige uno de 5 niveles de vibración para una respuesta de teclas más suave o más fuerte.
+- Respuesta de la barra espaciadora: vibración, sonido o ambos, con 12 sonidos integrados, elegidos por separado para vietnamita e inglés. Desactivada por defecto.
+- Mantén la barra espaciadora y desliza a los lados para mover el cursor, o arriba y abajo para cambiar de línea en campos de varias líneas. Se puede desactivar.
+- Desliza a la izquierda sobre la tecla de borrar para eliminar una palabra entera.
+- Los atajos pueden usar {date}, {time} y {clip}, que se rellenan con la fecha de hoy, la hora y tu portapapeles al expandirse.
+- Sugerencias de fecha: escribe hôm nay, ngày mai o hôm qua y la barra ofrece la fecha completa con el día de la semana.
+- Palabras ocultas: anota las palabras que nunca quieres ver entre las sugerencias.
+- Cambio de tema por hora: elige un tema nocturno y las horas, y el teclado cambia solo.
+
+## 🆕 Novedades de la 1.0.6
+- Corrección al escribir: download y doww ahora salen bien, y la d en palabras con letras extranjeras ya no se convierte en đ.
 
 ## 🆕 Novedades de la 1.0.5
 - Añadido CleverType, un nuevo estilo de barra de sugerencias: el botón de menú pasa a ser un botón de caja de herramientas que abre un menú con un icono para cada acción.

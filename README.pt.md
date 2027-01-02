@@ -13,6 +13,7 @@
 ## ✨ Recursos adicionados
 
 - **⌨️ Estilos de digitação** — Telex, Telex Smart, VNI e Microsoft. Troque nas configurações; a linha acima do teclado mostra qual estilo está ativo. Uma verificação de sílabas rejeita combinações de letras que não podem ser vietnamitas, para você corrigir menos.
+- **🔀 Digitação híbrida e aprendizado nas teclas** — Telex + VNI e Telex + Microsoft permitem digitar as marcas com letras ou números na mesma palavra, sem trocar de modo. Ative as marcas pequenas nas teclas para aprender um método direto no teclado.
 - **✍️ Acentos livres** — Digite os acentos depois das letras: `thong` e depois `o` dá “thông”, `dang` e depois `d` dá “đang”, e é possível apagar uma letra inteira para digitar mais rápido. `duoc` + `d` → `đuoc`.
 - **🔤 Teclas rápidas** — Telex melhorado: Teclas duplas no início da palavra: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consoantes iniciais rápidas: No início da palavra: f = ph, j = gi, w = qu. Exemplo: was = quá. Só com Telex. Consoantes finais rápidas: Depois de uma vogal: h = nh, k = ch, g = ng. Exemplo: arh = ảnh.
 - **😀 Emoji** — Emoji sugeridos na barra enquanto você digita uma palavra ("mưa" dá 🌧, "xe hơi" dá 🚗), um painel de emoji completo com pesquisa e categorias, e "Meus emoji" para seus próprios pares palavra-emoji. Escolha a grade original do Vikey ou emoji grandes.
@@ -28,6 +29,25 @@
 - **💾 Exportar e importar** — Faça backup de notas, atalhos, palavras aprendidas, seus emoji e suas expressões em um arquivo JSON; a importação mescla e ignora duplicatas.
 - **🌐 22 idiomas de interface** — As configurações, os painéis do teclado e o registro de alterações seguem o idioma que você escolher para o TGKey.
 - **🎆 Festividades** — Efeitos e fogos de artifício em dias festivos
+
+## 🆕 Novidades da 1.0.7
+- Dois novos métodos híbridos: Telex + VNI e Telex + Microsoft. Digite as marcas com letras ou números na mesma palavra, sem trocar de modo.
+- Aprenda um método de digitação olhando as teclas: com «Mostrar marcas pequenas nas teclas», cada tecla mostra sua marca no canto (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: a linha de números aparece sozinha com a marca em cada número).
+- Microsoft e Telex + Microsoft: as teclas de vírgula e ponto viram [ (ư) e ] (ơ) com uma pequena dica; mantenha uma tecla pressionada para digitar a vírgula ou o ponto.
+- A colocação livre de marcas agora também funciona no VNI e nos métodos híbridos.
+- A lista de métodos mostra os nomes completos (Telex + VNI, Telex + Microsoft) em vez de códigos curtos. Ao mudar para vietnamita, o botão VI diz Tiếng Việt; uma nova opção mostra o nome do método.
+- Novos efeitos ao digitar na barra de sugestões: barras musicais, onda, espelho e pontos brilhantes, com 4 paletas de cores. Desativados por padrão.
+- Sensação ao digitar: escolha um dos 5 níveis de vibração para um retorno das teclas mais leve ou mais forte.
+- Retorno da barra de espaço: vibração, som ou ambos, com 12 sons integrados, escolhidos separadamente para vietnamita e inglês. Desativado por padrão.
+- Mantenha a barra de espaço pressionada e deslize para os lados para mover o cursor, ou para cima e para baixo para mudar de linha em campos de várias linhas. Pode ser desativado.
+- Deslize para a esquerda na tecla apagar para apagar uma palavra inteira.
+- Os atalhos podem usar {date}, {time} e {clip}, preenchidos com a data de hoje, a hora e sua área de transferência ao expandir.
+- Sugestões de data: digite hôm nay, ngày mai ou hôm qua e a barra oferece a data completa com o dia da semana.
+- Palavras ocultas: liste as palavras que você nunca quer ver nas sugestões.
+- Tema por horário: escolha um tema noturno e os horários, e o teclado troca sozinho.
+
+## 🆕 Novidades da 1.0.6
+- Correção de digitação: download e doww agora saem certo, e o d em palavras com letras estrangeiras não vira mais đ.
 
 ## 🆕 Novidades da 1.0.5
 - Adicionado o CleverType, um novo estilo de barra de sugestões: o botão de menu passa a ser um botão de caixa de ferramentas que abre um menu com um ícone para cada ação.
