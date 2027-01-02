@@ -41,6 +41,97 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_VIBRATE, true)
         set(value) = prefs.edit().putBoolean(KEY_VIBRATE, value).apply()
 
+    /** Tu doi giao dien theo gio: ban ngay dung giao dien da chon, ban dem dung [nightThemeId]. */
+    var autoTheme: Boolean
+        get() = prefs.getBoolean(KEY_AUTO_THEME, false)
+        set(value) = prefs.edit().putBoolean(KEY_AUTO_THEME, value).apply()
+
+    /** Gio bat dau ban dem, tinh bang phut tu 0 gio (mac dinh 19:00). */
+    var autoThemeFrom: Int
+        get() = prefs.getInt(KEY_AUTO_THEME_FROM, ThemeSchedule.DEFAULT_FROM).coerceIn(0, 1439)
+        set(value) = prefs.edit().putInt(KEY_AUTO_THEME_FROM, value.coerceIn(0, 1439)).apply()
+
+    /** Gio ket thuc ban dem (mac dinh 06:00). */
+    var autoThemeTo: Int
+        get() = prefs.getInt(KEY_AUTO_THEME_TO, ThemeSchedule.DEFAULT_TO).coerceIn(0, 1439)
+        set(value) = prefs.edit().putInt(KEY_AUTO_THEME_TO, value.coerceIn(0, 1439)).apply()
+
+    var nightThemeId: String
+        get() = prefs.getString(KEY_NIGHT_THEME, "dark") ?: "dark"
+        set(value) = prefs.edit().putString(KEY_NIGHT_THEME, value).apply()
+
+    /** Giao dien dang dung luc nay: giao dien da chon, hoac giao dien ban dem khi den gio hen. */
+    fun activeThemeId(now: java.util.Calendar = java.util.Calendar.getInstance()): String {
+        if (!autoTheme) return themeId
+        val minute = now.get(java.util.Calendar.HOUR_OF_DAY) * 60 + now.get(java.util.Calendar.MINUTE)
+        return if (ThemeSchedule.isNight(minute, autoThemeFrom, autoThemeTo)) nightThemeId else themeId
+    }
+
+    /** Hien ky hieu dau nho (sac, huyen, hoi, nga, nang, xoa dau) tren cac phim Telex va VNI. */
+    var toneHints: Boolean
+        get() = prefs.getBoolean(KEY_TONE_HINTS, false)
+        set(value) = prefs.edit().putBoolean(KEY_TONE_HINTS, value).apply()
+
+    /** Kieu Microsoft: hai phim dau phay va dau cham thanh [ va ] (ra u, o co rau). */
+    var msBrackets: Boolean
+        get() = prefs.getBoolean(KEY_MS_BRACKETS, true)
+        set(value) = prefs.edit().putBoolean(KEY_MS_BRACKETS, value).apply()
+
+    /** Khi chuyen sang tieng Viet, nut VI bao "Tieng Viet" (mac dinh) hay ten kieu go (Telex + VNI...). */
+    var langPillMethod: Boolean
+        get() = prefs.getBoolean(KEY_LANG_PILL_METHOD, false)
+        set(value) = prefs.edit().putBoolean(KEY_LANG_PILL_METHOD, value).apply()
+
+    /** Goi y ngay thang khi go "hom nay", "ngay mai"... */
+    var dateHints: Boolean
+        get() = prefs.getBoolean(KEY_DATE_HINTS, true)
+        set(value) = prefs.edit().putBoolean(KEY_DATE_HINTS, value).apply()
+
+    /** Vuot trai tren phim xoa de xoa ca tu. */
+    var swipeDelete: Boolean
+        get() = prefs.getBoolean(KEY_SWIPE_DELETE, true)
+        set(value) = prefs.edit().putBoolean(KEY_SWIPE_DELETE, value).apply()
+
+    /** Cac tu nguoi dung khong muon thay trong goi y, cach nhau dau phay. */
+    var hiddenWords: String
+        get() = prefs.getString(KEY_HIDDEN_WORDS, "").orEmpty()
+        set(value) = prefs.edit().putString(KEY_HIDDEN_WORDS, value).apply()
+
+    /** Phan hoi rieng cho phim cach: 0 tat, 1 rung, 2 tieng, 3 ca hai. */
+    var spaceFeedback: Int
+        get() = prefs.getInt(KEY_SPACE_FEEDBACK, 0).coerceIn(0, 3)
+        set(value) = prefs.edit().putInt(KEY_SPACE_FEEDBACK, value.coerceIn(0, 3)).apply()
+
+    /** Tieng phim cach khi go tieng Viet, 0 den 11. */
+    var spaceSound: Int
+        get() = prefs.getInt(KEY_SPACE_SOUND, 0).coerceIn(0, SpaceFeedback.COUNT - 1)
+        set(value) = prefs.edit().putInt(KEY_SPACE_SOUND, value.coerceIn(0, SpaceFeedback.COUNT - 1)).apply()
+
+    /** Tieng phim cach khi go tieng Anh, 0 den 11. */
+    var spaceSoundEn: Int
+        get() = prefs.getInt(KEY_SPACE_SOUND_EN, 0).coerceIn(0, SpaceFeedback.COUNT - 1)
+        set(value) = prefs.edit().putInt(KEY_SPACE_SOUND_EN, value.coerceIn(0, SpaceFeedback.COUNT - 1)).apply()
+
+    /** Giu phim cach de di chuyen con tro (truot ngang va doc). */
+    var spaceCursor: Boolean
+        get() = prefs.getBoolean(KEY_SPACE_CURSOR, true)
+        set(value) = prefs.edit().putBoolean(KEY_SPACE_CURSOR, value).apply()
+
+    /** Hieu ung khi go phim: 0 tat, 1 cot nhac, 2 song, 3 guong, 4 cham sang. */
+    var typingFx: Int
+        get() = prefs.getInt(KEY_TYPING_FX, 0).coerceIn(0, 4)
+        set(value) = prefs.edit().putInt(KEY_TYPING_FX, value.coerceIn(0, 4)).apply()
+
+    /** Bang mau cua hieu ung khi go phim, 0 den 3. */
+    var typingFxTheme: Int
+        get() = prefs.getInt(KEY_TYPING_FX_THEME, 0).coerceIn(0, TypingFxView.THEME_COUNT - 1)
+        set(value) = prefs.edit().putInt(KEY_TYPING_FX_THEME, value.coerceIn(0, TypingFxView.THEME_COUNT - 1)).apply()
+
+    /** Do rung khi cham phim, 0 (nhe) den 4 (manh); 2 la mac dinh. */
+    var typingFeel: Int
+        get() = prefs.getInt(KEY_TYPING_FEEL, TypingFeel.DEFAULT).coerceIn(0, TypingFeel.LEVELS - 1)
+        set(value) = prefs.edit().putInt(KEY_TYPING_FEEL, value.coerceIn(0, TypingFeel.LEVELS - 1)).apply()
+
     /** Hang so phia tren cac chu cai. */
     var numberRow: Boolean
         get() = prefs.getBoolean(KEY_NUMBER_ROW, true)
@@ -233,6 +324,23 @@ class KeyboardSettings(context: Context) {
         const val KEY_ENGLISH = "english"
         const val KEY_VALIDATE = "validate"
         const val KEY_VIBRATE = "vibrate"
+        const val KEY_TYPING_FEEL = "typing_feel"
+        const val KEY_TYPING_FX = "typing_fx"
+        const val KEY_SPACE_FEEDBACK = "space_feedback"
+        const val KEY_SPACE_SOUND = "space_sound"
+        const val KEY_SPACE_SOUND_EN = "space_sound_en"
+        const val KEY_SPACE_CURSOR = "space_cursor"
+        const val KEY_DATE_HINTS = "date_hints"
+        const val KEY_TONE_HINTS = "tone_hints"
+        const val KEY_LANG_PILL_METHOD = "lang_pill_method"
+        const val KEY_MS_BRACKETS = "ms_brackets"
+        const val KEY_AUTO_THEME = "auto_theme"
+        const val KEY_AUTO_THEME_FROM = "auto_theme_from"
+        const val KEY_AUTO_THEME_TO = "auto_theme_to"
+        const val KEY_NIGHT_THEME = "night_theme"
+        const val KEY_SWIPE_DELETE = "swipe_delete"
+        const val KEY_HIDDEN_WORDS = "hidden_words"
+        const val KEY_TYPING_FX_THEME = "typing_fx_theme"
         const val KEY_UPPER = "upper"
         const val KEY_NUMBER_ROW = "number_row"
         const val KEY_DEV_ROW = "dev_row"

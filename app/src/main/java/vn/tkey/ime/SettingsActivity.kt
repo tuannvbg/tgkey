@@ -364,6 +364,66 @@ class SettingsActivity : Activity() {
             }
         }
 
+    /** Like [segmented] but wraps onto several rows, for labels that do not fit on one line. */
+    private fun segmentedRows(options: List<String>, selected: Int, perRow: Int, onSelect: (Int) -> Unit): LinearLayout =
+        LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(3), dp(3), dp(3), dp(3))
+            background = rounded(segmentBg(), dp(13))
+            options.chunked(perRow).forEachIndexed { row, chunk ->
+                addView(LinearLayout(this@SettingsActivity).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    chunk.forEachIndexed { col, label ->
+                        val index = row * perRow + col
+                        addView(TextView(this@SettingsActivity).apply {
+                            text = label
+                            textSize = 14f
+                            gravity = Gravity.CENTER
+                            minHeight = dp(44)
+                            maxLines = 1
+                            setTypeface(typeface, if (index == selected) Typeface.BOLD else Typeface.NORMAL)
+                            setTextColor(if (index == selected) Color.WHITE else ink())
+                            if (index == selected) background = rounded(accent(), dp(10))
+                            isClickable = true
+                            setOnClickListener { onSelect(index) }
+                        }, LinearLayout.LayoutParams(0, -2, 1f))
+                    }
+                }, LinearLayout.LayoutParams(-1, -2))
+            }
+        }
+
+    /** Thanh chon do rung khi cham phim, rung thu ngay khi keo. */
+    private fun feelRow(): LinearLayout {
+        val names = listOf(tr("Rất nhẹ"), tr("Nhẹ"), tr("Vừa"), tr("Mạnh"), tr("Rất mạnh"))
+        val label = TextView(this).apply {
+            text = tr("Độ rung: {0}", names[settings.typingFeel])
+            textSize = 16f
+            setTextColor(ink())
+        }
+        val bar = SeekBar(this).apply {
+            max = TypingFeel.LEVELS - 1
+            progress = settings.typingFeel
+            setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+                override fun onProgressChanged(bar: SeekBar?, value: Int, fromUser: Boolean) {
+                    if (!fromUser) return
+                    settings.typingFeel = value
+                    label.text = tr("Độ rung: {0}", names[value])
+                    TypingFeel.buzz(this@SettingsActivity, value)
+                }
+
+                override fun onStartTrackingTouch(bar: SeekBar?) {}
+
+                override fun onStopTrackingTouch(bar: SeekBar?) {}
+            })
+        }
+        return LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(16), dp(12), dp(16), dp(12))
+            addView(label)
+            addView(bar, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+        }
+    }
+
     private fun toast(text: String) = Toast.makeText(this, text, Toast.LENGTH_SHORT).show()
 
     // ---------------------------------------------------------------- tab 1: kieu go
@@ -427,19 +487,21 @@ class SettingsActivity : Activity() {
         })
 
         content.addView(caption(tr("Kiểu gõ")))
-        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT)
-        val labels = listOf("Telex", "Smart", "VNI", "Microsoft")
+        val methods = listOf(Method.TELEX, Method.TELEX_SMART, Method.VNI, Method.MICROSOFT, Method.HYBRID, Method.TELEX_MS)
+        val labels = listOf("Telex", "Smart", "VNI", "Microsoft", "Telex + VNI", "Telex + MS")
         val descriptions = listOf(
             tr("Telex chuẩn: dấu thanh đặt sau chữ, quen thuộc như UniKey."),
             tr("Telex Smart: cho gõ dấu thanh trước hoặc sau dấu chữ, toisw hay toiws đều ra tới."),
             tr("VNI: gõ dấu bằng phím số, 1–5 là dấu thanh, 6–8 là dấu chữ."),
-            tr("Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh.")
+            tr("Microsoft: bố cục Vietnamese của Windows, 1 ă, 2 â, 3 ê, 4 ô, 5–9 là dấu thanh."),
+            tr("Telex + VNI: gõ được cả hai kiểu, dấu thanh bằng chữ như Telex và bằng số như VNI."),
+            tr("Telex + Microsoft: dấu thanh bằng chữ như Telex hoặc bằng số 5–9 như Microsoft; 1 ă, 2 â, 3 ê, 4 ô; [ ư, ] ơ.")
         )
         val current = methods.indexOf(settings.method).coerceAtLeast(0)
         val box = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(12), dp(12), dp(12), dp(12))
-            addView(segmented(labels, current) { index ->
+            addView(segmentedRows(labels, current, 3) { index ->
                 settings.method = methods[index]
                 if (settings.pickSwitchesToVi) settings.englishMode = false
                 render()
@@ -514,6 +576,7 @@ class SettingsActivity : Activity() {
             toggleRow(tr("Rung khi bấm phím"), tr("Rung nhẹ mỗi lần chạm phím"), settings.vibrate) {
                 settings.vibrate = it
             },
+            feelRow(),
             toggleRow(getString(R.string.key_sound), getString(R.string.key_sound_tip), settings.keySound) {
                 settings.keySound = it
             },
@@ -746,6 +809,136 @@ class SettingsActivity : Activity() {
                     .show()
             }
         )
+        content.addView(caption(tr("Tiện ích gõ")))
+        addCard(
+            toggleRow(tr("Gợi ý ngày tháng"),
+                tr("Gõ \"hôm nay\", \"ngày mai\", \"hôm qua\"... thì dải gợi ý đưa ra ngày đầy đủ."), settings.dateHints) {
+                settings.dateHints = it
+            },
+            toggleRow(tr("Vuốt trái để xóa cả từ"),
+                tr("Vuốt sang trái trên phím xóa để xóa cả từ trước con trỏ."), settings.swipeDelete) {
+                settings.swipeDelete = it
+            },
+            toggleRow(tr("Hiện dấu nhỏ trên phím"),
+                tr("Telex: ghi dấu ở góc phím s, f, r, x, j; z xóa dấu. VNI, Telex + VNI, Microsoft và Telex + Microsoft: tự hiện hàng số với ký hiệu ở góc (VNI: 1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu; Microsoft: 1 đến 4 ă â ê ô, 5 đến 9 dấu thanh, 0 đ)."), settings.toneHints) {
+                settings.toneHints = it
+                render()
+            },
+            toggleRow(tr("Phím [ ] cho kiểu Microsoft"),
+                tr("Kiểu Microsoft: phím dấu phẩy thành [ (ư) và phím dấu chấm thành ] (ơ). Giữ phím để gõ dấu phẩy hoặc dấu chấm."), settings.msBrackets) {
+                settings.msBrackets = it
+                render()
+            },
+            row(tr("Từ ẩn khỏi gợi ý"), tr("Những từ không muốn thấy trong dải gợi ý. Chữ bạn đang gõ vẫn hiện bình thường."),
+                linkText(HiddenWords.parse(settings.hiddenWords).size.toString())) {
+                val input = EditText(this).apply {
+                    setText(settings.hiddenWords)
+                    hint = tr("Các từ cách nhau bằng dấu phẩy")
+                    minLines = 3
+                    gravity = Gravity.TOP or Gravity.START
+                    setPadding(dp(20), dp(12), dp(20), dp(12))
+                }
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Từ ẩn khỏi gợi ý"))
+                    .setView(input)
+                    .setPositiveButton(tr("Lưu")) { _, _ ->
+                        settings.hiddenWords = input.text.toString().trim()
+                        render()
+                    }
+                    .setNegativeButton(tr("Hủy"), null)
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Gợi ý ngày tháng, vuốt xóa từ và từ ẩn có hiệu lực ngay ở lần gõ kế tiếp.")))
+
+        content.addView(caption(tr("Phím cách")))
+        val spaceFbNames = arrayOf(tr("Tắt"), tr("Rung"), tr("Tiếng"), tr("Rung + tiếng"))
+        val spaceSoundNames = arrayOf(
+            tr("Bíp"), tr("Gõ nhẹ"), tr("Mõ gỗ"), tr("Giọt nước"), tr("Chuông nhỏ"), tr("Bốp"),
+            tr("Chim"), tr("Gió"), tr("Sóng"), tr("Sấm chớp"), tr("Mưa"), tr("Dế")
+        )
+        addCard(
+            toggleRow(tr("Giữ phím cách để di chuyển con trỏ"),
+                tr("Giữ phím cách rồi trượt ngang để dời con trỏ, trượt dọc để lên xuống dòng (ô nhiều dòng)."), settings.spaceCursor) {
+                settings.spaceCursor = it
+            },
+            row(tr("Phản hồi phím cách"), tr("Rung hoặc phát tiếng khi nhấn phím cách, để biết khi bấm nhầm. Mặc định tắt."),
+                linkText(spaceFbNames[settings.spaceFeedback])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Phản hồi phím cách"))
+                    .setSingleChoiceItems(spaceFbNames, settings.spaceFeedback) { dlg, which ->
+                        settings.spaceFeedback = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(tr("Khi gõ tiếng Việt"), null, linkText(spaceSoundNames[settings.spaceSound])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Khi gõ tiếng Việt"))
+                    .setSingleChoiceItems(spaceSoundNames, settings.spaceSound) { dlg, which ->
+                        settings.spaceSound = which
+                        SpaceFeedback.play(this, 2, which)
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(tr("Khi gõ tiếng Anh"), null, linkText(spaceSoundNames[settings.spaceSoundEn])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Khi gõ tiếng Anh"))
+                    .setSingleChoiceItems(spaceSoundNames, settings.spaceSoundEn) { dlg, which ->
+                        settings.spaceSoundEn = which
+                        SpaceFeedback.play(this, 2, which)
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Tiếng phím cách chỉ phát khi phản hồi có chọn tiếng.")))
+
+        content.addView(caption(tr("Hiệu ứng khi gõ")))
+        val fxNames = arrayOf(tr("Tắt"), tr("Cột nhạc"), tr("Sóng"), tr("Gương"), tr("Chấm sáng"))
+        val fxThemes = arrayOf(tr("Neon"), tr("Hoàng hôn"), tr("Đại dương"), tr("Cầu vồng"))
+        addCard(
+            row(tr("Hiệu ứng gõ phím"), tr("Dải màu nhảy theo nhịp gõ, hiện phía trên dải gợi ý."),
+                linkText(fxNames[settings.typingFx])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Hiệu ứng gõ phím"))
+                    .setSingleChoiceItems(fxNames, settings.typingFx) { dlg, which ->
+                        settings.typingFx = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            },
+            row(tr("Màu hiệu ứng"), null, linkText(fxThemes[settings.typingFxTheme])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Màu hiệu ứng"))
+                    .setSingleChoiceItems(fxThemes, settings.typingFxTheme) { dlg, which ->
+                        settings.typingFxTheme = which
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Áp dụng ở lần mở bàn phím kế tiếp.")))
+        val pillNames = arrayOf(tr("Tiếng Việt"), tr("Tên kiểu gõ"))
+        addCard(
+            row(tr("Chữ khi chuyển sang tiếng Việt"), tr("Nút VI báo \"Tiếng Việt\" hoặc tên kiểu gõ đang dùng (Telex + VNI, Microsoft...)."),
+                linkText(pillNames[if (settings.langPillMethod) 1 else 0])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Chữ khi chuyển sang tiếng Việt"))
+                    .setSingleChoiceItems(pillNames, if (settings.langPillMethod) 1 else 0) { dlg, which ->
+                        settings.langPillMethod = which == 1
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
 content.addView(footnote(getString(R.string.settings_note)))
     }
 
@@ -824,6 +1017,42 @@ content.addView(footnote(getString(R.string.settings_note)))
             }
         }
         addCard(*rows.toTypedArray())
+
+        content.addView(caption(tr("Tự đổi theo giờ")))
+        val nightThemes = Themes.ALL
+        addCard(
+            toggleRow(tr("Đổi giao diện theo giờ"),
+                tr("Ban ngày dùng giao diện đã chọn ở trên, ban đêm tự chuyển sang giao diện ban đêm."), settings.autoTheme) {
+                settings.autoTheme = it
+                render()
+            },
+            row(tr("Bắt đầu ban đêm"), null, linkText(ThemeSchedule.clock(settings.autoThemeFrom))) {
+                val from = settings.autoThemeFrom
+                android.app.TimePickerDialog(this, { _, h, m ->
+                    settings.autoThemeFrom = h * 60 + m
+                    render()
+                }, from / 60, from % 60, true).show()
+            },
+            row(tr("Kết thúc ban đêm"), null, linkText(ThemeSchedule.clock(settings.autoThemeTo))) {
+                val to = settings.autoThemeTo
+                android.app.TimePickerDialog(this, { _, h, m ->
+                    settings.autoThemeTo = h * 60 + m
+                    render()
+                }, to / 60, to % 60, true).show()
+            },
+            row(tr("Giao diện ban đêm"), null, linkText(tr(Themes.byId(settings.nightThemeId).name))) {
+                val names = nightThemes.map { tr(it.name) }.toTypedArray()
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Giao diện ban đêm"))
+                    .setSingleChoiceItems(names, nightThemes.indexOfFirst { it.id == settings.nightThemeId }) { dlg, which ->
+                        settings.nightThemeId = nightThemes[which].id
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
+        content.addView(footnote(tr("Giao diện đổi ở lần mở bàn phím kế tiếp sau khi đến giờ.")))
     }
 
     // ---------------------------------------------------------------- tab 3: go tat va ghi chu

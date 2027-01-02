@@ -13,6 +13,7 @@
 ## ✨ Fitur tambahan
 
 - **⌨️ Gaya ketik** — Telex, Telex Cerdas, VNI, dan Microsoft. Ganti di pengaturan; baris di atas papan ketik menunjukkan gaya yang aktif. Pemeriksa suku kata menolak kombinasi huruf yang tidak mungkin berupa bahasa Vietnam, sehingga kamu lebih sedikit mengoreksi.
+- **🔀 Pengetikan hibrida dan belajar di tombol** — Telex + VNI dan Telex + Microsoft memungkinkan mengetik tanda dengan huruf atau angka dalam satu kata, tanpa berganti mode. Aktifkan tanda kecil di tombol untuk belajar metode ketik langsung di papan ketik.
 - **✍️ Tanda bebas** — Ketik tanda setelah huruf: `thong` lalu `o` menjadi “thông”, `dang` lalu `d` menjadi “đang”, dan satu huruf penuh bisa dihapus agar mengetik lebih cepat. `duoc` + `d` → `đuoc`.
 - **🔤 Tombol cepat** — Telex yang ditingkatkan: Tombol ganda di awal kata: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Konsonan awal cepat: Di awal kata: f = ph, j = gi, w = qu. Contoh: was = quá. Hanya untuk Telex. Konsonan akhir cepat: Setelah vokal: h = nh, k = ch, g = ng. Contoh: arh = ảnh.
 - **😀 Emoji** — Emoji disarankan di bilah saat kamu mengetik kata ("mưa" menjadi 🌧, "xe hơi" menjadi 🚗), panel emoji lengkap dengan pencarian dan kategori, serta "Emoji saya" untuk pasangan kata-emoji milikmu. Pilih kisi asli Vikey atau emoji besar.
@@ -28,6 +29,25 @@
 - **💾 Ekspor dan impor** — Cadangkan catatan, pintasan, kata yang dipelajari, emoji, dan idiom milikmu ke file JSON; impor menggabungkan dan melewati duplikat.
 - **🌐 22 bahasa antarmuka** — Pengaturan, panel papan ketik, dan catatan perubahan mengikuti bahasa yang kamu pilih untuk TGKey.
 - **🎆 Hari raya** — Efek dan kembang api pada hari raya
+
+## 🆕 Yang baru di 1.0.7
+- Dua metode ketik hibrida baru: Telex + VNI dan Telex + Microsoft. Dalam satu kata, tanda bisa diketik dengan huruf atau angka, tanpa berganti mode.
+- Pelajari metode ketik langsung di tombol: dengan “Tampilkan tanda kecil di tombol”, setiap tombol menampilkan tandanya di sudut (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: baris angka muncul sendiri dengan tanda di setiap angka).
+- Microsoft dan Telex + Microsoft: tombol koma dan titik menjadi [ (ư) dan ] (ơ) dengan petunjuk kecil; tahan tombol untuk mengetik koma atau titik.
+- Penempatan tanda bebas kini juga berfungsi di VNI dan metode hibrida.
+- Daftar metode ketik menampilkan nama lengkap (Telex + VNI, Telex + Microsoft), bukan kode singkat. Saat beralih ke bahasa Vietnam, tombol VI menampilkan Tiếng Việt; opsi baru menampilkan nama metode ketik sebagai gantinya.
+- Efek mengetik baru di bilah saran: batang musik, gelombang, cermin, dan titik bercahaya, dengan 4 palet warna. Mati secara default.
+- Rasa mengetik: pilih satu dari 5 tingkat getaran untuk respons tombol yang lebih ringan atau lebih kuat.
+- Respons bilah spasi: getar, suara, atau keduanya, dengan 12 suara bawaan, dipilih terpisah untuk bahasa Vietnam dan Inggris. Mati secara default.
+- Tahan bilah spasi lalu geser ke samping untuk memindahkan kursor, atau ke atas dan bawah untuk pindah baris di kolom multibaris. Bisa dimatikan.
+- Geser ke kiri pada tombol hapus untuk menghapus satu kata utuh.
+- Pintasan bisa memakai {date}, {time}, dan {clip}, yang terisi tanggal hari ini, jam, dan isi papan klip saat diperluas.
+- Petunjuk tanggal: ketik hôm nay, ngày mai, atau hôm qua dan bilah saran menawarkan tanggal lengkap beserta harinya.
+- Kata tersembunyi: daftarkan kata yang tidak ingin Anda lihat di saran.
+- Ganti tema menurut jam: pilih tema malam dan jamnya, papan ketik berganti sendiri.
+
+## 🆕 Yang baru di 1.0.6
+- Perbaikan pengetikan: download dan doww kini muncul dengan benar, dan huruf d pada kata dengan huruf asing tidak lagi berubah menjadi đ.
 
 ## 🆕 Yang baru di 1.0.5
 - Ditambahkan CleverType, gaya bilah saran baru: tombol menu berubah menjadi tombol kotak peralatan yang membuka menu dengan ikon untuk setiap aksi.

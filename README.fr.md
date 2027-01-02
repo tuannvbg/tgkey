@@ -13,6 +13,7 @@
 ## ✨ Fonctions ajoutées
 
 - **⌨️ Styles de saisie** — Telex, Telex intelligent, VNI et Microsoft. Changez dans les réglages ; la ligne au-dessus du clavier indique le style actif. Une vérification des syllabes rejette les combinaisons de lettres impossibles en vietnamien, pour moins de corrections.
+- **🔀 Saisie hybride et apprentissage sur les touches** — Telex + VNI et Telex + Microsoft permettent de taper les marques avec des lettres ou des chiffres dans le même mot, sans changer de mode. Activez les petites marques sur les touches pour apprendre une méthode directement sur le clavier.
 - **✍️ Tons libres** — Tapez les tons après les lettres : `thong` puis `o` donne « thông », `dang` puis `d` donne « đang », et une lettre entière peut être effacée pour taper plus vite. `duoc` + `d` → `đuoc`.
 - **🔤 Touches rapides** — Telex amélioré: Touches doublées en début de mot : cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Consonnes initiales rapides: En début de mot : f = ph, j = gi, w = qu. Exemple : was = quá. Telex uniquement. Consonnes finales rapides: Après une voyelle : h = nh, k = ch, g = ng. Exemple : arh = ảnh.
 - **😀 Emoji** — Emoji suggérés dans la barre en tapant un mot ("mưa" donne 🌧, "xe hơi" donne 🚗), un panneau d’emoji complet avec recherche et catégories, et « Mes emoji » pour vos propres associations mot-emoji. Au choix : la grille d’origine de Vikey ou de grands emoji.
@@ -28,6 +29,25 @@
 - **💾 Export et import** — Sauvegardez notes, raccourcis, mots appris, vos emoji et vos expressions dans un fichier JSON ; l’import fusionne et ignore les doublons.
 - **🌐 22 langues d’interface** — Les réglages, les panneaux du clavier et les notes de version suivent la langue choisie pour TGKey.
 - **🎆 Fêtes** — Effets et feux d’artifice les jours de fête
+
+## 🆕 Nouveautés de la version 1.0.7
+- Deux nouvelles méthodes hybrides : Telex + VNI et Telex + Microsoft. Tapez les marques avec des lettres ou des chiffres dans le même mot, sans changer de mode.
+- Apprenez une méthode de saisie grâce aux touches : avec « Afficher de petites marques sur les touches », chaque touche montre sa marque dans le coin (Telex : s f r x j z ; VNI, Telex + VNI, Microsoft : la rangée de chiffres apparaît seule avec la marque sur chaque chiffre).
+- Microsoft et Telex + Microsoft : les touches virgule et point deviennent [ (ư) et ] (ơ) avec un petit repère ; maintenez une touche pour taper la virgule ou le point.
+- Le placement libre des marques fonctionne aussi avec VNI et les méthodes hybrides.
+- La liste des méthodes de saisie affiche les noms complets (Telex + VNI, Telex + Microsoft) au lieu de codes courts. Au passage en vietnamien, le bouton VI indique Tiếng Việt ; une nouvelle option affiche plutôt le nom de la méthode.
+- Nouveaux effets de frappe sur la barre de suggestions : barres musicales, vague, miroir et points lumineux, avec 4 palettes. Désactivés par défaut.
+- Ressenti de frappe : choisissez l’un des 5 niveaux de vibration pour un retour des touches plus léger ou plus fort.
+- Retour de la barre d’espace : vibration, son ou les deux, avec 12 sons intégrés, réglables séparément pour le vietnamien et l’anglais. Désactivé par défaut.
+- Maintenez la barre d’espace puis glissez sur le côté pour déplacer le curseur, ou vers le haut et le bas pour changer de ligne dans les champs multilignes. Peut être désactivé.
+- Balayez vers la gauche sur la touche d’effacement pour supprimer un mot entier.
+- Les raccourcis peuvent utiliser {date}, {time} et {clip}, remplacés par la date du jour, l’heure et votre presse-papiers lors du développement.
+- Suggestions de date : tapez hôm nay, ngày mai ou hôm qua et la barre propose la date complète avec le jour de la semaine.
+- Mots masqués : listez les mots que vous ne voulez jamais voir dans les suggestions.
+- Thème selon l’heure : choisissez un thème nocturne et les heures, le clavier change tout seul.
+
+## 🆕 Nouveautés de la version 1.0.6
+- Correction de saisie : download et doww s’écrivent maintenant correctement, et un d dans un mot contenant des lettres étrangères ne devient plus đ.
 
 ## 🆕 Nouveautés de la version 1.0.5
 - Ajout de CleverType, un nouveau style de barre de suggestions : le bouton de menu devient un bouton boîte à outils qui ouvre un menu avec une icône pour chaque action.

@@ -17,3 +17,6 @@ push_all.sh
 
 # Local build output
 *.apk
+
+# local patch files
+*.patch

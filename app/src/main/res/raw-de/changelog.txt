@@ -1,3 +1,18 @@
+1.0.7 · 02/01/2027 · Zwei neue Mischmethoden: Telex + VNI und Telex + Microsoft. Töne lassen sich im selben Wort mit Buchstaben oder Zahlen tippen, ohne den Modus zu wechseln.
+1.0.7 · 02/01/2027 · Eine Tippmethode an den Tasten lernen: Mit „Kleine Zeichen auf Tasten zeigen“ zeigt jede Taste ihr Zeichen in der Ecke (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: Die Zahlenreihe erscheint automatisch mit dem Zeichen auf jeder Zahl).
+1.0.7 · 02/01/2027 · Microsoft und Telex + Microsoft: Die Tasten für Komma und Punkt werden zu [ (ư) und ] (ơ) mit kleinem Hinweis; Taste gedrückt halten für Komma oder Punkt.
+1.0.7 · 02/01/2027 · Freie Zeichenplatzierung funktioniert jetzt auch bei VNI und den Mischmethoden.
+1.0.7 · 02/01/2027 · Die Liste der Tippmethoden zeigt volle Namen (Telex + VNI, Telex + Microsoft) statt Kürzel. Beim Wechsel zu Vietnamesisch zeigt die VI-Taste „Tiếng Việt“; eine neue Option zeigt stattdessen den Namen der Tippmethode.
+1.0.7 · 02/01/2027 · Neue Tippeffekte in der Vorschlagsleiste: Musikbalken, Welle, Spiegel und leuchtende Punkte mit 4 Farbpaletten. Standardmäßig aus.
+1.0.7 · 02/01/2027 · Tippgefühl: Wähle eine von 5 Vibrationsstufen für leichteres oder stärkeres Tastenfeedback.
+1.0.7 · 02/01/2027 · Leertasten-Feedback: Vibration, Ton oder beides, mit 12 eingebauten Tönen, getrennt für Vietnamesisch und Englisch wählbar. Standardmäßig aus.
+1.0.7 · 02/01/2027 · Leertaste gedrückt halten und seitlich wischen bewegt den Cursor, nach oben oder unten wechselt die Zeile in mehrzeiligen Feldern. Abschaltbar.
+1.0.7 · 02/01/2027 · Auf der Löschtaste nach links wischen löscht ein ganzes Wort.
+1.0.7 · 02/01/2027 · Kürzel können {date}, {time} und {clip} nutzen; beim Erweitern werden das heutige Datum, die Uhrzeit und deine Zwischenablage eingesetzt.
+1.0.7 · 02/01/2027 · Datumshinweise: Tippe hôm nay, ngày mai oder hôm qua, und die Vorschlagsleiste bietet das volle Datum mit Wochentag an.
+1.0.7 · 02/01/2027 · Ausgeblendete Wörter: Liste Wörter auf, die du nie in den Vorschlägen sehen willst.
+1.0.7 · 02/01/2027 · Design nach Tageszeit wechseln: Wähle ein Nachtdesign und die Uhrzeiten, die Tastatur wechselt von selbst.
+1.0.6 · 01/01/2027 · Tippfehler behoben: download und doww werden jetzt richtig geschrieben, und ein d in Wörtern mit fremden Buchstaben wird nicht mehr zu đ.
 1.0.5 · 01/01/2027 · CleverType hinzugefügt, ein neuer Stil der Vorschlagsleiste: Die Menütaste wird zur Werkzeugkasten-Taste und öffnet ein Menü mit einem Symbol für jede Aktion.
 1.0.5 · 01/01/2027 · Das CleverType-Menü bietet Alles auswählen, Ausschneiden, Kopieren und Einfügen für das Textfeld, in dem Sie tippen.
 1.0.5 · 01/01/2027 · Die Oberflächensprache lässt sich direkt auf der Tastatur wechseln: Das Menü listet alle Sprachen auf, die aktuelle ist mit einem Häkchen markiert.

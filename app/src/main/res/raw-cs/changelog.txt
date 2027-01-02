@@ -1,3 +1,18 @@
+1.0.7 · 02/01/2027 · Dvě nové hybridní metody: Telex + VNI a Telex + Microsoft. V jednom slově lze znaménka psát písmeny nebo čísly, bez přepínání režimu.
+1.0.7 · 02/01/2027 · Učte se metodu psaní přímo na klávesách: po zapnutí „Zobrazit malé značky na klávesách“ ukazuje každá klávesa svou značku v rohu (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: řada čísel se zobrazí sama se značkou na každém čísle).
+1.0.7 · 02/01/2027 · Microsoft a Telex + Microsoft: klávesy čárky a tečky se mění na [ (ư) a ] (ơ) s malou nápovědou; podržením klávesy napíšete čárku nebo tečku.
+1.0.7 · 02/01/2027 · Volné umístění znamének nyní funguje i ve VNI a v hybridních metodách.
+1.0.7 · 02/01/2027 · Seznam metod psaní ukazuje celé názvy (Telex + VNI, Telex + Microsoft) místo krátkých kódů. Při přepnutí na vietnamštinu tlačítko VI ukáže Tiếng Việt; nová volba místo toho ukáže název metody.
+1.0.7 · 02/01/2027 · Nové efekty při psaní na liště návrhů: hudební sloupce, vlna, zrcadlo a zářící tečky, 4 barevné palety. Ve výchozím stavu vypnuto.
+1.0.7 · 02/01/2027 · Pocit z psaní: vyberte jednu z 5 úrovní vibrací pro jemnější nebo silnější odezvu kláves.
+1.0.7 · 02/01/2027 · Odezva mezerníku: vibrace, zvuk nebo obojí, 12 vestavěných zvuků, zvlášť pro vietnamštinu a angličtinu. Ve výchozím stavu vypnuto.
+1.0.7 · 02/01/2027 · Podržte mezerník a táhněte do stran pro posun kurzoru, nahoru a dolů pro změnu řádku ve víceřádkových polích. Lze vypnout.
+1.0.7 · 02/01/2027 · Přejetím doleva po klávese pro mazání smažete celé slovo.
+1.0.7 · 02/01/2027 · Zkratky mohou používat {date}, {time} a {clip}, které se při rozbalení nahradí dnešním datem, časem a obsahem schránky.
+1.0.7 · 02/01/2027 · Návrhy data: napište hôm nay, ngày mai nebo hôm qua a lišta nabídne celé datum s dnem v týdnu.
+1.0.7 · 02/01/2027 · Skrytá slova: vypište slova, která nechcete mezi návrhy nikdy vidět.
+1.0.7 · 02/01/2027 · Změna motivu podle času: vyberte noční motiv a hodiny, klávesnice se přepne sama.
+1.0.6 · 01/01/2027 · Oprava psaní: download a doww se nyní píší správně a d ve slovech s cizími písmeny se už nemění na đ.
 1.0.5 · 01/01/2027 · Přidán CleverType, nový styl lišty návrhů: tlačítko nabídky se změnilo na tlačítko s přihrádkou na nářadí a otevírá nabídku s ikonou pro každou akci.
 1.0.5 · 01/01/2027 · Nabídka CleverType nabízí Vybrat vše, Vyjmout, Kopírovat a Vložit v poli, do kterého píšete.
 1.0.5 · 01/01/2027 · Jazyk rozhraní lze změnit přímo z klávesnice: nabídka uvádí všechny jazyky a aktuální je označen zaškrtnutím.

@@ -13,6 +13,7 @@
 ## ✨ Tính năng thêm vào
 
 - **⌨️ Kiểu gõ** — Telex, Telex thông minh, VNI và Microsoft. Đổi trong cài đặt, dòng trên bàn phím cho biết kiểu đang dùng. Bộ kiểm tra âm tiết loại những tổ hợp chữ không thể là tiếng Việt nên bạn ít phải sửa hơn.
+- **🔀 Kiểu gõ lai và học kiểu gõ** — Telex + VNI và Telex + Microsoft cho gõ dấu bằng chữ hoặc bằng số trong cùng một từ, không phải đổi chế độ. Bật dấu nhỏ trên phím để học kiểu gõ ngay trên bàn phím.
 - **✍️ Dấu tự do** — Gõ dấu sau khi đã gõ chữ: `thong` rồi `o` ra “thông”, `dang` rồi `d` ra “đang”, và xoá trọn chữ cái để gõ nhanh hơn. `duoc` + `d` → `đuoc`.
 - **🔤 Phím gõ nhanh** — Telex cải tiến: Gõ đôi ở đầu từ: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th. Gõ uu ra ươ (nuucs ra nước). Gõ nhanh phụ âm đầu: Ở đầu từ: f = ph, j = gi, w = qu. Ví dụ: was ra quá. Chỉ dùng với Telex. Gõ nhanh phụ âm cuối: Sau nguyên âm: h = nh, k = ch, g = ng. Ví dụ: arh ra ảnh.
 - **😀 Emoji** — Gợi ý emoji ngay trên dải gợi ý khi gõ từ ("mưa" ra 🌧, "xe hơi" ra 🚗), bảng emoji đầy đủ có tìm kiếm và nhóm, và "Emoji của tôi" để tự ghép từ với emoji. Chọn lưới gốc của Vikey hoặc emoji cỡ lớn.
@@ -28,6 +29,25 @@
 - **💾 Xuất và nhập** — Sao lưu ghi chú, gõ tắt, từ đã học, emoji và thành ngữ của bạn ra file JSON; nhập sẽ gộp và bỏ mục trùng.
 - **🌐 22 ngôn ngữ giao diện** — Cài đặt, các bảng trên bàn phím và ghi chú bản dựng đều theo ngôn ngữ bạn chọn cho TGKey.
 - **🎆 Lễ hội** — Hiệu ứng và pháo hoa vào ngày lễ
+
+## 🆕 Có gì mới ở 1.0.7
+- Thêm hai kiểu gõ lai: Telex + VNI và Telex + Microsoft. Trong cùng một từ, gõ dấu bằng chữ hay bằng số đều được, không phải đổi chế độ.
+- Học kiểu gõ ngay trên phím: bật Hiện dấu nhỏ trên phím thì mỗi phím ghi dấu của nó ở góc (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: hàng số tự hiện, mỗi số có ký hiệu riêng).
+- Microsoft và Telex + Microsoft: phím dấu phẩy và dấu chấm thành [ (ư) và ] (ơ) kèm chữ gợi ý; giữ phím để gõ dấu phẩy hoặc dấu chấm.
+- Gõ dấu tự do dùng được cả ở VNI và các kiểu gõ lai.
+- Danh sách kiểu gõ ghi tên đầy đủ (Telex + VNI, Telex + Microsoft) thay cho mã viết tắt. Khi bàn phím chuyển sang tiếng Việt, nút VI báo Tiếng Việt; có thêm tùy chọn báo tên kiểu gõ.
+- Thêm hiệu ứng khi gõ phím trên dải gợi ý: cột nhạc, sóng, gương, chấm sáng, với 4 bảng màu. Mặc định tắt.
+- Cảm giác gõ: chọn 1 trong 5 mức rung để phím phản hồi nhẹ hay mạnh theo ý bạn.
+- Phản hồi phím cách: rung, tiếng hoặc cả hai, có 12 âm thanh dựng sẵn, chọn riêng cho tiếng Việt và tiếng Anh. Mặc định tắt.
+- Giữ phím cách rồi trượt ngang để dời con trỏ, trượt dọc để lên xuống dòng ở ô nhiều dòng. Có thể tắt.
+- Vuốt trái trên phím xóa để xóa cả từ.
+- Gõ tắt dùng được {date}, {time} và {clip}, tự điền ngày hôm nay, giờ hiện tại và nội dung clipboard khi mở rộng.
+- Gợi ý ngày tháng: gõ hôm nay, ngày mai hoặc hôm qua thì dải gợi ý đưa ra ngày đầy đủ kèm thứ.
+- Từ ẩn: liệt kê những từ bạn không muốn thấy trong gợi ý.
+- Tự đổi giao diện theo giờ: chọn giao diện ban đêm và khung giờ, bàn phím tự chuyển.
+
+## 🆕 Có gì mới ở 1.0.6
+- Sửa lỗi gõ: download và doww ra đúng, chữ d trong từ có chữ ngoại lai không còn thành đ.
 
 ## 🆕 Có gì mới ở 1.0.5
 - Thêm CleverType, một kiểu thanh gợi ý mới: nút menu thành nút hộp công cụ, mở menu có biểu tượng cho từng chức năng.

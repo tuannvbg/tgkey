@@ -165,11 +165,14 @@ class VietnameseImeService : InputMethodService() {
     private val slots = ArrayList<TextView>()
     private val slotDividers = ArrayList<View>()
     private var festive: FestiveView? = null
+    private var typingFx: TypingFxView? = null
     private var renderedFest = ""
     private val pending = ArrayList<String>()
     private val pendingKind = ArrayList<Int>()
     private val slotAnims = arrayOfNulls<ObjectAnimator>(3)
     private val recent = ArrayList<String>()
+    private var hiddenRaw: String? = null
+    private var hiddenSet: Set<String> = emptySet()
     private var stripLangPill: TextView? = null
     private var stripLangAnim: android.animation.ValueAnimator? = null
     private val collapsePillTask = Runnable { collapseLangPill() }
@@ -286,6 +289,7 @@ class VietnameseImeService : InputMethodService() {
 
     override fun onWindowShown() {
         super.onWindowShown()
+        if (settings.spaceFeedback >= 2) SpaceFeedback.prepare(this)
         val bottomEmojiNow = settings.bottomEmoji
         if (shownBottomEmoji != null && shownBottomEmoji != bottomEmojiNow) {
             setInputView(onCreateInputView())
@@ -300,7 +304,7 @@ class VietnameseImeService : InputMethodService() {
             currentInputConnection?.finishComposingText()
             rebuildEngine()
             setInputView(onCreateInputView())
-        } else if (renderedTheme != settings.themeId || renderedNight != systemNight() ||
+        } else if (renderedTheme != settings.activeThemeId() || renderedNight != systemNight() ||
             renderedRows != rowsKey() || renderedFest != FestPrefs.signature(this)
         ) {
             setInputView(onCreateInputView())
@@ -371,7 +375,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}${settings.typingFx}${settings.typingFxTheme}${settings.toneHints}${settings.msBrackets}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -502,7 +506,9 @@ class VietnameseImeService : InputMethodService() {
     private fun insertItem(item: ToolItem) {
         val ic = currentInputConnection ?: return
         tap()
-        ic.commitText(item.insert, 1)
+        // Go tat (tab 3) hieu {date}, {time}, {clip}; ghi chu va clipboard giu nguyen.
+        val text = if (toolsTab >= 2) Macros.expand(this, item.insert, !effectiveEnglish) else item.insert
+        ic.commitText(text, 1)
         lastWord = ""
         closeToolsPanel()
     }
@@ -932,7 +938,7 @@ class VietnameseImeService : InputMethodService() {
         (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
             Configuration.UI_MODE_NIGHT_YES
 
-    private fun palette(): Palette = Themes.resolve(settings.themeId, systemNight())
+    private fun palette(): Palette = Themes.resolve(settings.activeThemeId(), systemNight())
 
     private fun boardColor(): Int = palette().bg
 
@@ -998,7 +1004,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun makeKey(label: String, special: Boolean = false, size: Float = 20f, onTap: () -> Unit): TextView {
-        val tv = TextView(this)
+        val tv = HintKeyView(this)
         tv.text = label
         tv.gravity = Gravity.CENTER
         tv.textSize = size
@@ -1034,6 +1040,79 @@ class VietnameseImeService : InputMethodService() {
         val lp = LinearLayout.LayoutParams(0, dp((heightDp * settings.keyScale / 100f).toInt()), weight)
         lp.setMargins(dp(2), dp(3), dp(2), dp(3))
         row.addView(key, lp)
+    }
+
+    /** Ky hieu dau nho tren phim (Telex: s f r x j z), chi khi bat tuy chon va dang go tieng Viet. */
+    private fun toneHint(c: Char): String? {
+        if (!settings.toneHints || effectiveEnglish) return null
+        return if (method == Method.TELEX || method == Method.TELEX_SMART || method == Method.HYBRID || method == Method.TELEX_MS) {
+            when (c.lowercaseChar()) {
+                's' -> "\u00B4"
+                'f' -> "`"
+                'r' -> "\u02C0"
+                'x' -> "~"
+                'j' -> "."
+                'z' -> "\u00D7"
+                else -> null
+            }
+        } else null
+    }
+
+    /** Kieu Microsoft (tieng Viet): phim dau phay thanh "[" (ra u co rau), phim dau cham thanh "]" (ra o co rau); giu phim de go dau cau. */
+    private fun msBrackets(): Boolean = settings.msBrackets && (method == Method.MICROSOFT || method == Method.TELEX_MS) && !effectiveEnglish
+
+    private fun punctKey(punct: Char, bracket: Char): TextView {
+        if (!msBrackets()) return makeKey(punct.toString()) { putLiteral(punct) }
+        val key = makeKey(bracket.toString()) { put(bracket) }
+        (key as? HintKeyView)?.apply {
+            corner = if (bracket == '[') "\u01B0" else "\u01A1"
+            cornerLow = punct.toString()
+        }
+        key.setOnLongClickListener {
+            tap()
+            putLiteral(punct)
+            true
+        }
+        return key
+    }
+
+    /** Hang so hien khi bat tuy chon o cai dat, hoac tu hien khi bat dau nho tren phim va dang go VNI, Telex + VNI hoac Microsoft. */
+    private fun numberRowShown(): Boolean =
+        settings.numberRow ||
+            (settings.toneHints && !effectiveEnglish && (method == Method.VNI || method == Method.HYBRID || method == Method.MICROSOFT || method == Method.TELEX_MS))
+
+    /** Ky hieu dau nho tren hang so: VNI, Telex + VNI (dau thanh, mu, rau, trang) va Microsoft (chu co dau, dau thanh). */
+    private fun digitHint(c: Char): String? {
+        if (!settings.toneHints || effectiveEnglish) return null
+        return when (method) {
+            Method.VNI, Method.HYBRID -> when (c) {
+                '1' -> "\u00B4"
+                '2' -> "`"
+                '3' -> "\u02C0"
+                '4' -> "~"
+                '5' -> "."
+                '6' -> "^"
+                '7' -> "\u02BC"
+                '8' -> "\u02D8"
+                '9' -> "\u0111"
+                '0' -> "\u00D7"
+                else -> null
+            }
+            Method.MICROSOFT, Method.TELEX_MS -> when (c) {
+                '1' -> "\u0103"
+                '2' -> "\u00E2"
+                '3' -> "\u00EA"
+                '4' -> "\u00F4"
+                '5' -> "`"
+                '6' -> "\u02C0"
+                '7' -> "~"
+                '8' -> "\u00B4"
+                '9' -> "."
+                '0' -> "\u0111"
+                else -> null
+            }
+            else -> null
+        }
     }
 
     private fun caseOf(c: Char): Char = if (upper) c.uppercaseChar() else c
@@ -1074,6 +1153,7 @@ class VietnameseImeService : InputMethodService() {
                 }
             }
             letterKeys.add(Pair(key, c))
+            (key as? HintKeyView)?.corner = toneHint(c)
             addKey(row, key, 1f)
         }
         if (indent > 0f) spacer(row, indent)
@@ -1087,9 +1167,19 @@ class VietnameseImeService : InputMethodService() {
     private fun backspaceKey(): TextView {
         val key = makeKey("\u232B", special = true, size = 18f) { }
         key.setOnClickListener(null)
+        var downX = 0f
         key.setOnTouchListener { v, ev ->
             when (ev.action) {
+                MotionEvent.ACTION_MOVE -> {
+                    // Vuot trai tren phim xoa: xoa ca tu truoc con tro (vuot tiep thi xoa tiep).
+                    if (settings.swipeDelete && ev.x < downX - dp(48)) {
+                        stopRepeat()
+                        deleteWordBefore()
+                        downX = ev.x
+                    }
+                }
                 MotionEvent.ACTION_DOWN -> {
+                    downX = ev.x
                     v.isPressed = true
                     tap()
                     backspace()
@@ -1114,6 +1204,121 @@ class VietnameseImeService : InputMethodService() {
         return key
     }
 
+    /**
+     * Phim cach: cham ra dau cach (kem phan hoi rung/tieng neu bat); giu 0,4 giay de vao che do con tro,
+     * truot ngang de di chuyen con tro, truot doc de len xuong dong (chi o o nhieu dong). Hoc tu TKey.
+     * Con tro di chuyen bang phim mui ten, nen dung o moi ung dung.
+     */
+    private fun spaceKey(labelOf: () -> String, size: Float): TextView {
+        val key = makeKey(labelOf(), size = size) { }
+        key.setOnClickListener(null)
+        val slop = dp(16)
+        val stepX = dp(12)
+        val stepY = dp(28)
+        var downX = 0f
+        var downY = 0f
+        var lastX = 0f
+        var lastY = 0f
+        var anchorX = 0f
+        var anchorY = 0f
+        var cursorMode = false
+        var moved = false
+        var hold: Runnable? = null
+        fun cancelHold() {
+            hold?.let { ui.removeCallbacks(it) }
+            hold = null
+        }
+        fun press() {
+            tap()
+            SpaceFeedback.play(this, settings.spaceFeedback, if (effectiveEnglish) settings.spaceSoundEn else settings.spaceSound)
+            put(' ')
+            scheduleSuggestions()
+        }
+        key.setOnTouchListener { v, ev ->
+            when (ev.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    v.isPressed = true
+                    downX = ev.x; downY = ev.y; lastX = ev.x; lastY = ev.y
+                    cursorMode = false
+                    moved = false
+                    if (settings.spaceCursor) {
+                        val task = Runnable {
+                            cursorMode = true
+                            anchorX = lastX
+                            anchorY = lastY
+                            currentInputConnection?.finishComposingText()
+                            resetWord()
+                            key.text = "\u2194"
+                            v.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS)
+                        }
+                        hold = task
+                        ui.postDelayed(task, 400)
+                    }
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    lastX = ev.x; lastY = ev.y
+                    if (cursorMode) {
+                        val cols = ((ev.x - anchorX) / stepX).toInt().coerceIn(-8, 8)
+                        if (cols != 0) {
+                            val code = if (cols > 0) KeyEvent.KEYCODE_DPAD_RIGHT else KeyEvent.KEYCODE_DPAD_LEFT
+                            repeat(Math.abs(cols)) { sendKeyCode(code) }
+                            anchorX += cols * stepX
+                        }
+                        val multiLine = ((currentInputEditorInfo?.inputType ?: 0) and InputType.TYPE_TEXT_FLAG_MULTI_LINE) != 0
+                        val rows = ((ev.y - anchorY) / stepY).toInt().coerceIn(-3, 3)
+                        if (rows != 0) {
+                            if (multiLine) {
+                                val code = if (rows > 0) KeyEvent.KEYCODE_DPAD_DOWN else KeyEvent.KEYCODE_DPAD_UP
+                                repeat(Math.abs(rows)) { sendKeyCode(code) }
+                            }
+                            anchorY += rows * stepY
+                        }
+                    } else if (!moved && (Math.abs(ev.x - downX) > slop || Math.abs(ev.y - downY) > slop)) {
+                        moved = true
+                        cancelHold()
+                    }
+                }
+                MotionEvent.ACTION_UP -> {
+                    v.isPressed = false
+                    cancelHold()
+                    if (cursorMode) {
+                        cursorMode = false
+                        key.text = labelOf()
+                    } else if (!moved) {
+                        press()
+                    }
+                }
+                MotionEvent.ACTION_CANCEL -> {
+                    v.isPressed = false
+                    cancelHold()
+                    if (cursorMode) {
+                        cursorMode = false
+                        key.text = labelOf()
+                    }
+                }
+            }
+            true
+        }
+        return key
+    }
+
+    /** Xoa tu truoc con tro (kem khoang trang dang sau no). */
+    private fun deleteWordBefore() {
+        val ic = currentInputConnection ?: return
+        ic.finishComposingText()
+        resetWord()
+        recent.clear()
+        lastWord = ""
+        val before = ic.getTextBeforeCursor(200, 0)?.toString().orEmpty()
+        if (before.isEmpty()) return
+        var i = before.length
+        while (i > 0 && before[i - 1].isWhitespace()) i--
+        while (i > 0 && !before[i - 1].isWhitespace()) i--
+        val count = before.length - i
+        if (literal) repeat(count) { sendDownUpKeyEvents(KeyEvent.KEYCODE_DEL) } else ic.deleteSurroundingText(count, 0)
+        updateSuggestions()
+    }
+
     private fun stopRepeat() {
         repeatTask?.let { ui.removeCallbacks(it) }
         repeatTask = null
@@ -1132,14 +1337,21 @@ class VietnameseImeService : InputMethodService() {
     /** Chuoi theo ngon ngu giao dien da chon (khong doi ngu canh cua dich vu ban phim). */
     private fun localized(id: Int, vararg args: Any): String = UiLanguage.wrap(this).getString(id, *args)
 
+    /** Ten kieu go dang dung, de bao tren dong trang thai va tren nut ngon ngu. */
+    private fun methodName(): String = methodNameOf(method)
+
+    private fun methodNameOf(value: Method): String = when (value) {
+        Method.TELEX -> "Telex"
+        Method.TELEX_SMART -> "Telex Smart"
+        Method.VNI -> "VNI"
+        Method.MICROSOFT -> "Microsoft"
+        Method.HYBRID -> "Telex + VNI"
+        Method.TELEX_MS -> "Telex + Microsoft"
+    }
+
     private fun statusText(): String {
         if (effectiveEnglish && !literal) return "EN"
-        val name = when (method) {
-            Method.TELEX -> "Telex"
-            Method.TELEX_SMART -> "Telex Smart"
-            Method.VNI -> "VNI"
-            Method.MICROSOFT -> "Microsoft"
-        }
+        val name = methodName()
         val label = if (settings.autoMarks) localized(R.string.kb_status_smart, name) else name
         val base = localized(R.string.kb_status, label)
         // Cho biet vi sao thanh goi y dang tat o o nhap nay.
@@ -1252,6 +1464,11 @@ class VietnameseImeService : InputMethodService() {
         pill.background = shape(palette().special)
     }
 
+    private fun refreshLanguageLayout() {
+        setInputView(onCreateInputView())
+        playLangAnim(effectiveEnglish)
+    }
+
     private fun playLangAnim(toEnglish: Boolean) {
         val pill = stripLangPill ?: return
         var kind = settings.langAnim
@@ -1299,8 +1516,9 @@ class VietnameseImeService : InputMethodService() {
         ui.removeCallbacks(collapsePillTask)
         stripLangAnim?.cancel()
         val startW = pill.width.takeIf { it > 0 } ?: dp(38)
-        val endW = dp(102)
-        val fullText = if (toEnglish) "English" else "Tiếng Việt"
+        // Sang tieng Viet: mac dinh bao "Tieng Viet"; tuy chon bao ten kieu go (Telex + VNI...).
+        val fullText = if (toEnglish) "English" else if (settings.langPillMethod) methodName() else "Tiếng Việt"
+        val endW = minOf(maxOf(dp(102), pill.paint.measureText(fullText).toInt() + dp(24)), dp(150))
         pill.text = fullText
         pill.background = shape(mix(palette().key, palette().accent, 0.28f))
 
@@ -1412,8 +1630,7 @@ class VietnameseImeService : InputMethodService() {
                 tap()
                 val next = !effectiveEnglish
                 effectiveEnglish = next
-                playLangAnim(next)
-                updateSuggestions()
+                refreshLanguageLayout()
             }
             setOnLongClickListener {
                 tap()
@@ -1528,12 +1745,7 @@ class VietnameseImeService : InputMethodService() {
         popup.show()
     }
 
-    private fun methodLabel(value: Method = method): String = when (value) {
-        Method.TELEX -> "Telex"
-        Method.TELEX_SMART -> "Smart"
-        Method.VNI -> "VNI"
-        Method.MICROSOFT -> "MS"
-    }
+    private fun methodLabel(value: Method = method): String = methodNameOf(value)
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
         if (toolsInput != null) {
             confirmToolsInput()
@@ -1555,7 +1767,7 @@ class VietnameseImeService : InputMethodService() {
             spaceLabelWatched = true
         }
 
-        renderedTheme = settings.themeId
+        renderedTheme = settings.activeThemeId()
         renderedNight = systemNight()
         renderedRows = rowsKey()
         renderedFest = FestPrefs.signature(this)
@@ -1588,6 +1800,16 @@ class VietnameseImeService : InputMethodService() {
             }
         }
 
+        // Hieu ung khi go phim (cot nhac, song, guong, cham sang), hoc tu TKey.
+        typingFx = null
+        if (settings.typingFx != TypingFxView.OFF && toolsInput == null && !emojiSearch) {
+            val fx = TypingFxView(this)
+            fx.themeIndex = settings.typingFxTheme
+            fx.style = settings.typingFx
+            box.addView(fx, LinearLayout.LayoutParams(-1, dp(32)))
+            typingFx = fx
+        }
+
         statusView = null
         if (settings.typingStatus && toolsInput == null && !emojiSearch) {
             val status = TextView(this)
@@ -1611,10 +1833,10 @@ class VietnameseImeService : InputMethodService() {
         }
 
         if (settings.devRow && toolsInput == null && !emojiSearch) buildDevRow(box)
-        if (settings.numberRow) {
+        if (numberRowShown()) {
             val digits = newRow(box)
             for (c in "1234567890") {
-                addKey(digits, makeKey(c.toString(), size = 16f) { put(c) }, 1f, 40)
+                addKey(digits, makeKey(c.toString(), size = 16f) { put(c) }.also { (it as? HintKeyView)?.corner = digitHint(c) }, 1f, 40)
             }
         }
 
@@ -1635,6 +1857,7 @@ class VietnameseImeService : InputMethodService() {
                     }
                 }
                 letterKeys.add(Pair(key, c))
+            (key as? HintKeyView)?.corner = toneHint(c)
                 addKey(r3, key, 1f)
             }
             addKey(r3, backspaceKey(), 1.4f)
@@ -1649,9 +1872,9 @@ class VietnameseImeService : InputMethodService() {
             }, 1.3f)
             addKey(bottom, languageKey(), 1.3f)
             if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
-            addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(spaceKeyLabel(), size = spaceLabelSize()) { put(' ') }, if (settings.bottomEmoji) 3.2f else 4.2f)
-            addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
+            addKey(bottom, punctKey(',', '['), 0.8f)
+            addKey(bottom, spaceKey({ spaceKeyLabel() }, spaceLabelSize()), if (settings.bottomEmoji) 3.2f else 4.2f)
+            addKey(bottom, punctKey('.', ']'), 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
             val r3: LinearLayout
@@ -1681,7 +1904,7 @@ class VietnameseImeService : InputMethodService() {
                 setInputView(onCreateInputView())
             }, 1.3f)
             addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
-            addKey(bottom, makeKey(localized(R.string.key_space), size = 15f) { put(' ') }, 3.6f)
+            addKey(bottom, spaceKey({ localized(R.string.key_space) }, 15f), 3.6f)
             addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         }
@@ -1698,7 +1921,18 @@ class VietnameseImeService : InputMethodService() {
         pendingKind.clear()
     }
 
+    private fun hiddenWords(): Set<String> {
+        val raw = settings.hiddenWords
+        if (raw != hiddenRaw) {
+            hiddenRaw = raw
+            hiddenSet = HiddenWords.parse(raw)
+        }
+        return hiddenSet
+    }
+
     private fun addPending(text: String, kind: Int) {
+        // Tu an khoi goi y: bo qua goi y chua tu do, nhung luon giu chu nguoi dung dang go.
+        if (kind != KIND_EMOJI && text != engine.text && HiddenWords.hides(hiddenWords(), text)) return
         pending.add(text)
         pendingKind.add(kind)
     }
@@ -1794,6 +2028,7 @@ class VietnameseImeService : InputMethodService() {
                 val phrases = if (settings.phraseHints) midWordPhrases(word) else emptyList()
                 for (phrase in phrases) addPending(phrase, KIND_PHRASE_MID)
                 if (phrases.isEmpty()) addPending(word, KIND_WORD)
+                if (settings.dateHints) DateWords.offer(recent.lastOrNull(), word)?.let { addPending(it, KIND_PHRASE_MID) }
                 if (textCount() < 2) {
                     for (candidate in provider.suggest(word)) {
                         if (textCount() >= 2) break
@@ -2071,8 +2306,7 @@ class VietnameseImeService : InputMethodService() {
         autoUndoUntil = SystemClock.uptimeMillis() + 3000L
         effectiveEnglish = english
         ui.post {
-            playLangAnim(english)
-            updateSuggestions()
+            if (effectiveEnglish == english && isInputViewShown) refreshLanguageLayout()
         }
     }
 
@@ -2150,13 +2384,7 @@ class VietnameseImeService : InputMethodService() {
     }
 
     private fun tap() {
-        if (settings.vibrate) {
-            getSystemService(Vibrator::class.java)?.let { vibrator ->
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                    vibrator.vibrate(VibrationEffect.createOneShot(12, VibrationEffect.DEFAULT_AMPLITUDE))
-                }
-            }
-        }
+        if (settings.vibrate) TypingFeel.buzz(this, settings.typingFeel)
         if (settings.keySound) playClick()
     }
 
@@ -2197,6 +2425,7 @@ class VietnameseImeService : InputMethodService() {
 
     private fun put(c0: Char) {
         festive?.kick()
+        typingFx?.kick()
         var c = c0
         val icForRules = currentInputConnection
         if (icForRules != null && !literal && !webField && engine.text.isEmpty()) {
@@ -2236,14 +2465,14 @@ class VietnameseImeService : InputMethodService() {
             ic.commitText(c.toString(), 1)
             return
         }
-        val letterLike = c.isLetterOrDigit() || (method == Method.MICROSOFT && (c == '[' || c == ']'))
+        val letterLike = c.isLetterOrDigit() || ((method == Method.MICROSOFT || method == Method.TELEX_MS) && (c == '[' || c == ']'))
         if (literal || !letterLike) {
             var word = engine.text
             // Go tat: go tu khoa roi bam dau cach hoac dau cau.
             if (!literal && word.isNotEmpty()) {
                 shortcuts.get(word)?.let { value ->
                     // Commit while the shortcut is still composing so it is replaced.
-                    if (!ic.commitText(value + c, 1)) return
+                    if (!ic.commitText(Macros.expand(this, value, !effectiveEnglish) + c, 1)) return
                     resetWord()
                     lastWord = word
                     setInputView(onCreateInputView())

@@ -1,3 +1,18 @@
+1.0.7 · 02/01/2027 · Two new hybrid typing methods: Telex + VNI and Telex + Microsoft. Type marks with letters or with numbers in the same word, no need to switch modes.
+1.0.7 · 02/01/2027 · Learn a typing method by looking at the keys: turn on Show small marks on keys and each key shows its mark in the corner (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: the number row appears by itself with the mark on every number).
+1.0.7 · 02/01/2027 · Microsoft and Telex + Microsoft: the comma and period keys become [ (ư) and ] (ơ) with a small hint; hold a key to type the comma or period.
+1.0.7 · 02/01/2027 · Free mark placement now works in VNI and the hybrid methods too.
+1.0.7 · 02/01/2027 · The typing method list shows full names (Telex + VNI, Telex + Microsoft) instead of short codes. When the keyboard switches to Vietnamese, the VI button says Tiếng Việt; a new option shows the typing method name instead.
+1.0.7 · 02/01/2027 · New typing effects on the suggestion bar: music bars, wave, mirror and glowing dots, with 4 color palettes. Off by default.
+1.0.7 · 02/01/2027 · Typing feel: choose one of 5 vibration levels for lighter or stronger key feedback.
+1.0.7 · 02/01/2027 · Space bar feedback: vibrate, sound or both, with 12 built-in sounds, chosen separately for Vietnamese and English. Off by default.
+1.0.7 · 02/01/2027 · Hold the space bar, then slide sideways to move the cursor, or up and down to change line in multi-line fields. It can be switched off.
+1.0.7 · 02/01/2027 · Swipe left on the delete key to delete a whole word.
+1.0.7 · 02/01/2027 · Shortcuts can use {date}, {time} and {clip}, filled in with today's date, the time and your clipboard when they expand.
+1.0.7 · 02/01/2027 · Date hints: type hôm nay, ngày mai or hôm qua and the suggestion bar offers the full date with the weekday.
+1.0.7 · 02/01/2027 · Hidden words: list the words you never want to see among the suggestions.
+1.0.7 · 02/01/2027 · Change theme by time of day: pick a night theme and the hours, and the keyboard switches by itself.
+1.0.6 · 01/01/2027 · Typing fix: download and doww now come out right, and d in words with foreign letters no longer turns into đ.
 1.0.5 · 01/01/2027 · Added CleverType, a new suggestion bar style: the menu button becomes a toolbox button that opens a menu with an icon for every action.
 1.0.5 · 01/01/2027 · The CleverType menu has Select all, Cut, Copy and Paste for the text field you are typing in.
 1.0.5 · 01/01/2027 · Switch the interface language right from the keyboard: the menu lists every language, with a check mark on the current one.

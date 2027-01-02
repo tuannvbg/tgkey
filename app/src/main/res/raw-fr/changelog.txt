@@ -1,3 +1,18 @@
+1.0.7 · 02/01/2027 · Deux nouvelles méthodes hybrides : Telex + VNI et Telex + Microsoft. Tapez les marques avec des lettres ou des chiffres dans le même mot, sans changer de mode.
+1.0.7 · 02/01/2027 · Apprenez une méthode de saisie grâce aux touches : avec « Afficher de petites marques sur les touches », chaque touche montre sa marque dans le coin (Telex : s f r x j z ; VNI, Telex + VNI, Microsoft : la rangée de chiffres apparaît seule avec la marque sur chaque chiffre).
+1.0.7 · 02/01/2027 · Microsoft et Telex + Microsoft : les touches virgule et point deviennent [ (ư) et ] (ơ) avec un petit repère ; maintenez une touche pour taper la virgule ou le point.
+1.0.7 · 02/01/2027 · Le placement libre des marques fonctionne aussi avec VNI et les méthodes hybrides.
+1.0.7 · 02/01/2027 · La liste des méthodes de saisie affiche les noms complets (Telex + VNI, Telex + Microsoft) au lieu de codes courts. Au passage en vietnamien, le bouton VI indique Tiếng Việt ; une nouvelle option affiche plutôt le nom de la méthode.
+1.0.7 · 02/01/2027 · Nouveaux effets de frappe sur la barre de suggestions : barres musicales, vague, miroir et points lumineux, avec 4 palettes. Désactivés par défaut.
+1.0.7 · 02/01/2027 · Ressenti de frappe : choisissez l’un des 5 niveaux de vibration pour un retour des touches plus léger ou plus fort.
+1.0.7 · 02/01/2027 · Retour de la barre d’espace : vibration, son ou les deux, avec 12 sons intégrés, réglables séparément pour le vietnamien et l’anglais. Désactivé par défaut.
+1.0.7 · 02/01/2027 · Maintenez la barre d’espace puis glissez sur le côté pour déplacer le curseur, ou vers le haut et le bas pour changer de ligne dans les champs multilignes. Peut être désactivé.
+1.0.7 · 02/01/2027 · Balayez vers la gauche sur la touche d’effacement pour supprimer un mot entier.
+1.0.7 · 02/01/2027 · Les raccourcis peuvent utiliser {date}, {time} et {clip}, remplacés par la date du jour, l’heure et votre presse-papiers lors du développement.
+1.0.7 · 02/01/2027 · Suggestions de date : tapez hôm nay, ngày mai ou hôm qua et la barre propose la date complète avec le jour de la semaine.
+1.0.7 · 02/01/2027 · Mots masqués : listez les mots que vous ne voulez jamais voir dans les suggestions.
+1.0.7 · 02/01/2027 · Thème selon l’heure : choisissez un thème nocturne et les heures, le clavier change tout seul.
+1.0.6 · 01/01/2027 · Correction de saisie : download et doww s’écrivent maintenant correctement, et un d dans un mot contenant des lettres étrangères ne devient plus đ.
 1.0.5 · 01/01/2027 · Ajout de CleverType, un nouveau style de barre de suggestions : le bouton de menu devient un bouton boîte à outils qui ouvre un menu avec une icône pour chaque action.
 1.0.5 · 01/01/2027 · Le menu CleverType propose Tout sélectionner, Couper, Copier et Coller pour le champ où vous saisissez.
 1.0.5 · 01/01/2027 · Changez la langue de l’interface directement depuis le clavier : le menu liste toutes les langues et coche celle en cours.

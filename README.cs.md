@@ -13,6 +13,7 @@
 ## ✨ Přidané funkce
 
 - **⌨️ Styly psaní** — Telex, chytrý Telex, VNI a Microsoft. Přepínáte v nastavení; řádek nad klávesnicí ukazuje aktivní styl. Kontrola slabik odmítne kombinace písmen, které nemohou být vietnamsky, takže opravujete méně.
+- **🔀 Hybridní psaní a učení na klávesách** — Telex + VNI a Telex + Microsoft umožňují psát znaménka písmeny nebo čísly v jednom slově bez přepínání režimu. Zapněte malé značky na klávesách a učte se metodu psaní přímo na klávesnici.
 - **✍️ Volné znaky** — Pište znaménka po písmenech: `thong` a pak `o` dá „thông“, `dang` a pak `d` dá „đang“, a celé písmeno lze smazat, abyste psali rychleji. `duoc` + `d` → `đuoc`.
 - **🔤 Rychlé klávesy** — Vylepšený Telex: Zdvojené klávesy na začátku slova: cc = ch, gg = gi, kk = kh, nn = ng, pp = ph, qq = qu, tt = th; uu = ươ (nuucs = nước). Rychlé počáteční souhlásky: Na začátku slova: f = ph, j = gi, w = qu. Příklad: was = quá. Jen pro Telex. Rychlé koncové souhlásky: Po samohlásce: h = nh, k = ch, g = ng. Příklad: arh = ảnh.
 - **😀 Emoji** — Emoji navržená v liště při psaní slova ("mưa" dá 🌧, "xe hơi" dá 🚗), úplný panel emoji s vyhledáváním a kategoriemi a „Moje emoji“ pro vlastní dvojice slovo-emoji. Na výběr je původní mřížka Vikey nebo velká emoji.
@@ -28,6 +29,25 @@
 - **💾 Export a import** — Zálohujte poznámky, zkratky, naučená slova, svá emoji a rčení do souboru JSON; import data sloučí a přeskočí duplicity.
 - **🌐 22 jazyků rozhraní** — Nastavení, panely klávesnice a poznámky k sestavení se řídí jazykem, který pro TGKey vyberete.
 - **🎆 Svátky** — Efekty a ohňostroj ve svátečních dnech
+
+## 🆕 Co je nového v 1.0.7
+- Dvě nové hybridní metody: Telex + VNI a Telex + Microsoft. V jednom slově lze znaménka psát písmeny nebo čísly, bez přepínání režimu.
+- Učte se metodu psaní přímo na klávesách: po zapnutí „Zobrazit malé značky na klávesách“ ukazuje každá klávesa svou značku v rohu (Telex: s f r x j z; VNI, Telex + VNI, Microsoft: řada čísel se zobrazí sama se značkou na každém čísle).
+- Microsoft a Telex + Microsoft: klávesy čárky a tečky se mění na [ (ư) a ] (ơ) s malou nápovědou; podržením klávesy napíšete čárku nebo tečku.
+- Volné umístění znamének nyní funguje i ve VNI a v hybridních metodách.
+- Seznam metod psaní ukazuje celé názvy (Telex + VNI, Telex + Microsoft) místo krátkých kódů. Při přepnutí na vietnamštinu tlačítko VI ukáže Tiếng Việt; nová volba místo toho ukáže název metody.
+- Nové efekty při psaní na liště návrhů: hudební sloupce, vlna, zrcadlo a zářící tečky, 4 barevné palety. Ve výchozím stavu vypnuto.
+- Pocit z psaní: vyberte jednu z 5 úrovní vibrací pro jemnější nebo silnější odezvu kláves.
+- Odezva mezerníku: vibrace, zvuk nebo obojí, 12 vestavěných zvuků, zvlášť pro vietnamštinu a angličtinu. Ve výchozím stavu vypnuto.
+- Podržte mezerník a táhněte do stran pro posun kurzoru, nahoru a dolů pro změnu řádku ve víceřádkových polích. Lze vypnout.
+- Přejetím doleva po klávese pro mazání smažete celé slovo.
+- Zkratky mohou používat {date}, {time} a {clip}, které se při rozbalení nahradí dnešním datem, časem a obsahem schránky.
+- Návrhy data: napište hôm nay, ngày mai nebo hôm qua a lišta nabídne celé datum s dnem v týdnu.
+- Skrytá slova: vypište slova, která nechcete mezi návrhy nikdy vidět.
+- Změna motivu podle času: vyberte noční motiv a hodiny, klávesnice se přepne sama.
+
+## 🆕 Co je nového v 1.0.6
+- Oprava psaní: download a doww se nyní píší správně a d ve slovech s cizími písmeny se už nemění na đ.
 
 ## 🆕 Co je nového v 1.0.5
 - Přidán CleverType, nový styl lišty návrhů: tlačítko nabídky se změnilo na tlačítko s přihrádkou na nářadí a otevírá nabídku s ikonou pro každou akci.

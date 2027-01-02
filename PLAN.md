@@ -102,3 +102,61 @@ Chú thích: [x] đã đưa vào gói, [ ] chưa làm. Đã đưa vào gói ngh�
 - [x] Nền đa ngôn ngữ 15 ngôn ngữ: mặc định tiếng Anh, values-vi tiếng Việt, 13 ngôn ngữ còn lại lấy bản dịch của TKey cho phần bài học, phòng gõ thử, cảnh báo Tự đóng mũ, dòng báo kiểu gõ; chọn ngôn ngữ ở Giới thiệu
 - [ ] Dịch phần còn lại sang 15 ngôn ngữ: chuyển khoảng 330 chuỗi tiếng Việt viết thẳng trong mã (Cài đặt, hộp thoại quản lý, bàn phím) sang tài nguyên, tái dùng bản dịch của TKey nếu có
 - [ ] Nút "Bàn phím Microsoft": thêm ơ/ư tiện hơn trên điện thoại (hiện ư ơ ở phím [ và ])
+
+## Học từ TKey, làm sau
+
+Đã so mã TKey (`~/Vikey`, thư mục `Android/` và `Engine/`) với TGKey ngày 01/01/2027. TGKey đã có phần lớn; còn thiếu:
+
+- [x] Biến `{date}`, `{time}`, `{clip}` trong gõ tắt (1.0.7, đã viết, chờ build và thử; TKey: `Macros.kt`)
+- [x] Độ rung khi gõ 5 mức, có thanh kéo và rung thử (1.0.7, đã viết, chờ build và thử; TKey: `TypingFeel.kt`)
+- [x] Hiệu ứng khi gõ phím: cột nhạc, sóng, gương, chấm sáng, 4 bảng màu (1.0.7, đã thử ổn; TKey: `VisualizerView.kt`, chế độ Default, vùng dải gợi ý)
+- [ ] Hiệu ứng khi gõ: vùng "toàn bàn phím" và "tràn lên trên"; kiểu hiển thị viên thuốc nổi của TKey
+- [x] Phản hồi riêng cho phím cách: tắt, rung, tiếng, cả hai; 12 âm sinh trong mã, chọn riêng cho tiếng Việt và tiếng Anh (1.0.7, đã viết, chờ build và thử; TKey: `SpaceFeedback.kt`)
+- [x] Giữ phím cách để di chuyển con trỏ: trượt ngang dời con trỏ, trượt dọc lên xuống dòng ở ô nhiều dòng; có công tắc tắt (1.0.7, đã viết, chờ build và thử; TKey: `KeyboardView.kt` cursor mode). TGKey chưa có chế độ này nên làm cả ngang lẫn dọc, dùng phím mũi tên
+- [ ] Simple Telex 1 và Simple Telex 2 (TKey: lõi C++ `Engine/`, cần định nghĩa lại luật ở Kotlin)
+- [ ] Khoá ngôn ngữ theo ứng dụng có hộp thoại quản lý (TKey: `AppLangLock.kt`, `AppLangLockDialog.kt`)
+- [ ] Đặt tên trên phím cách: TKey hoặc ngôn ngữ đang gõ (TKey: `SPACE_LABEL`)
+- [ ] Kiểu pháo hoa của TKey (`FireworksStyles.kt`; phần pháo hoa trong `VisualizerView.kt` TGKey đã có ở `FestiveView`)
+- [ ] Màn sửa gõ tắt: dòng gợi ý các biến `{date}`, `{time}`, `{clip}`
+- [ ] Gợi ý bằng mô hình học máy và bigram (TKey: `SuggestLM.kt`, `SuggestNN.kt`, `Engine/BigramData.h`; cần dữ liệu lớn)
+- Không làm: nhắc đánh giá (`Nudges`), vì TKey đã bỏ nhắc lỗi do người dùng thấy phiền.
+
+## Từ danh sách ý tưởng (02/01/2027)
+
+Đã có sẵn từ trước: Telex, VNI, Microsoft, gõ tự do dấu, Telex + VNI; tự viết hoa; kiểm tra chính tả; gợi ý thành ngữ và emoji; tự học từ; gõ tắt; ghi chú; máy tính nhỏ (gõ `=`); sao lưu JSON; bài luyện gõ; theme sáng, tối, OLED, tương phản cao; hàng số, một tay, cỡ phím; 22 ngôn ngữ.
+
+- [x] Gợi ý ngày tháng: gõ "hôm nay", "ngày mai", "hôm qua", "hôm kia", "ngày kia" thì gợi ý thêm thứ và ngày (`DateWords.kt`, có kiểm thử; 1.0.7, chờ build và thử)
+- [x] Vuốt trái trên phím xóa để xóa cả từ (1.0.7, chờ build và thử)
+- [x] Từ ẩn khỏi gợi ý: danh sách do người dùng tự nhập (`HiddenWords.kt`, có kiểm thử; 1.0.7, chờ build và thử)
+- [ ] Hoàn tác và làm lại ở mức văn bản: phím Undo/Redo trên bàn phím (đã có hoàn tác trong bộ gõ, chưa có Redo)
+- [x] Tự đổi theme theo giờ: giao diện đã chọn ban ngày, giao diện ban đêm theo khoảng giờ tự đặt (`ThemeSchedule.kt`, có kiểm thử; 1.0.7, chờ build và thử)
+- [ ] Theme tự tạo: chọn màu nền, phím, nhấn
+- [ ] Thống kê gõ cục bộ: tổng số chữ, tốc độ, từ hay gõ nhầm
+- [ ] Lịch sử clipboard có ghim, thư viện mẫu văn bản (đã có ghi chú và gõ tắt, xem có gộp được không)
+- [ ] Profile bàn phím (công việc, cá nhân, trẻ em)
+- [ ] Chế độ game: thu nhỏ, tắt gợi ý và hiệu ứng (đã có danh sách ứng dụng tắt TGKey)
+- [ ] Kéo tự do chiều cao bàn phím (hiện có 5 mức cỡ phím)
+- [ ] Bộ lọc tự động thêm dấu câu thông minh (cân nhắc: dễ gây phiền, nếu làm thì tắt mặc định)
+- [ ] Nhập chữ viết tay (nặng: cần mô hình nhận dạng, để sau)
+
+## Ý tưởng từ Dola AI (02/01/2027)
+
+Ưu tiên theo độ hợp lý: làm trước những ý chạy hoàn toàn trên máy, không cần dữ liệu ngoài.
+
+- [ ] Lịch sử gõ tìm kiếm được: chỉ lưu cụm đã gõ, tắt mặc định, bỏ qua ô mật khẩu, có nút xóa hết (nên làm trước; gần với tính năng tự học từ đang có)
+- [ ] Hoàn thành nửa câu từ cụm đã gõ: mở rộng từ cặp từ (`learnPair`, `nextWord`) sang cụm ba đến bốn từ, chỉ học trên máy
+- [ ] Đọc to từ vừa gõ bằng `TextToSpeech` của Android (giọng tiếng Việt tùy máy; nhỏ, làm được nhanh)
+- [ ] Công thức toán trên dải gợi ý: đổi `a^2` thành `a²` bằng bảng ký tự mũ và chỉ số (làm dạng chữ Unicode, không vẽ công thức)
+- [ ] Gợi ý thiếu dấu nghiêm trọng: mở rộng `VietnameseSpellCorrector`, chỉ gợi ý, không tự sửa
+- [ ] Gợi ý hashtag: lấy từ các từ khóa đã gõ, biến thành `#tukhoa` không dấu
+- [ ] Flashcard học từ trong bàn phím (cần bộ từ vựng riêng; cân nhắc sau)
+- [ ] Gõ song ngữ, dịch ngay trên dải gợi ý (cần từ điển dịch ngoại tuyến; nặng)
+- [ ] Từ điển đồng nghĩa, trái nghĩa khi nhấn giữ từ (cần dữ liệu từ điển có giấy phép phù hợp)
+- [ ] Mini-game luyện gõ (mở rộng `TypingLessonActivity`)
+
+## Học từ FunInput (02/01/2027)
+
+- [x] Hiện dấu nhỏ ở góc phím s, f, r, x, j, z (Telex); VNI, Telex + VNI và Microsoft tự hiện hàng số có ký hiệu ở góc (VNI: 1 đến 5 dấu thanh, 6 đến 9 mũ, râu, trăng, đ, 0 xóa dấu; Microsoft: 1 đến 4 ă â ê ô, 5 đến 9 dấu thanh, 0 đ); tắt mặc định (`HintKeyView.kt`; 1.0.7, chờ build và thử)
+- [x] Kiểu Microsoft: phím `,` và `.` thành `[` (ư) và `]` (ơ) có chữ gợi ý ở góc; giữ phím để gõ dấu phẩy, dấu chấm; có công tắc (1.0.7, chờ build và thử)
+- [x] Kiểu gõ lai Telex + Microsoft (`Method.TELEX_MS`): dấu thanh bằng chữ Telex hoặc số 5 đến 9 của Microsoft, 1 đến 4 ă â ê ô, `[` `]` ư ơ (1.0.7, chờ build và thử)
+- [x] Nhãn kiểu gõ đầy đủ ở menu giữ phím ngôn ngữ (Telex + VNI, không viết T+V); nút VI khi chuyển sang tiếng Việt báo "Tiếng Việt" mặc định, tùy chọn báo tên kiểu gõ (1.0.7, chờ build và thử)
