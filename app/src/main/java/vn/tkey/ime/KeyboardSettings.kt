@@ -72,6 +72,11 @@ class KeyboardSettings(context: Context) {
         get() = prefs.getBoolean(KEY_TONE_HINTS, false)
         set(value) = prefs.edit().putBoolean(KEY_TONE_HINTS, value).apply()
 
+    /** Kieu Microsoft: hai phim dau phay va dau cham thanh [ va ] (ra u, o co rau). */
+    var msBrackets: Boolean
+        get() = prefs.getBoolean(KEY_MS_BRACKETS, true)
+        set(value) = prefs.edit().putBoolean(KEY_MS_BRACKETS, value).apply()
+
     /** Goi y ngay thang khi go "hom nay", "ngay mai"... */
     var dateHints: Boolean
         get() = prefs.getBoolean(KEY_DATE_HINTS, true)
@@ -322,6 +327,7 @@ class KeyboardSettings(context: Context) {
         const val KEY_SPACE_CURSOR = "space_cursor"
         const val KEY_DATE_HINTS = "date_hints"
         const val KEY_TONE_HINTS = "tone_hints"
+        const val KEY_MS_BRACKETS = "ms_brackets"
         const val KEY_AUTO_THEME = "auto_theme"
         const val KEY_AUTO_THEME_FROM = "auto_theme_from"
         const val KEY_AUTO_THEME_TO = "auto_theme_to"

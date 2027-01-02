@@ -14,17 +14,26 @@ class HintKeyView(context: Context) : TextView(context) {
             invalidate()
         }
 
+    /** Ky hieu nho o goc duoi ben phai (vi du dau cau nhan bang cach giu phim). */
+    var cornerLow: String? = null
+        set(value) {
+            field = value
+            invalidate()
+        }
+
     private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
 
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
-        val text = corner ?: return
         val d = resources.displayMetrics.density
         paint.textSize = 11f * d
         paint.color = currentTextColor
         paint.alpha = 150
-        val x = width - 5f * d - paint.measureText(text)
-        val y = 3f * d - paint.ascent()
-        canvas.drawText(text, x, y, paint)
+        corner?.let { text ->
+            canvas.drawText(text, width - 5f * d - paint.measureText(text), 3f * d - paint.ascent(), paint)
+        }
+        cornerLow?.let { text ->
+            canvas.drawText(text, width - 5f * d - paint.measureText(text), height - 4f * d - paint.descent(), paint)
+        }
     }
 }

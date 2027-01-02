@@ -823,6 +823,11 @@ class SettingsActivity : Activity() {
                 settings.toneHints = it
                 render()
             },
+            toggleRow(tr("Phím [ ] cho kiểu Microsoft"),
+                tr("Kiểu Microsoft: phím dấu phẩy thành [ (ư) và phím dấu chấm thành ] (ơ). Giữ phím để gõ dấu phẩy hoặc dấu chấm."), settings.msBrackets) {
+                settings.msBrackets = it
+                render()
+            },
             row(tr("Từ ẩn khỏi gợi ý"), tr("Những từ không muốn thấy trong dải gợi ý. Chữ bạn đang gõ vẫn hiện bình thường."),
                 linkText(HiddenWords.parse(settings.hiddenWords).size.toString())) {
                 val input = EditText(this).apply {

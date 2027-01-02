@@ -375,7 +375,7 @@ class VietnameseImeService : InputMethodService() {
     // ---------------------------------------------------------------- hang phim lap trinh (tu TKey)
 
     private fun rowsKey(): String =
-        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}${settings.typingFx}${settings.typingFxTheme}${settings.toneHints}"
+        "${settings.numberRow}${settings.devRow}${settings.keyScale}${settings.oneHand}${settings.suggestStyle}${settings.barLayout}${settings.statusMode}${settings.typingFx}${settings.typingFxTheme}${settings.toneHints}${settings.msBrackets}"
 
     private fun sendKeyCode(code: Int) {
         currentInputConnection?.finishComposingText()
@@ -1056,6 +1056,24 @@ class VietnameseImeService : InputMethodService() {
                 else -> null
             }
         } else null
+    }
+
+    /** Kieu Microsoft (tieng Viet): phim dau phay thanh "[" (ra u co rau), phim dau cham thanh "]" (ra o co rau); giu phim de go dau cau. */
+    private fun msBrackets(): Boolean = settings.msBrackets && method == Method.MICROSOFT && !effectiveEnglish
+
+    private fun punctKey(punct: Char, bracket: Char): TextView {
+        if (!msBrackets()) return makeKey(punct.toString()) { putLiteral(punct) }
+        val key = makeKey(bracket.toString()) { put(bracket) }
+        (key as? HintKeyView)?.apply {
+            corner = if (bracket == '[') "\u01B0" else "\u01A1"
+            cornerLow = punct.toString()
+        }
+        key.setOnLongClickListener {
+            tap()
+            putLiteral(punct)
+            true
+        }
+        return key
     }
 
     /** Hang so hien khi bat tuy chon o cai dat, hoac tu hien khi bat dau nho tren phim va dang go VNI, Telex + VNI hoac Microsoft. */
@@ -1854,9 +1872,9 @@ class VietnameseImeService : InputMethodService() {
             }, 1.3f)
             addKey(bottom, languageKey(), 1.3f)
             if (settings.bottomEmoji) addKey(bottom, makeKey("\uD83D\uDE0A", special = true, size = 18f) { openEmojiPanel() }, 1f)
-            addKey(bottom, makeKey(",") { putLiteral(',') }, 0.8f)
+            addKey(bottom, punctKey(',', '['), 0.8f)
             addKey(bottom, spaceKey({ spaceKeyLabel() }, spaceLabelSize()), if (settings.bottomEmoji) 3.2f else 4.2f)
-            addKey(bottom, makeKey(".") { putLiteral('.') }, 0.8f)
+            addKey(bottom, punctKey('.', ']'), 0.8f)
             addKey(bottom, enterKey(), 1.3f)
         } else {
             val r3: LinearLayout
