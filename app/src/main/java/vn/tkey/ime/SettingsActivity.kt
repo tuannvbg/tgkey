@@ -925,6 +925,20 @@ class SettingsActivity : Activity() {
             }
         )
         content.addView(footnote(tr("Áp dụng ở lần mở bàn phím kế tiếp.")))
+        val pillNames = arrayOf(tr("Tiếng Việt"), tr("Tên kiểu gõ"))
+        addCard(
+            row(tr("Chữ khi chuyển sang tiếng Việt"), tr("Nút VI báo \"Tiếng Việt\" hoặc tên kiểu gõ đang dùng (Telex + VNI, Microsoft...)."),
+                linkText(pillNames[if (settings.langPillMethod) 1 else 0])) {
+                AlertDialog.Builder(this)
+                    .setTitle(tr("Chữ khi chuyển sang tiếng Việt"))
+                    .setSingleChoiceItems(pillNames, if (settings.langPillMethod) 1 else 0) { dlg, which ->
+                        settings.langPillMethod = which == 1
+                        dlg.dismiss()
+                        render()
+                    }
+                    .show()
+            }
+        )
 content.addView(footnote(getString(R.string.settings_note)))
     }
 

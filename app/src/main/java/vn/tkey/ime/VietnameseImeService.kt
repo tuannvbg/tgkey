@@ -1338,7 +1338,9 @@ class VietnameseImeService : InputMethodService() {
     private fun localized(id: Int, vararg args: Any): String = UiLanguage.wrap(this).getString(id, *args)
 
     /** Ten kieu go dang dung, de bao tren dong trang thai va tren nut ngon ngu. */
-    private fun methodName(): String = when (method) {
+    private fun methodName(): String = methodNameOf(method)
+
+    private fun methodNameOf(value: Method): String = when (value) {
         Method.TELEX -> "Telex"
         Method.TELEX_SMART -> "Telex Smart"
         Method.VNI -> "VNI"
@@ -1509,8 +1511,8 @@ class VietnameseImeService : InputMethodService() {
         ui.removeCallbacks(collapsePillTask)
         stripLangAnim?.cancel()
         val startW = pill.width.takeIf { it > 0 } ?: dp(38)
-        // Sang tieng Viet thi bao kieu go (Telex, VNI...): chinh VI moi quyet dinh go duoc tieng Viet hay khong.
-        val fullText = if (toEnglish) "English" else methodName()
+        // Sang tieng Viet: mac dinh bao "Tieng Viet"; tuy chon bao ten kieu go (Telex + VNI...).
+        val fullText = if (toEnglish) "English" else if (settings.langPillMethod) methodName() else "Tiếng Việt"
         val endW = minOf(maxOf(dp(102), pill.paint.measureText(fullText).toInt() + dp(24)), dp(150))
         pill.text = fullText
         pill.background = shape(mix(palette().key, palette().accent, 0.28f))
@@ -1740,14 +1742,7 @@ class VietnameseImeService : InputMethodService() {
         popup.show()
     }
 
-    private fun methodLabel(value: Method = method): String = when (value) {
-        Method.TELEX -> "Telex"
-        Method.TELEX_SMART -> "Smart"
-        Method.VNI -> "VNI"
-        Method.MICROSOFT -> "MS"
-        Method.HYBRID -> "T+V"
-        Method.TELEX_MS -> "T+MS"
-    }
+    private fun methodLabel(value: Method = method): String = methodNameOf(value)
     private fun enterKey(): TextView = makeKey("\u21B5", special = true, size = 20f) {
         if (toolsInput != null) {
             confirmToolsInput()
